@@ -35,6 +35,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -279,6 +283,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:99:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: Dia menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:108:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:118:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A2%29)
 
 ## Pertanyaan terbuka
 

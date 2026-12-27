@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 19:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]
+  - Bentuk ayat: `شَقِيٌّ`
+  - Makna pada ayat: celaka
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:105:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A105%3A9%29)
 
 ## Pertanyaan terbuka
 

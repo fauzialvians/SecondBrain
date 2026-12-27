@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku mendurhakai"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `عَصَيْتُهُ ۖ`
+  - Makna pada ayat: aku mendurhakaiNya
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:63:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A18%29)
 
 ## Pertanyaan terbuka
 

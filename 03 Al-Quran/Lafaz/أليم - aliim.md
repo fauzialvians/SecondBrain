@@ -44,6 +44,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +387,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 14:22:44](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A44%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: menyedihkan
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 11:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:48:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: sangat pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:25:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A23%29)
 
 ## Pertanyaan terbuka
 

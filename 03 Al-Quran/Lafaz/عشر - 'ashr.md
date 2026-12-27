@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وليال عشر - 89-2#Teks ayat|Al-Fajr 89:2]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 20:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]
+  - Bentuk ayat: `بِعَشْرِ`
+  - Makna pada ayat: dengan sepuluh
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 11:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +236,54 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 14:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]
+  - Bentuk ayat: `ظَلَمُوا ۚ`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:94:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: mereka menganiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:113:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:116:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -251,6 +251,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/من كان يريد - 11-15#Teks ayat|Hud 11:15]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -2215,6 +2228,100 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 14:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/من كان يريد - 11-15#Teks ayat|Hud 11:15]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `فَكَانَ`
+  - Makna pada ayat: maka adalah ia/anak itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 11:43:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:116:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A117%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada/patut
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A8%29)
 
 ## Pertanyaan terbuka
 

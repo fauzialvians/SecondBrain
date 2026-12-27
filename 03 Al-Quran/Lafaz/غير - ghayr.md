@@ -74,6 +74,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -632,6 +643,91 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 14:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `غَيْرُ`
+  - Makna pada ayat: bukan/tidak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `غَيْرُهُ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]
+  - Bentuk ayat: `غَيْرَكُمْ`
+  - Makna pada ayat: selain kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A57%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `غَيْرُهُ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:63:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]
+  - Bentuk ayat: `غَيْرُ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]
+  - Bentuk ayat: `غَيْرُ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:76:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A76%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `غَيْرُهُ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:84:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: selain/kecuali
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:101:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A101%3A23%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:108:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:109:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A19%29)
 
 ## Pertanyaan terbuka
 

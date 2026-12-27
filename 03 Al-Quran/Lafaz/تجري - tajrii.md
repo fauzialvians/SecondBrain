@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +284,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 14:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: berjalan/berlayar
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 11:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

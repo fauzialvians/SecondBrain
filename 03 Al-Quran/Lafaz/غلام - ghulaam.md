@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 15:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]
+  - Bentuk ayat: `غُلَامٌ ۚ`
+  - Makna pada ayat: seorang anak muda
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 12:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A10%29)
 
 ## Pertanyaan terbuka
 

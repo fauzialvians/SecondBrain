@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:83:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A83%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `الْفَسَادِ`
+  - Makna pada ayat: kerusakan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 11:116:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A11%29)
 
 ## Pertanyaan terbuka
 

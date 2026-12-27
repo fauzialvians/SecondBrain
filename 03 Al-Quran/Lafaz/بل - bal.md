@@ -104,6 +104,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -867,6 +869,20 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 13:33:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetapi/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 11:27:27](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A27%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tidak/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 12:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 13:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]
+  - Bentuk ayat: `خِيفَةً ۚ`
+  - Makna pada ayat: ketakutan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A70%3A10%29)
 
 ## Pertanyaan terbuka
 

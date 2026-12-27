@@ -6,6 +6,7 @@ part_of_speech: "zharf (QAC POS T)"
 meaning: "sekarang"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 72:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `الْآنَ`
+  - Makna pada ayat: sekarang
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 12:51:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A20%29)
 
 ## Pertanyaan terbuka
 

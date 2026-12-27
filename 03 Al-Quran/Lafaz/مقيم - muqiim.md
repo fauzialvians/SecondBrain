@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنها لبسبيل مقيم - 15-76#Teks ayat|Al-Hijr 15:76]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 14:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]
+  - Bentuk ayat: `مُّقِيمٌ`
+  - Makna pada ayat: kekal
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A39%3A10%29)
 
 ## Pertanyaan terbuka
 

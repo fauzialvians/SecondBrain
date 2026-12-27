@@ -7,6 +7,7 @@ meaning: "yang disaksikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وشاهد ومشهود - 85-3#Teks ayat|Al-Buruj 85:3]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 17:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `مَّشْهُودٌ`
+  - Makna pada ayat: disaksikan
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 11:103:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A16%29)
 
 ## Pertanyaan terbuka
 

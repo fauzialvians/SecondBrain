@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bagian bawah"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فجعلنا عاليها سافلها - 15-74#Teks ayat|Al-Hijr 15:74]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 15:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]
+  - Bentuk ayat: `سَافِلَهَا`
+  - Makna pada ayat: ke bawahnya
+  - Fungsi gramatikal: N – accusative masculine active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

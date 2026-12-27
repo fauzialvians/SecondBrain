@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا فما جزاؤه - 12-74#Teks ayat|Yusuf 12:74]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +199,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 12:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A74%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `كَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang dusta
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 11:27:29](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A29%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `الْكَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang dusta
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A19%29)
 
 ## Pertanyaan terbuka
 

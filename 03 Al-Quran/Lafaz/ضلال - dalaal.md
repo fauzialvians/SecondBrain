@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -285,6 +287,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 14:18:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:30:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A17%29)
 
 ## Pertanyaan terbuka
 

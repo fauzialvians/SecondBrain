@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang mengusir"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنا بطارد - 26-114#Teks ayat|Ash-Shu'ara 26:114]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
   - Sumber: [QAC 26:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A114%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]
+  - Bentuk ayat: `بِطَارِدِ`
+  - Makna pada ayat: mengusir
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 11:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

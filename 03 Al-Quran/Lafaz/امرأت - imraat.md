@@ -18,6 +18,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +169,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 15:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `وَامْرَأَتُهُ`
+  - Makna pada ayat: dan isterinya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `امْرَأَتَكَ ۖ`
+  - Makna pada ayat: isterimu
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:81:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `لِامْرَأَتِهِ`
+  - Makna pada ayat: kepada istrinya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `امْرَأَتُ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 12:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `امْرَأَتُ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 12:51:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A18%29)
 
 ## Pertanyaan terbuka
 

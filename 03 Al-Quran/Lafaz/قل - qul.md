@@ -178,6 +178,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -1492,6 +1495,28 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 14:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 11:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 11:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]
+  - Bentuk ayat: `وَقُل`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 11:121:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A121%3A1%29)
 
 ## Pertanyaan terbuka
 

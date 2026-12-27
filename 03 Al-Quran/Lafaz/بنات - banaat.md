@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,24 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 16:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `بَنَاتِي`
+  - Makna pada ayat: puteri-puteriku
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]
+  - Bentuk ayat: `بَنَاتِكَ`
+  - Makna pada ayat: puteri-puterimu
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:79:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A79%3A7%29)
 
 ## Pertanyaan terbuka
 

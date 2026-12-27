@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -288,6 +289,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 14:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `نِعْمَتَهُ`
+  - Makna pada ayat: nikmatNya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A9%29)
 
 ## Pertanyaan terbuka
 

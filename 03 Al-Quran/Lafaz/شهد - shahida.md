@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 41:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `وَشَهِدَ`
+  - Makna pada ayat: dan memberikan kesaksian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A6%29)
 
 ## Pertanyaan terbuka
 

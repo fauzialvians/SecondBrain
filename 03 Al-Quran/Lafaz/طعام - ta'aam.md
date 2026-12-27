@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:19:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A30%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]
+  - Bentuk ayat: `طَعَامٌ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 12:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

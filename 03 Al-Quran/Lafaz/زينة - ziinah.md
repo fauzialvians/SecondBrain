@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/من كان يريد - 11-15#Teks ayat|Hud 11:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -172,6 +173,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/من كان يريد - 11-15#Teks ayat|Hud 11:15]]
+  - Bentuk ayat: `وَزِينَتَهَا`
+  - Makna pada ayat: dan perhiasannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

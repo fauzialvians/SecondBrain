@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 15:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]
+  - Bentuk ayat: `الصَّيْحَةُ`
+  - Makna pada ayat: teriakan/suara keras
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `الصَّيْحَةُ`
+  - Makna pada ayat: suara keras
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A14%29)
 
 ## Pertanyaan terbuka
 

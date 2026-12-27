@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `أَبَوَيْكَ`
+  - Makna pada ayat: kedua orang tuamu
+  - Fungsi gramatikal: N – genitive masculine dual noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine dual noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A17%29)
 
 ## Pertanyaan terbuka
 

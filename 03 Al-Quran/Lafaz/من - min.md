@@ -1377,6 +1377,89 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/سرابيلهم من قطران - 14-50#Teks ayat|Ibrahim 14:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/من دونه فكيدوني - 11-55#Teks ayat|Hud 11:55]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/اقتلوا يوسف أو - 12-9#Teks ayat|Yusuf 12:9]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وشروه بثمن بخس - 12-20#Teks ayat|Yusuf 12:20]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -15235,6 +15318,982 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 14:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]
+  - Bentuk ayat: `مِنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `مِّنْهُ`
+  - Makna pada ayat: daripada-Nya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 11:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/diantara
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:17:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `مِّنْهُ ۚ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:17:30](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A30%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:17:33](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A33%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `مِمَّنِ`
+  - Makna pada ayat: daripada orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:27:25](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `لَّمِنَ`
+  - Makna pada ayat: tentu dari/termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 11:31:30](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A30%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari/diantara
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]
+  - Bentuk ayat: `مِنْهُ ۚ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]
+  - Bentuk ayat: `مِنَّا`
+  - Makna pada ayat: dari kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]
+  - Bentuk ayat: `مِنكُمْ`
+  - Makna pada ayat: dari kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:38:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:46:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `مِّمَّن`
+  - Makna pada ayat: dari orang-orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:48:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:54:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A54%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/من دونه فكيدوني - 11-55#Teks ayat|Hud 11:55]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A58%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:61:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: dari/terhadap apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:62:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A62%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadaNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:63:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:63:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]
+  - Bentuk ayat: `وَمِنْ`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 11:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A66%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]
+  - Bentuk ayat: `مِنْهُمْ`
+  - Makna pada ayat: dari/kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 11:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 11:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `مِنكُمْ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:78:24](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A24%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:81:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `مِنكُمْ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:81:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A82%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A83%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:84:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadaNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `مِّنكُم`
+  - Makna pada ayat: dari kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:89:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A100%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:101:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A101%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:101:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A101%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]
+  - Bentuk ayat: `فَمِنْهُمْ`
+  - Makna pada ayat: maka diantara mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 11:105:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A105%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:109:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:109:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:110:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]
+  - Bentuk ayat: `مِّنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:110:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:113:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:113:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:116:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مِّمَّنْ`
+  - Makna pada ayat: diantara orang-orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:116:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مِنْهُمْ ۗ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:116:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/dengan
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:119:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 11:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `لَمِنَ`
+  - Makna pada ayat: sungguh dari/termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 12:3:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]
+  - Bentuk ayat: `مِنَّا`
+  - Makna pada ayat: daripada kita
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/اقتلوا يوسف أو - 12-9#Teks ayat|Yusuf 12:9]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]
+  - Bentuk ayat: `مِّنْهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وشروه بثمن بخس - 12-20#Teks ayat|Yusuf 12:20]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]
+  - Bentuk ayat: `مِّنْهُنَّ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:32:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]
+  - Bentuk ayat: `مِمَّا`
+  - Makna pada ayat: daripada apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 12:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `مِنْهُ ۖ`
+  - Makna pada ayat: dari/sebagiannya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:36:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:36:26](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A26%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]
+  - Bentuk ayat: `مِمَّا`
+  - Makna pada ayat: sebagian dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 12:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:38:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari/sebagian
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]
+  - Bentuk ayat: `مِّنْهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]
+  - Bentuk ayat: `مِنْهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: daripada apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 12:47:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `مِّمَّا`
+  - Makna pada ayat: daripada apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 12:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `لَمِنَ`
+  - Makna pada ayat: sungguh termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 12:51:28](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A28%29)
 
 ## Pertanyaan terbuka
 

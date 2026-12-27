@@ -96,6 +96,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -831,6 +834,29 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 14:21:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 11:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jikalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 11:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 12:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A16%29)
 
 ## Pertanyaan terbuka
 

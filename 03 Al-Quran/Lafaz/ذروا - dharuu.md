@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]
+  - Bentuk ayat: `فَذَرُوهَا`
+  - Makna pada ayat: maka biarkanlah ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `فَذَرُوهُ`
+  - Makna pada ayat: maka tinggalkan/biarkan ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A8%29)
 
 ## Pertanyaan terbuka
 

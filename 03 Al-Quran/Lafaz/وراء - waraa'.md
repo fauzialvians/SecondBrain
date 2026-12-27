@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `وَرَاءِ`
+  - Makna pada ayat: belakang/sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 11:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]
+  - Bentuk ayat: `وَرَاءَكُمْ`
+  - Makna pada ayat: di belakangmu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A9%29)
 
 ## Pertanyaan terbuka
 

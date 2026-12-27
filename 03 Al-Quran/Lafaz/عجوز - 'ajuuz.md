@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عجوزا في - 37-135#Teks ayat|As-Saffat 37:135]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا عجوزا في - 26-171#Teks ayat|Ash-Shu'ara 26:171]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 26:171:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A171%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]
+  - Bentuk ayat: `عَجُوزٌ`
+  - Makna pada ayat: sudah tua
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A72%3A5%29)
 
 ## Pertanyaan terbuka
 

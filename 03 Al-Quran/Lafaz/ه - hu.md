@@ -320,6 +320,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما ذهبوا به - 12-15#Teks ayat|Yusuf 12:15]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -3171,6 +3186,134 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 14:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:8:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/karenanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `بِهِ ۚ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:17:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:17:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:46:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `لَّهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (Yusuf)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما ذهبوا به - 12-15#Teks ayat|Yusuf 12:15]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (Yusuf)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya (Yusuf)
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A4%29)
 
 ## Pertanyaan terbuka
 

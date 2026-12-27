@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +385,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `وَعْدَكَ`
+  - Makna pada ayat: janji Engkau
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]
+  - Bentuk ayat: `وَعْدٌ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A9%29)
 
 ## Pertanyaan terbuka
 

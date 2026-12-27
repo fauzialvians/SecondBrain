@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +157,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `ابْنَهُ`
+  - Makna pada ayat: anaknya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `ابْنِي`
+  - Makna pada ayat: anakku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A7%29)
 
 ## Pertanyaan terbuka
 

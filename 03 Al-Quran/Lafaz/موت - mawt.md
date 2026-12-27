@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +293,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 14:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `الْمَوْتِ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 11:7:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A23%29)
 
 ## Pertanyaan terbuka
 

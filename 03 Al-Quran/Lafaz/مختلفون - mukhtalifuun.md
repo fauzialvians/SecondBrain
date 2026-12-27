@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang berselisih"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/الذي هم فيه - 78-3#Teks ayat|An-Naba 78:3]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 78:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]
+  - Bentuk ayat: `مُخْتَلِفِينَ`
+  - Makna pada ayat: orang-orang yang berselisih
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 11:118:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A10%29)
 
 ## Pertanyaan terbuka
 

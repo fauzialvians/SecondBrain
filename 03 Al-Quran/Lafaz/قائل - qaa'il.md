@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 18:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]
+  - Bentuk ayat: `قَائِلٌ`
+  - Makna pada ayat: orang yang bicara
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A2%29)
 
 ## Pertanyaan terbuka
 

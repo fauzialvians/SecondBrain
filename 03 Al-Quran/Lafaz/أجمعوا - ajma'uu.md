@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bersepakat/berkumpul"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما ذهبوا به - 12-15#Teks ayat|Yusuf 12:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما ذهبوا به - 12-15#Teks ayat|Yusuf 12:15]]
+  - Bentuk ayat: `وَأَجْمَعُوا`
+  - Makna pada ayat: dan mereka berkumpul/sepakat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

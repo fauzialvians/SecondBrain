@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "ضَلَّ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "ia sesat"
+meaning: "ia sesat; lenyap"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/إن ربك هو - 68-7#Teks ayat|Al-Qalam 68:7]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -30,7 +31,7 @@ cssclasses:
 > **Lafaz:** ضَلَّ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** ia sesat
+> **Arti ringkas:** ia sesat; lenyap
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -155,6 +156,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 16:125:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]
+  - Bentuk ayat: `وَضَلَّ`
+  - Makna pada ayat: dan lenyaplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A21%3A5%29)
 
 ## Pertanyaan terbuka
 

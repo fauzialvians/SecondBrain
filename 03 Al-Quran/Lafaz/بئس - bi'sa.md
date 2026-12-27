@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +222,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 14:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A98%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]
+  - Bentuk ayat: `بِئْسَ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:99:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A99%3A7%29)
 
 ## Pertanyaan terbuka
 

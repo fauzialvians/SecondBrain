@@ -63,6 +63,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -574,6 +576,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 14:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: Kami telah mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: Kami telah mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A96%3A2%29)
 
 ## Pertanyaan terbuka
 

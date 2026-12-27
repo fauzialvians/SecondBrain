@@ -89,6 +89,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -753,6 +755,20 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 14:21:29](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A29%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 11:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 11:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A35%3A1%29)
 
 ## Pertanyaan terbuka
 

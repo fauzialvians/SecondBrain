@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]
+  - Bentuk ayat: `لَيُوَفِّيَنَّهُمْ`
+  - Makna pada ayat: pasti akan menyempurnakan mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A111%3A4%29)
 
 ## Pertanyaan terbuka
 

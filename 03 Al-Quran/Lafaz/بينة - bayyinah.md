@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +89,47 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 20:133:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `بَيِّنَةٍ`
+  - Makna pada ayat: bukti nyata
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `بَيِّنَةٍ`
+  - Makna pada ayat: bukti yang nyata
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]
+  - Bentuk ayat: `بِبَيِّنَةٍ`
+  - Makna pada ayat: dengan bukti yang nyata
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 11:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `بَيِّنَةٍ`
+  - Makna pada ayat: bukti yang nyata
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `بَيِّنَةٍ`
+  - Makna pada ayat: bukti yang nyata
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A7%29)
 
 ## Pertanyaan terbuka
 

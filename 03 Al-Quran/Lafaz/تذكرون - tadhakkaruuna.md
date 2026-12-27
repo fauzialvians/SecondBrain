@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-27#Teks ayat|An-Nur 24:27]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أفمن يخلق كمن - 16-17#Teks ayat|An-Nahl 16:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu mengambil pelajaran
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu mengambil pelajaran
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A30%3A9%29)
 
 ## Pertanyaan terbuka
 

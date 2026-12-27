@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا إبراهيم - 21-51#Teks ayat|Al-Anbiya 21:51]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:81:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A81%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]
+  - Bentuk ayat: `بِعَالِمِينَ`
+  - Makna pada ayat: orang-orang yang mengetahui
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 12:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A44%3A8%29)
 
 ## Pertanyaan terbuka
 

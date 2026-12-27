@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فصلت العير - 12-94#Teks ayat|Yusuf 12:94]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -241,6 +244,29 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 12:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A94%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan jika tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 11:91:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A91%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan jika tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 11:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: kalau tidak
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 12:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A6%29)
 
 ## Pertanyaan terbuka
 

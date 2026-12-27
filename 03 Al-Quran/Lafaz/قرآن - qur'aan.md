@@ -63,6 +63,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين جعلوا القرآن - 15-91#Teks ayat|Al-Hijr 15:91]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -567,6 +569,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 13:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: bacaan/Al Quran
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 12:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 12:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A10%29)
 
 ## Pertanyaan terbuka
 

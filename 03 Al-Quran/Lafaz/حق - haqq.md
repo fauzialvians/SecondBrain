@@ -140,6 +140,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر أن - 14-19#Teks ayat|Ibrahim 14:19]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -1285,6 +1290,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 14:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: benar-benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:17:32](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A32%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]
+  - Bentuk ayat: `حَقٍّ`
+  - Makna pada ayat: berhak
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:120:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 12:51:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A22%29)
 
 ## Pertanyaan terbuka
 

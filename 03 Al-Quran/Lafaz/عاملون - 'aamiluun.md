@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]
+  - Bentuk ayat: `عَامِلُونَ`
+  - Makna pada ayat: orang-orang yang bekerja
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:121:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A121%3A9%29)
 
 ## Pertanyaan terbuka
 

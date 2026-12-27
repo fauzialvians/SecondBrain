@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك مكنا ليوسف - 12-56#Teks ayat|Yusuf 12:56]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واصبر فإن الله - 11-115#Teks ayat|Hud 11:115]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +195,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 12:90:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A90%3A23%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واصبر فإن الله - 11-115#Teks ayat|Hud 11:115]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 11:115:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A115%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 12:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kebaikan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 12:36:27](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A27%29)
 
 ## Pertanyaan terbuka
 

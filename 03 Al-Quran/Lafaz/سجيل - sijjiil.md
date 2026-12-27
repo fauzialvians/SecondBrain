@@ -7,6 +7,7 @@ meaning: "tanah keras terbakar"
 occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/ترميهم بحجارة من - 105-4#Teks ayat|Al-Fil 105:4]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فجعلنا عاليها سافلها - 15-74#Teks ayat|Al-Hijr 15:74]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
   - Sumber: [QAC 15:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]
+  - Bentuk ayat: `سِجِّيلٍ`
+  - Makna pada ayat: tanah yang terbakar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 11:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A82%3A11%29)
 
 ## Pertanyaan terbuka
 

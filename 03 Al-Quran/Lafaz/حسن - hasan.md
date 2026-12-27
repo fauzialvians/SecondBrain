@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 16:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `حَسَنًا ۚ`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 11:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A13%29)
 
 ## Pertanyaan terbuka
 

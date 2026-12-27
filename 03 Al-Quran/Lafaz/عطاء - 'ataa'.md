@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/جزاء من ربك - 78-36#Teks ayat|An-Naba 78:36]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 17:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `عَطَاءً`
+  - Makna pada ayat: pemberian/karunia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:108:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A16%29)
 
 ## Pertanyaan terbuka
 

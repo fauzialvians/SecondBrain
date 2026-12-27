@@ -9,6 +9,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +72,58 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `نَرَاكَ`
+  - Makna pada ayat: kami melihatmu
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `نَرَاكَ`
+  - Makna pada ayat: kami melihat kamu
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `نَرَىٰ`
+  - Makna pada ayat: kami melihat
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 11:27:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]
+  - Bentuk ayat: `لَنَرَاكَ`
+  - Makna pada ayat: sungguh kami melihat engkau
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `لَنَرَاهَا`
+  - Makna pada ayat: sungguh kami memandangnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; اللام لام التوكيد ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; اللام لام التوكيد ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `نَرَاكَ`
+  - Makna pada ayat: kami memandangmu
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:36:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A25%29)
 
 ## Pertanyaan terbuka
 

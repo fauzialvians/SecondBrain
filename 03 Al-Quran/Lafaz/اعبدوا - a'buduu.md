@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "اعْبُدُوا"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "kamu menyembah"
+meaning: "sembahlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/أن اعبدوا الله - 71-3#Teks ayat|Nuh 71:3]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/فاسجدوا لله واعبدوا ۩ - 53-62#Teks ayat|An-Najm 53:62]]"
@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -32,7 +35,7 @@ cssclasses:
 > **Lafaz:** اعْبُدُوا
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** kamu menyembah
+> **Arti ringkas:** sembahlah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -192,6 +195,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `اعْبُدُوا`
+  - Makna pada ayat: sembahlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `اعْبُدُوا`
+  - Makna pada ayat: sembahlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `اعْبُدُوا`
+  - Makna pada ayat: sembahlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +135,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 13:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A6%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]
+  - Bentuk ayat: `بِظُلْمٍ`
+  - Makna pada ayat: dengan aniaya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 11:117:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A117%3A6%29)
 
 ## Pertanyaan terbuka
 

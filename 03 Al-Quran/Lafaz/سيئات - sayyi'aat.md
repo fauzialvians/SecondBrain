@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "سَيِّئَات"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سوأ|سوأ]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kesalahan-kesalahan"
+meaning: "kesalahan-kesalahan; keburukan-keburukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقناه نعماء - 11-10#Teks ayat|Hud 11:10]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -35,7 +38,7 @@ cssclasses:
 > **Lafaz:** سَيِّئَات
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سوأ|سوأ]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kesalahan-kesalahan
+> **Arti ringkas:** kesalahan-kesalahan; keburukan-keburukan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -230,6 +233,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 16:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقناه نعماء - 11-10#Teks ayat|Hud 11:10]]
+  - Bentuk ayat: `السَّيِّئَاتُ`
+  - Makna pada ayat: bencana-bencana
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 11:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `السَّيِّئَاتِ ۚ`
+  - Makna pada ayat: perbuatan-perbuatan keji
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]
+  - Bentuk ayat: `السَّيِّئَاتِ ۚ`
+  - Makna pada ayat: perbuatan buruk
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:114:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "keadaan/kemampuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]
+  - Bentuk ayat: `مَكَانَتِكُمْ`
+  - Makna pada ayat: tempat/kemampuanmu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A93%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]
+  - Bentuk ayat: `مَكَانَتِكُمْ`
+  - Makna pada ayat: tempatmu/menurut kemampuanmu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A121%3A7%29)
 
 ## Pertanyaan terbuka
 

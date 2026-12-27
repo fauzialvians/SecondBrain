@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]"
   - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 22:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `شِقَاقِي`
+  - Makna pada ayat: perselisihanku
+  - Fungsi gramatikal: N – nominative (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A4%29)
 
 ## Pertanyaan terbuka
 

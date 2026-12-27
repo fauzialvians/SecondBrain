@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -249,6 +251,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 16:125:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 11:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `أَحْسَنَ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 12:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A4%29)
 
 ## Pertanyaan terbuka
 

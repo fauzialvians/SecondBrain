@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "صَرَفَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صرف|صرف]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "memalingkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَرَفَ — sarafa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَرَفَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صرف|صرف]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** memalingkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَرَفَ  
+**Transliterasi:** sarafa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صرف|صرف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]
+  - Bentuk ayat: `فَصَرَفَ`
+  - Makna pada ayat: maka Dia palingkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A34%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صرف|صرف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

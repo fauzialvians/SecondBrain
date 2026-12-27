@@ -89,6 +89,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإن تولوا فإنما - 16-82#Teks ayat|An-Nahl 16:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -788,6 +796,70 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 14:10:33](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A33%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 11:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A6%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:7:31](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A31%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 11:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A96%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]
+  - Bentuk ayat: `الْمُبِينِ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 12:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 12:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 12:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bintang"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun → Star ; اسم مرفوع`
   - Sumber: [QAC 24:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]
+  - Bentuk ayat: `كَوْكَبًا`
+  - Makna pada ayat: bintang-bintang
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Star ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Star ; اسم منصوب`
+  - Sumber: [QAC 12:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A4%3A10%29)
 
 ## Pertanyaan terbuka
 

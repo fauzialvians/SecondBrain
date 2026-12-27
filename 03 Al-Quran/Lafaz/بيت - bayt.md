@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +170,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]
+  - Bentuk ayat: `الْبَيْتِ ۚ`
+  - Makna pada ayat: bait/rumah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 11:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]
+  - Bentuk ayat: `بَيْتِهَا`
+  - Makna pada ayat: rumahnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

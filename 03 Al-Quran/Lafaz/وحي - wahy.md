@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:114:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]
+  - Bentuk ayat: `وَوَحْيِنَا`
+  - Makna pada ayat: dan petunjuk wahyu Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

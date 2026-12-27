@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 12:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A89%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `الْجَاهِلِينَ`
+  - Makna pada ayat: orang-orang yang bodoh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 11:46:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A23%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]
+  - Bentuk ayat: `الْجَاهِلِينَ`
+  - Makna pada ayat: orang-orang yang bodoh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A17%29)
 
 ## Pertanyaan terbuka
 

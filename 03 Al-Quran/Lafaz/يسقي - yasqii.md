@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memberi minum"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:79:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A79%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `فَيَسْقِي`
+  - Makna pada ayat: akan memberi minum
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 12:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menghinakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/واتقوا الله ولا - 15-69#Teks ayat|Al-Hijr 15:69]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `تُخْزُونِ`
+  - Makna pada ayat: kamu mencemarkanku
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:78:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A20%29)
 
 ## Pertanyaan terbuka
 

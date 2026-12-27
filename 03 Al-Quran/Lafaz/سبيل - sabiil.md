@@ -76,6 +76,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -683,6 +684,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 11:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

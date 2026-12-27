@@ -105,6 +105,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -947,6 +952,45 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب`
   - Sumber: [QAC 14:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `عِندِهِ`
+  - Makna pada ayat: sisi-Nya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `عِندِي`
+  - Makna pada ayat: disisiku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 11:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 12:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 12:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

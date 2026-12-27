@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقناه نعماء - 11-10#Teks ayat|Hud 11:10]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 21:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقناه نعماء - 11-10#Teks ayat|Hud 11:10]]
+  - Bentuk ayat: `ذَهَبَ`
+  - Makna pada ayat: telah hilang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]
+  - Bentuk ayat: `ذَهَبَ`
+  - Makna pada ayat: lenyap
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A74%3A2%29)
 
 ## Pertanyaan terbuka
 

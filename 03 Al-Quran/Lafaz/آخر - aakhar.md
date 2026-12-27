@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +123,22 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 15:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A96%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `الْآخَرُ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `الْآخَرُ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A9%29)
 
 ## Pertanyaan terbuka
 

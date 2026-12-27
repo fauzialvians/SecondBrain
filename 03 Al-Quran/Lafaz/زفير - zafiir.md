@@ -7,6 +7,7 @@ meaning: "suara geram"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لهم فيها زفير - 21-100#Teks ayat|Al-Anbiya 21:100]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 21:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]
+  - Bentuk ayat: `زَفِيرٌ`
+  - Makna pada ayat: menarik nafas
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

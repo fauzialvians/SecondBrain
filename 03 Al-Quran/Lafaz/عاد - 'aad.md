@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +164,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور`
   - Sumber: [QAC 14:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `عَادٍ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Aad ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Aad ; اسم علم مجرور`
+  - Sumber: [QAC 11:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]
+  - Bentuk ayat: `عَادٌ ۖ`
+  - Makna pada ayat: kaum Ad
+  - Fungsi gramatikal: PN – nominative indefinite proper noun → Aad ; اسم علم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – nominative indefinite proper noun → Aad ; اسم علم مرفوع`
+  - Sumber: [QAC 11:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `عَادًا`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – accusative proper noun → Aad ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Aad ; اسم علم منصوب`
+  - Sumber: [QAC 11:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `لِّعَادٍ`
+  - Makna pada ayat: bagi kaum 'Ad
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Aad ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Aad ; جار ومجرور`
+  - Sumber: [QAC 11:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A15%29)
 
 ## Pertanyaan terbuka
 

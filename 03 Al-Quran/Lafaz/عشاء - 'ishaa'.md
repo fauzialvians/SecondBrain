@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "عِشَاء"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عشو|عشو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "Isya"
+meaning: "Isya; waktu sore"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا أباهم عشاء - 12-16#Teks ayat|Yusuf 12:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** عِشَاء
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عشو|عشو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** Isya
+> **Arti ringkas:** Isya; waktu sore
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 24:58:27](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A27%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا أباهم عشاء - 12-16#Teks ayat|Yusuf 12:16]]
+  - Bentuk ayat: `عِشَاءً`
+  - Makna pada ayat: di waktu sore
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

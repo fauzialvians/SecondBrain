@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/ذو العرش المجيد - 85-15#Teks ayat|Al-Buruj 85:15]]"
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/بل هو قرآن - 85-21#Teks ayat|Al-Buruj 85:21]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ق والقرآن المجيد - 50-1#Teks ayat|Qaf 50:1]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 50:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]
+  - Bentuk ayat: `مَّجِيدٌ`
+  - Makna pada ayat: Maha Mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:73:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A73%3A14%29)
 
 ## Pertanyaan terbuka
 

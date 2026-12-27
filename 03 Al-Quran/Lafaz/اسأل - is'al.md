@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا لبثنا يوما - 23-113#Teks ayat|Al-Mu'minun 23:113]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 12:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `فَاسْأَلْهُ`
+  - Makna pada ayat: maka tanyakan padanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A12%29)
 
 ## Pertanyaan terbuka
 

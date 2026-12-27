@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والبدن جعلناها لكم - 22-36#Teks ayat|Al-Hajj 22:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]
+  - Bentuk ayat: `بِسْمِ`
+  - Makna pada ayat: dengan nama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 11:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A41%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 14:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 11:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

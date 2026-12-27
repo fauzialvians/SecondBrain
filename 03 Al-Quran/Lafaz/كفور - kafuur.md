@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +134,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:67:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]
+  - Bentuk ayat: `كَفُورٌ`
+  - Makna pada ayat: ingkar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A9%3A11%29)
 
 ## Pertanyaan terbuka
 

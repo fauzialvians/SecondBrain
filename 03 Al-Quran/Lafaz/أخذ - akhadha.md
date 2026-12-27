@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +130,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:80:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]
+  - Bentuk ayat: `وَأَخَذَ`
+  - Makna pada ayat: dan mengambil/menimpa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `أَخَذَ`
+  - Makna pada ayat: Dia mengambil/mengazab
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A5%29)
 
 ## Pertanyaan terbuka
 

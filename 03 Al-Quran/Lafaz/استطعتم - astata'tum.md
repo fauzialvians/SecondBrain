@@ -7,6 +7,7 @@ meaning: "menurut kesanggupanmu"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 55:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]
+  - Bentuk ayat: `اسْتَطَعْتُم`
+  - Makna pada ayat: kamu sanggup
+  - Fungsi gramatikal: V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:13:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A13%3A12%29)
 
 ## Pertanyaan terbuka
 

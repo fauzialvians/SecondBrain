@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 18:94:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]
+  - Bentuk ayat: `مُفْسِدِينَ`
+  - Makna pada ayat: membuat kerusakan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 11:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A85%3A14%29)
 
 ## Pertanyaan terbuka
 

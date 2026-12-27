@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 14:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا أتعجبين من - 11-73#Teks ayat|Hud 11:73]]
+  - Bentuk ayat: `حَمِيدٌ`
+  - Makna pada ayat: Maha Terpuji
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A73%3A13%29)
 
 ## Pertanyaan terbuka
 

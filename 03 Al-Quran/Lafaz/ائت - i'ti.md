@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 26:154:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]
+  - Bentuk ayat: `فَأْتِنَا`
+  - Makna pada ayat: maka datangkanlah kepada kami
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A32%3A7%29)
 
 ## Pertanyaan terbuka
 

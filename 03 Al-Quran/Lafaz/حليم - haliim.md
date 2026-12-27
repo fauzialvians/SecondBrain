@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليدخلنهم مدخلا يرضونه - 22-59#Teks ayat|Al-Hajj 22:59]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن إبراهيم لحليم - 11-75#Teks ayat|Hud 11:75]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:44:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن إبراهيم لحليم - 11-75#Teks ayat|Hud 11:75]]
+  - Bentuk ayat: `لَحَلِيمٌ`
+  - Makna pada ayat: penyantun
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 11:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]
+  - Bentuk ayat: `الْحَلِيمُ`
+  - Makna pada ayat: penyantun
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 11:87:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A87%3A19%29)
 
 ## Pertanyaan terbuka
 

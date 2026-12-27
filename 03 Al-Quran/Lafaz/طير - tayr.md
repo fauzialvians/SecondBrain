@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +140,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
   - Sumber: [QAC 16:79:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `الطَّيْرُ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – nominative masculine noun → Bird ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Bird ; اسم مرفوع`
+  - Sumber: [QAC 12:36:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `الطَّيْرُ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – nominative masculine noun → Bird ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Bird ; اسم مرفوع`
+  - Sumber: [QAC 12:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A12%29)
 
 ## Pertanyaan terbuka
 

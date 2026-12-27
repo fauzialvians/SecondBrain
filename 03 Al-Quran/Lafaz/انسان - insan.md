@@ -64,6 +64,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -574,6 +576,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 14:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]
+  - Bentuk ayat: `لِلْإِنسَانِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 12:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A13%29)
 
 ## Pertanyaan terbuka
 

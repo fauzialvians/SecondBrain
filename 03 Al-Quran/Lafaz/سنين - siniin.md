@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فضربنا على آذانهم - 18-11#Teks ayat|Al-Kahf 18:11]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولبثوا في كهفهم - 18-25#Teks ayat|Al-Kahf 18:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 18:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:42:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A42%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "beberapa"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/في بضع سنين - 30-4#Teks ayat|Ar-Rum 30:4]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 30:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]
+  - Bentuk ayat: `بِضْعَ`
+  - Makna pada ayat: sebagian/beberapa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 12:42:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A42%3A17%29)
 
 ## Pertanyaan terbuka
 

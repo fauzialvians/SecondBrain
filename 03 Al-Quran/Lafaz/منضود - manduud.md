@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "bersusun-susun"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وطلح منضود - 56-29#Teks ayat|Al-Waqi'ah 56:29]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite passive participle ; صفة مجرورة`
   - Sumber: [QAC 56:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]
+  - Bentuk ayat: `مَّنضُودٍ`
+  - Makna pada ayat: bertubi-tubi
+  - Fungsi gramatikal: N – genitive masculine indefinite passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
+  - Sumber: [QAC 11:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A82%3A12%29)
 
 ## Pertanyaan terbuka
 

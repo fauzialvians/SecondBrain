@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 12:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]
+  - Bentuk ayat: `أَرْسِلْهُ`
+  - Makna pada ayat: kirimlah/biarkanlah ia
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

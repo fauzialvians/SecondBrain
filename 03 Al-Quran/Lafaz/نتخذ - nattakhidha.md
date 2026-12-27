@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form VIII) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 18:21:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A30%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `نَتَّخِذَهُ`
+  - Makna pada ayat: kita ambil/pungut dia
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A13%29)
 
 ## Pertanyaan terbuka
 

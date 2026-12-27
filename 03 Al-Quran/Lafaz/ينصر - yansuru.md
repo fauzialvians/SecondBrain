@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]
+  - Bentuk ayat: `يَنصُرُنِي`
+  - Makna pada ayat: menolongku
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `يَنصُرُنِي`
+  - Makna pada ayat: menolongku
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A14%29)
 
 ## Pertanyaan terbuka
 

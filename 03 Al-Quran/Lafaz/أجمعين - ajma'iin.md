@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +192,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 12:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A93%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 11:119:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A15%29)
 
 ## Pertanyaan terbuka
 

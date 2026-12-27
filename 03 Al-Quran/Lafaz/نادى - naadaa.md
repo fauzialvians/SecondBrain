@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +147,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form III) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 19:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `وَنَادَىٰ`
+  - Makna pada ayat: dan memanggil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `وَنَادَىٰ`
+  - Makna pada ayat: dan berseru
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

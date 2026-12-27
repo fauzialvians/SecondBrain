@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +86,28 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 12:68:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `يَعْقُوبَ`
+  - Makna pada ayat: Ya'qub
+  - Fungsi gramatikal: PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 11:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `يَعْقُوبَ`
+  - Makna pada ayat: Yaqub
+  - Fungsi gramatikal: PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Yaqub ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 12:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `وَيَعْقُوبَ ۚ`
+  - Makna pada ayat: dan Yaqub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 12:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A6%29)
 
 ## Pertanyaan terbuka
 

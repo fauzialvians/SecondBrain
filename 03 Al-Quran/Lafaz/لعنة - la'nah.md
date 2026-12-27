@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن لعنت - 24-7#Teks ayat|An-Nur 24:7]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن عليك اللعنة - 15-35#Teks ayat|Al-Hijr 15:35]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,29 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 13:25:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `لَعْنَةُ`
+  - Makna pada ayat: kutukan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `لَعْنَةً`
+  - Makna pada ayat: kutukan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]
+  - Bentuk ayat: `لَعْنَةً`
+  - Makna pada ayat: kutukan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A99%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `أُنِيبُ`
+  - Makna pada ayat: aku kembali
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 11:88:35](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A35%29)
 
 ## Pertanyaan terbuka
 

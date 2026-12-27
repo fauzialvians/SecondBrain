@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form X) passive participle ; اسم منصوب`
   - Sumber: [QAC 25:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]
+  - Bentuk ayat: `مُسْتَقَرَّهَا`
+  - Makna pada ayat: tempat berdiamnya
+  - Fungsi gramatikal: N – accusative masculine (form X) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine (form X) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A6%3A11%29)
 
 ## Pertanyaan terbuka
 

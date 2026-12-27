@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami beri kesenangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/نمتعهم قليلا ثم - 31-24#Teks ayat|Luqman 31:24]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 31:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `سَنُمَتِّعُهُمْ`
+  - Makna pada ayat: akan Kami beri kesenangan mereka
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat dimintai pertolongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine (form X) passive participle ; اسم مرفوع`
   - Sumber: [QAC 21:112:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]
+  - Bentuk ayat: `الْمُسْتَعَانُ`
+  - Makna pada ayat: tempat mohon pertolongan
+  - Fungsi gramatikal: N – nominative masculine (form X) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form X) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 12:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "Mesir"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Egypt ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → Egypt ; اسم علم منصوب`
   - Sumber: [QAC 12:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `مِّصْرَ`
+  - Makna pada ayat: Mesir
+  - Fungsi gramatikal: PN – genitive proper noun → Egypt ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Egypt ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 12:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A5%29)
 
 ## Pertanyaan terbuka
 

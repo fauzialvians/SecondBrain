@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُلَاقُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang menemui"
+occurrences:
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُلَاقُون — mulaaquun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُلَاقُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang menemui
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُلَاقُون  
+**Transliterasi:** mulaaquun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Nun gugur karena idafah; bentuk canonical ditulis dengan nun.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]
+  - Bentuk ayat: `مُّلَاقُو`
+  - Makna pada ayat: mereka menemui
+  - Fungsi gramatikal: N – nominative masculine plural (form III) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form III) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:29:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A29%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

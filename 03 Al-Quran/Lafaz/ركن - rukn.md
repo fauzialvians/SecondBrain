@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penopang kekuatan; pasukan/pendukung"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]
+  - Bentuk ayat: `رُكْنٍ`
+  - Makna pada ayat: tiang/keluarga
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A80%3A10%29)
 
 ## Pertanyaan terbuka
 

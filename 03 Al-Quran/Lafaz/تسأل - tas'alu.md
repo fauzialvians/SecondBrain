@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم تسألهم خرجا - 23-72#Teks ayat|Al-Mu'minun 23:72]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,7 +84,18 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:104:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A104%3A2%29)
 
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `تَسْأَلْنِ`
+  - Makna pada ayat: kamu tanyakan kepada-Ku
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A12%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَسْأَلْنِ` (11:46:12) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/سيعلمون غدا من - 54-26#Teks ayat|Al-Qamar 54:26]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]
+  - Bentuk ayat: `غَدًا`
+  - Makna pada ayat: besok pagi
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A12%3A3%29)
 
 ## Pertanyaan terbuka
 

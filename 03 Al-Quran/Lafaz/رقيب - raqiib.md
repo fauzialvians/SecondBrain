@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "رَقِيب"
 root: "[[03 Al-Quran/Akar Kata/Referensi/رقب|رقب]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "penjaga/pengawas"
+meaning: "penjaga/pengawas; yang menunggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** رَقِيب
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رقب|رقب]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** penjaga/pengawas
+> **Arti ringkas:** penjaga/pengawas; yang menunggu
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:52:25](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]
+  - Bentuk ayat: `رَقِيبٌ`
+  - Makna pada ayat: menunggu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:93:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A93%3A19%29)
 
 ## Pertanyaan terbuka
 

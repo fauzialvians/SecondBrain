@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -310,6 +311,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 14:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `كَالْجِبَالِ`
+  - Makna pada ayat: seperti gunung
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 11:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +207,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 14:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `ثَمُودَ`
+  - Makna pada ayat: Tsamud
+  - Fungsi gramatikal: PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 11:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]
+  - Bentuk ayat: `ثَمُودَ`
+  - Makna pada ayat: Tsamud
+  - Fungsi gramatikal: PN – genitive proper noun → Thamud ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Thamud ; اسم علم مجرور`
+  - Sumber: [QAC 11:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]
+  - Bentuk ayat: `لِّثَمُودَ`
+  - Makna pada ayat: bagi Tsamud
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Thamud ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Thamud ; جار ومجرور`
+  - Sumber: [QAC 11:68:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A68%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]
+  - Bentuk ayat: `ثَمُودُ`
+  - Makna pada ayat: Tsamud
+  - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
+  - Sumber: [QAC 11:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A95%3A10%29)
 
 ## Pertanyaan terbuka
 

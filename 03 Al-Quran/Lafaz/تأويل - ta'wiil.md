@@ -10,6 +10,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +79,55 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine (form II) verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine (form II) verbal noun ; اسم مجرور`
   - Sumber: [QAC 12:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `تَأْوِيلِ`
+  - Makna pada ayat: ta'wil/tabir
+  - Fungsi gramatikal: N – genitive masculine (form II) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form II) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 12:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `تَأْوِيلِ`
+  - Makna pada ayat: tabir/pengertian
+  - Fungsi gramatikal: N – genitive masculine (form II) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form II) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 12:21:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A22%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `بِتَأْوِيلِهِ ۖ`
+  - Makna pada ayat: dengan tabirnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A23%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]
+  - Bentuk ayat: `بِتَأْوِيلِهِ`
+  - Makna pada ayat: dengan tabirnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]
+  - Bentuk ayat: `بِتَأْوِيلِ`
+  - Makna pada ayat: dengan ta'bir
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 12:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]
+  - Bentuk ayat: `بِتَأْوِيلِهِ`
+  - Makna pada ayat: dengan ta'birnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A10%29)
 
 ## Pertanyaan terbuka
 
