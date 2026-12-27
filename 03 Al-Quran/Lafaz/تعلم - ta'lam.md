@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengetahui"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 22:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]
+  - Bentuk ayat: `تَعْلَمُ`
+  - Makna pada ayat: kamu mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A65%3A10%29)
 
 ## Pertanyaan terbuka
 

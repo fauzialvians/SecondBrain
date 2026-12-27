@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 31:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]
+  - Bentuk ayat: `حَدِيثُ`
+  - Makna pada ayat: ceritera/kisah
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A9%3A3%29)
 
 ## Pertanyaan terbuka
 

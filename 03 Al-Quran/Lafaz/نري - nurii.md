@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنا على أن - 23-95#Teks ayat|Al-Mu'minun 23:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/لنريك من آياتنا - 20-23#Teks ayat|Taha 20:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/لنريك من آياتنا - 20-23#Teks ayat|Taha 20:23]]
+  - Bentuk ayat: `لِنُرِيَكَ`
+  - Makna pada ayat: untuk Kami perlihatkan kepadamu
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A23%3A1%29)
 
 ## Pertanyaan terbuka
 

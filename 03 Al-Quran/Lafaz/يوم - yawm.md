@@ -211,6 +211,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -1876,6 +1893,170 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
   - Sumber: [QAC 22:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 18:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 19:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 19:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]
+  - Bentuk ayat: `يَوْمُ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A64%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A100%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A101%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A102%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `يَوْمًا`
+  - Makna pada ayat: sehari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:104:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:124:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:126:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A126%3A7%29)
 
 ## Pertanyaan terbuka
 

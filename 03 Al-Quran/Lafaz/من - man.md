@@ -49,6 +49,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -415,6 +423,67 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
   - Sumber: [QAC 24:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 18:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 18:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A88%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barangsiapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 20:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 20:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 20:81:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 20:112:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `فَمَنِ`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 20:123:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 20:124:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A1%29)
 
 ## Pertanyaan terbuka
 

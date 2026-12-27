@@ -7,6 +7,7 @@ meaning: "sayap/tangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واخفض جناحك لمن - 26-215#Teks ayat|Ash-Shu'ara 26:215]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun → Wing ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:215:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A215%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]
+  - Bentuk ayat: `جَنَاحِكَ`
+  - Makna pada ayat: sayapmu/ketiakmu
+  - Fungsi gramatikal: N – genitive masculine noun → Wing ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun → Wing ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

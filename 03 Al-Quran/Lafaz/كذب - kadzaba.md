@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +166,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 25:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: ia mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]
+  - Bentuk ayat: `فَكَذَّبَ`
+  - Makna pada ayat: maka dia mendustakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A56%3A5%29)
 
 ## Pertanyaan terbuka
 

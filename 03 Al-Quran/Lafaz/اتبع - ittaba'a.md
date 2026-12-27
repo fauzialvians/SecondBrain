@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واخفض جناحك لمن - 26-215#Teks ayat|Ash-Shu'ara 26:215]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +96,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 23:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]
+  - Bentuk ayat: `وَاتَّبَعَ`
+  - Makna pada ayat: dan ia mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]
+  - Bentuk ayat: `اتَّبَعَ`
+  - Makna pada ayat: ia mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:47:20](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A20%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `اتَّبَعَ`
+  - Makna pada ayat: mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:123:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A13%29)
 
 ## Pertanyaan terbuka
 

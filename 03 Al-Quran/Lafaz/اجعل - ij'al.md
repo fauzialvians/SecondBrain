@@ -9,6 +9,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعلني من ورثة - 26-85#Teks ayat|Ash-Shu'ara 26:85]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +73,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]
+  - Bentuk ayat: `وَاجْعَلْهُ`
+  - Makna pada ayat: dan jadikanlah ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `اجْعَل`
+  - Makna pada ayat: jadikanlah/berilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 19:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]
+  - Bentuk ayat: `وَاجْعَل`
+  - Makna pada ayat: dan jadikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 20:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `فَاجْعَلْ`
+  - Makna pada ayat: maka jadikanlah/buatlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 20:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A4%29)
 
 ## Pertanyaan terbuka
 

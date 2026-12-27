@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 29:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]
+  - Bentuk ayat: `تَحْمِلُهُ ۖ`
+  - Makna pada ayat: ia membawanya/menggendongnya
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A27%3A4%29)
 
 ## Pertanyaan terbuka
 

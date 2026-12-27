@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد مننا عليك - 20-37#Teks ayat|Taha 20:37]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +138,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 35:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 20:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد مننا عليك - 20-37#Teks ayat|Taha 20:37]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A55%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فأردنا أن يبدلهما - 18-81#Teks ayat|Al-Kahf 18:81]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وحنانا من لدنا - 19-13#Teks ayat|Maryam 19:13]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكان يأمر أهله - 19-55#Teks ayat|Maryam 19:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +162,39 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 22:78:36](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A36%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فأردنا أن يبدلهما - 18-81#Teks ayat|Al-Kahf 18:81]]
+  - Bentuk ayat: `زَكَاةً`
+  - Makna pada ayat: kesucian
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وحنانا من لدنا - 19-13#Teks ayat|Maryam 19:13]]
+  - Bentuk ayat: `وَزَكَاةً ۖ`
+  - Makna pada ayat: dan kesucian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `وَالزَّكَاةِ`
+  - Makna pada ayat: dan zakat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 19:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكان يأمر أهله - 19-55#Teks ayat|Maryam 19:55]]
+  - Bentuk ayat: `وَالزَّكَاةِ`
+  - Makna pada ayat: dan zakat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 19:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A55%3A5%29)
 
 ## Pertanyaan terbuka
 

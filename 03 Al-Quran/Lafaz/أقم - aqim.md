@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 29:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]
+  - Bentuk ayat: `وَأَقِمِ`
+  - Makna pada ayat: dan dirikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 20:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A9%29)
 
 ## Pertanyaan terbuka
 

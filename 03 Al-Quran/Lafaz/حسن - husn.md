@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 27:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `حُسْنًا`
+  - Makna pada ayat: berbuat kebaikan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:86:24](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A24%29)
 
 ## Pertanyaan terbuka
 

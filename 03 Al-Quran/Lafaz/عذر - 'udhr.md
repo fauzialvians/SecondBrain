@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "alasan/pembelaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/عذرا أو نذرا - 77-6#Teks ayat|Al-Mursalat 77:6]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 77:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]
+  - Bentuk ayat: `عُذْرًا`
+  - Makna pada ayat: beralasan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:76:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A76%3A13%29)
 
 ## Pertanyaan terbuka
 

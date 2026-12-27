@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن الذين آمنوا - 19-96#Teks ayat|Maryam 19:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 65:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A21%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن الذين آمنوا - 19-96#Teks ayat|Maryam 19:96]]
+  - Bentuk ayat: `سَيَجْعَلُ`
+  - Makna pada ayat: akan menjadikan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 19:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A96%3A6%29)
 
 ## Pertanyaan terbuka
 

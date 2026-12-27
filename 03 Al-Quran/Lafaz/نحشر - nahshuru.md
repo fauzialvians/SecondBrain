@@ -6,6 +6,10 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami kumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +43,39 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 27:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]
+  - Bentuk ayat: `لَنَحْشُرَنَّهُمْ`
+  - Makna pada ayat: sungguh Kami akan mengumpulkan mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]
+  - Bentuk ayat: `نَحْشُرُ`
+  - Makna pada ayat: Kami kumpulkan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]
+  - Bentuk ayat: `وَنَحْشُرُ`
+  - Makna pada ayat: dan Kami akan mengumpulkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 20:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `وَنَحْشُرُهُ`
+  - Makna pada ayat: dan Kami akan mengumpulkannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:124:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A9%29)
 
 ## Pertanyaan terbuka
 

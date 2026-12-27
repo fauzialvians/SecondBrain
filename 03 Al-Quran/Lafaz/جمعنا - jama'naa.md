@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami mengumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم الفصل - 77-38#Teks ayat|Al-Mursalat 77:38]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 77:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `فَجَمَعْنَاهُمْ`
+  - Makna pada ayat: maka/lalu Kami kumpulkan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A10%29)
 
 ## Pertanyaan terbuka
 

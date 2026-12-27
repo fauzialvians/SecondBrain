@@ -59,6 +59,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واصطنعتك لنفسي - 20-41#Teks ayat|Taha 20:41]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -561,6 +566,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 21:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 20:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:40:19](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واصطنعتك لنفسي - 20-41#Teks ayat|Taha 20:41]]
+  - Bentuk ayat: `لِنَفْسِي`
+  - Makna pada ayat: untuk diri-Ku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]
+  - Bentuk ayat: `نَفْسِهِ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `نَفْسِي`
+  - Makna pada ayat: diriku/nafsuku
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:96:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A16%29)
 
 ## Pertanyaan terbuka
 

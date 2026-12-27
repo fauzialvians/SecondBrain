@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kapal/bahtera"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Noah's Ark ; اسم مجرور`
   - Sumber: [QAC 29:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `السَّفِينَةُ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – nominative feminine noun → Boat ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Boat ; اسم مرفوع`
+  - Sumber: [QAC 18:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `سَفِينَةٍ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:79:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A16%29)
 
 ## Pertanyaan terbuka
 

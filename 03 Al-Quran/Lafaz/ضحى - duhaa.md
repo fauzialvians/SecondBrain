@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]"
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/والشمس وضحاها - 91-1#Teks ayat|Ash-Shams 91:1]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/والضحى - 93-1#Teks ayat|Ad-Duhaa 93:1]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 93:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]
+  - Bentuk ayat: `ضُحًى`
+  - Makna pada ayat: waktu dhuha
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A59%3A8%29)
 
 ## Pertanyaan terbuka
 

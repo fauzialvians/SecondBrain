@@ -120,6 +120,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -1095,6 +1109,127 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 22:78:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A22%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 18:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A109%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum/dahulu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]
+  - Bentuk ayat: `قَبْلَهُم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]
+  - Bentuk ayat: `قَبْلَهُم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum/sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 20:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `قَبْلِ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 20:114:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum/dahulu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 20:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A115%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `قَبْلَهُم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:128:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:130:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `وَقَبْلَ`
+  - Makna pada ayat: dan sebelum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:130:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:134:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]
+  - Bentuk ayat: `قَبْلِ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 20:134:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A16%29)
 
 ## Pertanyaan terbuka
 

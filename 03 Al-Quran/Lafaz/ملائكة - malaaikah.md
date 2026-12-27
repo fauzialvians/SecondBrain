@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -287,6 +288,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]
+  - Bentuk ayat: `لِلْمَلَائِكَةِ`
+  - Makna pada ayat: kepada para malaikat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 20:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A3%29)
 
 ## Pertanyaan terbuka
 

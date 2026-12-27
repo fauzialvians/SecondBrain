@@ -114,6 +114,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ما قدروا الله - 22-74#Teks ayat|Al-Hajj 22:74]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -1042,6 +1045,30 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 22:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]
+  - Bentuk ayat: `حَقًّا`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:98:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A98%3A15%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `الْحَقُّ ۗ`
+  - Makna pada ayat: sebenarnya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:114:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A4%29)
 
 ## Pertanyaan terbuka
 

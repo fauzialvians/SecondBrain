@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 40:35:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A23%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]
+  - Bentuk ayat: `جَبَّارًا`
+  - Makna pada ayat: orang yang sombong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]
+  - Bentuk ayat: `جَبَّارًا`
+  - Makna pada ayat: seorang yang sombong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A32%3A5%29)
 
 ## Pertanyaan terbuka
 

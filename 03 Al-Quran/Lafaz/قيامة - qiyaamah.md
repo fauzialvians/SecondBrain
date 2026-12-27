@@ -36,6 +36,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -311,6 +316,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 22:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 18:105:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 19:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 20:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A100%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 20:101:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A101%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 20:124:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A11%29)
 
 ## Pertanyaan terbuka
 

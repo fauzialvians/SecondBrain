@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
   - Sumber: [QAC 32:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `نُزُلًا`
+  - Makna pada ayat: turun/tempat tinggal
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:102:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]
+  - Bentuk ayat: `نُزُلًا`
+  - Makna pada ayat: turun/tempat tinggal
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:107:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A107%3A10%29)
 
 ## Pertanyaan terbuka
 

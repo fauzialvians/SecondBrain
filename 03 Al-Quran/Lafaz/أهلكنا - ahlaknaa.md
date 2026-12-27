@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +195,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: telah Kami binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: telah Kami binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: Kami telah membinasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:128:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]
+  - Bentuk ayat: `أَهْلَكْنَاهُم`
+  - Makna pada ayat: Kami membinasakan mereka
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:134:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A3%29)
 
 ## Pertanyaan terbuka
 

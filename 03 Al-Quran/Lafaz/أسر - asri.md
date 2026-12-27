@@ -7,6 +7,7 @@ meaning: "berjalanlah (pada malam hari)"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 26:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]
+  - Bentuk ayat: `أَسْرِ`
+  - Makna pada ayat: berjalanlah kamu dimalam hari
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 20:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A6%29)
 
 ## Pertanyaan terbuka
 

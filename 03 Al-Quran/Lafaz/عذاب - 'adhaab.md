@@ -169,6 +169,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -1558,6 +1567,81 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:87:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 19:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 19:75:16](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A16%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab itu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]
+  - Bentuk ayat: `بِعَذَابٍ ۖ`
+  - Makna pada ayat: dengan siksaan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 20:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:71:25](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A25%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]
+  - Bentuk ayat: `وَلَعَذَابُ`
+  - Makna pada ayat: dan sungguh azab
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو استئنافية ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو استئنافية ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 20:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A127%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan suatu azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 20:134:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A4%29)
 
 ## Pertanyaan terbuka
 

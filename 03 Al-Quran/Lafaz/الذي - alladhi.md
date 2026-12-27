@@ -181,6 +181,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -1465,6 +1473,63 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 22:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: orang yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:97:19](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -153,6 +153,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -1556,6 +1558,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 22:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `لَكُمُ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `لَكُمْ ۖ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A7%29)
 
 ## Pertanyaan terbuka
 

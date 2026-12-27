@@ -23,6 +23,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +192,35 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 21:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `فَكَانَتْ`
+  - Makna pada ayat: maka adalah ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 18:79:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A107%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

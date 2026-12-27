@@ -177,6 +177,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدافع - 22-38#Teks ayat|Al-Hajj 22:38]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -1561,6 +1572,90 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 22:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:79:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 18:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A84%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `وَكُلًّا`
+  - Makna pada ayat: dan masing-masing (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 19:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]
+  - Bentuk ayat: `وَكُلُّهُمْ`
+  - Makna pada ayat: dan mereka semua
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]
+  - Bentuk ayat: `كُلَّهَا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:98:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 20:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A2%29)
 
 ## Pertanyaan terbuka
 

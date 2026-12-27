@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 30:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]
+  - Bentuk ayat: `مَّرَدًّا`
+  - Makna pada ayat: kesudahan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:76:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A76%3A13%29)
 
 ## Pertanyaan terbuka
 

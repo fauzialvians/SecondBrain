@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `وَلِنَجْعَلَهُ`
+  - Makna pada ayat: dan hendak Kami jadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A8%29)
 
 ## Pertanyaan terbuka
 

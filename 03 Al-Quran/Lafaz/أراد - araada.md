@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 25:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `فَأَرَادَ`
+  - Makna pada ayat: maka menghendaki
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 18:82:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A15%29)
 
 ## Pertanyaan terbuka
 

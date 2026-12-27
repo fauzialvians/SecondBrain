@@ -7,6 +7,7 @@ meaning: "barat"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 26:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `مَغْرِبَ`
+  - Makna pada ayat: tempat terbenam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A4%29)
 
 ## Pertanyaan terbuka
 

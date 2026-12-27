@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 23:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]
+  - Bentuk ayat: `الْقُرُونِ`
+  - Makna pada ayat: kurun/umat-umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 20:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `الْقُرُونِ`
+  - Makna pada ayat: kurun/umat-umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 20:128:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A8%29)
 
 ## Pertanyaan terbuka
 

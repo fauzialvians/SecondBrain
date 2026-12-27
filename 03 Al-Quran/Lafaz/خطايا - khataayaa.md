@@ -7,6 +7,7 @@ meaning: "kesalahan/dosa-dosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]
+  - Bentuk ayat: `خَطَايَانَا`
+  - Makna pada ayat: kesalahan-kesalahan kami
+  - Fungsi gramatikal: N – accusative plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami telah melimpahkan karunia"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد مننا على - 37-114#Teks ayat|As-Saffat 37:114]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد مننا عليك - 20-37#Teks ayat|Taha 20:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد مننا عليك - 20-37#Teks ayat|Taha 20:37]]
+  - Bentuk ayat: `مَنَنَّا`
+  - Makna pada ayat: Kami telah beri ni'mat
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular passive perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `خِفْتُ`
+  - Makna pada ayat: aku takut/khawatir
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A2%29)
 
 ## Pertanyaan terbuka
 

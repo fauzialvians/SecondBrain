@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 28:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]
+  - Bentuk ayat: `عَسَىٰ`
+  - Makna pada ayat: mudah-mudahan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A9%29)
 
 ## Pertanyaan terbuka
 

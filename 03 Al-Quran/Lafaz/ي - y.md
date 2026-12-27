@@ -38,6 +38,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب اشرح - 20-25#Teks ayat|Taha 20:25]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ويسر لي أمري - 20-26#Teks ayat|Taha 20:26]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -353,6 +364,94 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 22:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]
+  - Bentuk ayat: `بِي`
+  - Makna pada ayat: kepadaku
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `وَلِيَ`
+  - Makna pada ayat: dan bagiku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 20:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب اشرح - 20-25#Teks ayat|Taha 20:25]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ويسر لي أمري - 20-26#Teks ayat|Taha 20:26]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: bagi-Ku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku/kepadaku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:96:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A15%29)
 
 ## Pertanyaan terbuka
 

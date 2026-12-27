@@ -58,6 +58,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -524,6 +529,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:71:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A14%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]
+  - Bentuk ayat: `الْعِلْمِ`
+  - Makna pada ayat: ilmu pengetahuan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]
+  - Bentuk ayat: `عِلْمُهَا`
+  - Makna pada ayat: pengetahuan tentang itu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]
+  - Bentuk ayat: `عِلْمًا`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]
+  - Bentuk ayat: `عِلْمًا`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:110:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `عِلْمًا`
+  - Makna pada ayat: ilmu pengetahuan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:114:17](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A17%29)
 
 ## Pertanyaan terbuka
 

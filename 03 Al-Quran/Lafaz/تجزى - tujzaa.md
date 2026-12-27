@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/وما لأحد عنده - 92-19#Teks ayat|Al-Layl 92:19]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 40:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]
+  - Bentuk ayat: `لِتُجْزَىٰ`
+  - Makna pada ayat: untuk dibalas
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 20:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

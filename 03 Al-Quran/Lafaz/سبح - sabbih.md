@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 25:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `وَسَبِّحْ`
+  - Makna pada ayat: dan bertasbihlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 20:130:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `فَسَبِّحْ`
+  - Makna pada ayat: maka bertasbihlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الفاء عاطفة ; فعل أمر
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الفاء عاطفة ; فعل أمر`
+  - Sumber: [QAC 20:130:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A16%29)
 
 ## Pertanyaan terbuka
 

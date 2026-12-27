@@ -665,6 +665,57 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأشارت إليه قالوا - 19-29#Teks ayat|Maryam 19:29]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأشركه في أمري - 20-32#Teks ayat|Taha 20:32]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا وارعوا أنعامكم - 20-54#Teks ayat|Taha 20:54]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن لك ألا - 20-118#Teks ayat|Taha 20:118]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأنك لا تظمأ - 20-119#Teks ayat|Taha 20:119]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -6707,6 +6758,452 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
   - Sumber: [QAC 22:78:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A23%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:77:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A77%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `فِيهِمْ`
+  - Makna pada ayat: dalam/terhadap mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:86:23](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A23%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:94:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:99:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/demi
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:108:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A108%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأشارت إليه قالوا - 19-29#Teks ayat|Maryam 19:29]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya (surga)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya (surga)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:72:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A72%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأشركه في أمري - 20-32#Teks ayat|Taha 20:32]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/diantara
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:40:27](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A27%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya (di bumi)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا وارعوا أنعامكم - 20-54#Teks ayat|Taha 20:54]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada yang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]
+  - Bentuk ayat: `وَفِيهَا`
+  - Makna pada ayat: dan kepadanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 20:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:69:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:71:19](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]
+  - Bentuk ayat: `فِيهَا ۚ`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A76%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: kedalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:97:26](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A26%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]
+  - Bentuk ayat: `فِيهِ ۖ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A101%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A102%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya/padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A113%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن لك ألا - 20-118#Teks ayat|Taha 20:118]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A118%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأنك لا تظمأ - 20-119#Teks ayat|Taha 20:119]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A119%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:128:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:128:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]
+  - Bentuk ayat: `فِيهِ ۚ`
+  - Makna pada ayat: padanya/dengannya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:131:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A14%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:133:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A11%29)
 
 ## Pertanyaan terbuka
 

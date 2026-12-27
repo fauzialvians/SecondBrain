@@ -55,6 +55,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -463,6 +470,57 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 22:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `فَهَلْ`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
+  - Sumber: [QAC 18:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah/maukah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 18:103:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A103%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 19:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 19:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A98%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]
+  - Bentuk ayat: `وَهَلْ`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative particle ; الواو عاطفة ; حرف استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative particle ; الواو عاطفة ; حرف استفهام`
+  - Sumber: [QAC 20:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 20:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah/maukah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 20:120:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A6%29)
 
 ## Pertanyaan terbuka
 

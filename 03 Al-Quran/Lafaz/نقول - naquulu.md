@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 27:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]
+  - Bentuk ayat: `وَسَنَقُولُ`
+  - Makna pada ayat: dan akan kami katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; الواو عاطفة ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; الواو عاطفة ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 18:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A88%3A9%29)
 
 ## Pertanyaan terbuka
 

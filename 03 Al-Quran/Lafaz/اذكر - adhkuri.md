@@ -12,6 +12,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +100,46 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 38:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 19:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]
+  - Bentuk ayat: `وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 19:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]
+  - Bentuk ayat: `وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 19:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]
+  - Bentuk ayat: `وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 19:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]
+  - Bentuk ayat: `وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 19:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A56%3A1%29)
 
 ## Pertanyaan terbuka
 

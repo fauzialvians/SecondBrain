@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku memotong"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 26:49:15](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A15%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `فَلَأُقَطِّعَنَّ`
+  - Makna pada ayat: maka sungguh aku akan memotong
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `فَ` (segmen QAC REM), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 20:71:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A13%29)
 
 ## Pertanyaan terbuka
 

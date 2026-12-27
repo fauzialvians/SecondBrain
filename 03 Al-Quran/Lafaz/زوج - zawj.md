@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يروا إلى - 26-7#Teks ayat|Ash-Shu'ara 26:7]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:5:68](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A68%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]
+  - Bentuk ayat: `وَلِزَوْجِكَ`
+  - Makna pada ayat: dan bagi isterimu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:117:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A117%3A7%29)
 
 ## Pertanyaan terbuka
 

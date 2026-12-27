@@ -7,6 +7,7 @@ meaning: "keluar"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 28:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]
+  - Bentuk ayat: `فَخَرَجَ`
+  - Makna pada ayat: maka dia keluar
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 19:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A11%3A1%29)
 
 ## Pertanyaan terbuka
 

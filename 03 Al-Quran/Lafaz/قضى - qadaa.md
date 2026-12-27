@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 28:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]
+  - Bentuk ayat: `قَضَىٰ`
+  - Makna pada ayat: Dia telah memutuskan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A10%29)
 
 ## Pertanyaan terbuka
 

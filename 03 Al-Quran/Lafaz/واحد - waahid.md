@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]
+  - Bentuk ayat: `وَاحِدٌ ۖ`
+  - Makna pada ayat: satu/esa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 18:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -41,6 +41,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضنا جهنم يومئذ - 18-100#Teks ayat|Al-Kahf 18:100]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -361,6 +364,30 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 22:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضنا جهنم يومئذ - 18-100#Teks ayat|Al-Kahf 18:100]]
+  - Bentuk ayat: `لِّلْكَافِرِينَ`
+  - Makna pada ayat: bagi/kepada orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 18:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: bagi orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 18:102:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 19:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A7%29)
 
 ## Pertanyaan terbuka
 

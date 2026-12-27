@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 50:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]
+  - Bentuk ayat: `الْوَعِيدِ`
+  - Makna pada ayat: beberapa ancaman
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:113:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A113%3A8%29)
 
 ## Pertanyaan terbuka
 

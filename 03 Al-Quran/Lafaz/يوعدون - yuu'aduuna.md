@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل رب إما - 23-93#Teks ayat|Al-Mu'minun 23:93]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 23:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `يُوعَدُونَ`
+  - Makna pada ayat: mereka diancamkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 19:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A14%29)
 
 ## Pertanyaan terbuka
 

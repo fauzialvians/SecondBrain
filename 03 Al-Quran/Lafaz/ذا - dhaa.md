@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 21:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `يَا ذَا`
+  - Makna pada ayat: hai Dzulkarnain
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine singular noun → Dhul Qarnayn ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine singular noun → Dhul Qarnayn ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 18:86:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `يَا ذَا`
+  - Makna pada ayat: hai Dzulkarnain
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine singular noun → Dhul Qarnayn ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine singular noun → Dhul Qarnayn ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 18:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mihrab/kamar"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 38:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]
+  - Bentuk ayat: `الْمِحْرَابِ`
+  - Makna pada ayat: mihrab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

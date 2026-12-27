@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا وارعوا أنعامكم - 20-54#Teks ayat|Taha 20:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا وارعوا أنعامكم - 20-54#Teks ayat|Taha 20:54]]
+  - Bentuk ayat: `أَنْعَامَكُمْ ۗ`
+  - Makna pada ayat: binatang ternakmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A54%3A3%29)
 
 ## Pertanyaan terbuka
 

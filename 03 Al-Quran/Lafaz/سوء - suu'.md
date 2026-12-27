@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +170,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 27:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]
+  - Bentuk ayat: `سُوءٍ`
+  - Makna pada ayat: cacat (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 20:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A9%29)
 
 ## Pertanyaan terbuka
 

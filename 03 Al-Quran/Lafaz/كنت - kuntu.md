@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +100,30 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 21:87:21](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A21%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]
+  - Bentuk ayat: `وَكُنتُ`
+  - Makna pada ayat: dan adalah aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 19:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `كُنتُ`
+  - Makna pada ayat: adalah aku/berada
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 19:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]
+  - Bentuk ayat: `كُنتُ`
+  - Makna pada ayat: adalah aku
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 20:125:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A7%29)
 
 ## Pertanyaan terbuka
 

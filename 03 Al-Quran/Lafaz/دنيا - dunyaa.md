@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -454,6 +457,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 22:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 18:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A104%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:72:19](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 20:131:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A12%29)
 
 ## Pertanyaan terbuka
 

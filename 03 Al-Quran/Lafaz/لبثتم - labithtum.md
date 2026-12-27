@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A114%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]
+  - Bentuk ayat: `لَّبِثْتُمْ`
+  - Makna pada ayat: kamu berdiam
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `لَّبِثْتُمْ`
+  - Makna pada ayat: kamu berdiam
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:104:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -58,6 +58,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -509,6 +510,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 19:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A37%3A11%29)
 
 ## Pertanyaan terbuka
 

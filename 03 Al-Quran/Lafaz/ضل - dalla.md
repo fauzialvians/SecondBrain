@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 28:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]
+  - Bentuk ayat: `ضَلَّ`
+  - Makna pada ayat: sesat/sia-sia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:104:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A104%3A2%29)
 
 ## Pertanyaan terbuka
 

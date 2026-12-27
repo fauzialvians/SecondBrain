@@ -72,6 +72,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والبدن جعلناها لكم - 22-36#Teks ayat|Al-Hajj 22:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -686,6 +688,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A50%3A5%29)
 
 ## Pertanyaan terbuka
 

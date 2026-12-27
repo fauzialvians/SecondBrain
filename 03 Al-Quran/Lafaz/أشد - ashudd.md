@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما بلغ أشده - 28-14#Teks ayat|Al-Qasas 28:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:5:40](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A40%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `أَشُدَّهُمَا`
+  - Makna pada ayat: dewasa keduanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:82:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A19%29)
 
 ## Pertanyaan terbuka
 

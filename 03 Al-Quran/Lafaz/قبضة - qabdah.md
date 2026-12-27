@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "genggaman"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:67:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `قَبْضَةً`
+  - Makna pada ayat: segenggam
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A8%29)
 
 ## Pertanyaan terbuka
 

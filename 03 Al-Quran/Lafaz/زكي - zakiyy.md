@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "زَكِيّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "yang suci"
+occurrences:
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# زَكِيّ — zakiyy
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زَكِيّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** yang suci
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زَكِيّ  
+**Transliterasi:** zakiyy  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]
+  - Bentuk ayat: `زَكِيًّا`
+  - Makna pada ayat: yang suci
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 19:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A19%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -7,6 +7,7 @@ meaning: "dia mendurhakai"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فكذب وعصى - 79-21#Teks ayat|An-Nazi'at 79:21]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فعصى فرعون الرسول - 73-16#Teks ayat|Al-Muzzammil 73:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 73:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]
+  - Bentuk ayat: `وَعَصَىٰ`
+  - Makna pada ayat: dan durhaka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:121:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A12%29)
 
 ## Pertanyaan terbuka
 

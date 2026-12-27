@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]
+  - Bentuk ayat: `وَأَدْعُو`
+  - Makna pada ayat: dan aku berseru/berdoa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 19:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

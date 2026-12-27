@@ -7,6 +7,7 @@ meaning: "menyebut/mencela"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا سمعنا فتى - 21-60#Teks ayat|Al-Anbiya 21:60]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]
+  - Bentuk ayat: `يَذْكُرُ`
+  - Makna pada ayat: ingat/berpikir
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A67%3A2%29)
 
 ## Pertanyaan terbuka
 

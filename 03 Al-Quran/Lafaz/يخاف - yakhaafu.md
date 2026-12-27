@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 27:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A17%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]
+  - Bentuk ayat: `يَخَافُ`
+  - Makna pada ayat: ia merasa khawatir
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:112:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A8%29)
 
 ## Pertanyaan terbuka
 

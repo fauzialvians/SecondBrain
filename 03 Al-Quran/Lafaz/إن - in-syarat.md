@@ -174,6 +174,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -1591,6 +1596,45 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 22:73:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A19%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 18:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 19:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]
+  - Bentuk ayat: `لَئِن`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 19:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 20:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: maka adapun/jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الفاء استئنافية ; حرف شرط ; حرف زائد
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الفاء استئنافية ; حرف شرط ; حرف زائد`
+  - Sumber: [QAC 20:123:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A8%29)
 
 ## Pertanyaan terbuka
 

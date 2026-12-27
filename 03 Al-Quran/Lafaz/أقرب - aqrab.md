@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فأردنا أن يبدلهما - 18-81#Teks ayat|Al-Kahf 18:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فأردنا أن يبدلهما - 18-81#Teks ayat|Al-Kahf 18:81]]
+  - Bentuk ayat: `وَأَقْرَبَ`
+  - Makna pada ayat: dan lebih dekat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 18:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A81%3A8%29)
 
 ## Pertanyaan terbuka
 

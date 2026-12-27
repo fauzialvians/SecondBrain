@@ -7,6 +7,7 @@ meaning: "kamu berhenti"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 26:167:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A167%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]
+  - Bentuk ayat: `تَنتَهِ`
+  - Makna pada ayat: kamu berhenti
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 19:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A46%3A9%29)
 
 ## Pertanyaan terbuka
 

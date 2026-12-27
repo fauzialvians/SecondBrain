@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وما منا إلا - 37-164#Teks ayat|As-Saffat 37:164]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وكنوز ومقام كريم - 26-58#Teks ayat|Ash-Shu'ara 26:58]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `مَّقَامًا`
+  - Makna pada ayat: kedudukan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:73:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A14%29)
 
 ## Pertanyaan terbuka
 

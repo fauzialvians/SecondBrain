@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +119,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: ia mencukupi/menolong
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

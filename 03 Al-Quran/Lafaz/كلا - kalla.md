@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا فاذهبا - 26-15#Teks ayat|Ash-Shu'ara 26:15]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -280,6 +282,20 @@ cssclasses:
   - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
   - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
   - Sumber: [QAC 23:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]
+  - Bentuk ayat: `كَلَّا ۚ`
+  - Makna pada ayat: sekali-kali tidak
+  - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
+  - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
+  - Sumber: [QAC 19:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]
+  - Bentuk ayat: `كَلَّا ۚ`
+  - Makna pada ayat: sekali-kali tidak
+  - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
+  - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
+  - Sumber: [QAC 19:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A82%3A1%29)
 
 ## Pertanyaan terbuka
 

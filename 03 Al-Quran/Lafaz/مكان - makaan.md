@@ -16,6 +16,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فحملته فانتبذت به - 19-22#Teks ayat|Maryam 19:22]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ورفعناه مكانا عليا - 19-57#Teks ayat|Maryam 19:57]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +135,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:31:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A20%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `مَكَانًا`
+  - Makna pada ayat: suatu tempat
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فحملته فانتبذت به - 19-22#Teks ayat|Maryam 19:22]]
+  - Bentuk ayat: `مَكَانًا`
+  - Makna pada ayat: suatu tempat
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ورفعناه مكانا عليا - 19-57#Teks ayat|Maryam 19:57]]
+  - Bentuk ayat: `مَكَانًا`
+  - Makna pada ayat: tempat/martabat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `مَّكَانًا`
+  - Makna pada ayat: tempat/kedudukan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:75:23](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A23%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `مَكَانًا`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A13%29)
 
 ## Pertanyaan terbuka
 

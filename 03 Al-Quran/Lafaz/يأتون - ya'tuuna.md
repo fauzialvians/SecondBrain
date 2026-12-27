@@ -7,6 +7,7 @@ meaning: "mereka mendatangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 25:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `يَأْتُونَنَا ۖ`
+  - Makna pada ayat: mereka datang kepada kami
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A5%29)
 
 ## Pertanyaan terbuka
 

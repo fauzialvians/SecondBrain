@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,29 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 41:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `أَمَّا`
+  - Makna pada ayat: adapun
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 18:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 18:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 18:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A1%29)
 
 ## Pertanyaan terbuka
 

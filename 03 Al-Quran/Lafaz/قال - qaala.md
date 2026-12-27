@@ -206,6 +206,55 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ألقها يا موسى - 20-19#Teks ayat|Taha 20:19]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب اشرح - 20-25#Teks ayat|Taha 20:25]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال قد أوتيت - 20-36#Teks ayat|Taha 20:36]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال لا تخافا - 20-46#Teks ayat|Taha 20:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فمن ربكما - 20-49#Teks ayat|Taha 20:49]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فإنا قد - 20-85#Teks ayat|Taha 20:85]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -1729,6 +1778,379 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 21:112:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]
+  - Bentuk ayat: `۞ قَالَ`
+  - Makna pada ayat: (Khaidir) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:77:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A77%3A19%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Khaidir) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Zulqarnain) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Zulqarnain) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:96:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Zulqarnain) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A98%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Zakariya) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Zakariya) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Isa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan ia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 19:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka dia berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ألقها يا موسى - 20-19#Teks ayat|Taha 20:19]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب اشرح - 20-25#Teks ayat|Taha 20:25]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال قد أوتيت - 20-36#Teks ayat|Taha 20:36]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال لا تخافا - 20-46#Teks ayat|Taha 20:46]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فمن ربكما - 20-49#Teks ayat|Taha 20:49]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Fir'aun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Fir'aun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Fir'aun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Fir'aun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فإنا قد - 20-85#Teks ayat|Taha 20:85]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: telah berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Harun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Samiri) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:97:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:123:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:126:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A126%3A1%29)
 
 ## Pertanyaan terbuka
 

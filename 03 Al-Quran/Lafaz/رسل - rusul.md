@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +397,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 22:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]
+  - Bentuk ayat: `وَرُسُلِي`
+  - Makna pada ayat: dan Rasul-RasulKu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

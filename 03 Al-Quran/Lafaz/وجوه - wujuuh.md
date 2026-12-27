@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وعنت الوجوه للحي - 20-111#Teks ayat|Taha 20:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +205,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وعنت الوجوه للحي - 20-111#Teks ayat|Taha 20:111]]
+  - Bentuk ayat: `الْوُجُوهُ`
+  - Makna pada ayat: semua muka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 20:111:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A111%3A2%29)
 
 ## Pertanyaan terbuka
 

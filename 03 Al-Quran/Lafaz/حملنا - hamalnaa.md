@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنا لما طغى - 69-11#Teks ayat|Al-Haqqah 69:11]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وحملناه على ذات - 54-13#Teks ayat|Al-Qamar 54:13]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `حَمَلْنَا`
+  - Makna pada ayat: Kami bawa
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A12%29)
 
 ## Pertanyaan terbuka
 

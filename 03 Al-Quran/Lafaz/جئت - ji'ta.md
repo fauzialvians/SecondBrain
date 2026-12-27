@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أجئتنا بالحق - 21-55#Teks ayat|Al-Anbiya 21:55]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `جِئْتَ`
+  - Makna pada ayat: kamu datang
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:40:31](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A31%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]
+  - Bentuk ayat: `أَجِئْتَنَا`
+  - Makna pada ayat: adakah kamu datang kepada kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A2%29)
 
 ## Pertanyaan terbuka
 

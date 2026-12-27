@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 27:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]
+  - Bentuk ayat: `بِالْوَادِ`
+  - Makna pada ayat: di lembah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 20:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A12%3A7%29)
 
 ## Pertanyaan terbuka
 

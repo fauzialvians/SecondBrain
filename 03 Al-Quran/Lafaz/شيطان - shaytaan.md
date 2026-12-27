@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت لا تعبد - 19-44#Teks ayat|Maryam 19:44]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +256,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 22:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت لا تعبد - 19-44#Teks ayat|Maryam 19:44]]
+  - Bentuk ayat: `الشَّيْطَانَ ۖ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 19:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت لا تعبد - 19-44#Teks ayat|Maryam 19:44]]
+  - Bentuk ayat: `الشَّيْطَانَ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 19:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]
+  - Bentuk ayat: `لِلشَّيْطَانِ`
+  - Makna pada ayat: bagi syaitan
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Satan ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Satan ; جار ومجرور`
+  - Sumber: [QAC 19:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 20:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع`
   - Sumber: [QAC 21:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `مُبَارَكًا`
+  - Makna pada ayat: seorang yang diberkati
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
+  - Sumber: [QAC 19:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A2%29)
 
 ## Pertanyaan terbuka
 

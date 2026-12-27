@@ -7,6 +7,7 @@ meaning: "lihatlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 37:179:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A179%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `وَأَبْصِرْ`
+  - Makna pada ayat: dan alangkah terangnya penglihatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 19:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

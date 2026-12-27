@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا يستطيعون نصرهم - 36-75#Teks ayat|Ya-Sin 36:75]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 38:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `جُندًا`
+  - Makna pada ayat: bala tentara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:75:25](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A25%29)
 
 ## Pertanyaan terbuka
 

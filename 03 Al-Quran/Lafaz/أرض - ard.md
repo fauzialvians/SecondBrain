@@ -245,6 +245,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إنا نحن نرث - 19-40#Teks ayat|Maryam 19:40]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/تنزيلا ممن خلق - 20-4#Teks ayat|Taha 20:4]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -2269,6 +2280,96 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 22:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 18:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 18:94:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إنا نحن نرث - 19-40#Teks ayat|Maryam 19:40]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 19:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 19:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]
+  - Bentuk ayat: `الْأَرْضُ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
+  - Sumber: [QAC 19:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A90%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 19:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/تنزيلا ممن خلق - 20-4#Teks ayat|Taha 20:4]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 20:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 20:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 20:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]
+  - Bentuk ayat: `أَرْضِنَا`
+  - Makna pada ayat: bumi negeri kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]
+  - Bentuk ayat: `أَرْضِكُم`
+  - Makna pada ayat: bumi/negerimu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A63%3A9%29)
 
 ## Pertanyaan terbuka
 

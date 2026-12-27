@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -311,6 +312,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 22:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A91%3A6%29)
 
 ## Pertanyaan terbuka
 

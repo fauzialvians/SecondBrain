@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-69#Teks ayat|Ar-Rahman 55:69]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-71#Teks ayat|Ar-Rahman 55:71]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 26:227:17](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A17%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `أَيُّ`
+  - Makna pada ayat: yang mana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 19:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +232,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]
+  - Bentuk ayat: `وَيَأْتِينَا`
+  - Makna pada ayat: dan ia akan datang kepada Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `يَأْتِيَنَّكُم`
+  - Makna pada ayat: datang kepada kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:123:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `يَأْتِينَا`
+  - Makna pada ayat: dia datang kepada kami
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:133:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهما فاكهة ونخل - 55-68#Teks ayat|Ar-Rahman 55:68]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/والنخل باسقات لها - 50-10#Teks ayat|Qaf 50:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزروع ونخل طلعها - 26-148#Teks ayat|Ash-Shu'ara 26:148]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun → Date Palm ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 26:148:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A148%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `النَّخْلِ`
+  - Makna pada ayat: pohon korma
+  - Fungsi gramatikal: N – genitive masculine noun → Date Palm ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Date Palm ; اسم مجرور`
+  - Sumber: [QAC 20:71:21](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A21%29)
 
 ## Pertanyaan terbuka
 

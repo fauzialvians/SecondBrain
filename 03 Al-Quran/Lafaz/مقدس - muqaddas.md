@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "suci"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine (form II) passive participle ; صفة مجرورة`
   - Sumber: [QAC 79:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]
+  - Bentuk ayat: `الْمُقَدَّسِ`
+  - Makna pada ayat: yang suci
+  - Fungsi gramatikal: ADJ – genitive masculine (form II) passive participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine (form II) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 20:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A12%3A8%29)
 
 ## Pertanyaan terbuka
 

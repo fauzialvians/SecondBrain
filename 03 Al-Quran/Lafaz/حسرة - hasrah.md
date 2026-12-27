@@ -7,6 +7,7 @@ meaning: "penyesalan mendalam"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحسرة على - 69-50#Teks ayat|Al-Haqqah 69:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative feminine indefinite noun ; أداة نداء ; اسم منصوب`
   - Sumber: [QAC 36:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `الْحَسْرَةِ`
+  - Makna pada ayat: penyesalan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 19:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

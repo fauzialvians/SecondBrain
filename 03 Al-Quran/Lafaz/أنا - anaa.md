@@ -34,6 +34,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +275,49 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 22:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 18:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 19:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan Aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 20:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -327,6 +328,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 21:104:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `خَلْقَهُ`
+  - Makna pada ayat: kejadiannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A7%29)
 
 ## Pertanyaan terbuka
 

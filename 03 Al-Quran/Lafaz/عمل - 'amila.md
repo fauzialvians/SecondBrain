@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ومن تاب وعمل - 25-71#Teks ayat|Al-Furqan 25:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +128,37 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 25:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]
+  - Bentuk ayat: `وَعَمِلَ`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]
+  - Bentuk ayat: `وَعَمِلَ`
+  - Makna pada ayat: dan ia berbuat/beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 19:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]
+  - Bentuk ayat: `عَمِلَ`
+  - Makna pada ayat: dia beramal
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]
+  - Bentuk ayat: `وَعَمِلَ`
+  - Makna pada ayat: dan dia beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما تذر من - 51-42#Teks ayat|Adh-Dhariyat 51:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,23 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 51:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]
+  - Bentuk ayat: `فَأَتَتْ`
+  - Makna pada ayat: maka ia datang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 19:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال كذلك أتتك - 20-126#Teks ayat|Taha 20:126]]
+  - Bentuk ayat: `أَتَتْكَ`
+  - Makna pada ayat: telah datang kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:126:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A126%3A3%29)
 
 ## Pertanyaan terbuka
 

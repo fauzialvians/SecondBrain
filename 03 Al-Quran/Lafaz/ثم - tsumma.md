@@ -153,6 +153,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لنحن أعلم - 19-70#Teks ayat|Maryam 19:70]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -1357,6 +1371,104 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 22:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 18:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 18:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 18:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 19:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 19:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لنحن أعلم - 19-70#Teks ayat|Maryam 19:70]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 19:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 19:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:40:30](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A30%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A82%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:97:24](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A24%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 20:122:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A122%3A1%29)
 
 ## Pertanyaan terbuka
 

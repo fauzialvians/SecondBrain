@@ -24,6 +24,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +211,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 21:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: seorang manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 18:110:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]
+  - Bentuk ayat: `بَشَرًا`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: seorang manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 19:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]
+  - Bentuk ayat: `الْبَشَرِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A26%3A8%29)
 
 ## Pertanyaan terbuka
 

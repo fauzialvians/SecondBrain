@@ -7,6 +7,7 @@ meaning: "kesedihan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ونجيناه - 21-88#Teks ayat|Al-Anbiya 21:88]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كلما أرادوا أن - 22-22#Teks ayat|Al-Hajj 22:22]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `الْغَمِّ`
+  - Makna pada ayat: kesusahan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:40:22](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A22%29)
 
 ## Pertanyaan terbuka
 

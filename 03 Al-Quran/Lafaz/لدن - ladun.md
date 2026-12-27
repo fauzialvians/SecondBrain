@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وحنانا من لدنا - 19-13#Teks ayat|Maryam 19:13]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +64,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]
+  - Bentuk ayat: `لَّدُنِّي`
+  - Makna pada ayat: sisiku/kepadamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A76%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `لَّدُنكَ`
+  - Makna pada ayat: sisi Engkau
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وحنانا من لدنا - 19-13#Teks ayat|Maryam 19:13]]
+  - Bentuk ayat: `لَّدُنَّا`
+  - Makna pada ayat: sisi Kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]
+  - Bentuk ayat: `لَّدُنَّا`
+  - Makna pada ayat: sisi Kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:99:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A99%3A12%29)
 
 ## Pertanyaan terbuka
 

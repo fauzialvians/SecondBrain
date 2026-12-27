@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -234,6 +235,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 22:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A76%3A3%29)
 
 ## Pertanyaan terbuka
 

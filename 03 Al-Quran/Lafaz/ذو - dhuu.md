@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +244,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 28:79:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: Zulqarnain
+  - Fungsi gramatikal: N – genitive masculine singular noun → Dhul Qarnayn ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun → Dhul Qarnayn ; اسم مجرور`
+  - Sumber: [QAC 18:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A83%3A3%29)
 
 ## Pertanyaan terbuka
 

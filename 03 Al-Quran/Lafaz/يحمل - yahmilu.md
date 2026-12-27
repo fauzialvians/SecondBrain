@@ -7,6 +7,7 @@ meaning: "ia membawa"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 62:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]
+  - Bentuk ayat: `يَحْمِلُ`
+  - Makna pada ayat: ia membawa/memikul
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A100%3A5%29)
 
 ## Pertanyaan terbuka
 

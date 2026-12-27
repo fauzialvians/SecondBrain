@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mengambil/membuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 29:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]
+  - Bentuk ayat: `فَاتَّخَذَتْ`
+  - Makna pada ayat: maka ia mengambil/mengadakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 19:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

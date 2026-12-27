@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لمن حوله - 26-25#Teks ayat|Ash-Shu'ara 26:25]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]
+  - Bentuk ayat: `حَوْلَ`
+  - Makna pada ayat: sekeliling
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:68:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A68%3A6%29)
 
 ## Pertanyaan terbuka
 

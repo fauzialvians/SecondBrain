@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +156,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 21:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `الظَّالِمُونَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 19:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "melihat/menjenguk"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 37:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]
+  - Bentuk ayat: `أَطَّلَعَ`
+  - Makna pada ayat: adakah ia melihat
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form VIII) perfect verb ; الهمزة همزة استفهام ; فعل ماض
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form VIII) perfect verb ; الهمزة همزة استفهام ; فعل ماض`
+  - Sumber: [QAC 19:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A78%3A1%29)
 
 ## Pertanyaan terbuka
 

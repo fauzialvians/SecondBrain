@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +129,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
   - Sumber: [QAC 21:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: dia berseru/berdoa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]
+  - Bentuk ayat: `فَنَادَاهَا`
+  - Makna pada ayat: maka dia memanggilnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form III) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form III) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A24%3A1%29)
 
 ## Pertanyaan terbuka
 

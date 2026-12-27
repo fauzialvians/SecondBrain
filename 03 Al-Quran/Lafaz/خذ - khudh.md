@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ambillah"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 38:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]
+  - Bentuk ayat: `خُذِ`
+  - Makna pada ayat: ambillah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 19:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]
+  - Bentuk ayat: `خُذْهَا`
+  - Makna pada ayat: ambillah ia
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine singular object pronoun ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine singular object pronoun ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A21%3A2%29)
 
 ## Pertanyaan terbuka
 

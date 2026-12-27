@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +92,28 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A18%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `هَدَىٰ`
+  - Makna pada ayat: Dia memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]
+  - Bentuk ayat: `هَدَىٰ`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A79%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]
+  - Bentuk ayat: `وَهَدَىٰ`
+  - Makna pada ayat: dan Dia memberi petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:122:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A122%3A6%29)
 
 ## Pertanyaan terbuka
 

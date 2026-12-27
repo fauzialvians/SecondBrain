@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 21:104:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama/mula-mula
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 20:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A9%29)
 
 ## Pertanyaan terbuka
 

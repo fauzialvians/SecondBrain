@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وليال عشر - 89-2#Teks ayat|Al-Fajr 89:2]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
   - Sumber: [QAC 34:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `لَيَالٍ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 19:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A12%29)
 
 ## Pertanyaan terbuka
 

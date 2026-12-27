@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 23:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A98%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]
+  - Bentuk ayat: `أَعُوذُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

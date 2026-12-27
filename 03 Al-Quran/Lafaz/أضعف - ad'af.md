@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih lemah"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 72:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `وَأَضْعَفُ`
+  - Makna pada ayat: dan lebih lemah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 19:75:24](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A24%29)
 
 ## Pertanyaan terbuka
 

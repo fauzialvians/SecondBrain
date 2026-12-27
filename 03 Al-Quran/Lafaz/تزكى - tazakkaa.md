@@ -7,6 +7,7 @@ meaning: "membersihkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 35:18:28](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A28%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]
+  - Bentuk ayat: `تَزَكَّىٰ`
+  - Makna pada ayat: suci/bersih
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A76%3A12%29)
 
 ## Pertanyaan terbuka
 

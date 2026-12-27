@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berpisah"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وظن أنه الفراق - 75-28#Teks ayat|Al-Qiyamah 75:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 75:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `فِرَاقُ`
+  - Makna pada ayat: perpisahan
+  - Fungsi gramatikal: N – nominative masculine (form III) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 18:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]
+  - Bentuk ayat: `يُخْرِجَنَّكُمَا`
+  - Makna pada ayat: ia mengeluarkan kamu berdua
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person dual object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `كُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person dual object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:117:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A117%3A9%29)
 
 ## Pertanyaan terbuka
 

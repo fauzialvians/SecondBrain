@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ورفعناه مكانا عليا - 19-57#Teks ayat|Maryam 19:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 22:62:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A16%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]
+  - Bentuk ayat: `عَلِيًّا`
+  - Makna pada ayat: amat tinggi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 19:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ورفعناه مكانا عليا - 19-57#Teks ayat|Maryam 19:57]]
+  - Bentuk ayat: `عَلِيًّا`
+  - Makna pada ayat: yang tinggi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 19:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

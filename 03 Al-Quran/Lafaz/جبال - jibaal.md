@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +231,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:18:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A16%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]
+  - Bentuk ayat: `الْجِبَالُ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 19:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]
+  - Bentuk ayat: `الْجِبَالِ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 20:105:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A105%3A3%29)
 
 ## Pertanyaan terbuka
 

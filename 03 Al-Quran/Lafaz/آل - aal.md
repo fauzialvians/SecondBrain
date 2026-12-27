@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 28:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

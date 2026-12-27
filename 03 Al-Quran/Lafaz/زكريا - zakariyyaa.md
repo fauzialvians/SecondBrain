@@ -6,6 +6,8 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Zakaria"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذكر رحمت ربك - 19-2#Teks ayat|Maryam 19:2]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Zechariah ; الواو عاطفة ; اسم علم مجرور`
   - Sumber: [QAC 21:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذكر رحمت ربك - 19-2#Teks ayat|Maryam 19:2]]
+  - Bentuk ayat: `زَكَرِيَّا`
+  - Makna pada ayat: Zakariya
+  - Fungsi gramatikal: PN – accusative proper noun → Zechariah ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Zechariah ; اسم علم منصوب`
+  - Sumber: [QAC 19:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]
+  - Bentuk ayat: `يَا زَكَرِيَّا`
+  - Makna pada ayat: Hai Zakaria
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → Zechariah ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Zechariah ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 19:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

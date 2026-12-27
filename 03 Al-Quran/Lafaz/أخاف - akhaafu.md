@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إني - 26-12#Teks ayat|Ash-Shu'ara 26:12]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولهم علي ذنب - 26-14#Teks ayat|Ash-Shu'ara 26:14]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني أخاف عليكم - 26-135#Teks ayat|Ash-Shu'ara 26:135]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 26:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A135%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]
+  - Bentuk ayat: `أَخَافُ`
+  - Makna pada ayat: aku takut/khawatir
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A45%3A3%29)
 
 ## Pertanyaan terbuka
 

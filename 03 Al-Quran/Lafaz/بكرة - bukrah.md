@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وسبحوه بكرة وأصيلا - 33-42#Teks ayat|Al-Ahzab 33:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 25:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]
+  - Bentuk ayat: `بُكْرَةً`
+  - Makna pada ayat: diwaktu pagi
+  - Fungsi gramatikal: T – accusative feminine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `بُكْرَةً`
+  - Makna pada ayat: pagi
+  - Fungsi gramatikal: T – accusative feminine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A10%29)
 
 ## Pertanyaan terbuka
 

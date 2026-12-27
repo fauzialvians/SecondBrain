@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anak sapi"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat|Adh-Dhariyat 51:26]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 51:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]
+  - Bentuk ayat: `عِجْلًا`
+  - Makna pada ayat: anak lembu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Golden Calf ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 20:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A3%29)
 
 ## Pertanyaan terbuka
 

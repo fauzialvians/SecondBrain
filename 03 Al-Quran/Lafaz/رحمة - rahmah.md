@@ -52,6 +52,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناهم في رحمتنا - 21-86#Teks ayat|Al-Anbiya 21:86]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذكر رحمت ربك - 19-2#Teks ayat|Maryam 19:2]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -494,6 +500,56 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 21:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A107%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `رَحْمَةً`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:82:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A22%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]
+  - Bentuk ayat: `رَحْمَةٌ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 18:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذكر رحمت ربك - 19-2#Teks ayat|Maryam 19:2]]
+  - Bentuk ayat: `رَحْمَتِ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 19:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `وَرَحْمَةً`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]
+  - Bentuk ayat: `رَّحْمَتِنَا`
+  - Makna pada ayat: rahmat Kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]
+  - Bentuk ayat: `رَّحْمَتِنَا`
+  - Makna pada ayat: rahmat Kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A53%3A4%29)
 
 ## Pertanyaan terbuka
 

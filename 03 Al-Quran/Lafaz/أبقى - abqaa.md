@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +63,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 28:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `وَأَبْقَىٰ`
+  - Makna pada ayat: dan kekal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:71:26](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A26%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]
+  - Bentuk ayat: `وَأَبْقَىٰ`
+  - Makna pada ayat: dan lebih kekal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:73:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A14%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]
+  - Bentuk ayat: `وَأَبْقَىٰ`
+  - Makna pada ayat: dan lebih kekal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:127:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A127%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]
+  - Bentuk ayat: `وَأَبْقَىٰ`
+  - Makna pada ayat: dan lebih kekal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:131:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A18%29)
 
 ## Pertanyaan terbuka
 

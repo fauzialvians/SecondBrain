@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami menyelamatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form II) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]
+  - Bentuk ayat: `نُنَجِّي`
+  - Makna pada ayat: kami akan menyelamatkan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A72%3A2%29)
 
 ## Pertanyaan terbuka
 

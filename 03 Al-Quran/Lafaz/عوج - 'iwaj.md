@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebengkokan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 39:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]
+  - Bentuk ayat: `عِوَجًا`
+  - Makna pada ayat: yang rendah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A107%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]
+  - Bentuk ayat: `عِوَجَ`
+  - Makna pada ayat: bengkok
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A108%3A5%29)
 
 ## Pertanyaan terbuka
 

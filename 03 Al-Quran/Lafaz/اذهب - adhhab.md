@@ -7,6 +7,9 @@ meaning: "pergilah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/اذهب إلى فرعون - 79-17#Teks ayat|An-Nazi'at 79:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهب إلى فرعون - 20-24#Teks ayat|Taha 20:24]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +51,28 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 27:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهب إلى فرعون - 20-24#Teks ayat|Taha 20:24]]
+  - Bentuk ayat: `اذْهَبْ`
+  - Makna pada ayat: pergilah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 20:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]
+  - Bentuk ayat: `اذْهَبْ`
+  - Makna pada ayat: pergilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 20:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `فَاذْهَبْ`
+  - Makna pada ayat: pergilah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 20:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A2%29)
 
 ## Pertanyaan terbuka
 

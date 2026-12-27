@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَتَّخِذُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mengambil"
+occurrences:
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَتَّخِذُوا — yattakhidhuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَتَّخِذُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mengambil
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَتَّخِذُوا  
+**Transliterasi:** yattakhidhuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `يَتَّخِذُوا`
+  - Makna pada ayat: mereka mengambil
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

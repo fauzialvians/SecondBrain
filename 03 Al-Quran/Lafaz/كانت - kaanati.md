@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/يا ليتها كانت القاضية - 69-27#Teks ayat|Al-Haqqah 69:27]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/يوم ترجف الأرض - 73-14#Teks ayat|Al-Muzzammil 73:14]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطاف عليهم بآنية - 76-15#Teks ayat|Al-Insan 76:15]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 76:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `وَكَانَتِ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 19:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]
+  - Bentuk ayat: `وَكَانَتِ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person feminine singular perfect verb ; الواو حالية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person feminine singular perfect verb ; الواو حالية ; فعل ماض`
+  - Sumber: [QAC 19:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

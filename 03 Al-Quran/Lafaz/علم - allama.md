@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/علم القرآن - 55-2#Teks ayat|Ar-Rahman 55:2]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/علمه البيان - 55-4#Teks ayat|Ar-Rahman 55:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `عَلَّمَكُمُ`
+  - Makna pada ayat: dia mengajar kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]
+  - Bentuk ayat: `دَعَوْا`
+  - Makna pada ayat: mereka mendakwakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A91%3A2%29)
 
 ## Pertanyaan terbuka
 

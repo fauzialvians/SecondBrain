@@ -7,6 +7,7 @@ meaning: "mengumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/الذي جمع مالا - 104-2#Teks ayat|Al-Humazah 104:2]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وجمع فأوعى - 70-18#Teks ayat|Al-Ma'arij 70:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 70:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]
+  - Bentuk ayat: `فَجَمَعَ`
+  - Makna pada ayat: lalu dia mengumpulkan/mengatur
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A3%29)
 
 ## Pertanyaan terbuka
 

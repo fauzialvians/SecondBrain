@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "surga Firdaus"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative proper noun → Firdous ; اسم علم منصوب`
   - Sumber: [QAC 23:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]
+  - Bentuk ayat: `الْفِرْدَوْسِ`
+  - Makna pada ayat: firdaus
+  - Fungsi gramatikal: PN – genitive proper noun → Firdous ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Firdous ; اسم علم مجرور`
+  - Sumber: [QAC 18:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A107%3A9%29)
 
 ## Pertanyaan terbuka
 

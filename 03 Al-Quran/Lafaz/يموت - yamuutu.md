@@ -7,6 +7,8 @@ meaning: "ia mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]
+  - Bentuk ayat: `يَمُوتُ`
+  - Makna pada ayat: dia meninggal
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]
+  - Bentuk ayat: `يَمُوتُ`
+  - Makna pada ayat: dia mati
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A10%29)
 
 ## Pertanyaan terbuka
 

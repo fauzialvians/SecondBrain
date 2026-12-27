@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/رسول من الله - 98-2#Teks ayat|Al-Bayyinah 98:2]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 53:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `الصُّحُفِ`
+  - Makna pada ayat: kitab-kitab
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 20:133:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "jasad"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 21:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]
+  - Bentuk ayat: `جَسَدًا`
+  - Makna pada ayat: jasad/bertubuh
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A4%29)
 
 ## Pertanyaan terbuka
 

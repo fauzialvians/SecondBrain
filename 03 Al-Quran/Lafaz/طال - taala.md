@@ -7,6 +7,7 @@ meaning: "menjadi panjang/lama (berlalu)"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 21:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `أَفَطَالَ`
+  - Makna pada ayat: apakah panjang/terlalu lama
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض`
+  - Sumber: [QAC 20:86:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A14%29)
 
 ## Pertanyaan terbuka
 

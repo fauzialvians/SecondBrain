@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل رب إما - 23-93#Teks ayat|Al-Mu'minun 23:93]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +76,51 @@ cssclasses:
   - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
   - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
   - Sumber: [QAC 23:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A93%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: adapun
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 18:86:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 18:86:20](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A20%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: maupun
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 19:75:15](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A15%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan maupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 19:75:17](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A17%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 20:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan/atau apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 20:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

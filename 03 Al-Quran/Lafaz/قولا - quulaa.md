@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "katakanlah (berdua)"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]
+  - Bentuk ayat: `فَقُولَا`
+  - Makna pada ayat: maka berkatalah kamu berdua
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]
+  - Bentuk ayat: `فَقُولَا`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "saudara perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]
+  - Bentuk ayat: `يَا أُخْتَ`
+  - Makna pada ayat: wahai saudara perempuan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative feminine singular noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative feminine singular noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 19:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `أُخْتُكَ`
+  - Makna pada ayat: saudara perempuanmu
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

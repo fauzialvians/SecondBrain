@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]
+  - Bentuk ayat: `لَدَيْهِ`
+  - Makna pada ayat: pada sisinya/padanya
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A91%3A5%29)
 
 ## Pertanyaan terbuka
 

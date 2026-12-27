@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ألم نربك - 26-18#Teks ayat|Ash-Shu'ara 26:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 23:112:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A112%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: beberapa tahun
+  - Fungsi gramatikal: T – accusative masculine plural time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine plural time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:40:26](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A26%29)
 
 ## Pertanyaan terbuka
 

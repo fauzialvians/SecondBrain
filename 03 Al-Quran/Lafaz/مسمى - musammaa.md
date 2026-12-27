@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +150,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 22:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: yang telah ditentukan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 20:129:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A129%3A9%29)
 
 ## Pertanyaan terbuka
 

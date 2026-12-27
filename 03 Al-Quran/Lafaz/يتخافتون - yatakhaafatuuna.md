@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka saling berbisik"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فانطلقوا وهم يتخافتون - 68-23#Teks ayat|Al-Qalam 68:23]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]
+  - Bentuk ayat: `يَتَخَافَتُونَ`
+  - Makna pada ayat: mereka berbisik-bisik
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:103:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A1%29)
 
 ## Pertanyaan terbuka
 

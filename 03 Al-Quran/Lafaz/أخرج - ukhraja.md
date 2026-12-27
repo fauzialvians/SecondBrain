@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku akan dibangkitkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 1st person singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 46:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]
+  - Bentuk ayat: `أُخْرَجُ`
+  - Makna pada ayat: aku dikeluarkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 1st person singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 19:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A7%29)
 
 ## Pertanyaan terbuka
 

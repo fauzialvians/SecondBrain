@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 21:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]
+  - Bentuk ayat: `وَالشَّيَاطِينَ`
+  - Makna pada ayat: dan syaitan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural proper noun → Satan ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural proper noun → Satan ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 19:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]
+  - Bentuk ayat: `الشَّيَاطِينَ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 19:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A5%29)
 
 ## Pertanyaan terbuka
 

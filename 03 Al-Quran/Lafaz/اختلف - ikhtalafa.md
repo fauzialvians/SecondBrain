@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berselisih"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 43:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]
+  - Bentuk ayat: `فَاخْتَلَفَ`
+  - Makna pada ayat: maka berselisihlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 19:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A37%3A1%29)
 
 ## Pertanyaan terbuka
 

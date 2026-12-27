@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 24:58:28](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A28%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `ثَلَاثَ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "tersembunyi"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 42:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]
+  - Bentuk ayat: `خَفِيًّا`
+  - Makna pada ayat: lembut
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 19:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A3%3A5%29)
 
 ## Pertanyaan terbuka
 

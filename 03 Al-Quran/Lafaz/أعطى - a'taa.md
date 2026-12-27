@@ -7,6 +7,7 @@ meaning: "ia memberikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأعطى قليلا وأكدى - 53-34#Teks ayat|An-Najm 53:34]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 53:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]
+  - Bentuk ayat: `أَعْطَىٰ`
+  - Makna pada ayat: Dia memberikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "urusan/perkara penting"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31#Teks ayat|Adh-Dhariyat 51:31]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A18%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]
+  - Bentuk ayat: `خَطْبُكَ`
+  - Makna pada ayat: percakapanmu/maksudmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A95%3A3%29)
 
 ## Pertanyaan terbuka
 

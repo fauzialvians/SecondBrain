@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku katakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 68:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]
+  - Bentuk ayat: `أَقُل`
+  - Makna pada ayat: aku katakan
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A75%3A3%29)
 
 ## Pertanyaan terbuka
 

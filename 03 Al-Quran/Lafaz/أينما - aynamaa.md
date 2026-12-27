@@ -6,6 +6,7 @@ part_of_speech: "zharf tempat (QAC POS LOC)"
 meaning: "dimana saja"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ملعونين أينما ثقفوا - 33-61#Teks ayat|Al-Ahzab 33:61]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول
   - Morfologi QAC: `LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول`
   - Sumber: [QAC 33:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 19:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A3%29)
 
 ## Pertanyaan terbuka
 

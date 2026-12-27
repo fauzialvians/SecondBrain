@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,22 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun → Mount Sinai ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun → Mount Sinai ; اسم مجرور`
   - Sumber: [QAC 23:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]
+  - Bentuk ayat: `الطُّورِ`
+  - Makna pada ayat: gunung Tur
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]
+  - Bentuk ayat: `الطُّورِ`
+  - Makna pada ayat: gunung Tur
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A80%3A9%29)
 
 ## Pertanyaan terbuka
 
