@@ -53,6 +53,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-7#Teks ayat|Ar-Ra'd 13:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -431,6 +437,51 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 13:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 11:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]
+  - Bentuk ayat: `لَأَنتَ`
+  - Makna pada ayat: sungguh kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 2nd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 2nd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 11:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A87%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:91:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A91%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 12:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A13%29)
 
 ## Pertanyaan terbuka
 

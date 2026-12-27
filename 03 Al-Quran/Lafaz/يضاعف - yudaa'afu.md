@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form III) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
   - Sumber: [QAC 25:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `يُضَاعَفُ`
+  - Makna pada ayat: dilipat gandakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 11:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A15%29)
 
 ## Pertanyaan terbuka
 

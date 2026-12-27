@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +188,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 21:84:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]
+  - Bentuk ayat: `ذِكْرَىٰ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:114:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]
+  - Bentuk ayat: `وَذِكْرَىٰ`
+  - Makna pada ayat: dan peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 11:120:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 38:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `حُبًّا ۖ`
+  - Makna pada ayat: cinta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A13%29)
 
 ## Pertanyaan terbuka
 

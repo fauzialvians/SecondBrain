@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `إِمَامًا`
+  - Makna pada ayat: pedoman
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A14%29)
 
 ## Pertanyaan terbuka
 

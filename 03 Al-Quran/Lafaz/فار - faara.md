@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memancar"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 23:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]
+  - Bentuk ayat: `وَفَارَ`
+  - Makna pada ayat: dan memancar air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A5%29)
 
 ## Pertanyaan terbuka
 

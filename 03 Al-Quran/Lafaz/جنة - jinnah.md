@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-25#Teks ayat|Al-Mu'minun 23:25]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 23:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]
+  - Bentuk ayat: `الْجِنَّةِ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive feminine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 11:119:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A13%29)
 
 ## Pertanyaan terbuka
 

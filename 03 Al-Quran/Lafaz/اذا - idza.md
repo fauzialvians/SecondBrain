@@ -267,6 +267,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -2437,6 +2439,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 13:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 11:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 11:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A4%29)
 
 ## Pertanyaan terbuka
 

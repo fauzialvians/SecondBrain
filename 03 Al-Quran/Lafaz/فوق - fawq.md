@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +254,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 14:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 12:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A16%29)
 
 ## Pertanyaan terbuka
 

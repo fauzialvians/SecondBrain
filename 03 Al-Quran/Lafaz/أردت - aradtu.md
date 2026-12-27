@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku hendak"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `تُّ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]
+  - Bentuk ayat: `أَرَدتُّ`
+  - Makna pada ayat: aku hendak
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُّ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A34%3A5%29)
 
 ## Pertanyaan terbuka
 

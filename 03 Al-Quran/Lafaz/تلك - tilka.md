@@ -28,6 +28,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -225,6 +228,28 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 13:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itulah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 11:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A1%3A2%29)
 
 ## Pertanyaan terbuka
 

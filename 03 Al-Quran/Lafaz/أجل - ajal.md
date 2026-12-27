@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما نؤخره إلا - 11-104#Teks ayat|Hud 11:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -319,6 +320,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 14:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما نؤخره إلا - 11-104#Teks ayat|Hud 11:104]]
+  - Bentuk ayat: `لِأَجَلٍ`
+  - Makna pada ayat: sampai waktu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 11:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A104%3A4%29)
 
 ## Pertanyaan terbuka
 

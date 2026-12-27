@@ -50,6 +50,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -415,6 +421,50 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 14:22:29](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A29%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-35#Teks ayat|Hud 11:35]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 11:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan/padahal aku
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 11:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A86%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 12:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 12:51:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أنهم - 16-109#Teks ayat|An-Nahl 16:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +141,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 16:109:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A109%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 11:47:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]
+  - Bentuk ayat: `لَّخَاسِرُونَ`
+  - Makna pada ayat: sungguh orang-orang yang merugi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 12:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A14%3A9%29)
 
 ## Pertanyaan terbuka
 

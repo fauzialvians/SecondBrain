@@ -36,6 +36,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -316,6 +320,37 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 13:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `الْغَيْبَ`
+  - Makna pada ayat: gaib
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `الْغَيْبِ`
+  - Makna pada ayat: gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 11:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]
+  - Bentuk ayat: `غَيْبُ`
+  - Makna pada ayat: kegaiban
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:123:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A123%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]
+  - Bentuk ayat: `بِالْغَيْبِ`
+  - Makna pada ayat: dengan gaib/diwaktu dia tidak ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 12:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A6%29)
 
 ## Pertanyaan terbuka
 

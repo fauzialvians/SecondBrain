@@ -143,6 +143,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -1578,6 +1580,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 13:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `بَيْنَهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:43:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]
+  - Bentuk ayat: `بَيْنَهُمْ ۚ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:110:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A13%29)
 
 ## Pertanyaan terbuka
 

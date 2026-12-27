@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +174,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]
+  - Bentuk ayat: `رَأَوُا`
+  - Makna pada ayat: mereka lihat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A7%29)
 
 ## Pertanyaan terbuka
 

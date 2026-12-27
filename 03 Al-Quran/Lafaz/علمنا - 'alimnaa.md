@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد علمنا المستقدمين - 15-24#Teks ayat|Al-Hijr 15:24]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:81:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A81%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `عَلِمْنَا`
+  - Makna pada ayat: kami ketahui
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A13%29)
 
 ## Pertanyaan terbuka
 

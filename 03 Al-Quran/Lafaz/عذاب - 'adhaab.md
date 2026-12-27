@@ -203,6 +203,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -1900,6 +1912,107 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 14:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `الْعَذَابُ ۚ`
+  - Makna pada ayat: azab/siksaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:48:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:64:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A64%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A76%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:84:24](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A24%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 12:25:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A22%29)
 
 ## Pertanyaan terbuka
 

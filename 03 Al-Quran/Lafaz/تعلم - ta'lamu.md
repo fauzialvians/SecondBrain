@@ -7,6 +7,7 @@ meaning: "mengetahui"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 28:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `تَعْلَمُهَا`
+  - Makna pada ayat: kamu mengetahuinya
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A9%29)
 
 ## Pertanyaan terbuka
 

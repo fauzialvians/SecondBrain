@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]
+  - Bentuk ayat: `فَطَرَنِي ۚ`
+  - Makna pada ayat: telah menciptakan aku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A51%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا إنه كان - 74-16#Teks ayat|Al-Muddaththir 74:16]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/واستفتحوا وخاب كل - 14-15#Teks ayat|Ibrahim 14:15]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 14:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]
+  - Bentuk ayat: `عَنِيدٍ`
+  - Makna pada ayat: durhaka
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 11:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A59%3A12%29)
 
 ## Pertanyaan terbuka
 

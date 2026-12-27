@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +264,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 14:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari/terhadap apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 11:123:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A123%3A15%29)
 
 ## Pertanyaan terbuka
 

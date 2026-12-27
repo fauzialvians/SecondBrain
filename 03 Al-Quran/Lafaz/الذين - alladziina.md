@@ -500,6 +500,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا الذين صبروا - 11-11#Teks ayat|Hud 11:11]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -4660,6 +4680,165 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 14:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:7:25](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا الذين صبروا - 11-11#Teks ayat|Hud 11:11]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 11:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 11:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 11:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 11:106:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A106%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 11:108:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:113:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:116:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:121:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A121%3A2%29)
 
 ## Pertanyaan terbuka
 

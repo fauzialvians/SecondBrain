@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,13 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 19:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]
+  - Bentuk ayat: `أَمِ`
+  - Makna pada ayat: ataukah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 12:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A39%3A6%29)
 
 ## Pertanyaan terbuka
 

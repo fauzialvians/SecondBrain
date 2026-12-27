@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +106,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 12:109:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri-negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:117:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A117%3A5%29)
 
 ## Pertanyaan terbuka
 

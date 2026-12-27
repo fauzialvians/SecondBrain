@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فعقروها فأصبحوا نادمين - 26-157#Teks ayat|Ash-Shu'ara 26:157]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 26:157:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A157%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka/lalu jadilah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 11:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka jadilah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 11:94:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A15%29)
 
 ## Pertanyaan terbuka
 

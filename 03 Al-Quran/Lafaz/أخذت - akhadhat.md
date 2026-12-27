@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]
+  - Bentuk ayat: `وَأَخَذَتِ`
+  - Makna pada ayat: dan mengambil/dibinasakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A11%29)
 
 ## Pertanyaan terbuka
 

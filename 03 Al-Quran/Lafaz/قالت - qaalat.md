@@ -26,6 +26,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +210,50 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 14:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: (isterinya) berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]
+  - Bentuk ayat: `وَقَالَتْ`
+  - Makna pada ayat: dan ia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: (wanita) berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]
+  - Bentuk ayat: `وَقَالَتِ`
+  - Makna pada ayat: dan dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: (wanita itu) berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `قَالَتِ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:51:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A17%29)
 
 ## Pertanyaan terbuka
 

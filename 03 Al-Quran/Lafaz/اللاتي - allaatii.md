@@ -7,6 +7,7 @@ meaning: "yang"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -54,6 +55,13 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 24:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `اللَّاتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:50:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A16%29)
 
 ## Pertanyaan terbuka
 

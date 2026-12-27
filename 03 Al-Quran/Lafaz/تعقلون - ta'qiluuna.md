@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:109:29](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A29%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A51%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A2%3A6%29)
 
 ## Pertanyaan terbuka
 

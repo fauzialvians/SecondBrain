@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]
+  - Bentuk ayat: `نَجْزِي`
+  - Makna pada ayat: Kami memberi balasan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 12:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

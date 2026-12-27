@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 15:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `خَطْبُكُنَّ`
+  - Makna pada ayat: kamu bicarakan/terjadi
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A3%29)
 
 ## Pertanyaan terbuka
 

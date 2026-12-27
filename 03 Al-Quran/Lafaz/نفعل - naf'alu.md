@@ -7,6 +7,7 @@ meaning: "Kami berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كذلك نفعل بالمجرمين - 77-18#Teks ayat|Al-Mursalat 77:18]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 37:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]
+  - Bentuk ayat: `نَّفْعَلَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 11:87:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A87%3A12%29)
 
 ## Pertanyaan terbuka
 

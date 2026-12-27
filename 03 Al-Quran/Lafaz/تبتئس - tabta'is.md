@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berduka cita"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,7 +41,16 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 12:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A13%29)
 
+- [[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]
+  - Bentuk ayat: `تَبْتَئِسْ`
+  - Makna pada ayat: kamu bersedih hati
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 11:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A36%3A14%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَبْتَئِسْ` (11:36:14) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

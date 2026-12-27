@@ -7,6 +7,7 @@ meaning: "perbendaharaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:82:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]
+  - Bentuk ayat: `كَنزٌ`
+  - Makna pada ayat: perbendaharaan/kekayaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -268,6 +268,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما ذلك على - 14-20#Teks ayat|Ibrahim 14:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -2269,6 +2284,132 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 14:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 11:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:103:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `وَذَٰلِكَ`
+  - Makna pada ayat: dan demikian/itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 11:103:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:114:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]
+  - Bentuk ayat: `وَلِذَٰلِكَ`
+  - Makna pada ayat: dan untuk itulah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 11:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 12:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 12:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 12:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:38:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itulah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:40:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A25%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 12:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A1%29)
 
 ## Pertanyaan terbuka
 

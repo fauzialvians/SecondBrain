@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:23:25](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A25%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:31:32](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A32%29)
 
 ## Pertanyaan terbuka
 

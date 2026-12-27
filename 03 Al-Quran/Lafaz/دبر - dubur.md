@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/سيهزم الجمع ويولون - 54-45#Teks ayat|Al-Qamar 54:45]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 54:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `دُبُرٍ`
+  - Makna pada ayat: belakang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]
+  - Bentuk ayat: `دُبُرٍ`
+  - Makna pada ayat: belakang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `دُبُرٍ`
+  - Makna pada ayat: belakang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A6%29)
 
 ## Pertanyaan terbuka
 

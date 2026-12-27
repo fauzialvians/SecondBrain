@@ -125,6 +125,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -1177,6 +1181,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 14:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]
+  - Bentuk ayat: `كِتَابٍ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `كِتَابُ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:110:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A1%3A4%29)
 
 ## Pertanyaan terbuka
 

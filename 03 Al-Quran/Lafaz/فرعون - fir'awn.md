@@ -52,6 +52,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -438,6 +439,27 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
   - Sumber: [QAC 14:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 11:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]
+  - Bentuk ayat: `فِرْعَوْنَ ۖ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 11:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 11:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A97%3A9%29)
 
 ## Pertanyaan terbuka
 

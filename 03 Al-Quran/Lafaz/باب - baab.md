@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لها سبعة أبواب - 15-44#Teks ayat|Al-Hijr 15:44]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/جنات عدن يدخلونها - 13-23#Teks ayat|Ar-Ra'd 13:23]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 13:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `الْبَابَ`
+  - Makna pada ayat: pintu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 12:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `الْبَابِ ۚ`
+  - Makna pada ayat: pintu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A10%29)
 
 ## Pertanyaan terbuka
 

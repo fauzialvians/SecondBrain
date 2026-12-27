@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 16:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]
+  - Bentuk ayat: `بِالْبُشْرَىٰ`
+  - Makna pada ayat: dengan membawa kabar gembira
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 11:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]
+  - Bentuk ayat: `الْبُشْرَىٰ`
+  - Makna pada ayat: berita gembira
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]
+  - Bentuk ayat: `يَا بُشْرَىٰ`
+  - Makna pada ayat: Oh, kabar gembira
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative feminine noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative feminine noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 12:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang mulia/kuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 18:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]
+  - Bentuk ayat: `أَعَزُّ`
+  - Makna pada ayat: lebih terhormat
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A4%29)
 
 ## Pertanyaan terbuka
 

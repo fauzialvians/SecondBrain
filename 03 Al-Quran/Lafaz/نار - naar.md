@@ -86,6 +86,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/سرابيلهم من قطران - 14-50#Teks ayat|Ibrahim 14:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -804,6 +809,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 14:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `النَّارُ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `فَالنَّارُ`
+  - Makna pada ayat: maka neraka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM), `ال` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 11:17:24](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A24%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]
+  - Bentuk ayat: `النَّارَ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 11:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A98%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 11:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:113:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A7%29)
 
 ## Pertanyaan terbuka
 

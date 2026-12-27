@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
   - Sumber: [QAC 13:17:28](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A28%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `أَمَّا`
+  - Makna pada ayat: adapun
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 12:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 12:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A8%29)
 
 ## Pertanyaan terbuka
 

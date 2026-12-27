@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]
+  - Bentuk ayat: `أَوْفُوا`
+  - Makna pada ayat: penuhilah/cukupkanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A85%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +143,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:17:34](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A34%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]
+  - Bentuk ayat: `يَنفَعُكُمْ`
+  - Makna pada ayat: berguna kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `يَنفَعَنَا`
+  - Makna pada ayat: dia bermanfaat bagi kami
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A11%29)
 
 ## Pertanyaan terbuka
 

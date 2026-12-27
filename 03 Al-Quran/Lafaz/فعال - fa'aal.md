@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/فعال لما يريد - 85-16#Teks ayat|Al-Buruj 85:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 85:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `فَعَّالٌ`
+  - Makna pada ayat: Maha Pembuat
+  - Fungsi gramatikal: N – nominative indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:107:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu sekalian menanam/menumbuhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 56:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `تَزْرَعُونَ`
+  - Makna pada ayat: kamu bertanam
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A2%29)
 
 ## Pertanyaan terbuka
 

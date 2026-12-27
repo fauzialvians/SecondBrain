@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +285,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 16:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `صَالِحٍ ۖ`
+  - Makna pada ayat: saleh/baik
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 11:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A10%29)
 
 ## Pertanyaan terbuka
 

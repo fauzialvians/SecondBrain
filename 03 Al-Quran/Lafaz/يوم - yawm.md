@@ -258,6 +258,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -2334,6 +2344,91 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 14:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: di hari/di waktu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أن لا تعبدوا - 11-26#Teks ayat|Hud 11:26]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 11:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]
+  - Bentuk ayat: `يَوْمٌ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A77%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:84:25](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 11:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 11:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A99%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `يَوْمٌ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:103:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]
+  - Bentuk ayat: `يَوْمٌ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:103:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A105%3A1%29)
 
 ## Pertanyaan terbuka
 

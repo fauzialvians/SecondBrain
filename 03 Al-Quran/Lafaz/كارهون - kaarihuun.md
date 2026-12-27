@@ -7,6 +7,7 @@ meaning: "yang benci"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لقد جئناكم بالحق - 43-78#Teks ayat|Az-Zukhruf 43:78]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `كَارِهُونَ`
+  - Makna pada ayat: benci/tidak menyukai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A19%29)
 
 ## Pertanyaan terbuka
 

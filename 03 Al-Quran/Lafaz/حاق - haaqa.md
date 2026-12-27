@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 16:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `وَحَاقَ`
+  - Makna pada ayat: dan meliputi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أبرئ نفسي - 12-53#Teks ayat|Yusuf 12:53]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A53%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `رَّحِمَ ۚ`
+  - Makna pada ayat: Dia kasihani
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]
+  - Bentuk ayat: `رَّحِمَ`
+  - Makna pada ayat: diberi rahmat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:119:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]
+  - Bentuk ayat: `يَسْتَجِيبُوا`
+  - Makna pada ayat: mereka memperkenankan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A14%3A2%29)
 
 ## Pertanyaan terbuka
 

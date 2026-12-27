@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +177,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:116:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `كَذِبًا ۚ`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]
+  - Bentuk ayat: `كَذِبٍ ۚ`
+  - Makna pada ayat: dusta/palsu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A5%29)
 
 ## Pertanyaan terbuka
 

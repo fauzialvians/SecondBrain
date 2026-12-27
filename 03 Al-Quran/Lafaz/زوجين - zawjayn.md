@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 13:3:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]
+  - Bentuk ayat: `زَوْجَيْنِ`
+  - Makna pada ayat: sepasang
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 11:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

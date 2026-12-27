@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +204,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 16:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `قُوَّةً`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `قُوَّتِكُمْ`
+  - Makna pada ayat: kekuatanmu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:52:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]
+  - Bentuk ayat: `قُوَّةً`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A80%3A6%29)
 
 ## Pertanyaan terbuka
 

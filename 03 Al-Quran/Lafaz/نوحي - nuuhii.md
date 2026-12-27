@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:109:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `نُوحِيهَا`
+  - Makna pada ayat: Kami wahyukannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

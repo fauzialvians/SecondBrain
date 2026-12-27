@@ -91,6 +91,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -861,6 +865,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:109:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `خَيْرًا ۖ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 11:31:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `بِخَيْرٍ`
+  - Makna pada ayat: dengan baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 11:84:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A39%3A5%29)
 
 ## Pertanyaan terbuka
 

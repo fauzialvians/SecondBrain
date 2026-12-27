@@ -141,6 +141,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر أن - 14-19#Teks ayat|Ibrahim 14:19]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -1256,6 +1260,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 14:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `السَّمَاوَاتُ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 11:107:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `السَّمَاوَاتُ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 11:108:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:123:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A123%3A3%29)
 
 ## Pertanyaan terbuka
 

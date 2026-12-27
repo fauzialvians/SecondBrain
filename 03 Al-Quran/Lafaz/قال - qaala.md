@@ -323,6 +323,47 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -2723,6 +2764,326 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 14:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka berkatalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 11:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Nuh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Nuh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Nuh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]
+  - Bentuk ayat: `۞ وَقَالَ`
+  - Makna pada ayat: dan (Nuh) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (anaknya) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Nuh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka/lalu dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Nuh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Hud) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A54%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Saleh) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: lalu (Saleh) berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 11:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) menjawab
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 11:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A77%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Luth) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Luth) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Syu'aib) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Syu'aib) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yaqub) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yaqub) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (pengambil air) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]
+  - Bentuk ayat: `۞ وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan (Yusuf) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Yusuf) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (raja) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A1%29)
 
 ## Pertanyaan terbuka
 

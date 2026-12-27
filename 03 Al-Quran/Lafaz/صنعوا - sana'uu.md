@@ -7,6 +7,7 @@ meaning: "mereka berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:31:36](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A36%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `صَنَعُوا`
+  - Makna pada ayat: mereka usahakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A11%29)
 
 ## Pertanyaan terbuka
 

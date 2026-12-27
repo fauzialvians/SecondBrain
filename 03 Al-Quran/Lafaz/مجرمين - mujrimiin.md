@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا إنا أرسلنا - 15-58#Teks ayat|Al-Hijr 15:58]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +245,20 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 14:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `مُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berbuat dosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 11:52:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 11:116:26](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A26%29)
 
 ## Pertanyaan terbuka
 

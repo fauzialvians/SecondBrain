@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "ذَرْع"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ذرع|ذرع]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "panjang"
+meaning: "panjang; dada/kekuatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ثم في سلسلة - 69-32#Teks ayat|Al-Haqqah 69:32]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** ذَرْع
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذرع|ذرع]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** panjang
+> **Arti ringkas:** panjang; dada/kekuatan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 29:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]
+  - Bentuk ayat: `ذَرْعًا`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A77%3A9%29)
 
 ## Pertanyaan terbuka
 

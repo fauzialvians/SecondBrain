@@ -7,6 +7,7 @@ meaning: "kami di utus"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32#Teks ayat|Adh-Dhariyat 51:32]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا إنا أرسلنا - 15-58#Teks ayat|Al-Hijr 15:58]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 15:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]
+  - Bentuk ayat: `أُرْسِلْنَا`
+  - Makna pada ayat: kami diutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 11:70:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A70%3A15%29)
 
 ## Pertanyaan terbuka
 

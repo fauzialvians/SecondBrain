@@ -7,6 +7,7 @@ meaning: "mereka dihadapkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `يُعْرَضُونَ`
+  - Makna pada ayat: dihadapkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A9%29)
 
 ## Pertanyaan terbuka
 

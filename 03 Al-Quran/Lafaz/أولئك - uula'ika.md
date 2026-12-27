@@ -99,6 +99,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلا الذين صبروا - 11-11#Teks ayat|Hud 11:11]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -874,6 +881,55 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 14:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلا الذين صبروا - 11-11#Teks ayat|Hud 11:11]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 11:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

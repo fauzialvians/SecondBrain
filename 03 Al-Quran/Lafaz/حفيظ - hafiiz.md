@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 12:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A55%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]
+  - Bentuk ayat: `حَفِيظٌ`
+  - Makna pada ayat: Maha Pemelihara
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 11:57:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A57%3A21%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]
+  - Bentuk ayat: `بِحَفِيظٍ`
+  - Makna pada ayat: dengan penjaga
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 11:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A86%3A11%29)
 
 ## Pertanyaan terbuka
 

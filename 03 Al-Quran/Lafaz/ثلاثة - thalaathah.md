@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكنتم أزواجا ثلاثة - 56-7#Teks ayat|Al-Waqi'ah 56:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 18:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]
+  - Bentuk ayat: `ثَلَاثَةَ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 11:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -600,6 +600,40 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -5905,6 +5939,303 @@ cssclasses:
   - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 14:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:8:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:31:25](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A25%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/sesuatu
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:46:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/sesuatu
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:81:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:87:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A87%3A15%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:88:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:88:26](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A26%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:92:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:107:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]
+  - Bentuk ayat: `لِّمَا`
+  - Makna pada ayat: terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:107:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A107%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:108:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:108:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A108%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A111%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 11:112:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A112%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:116:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A22%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 11:120:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa(kah)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول`
+  - Sumber: [QAC 12:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/bagaimana
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A2%29)
 
 ## Pertanyaan terbuka
 

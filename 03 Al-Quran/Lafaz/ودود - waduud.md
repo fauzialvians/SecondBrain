@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Maha Pengasih"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وهو الغفور الودود - 85-14#Teks ayat|Al-Buruj 85:14]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واستغفروا ربكم ثم - 11-90#Teks ayat|Hud 11:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 85:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واستغفروا ربكم ثم - 11-90#Teks ayat|Hud 11:90]]
+  - Bentuk ayat: `وَدُودٌ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 11:90:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A90%3A9%29)
 
 ## Pertanyaan terbuka
 

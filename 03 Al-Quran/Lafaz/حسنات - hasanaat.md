@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 25:70:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A70%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]
+  - Bentuk ayat: `الْحَسَنَاتِ`
+  - Makna pada ayat: perbuatan baik
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 11:114:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A9%29)
 
 ## Pertanyaan terbuka
 

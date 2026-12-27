@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد`
   - Sumber: [QAC 18:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]
+  - Bentuk ayat: `تَقُولُ`
+  - Makna pada ayat: kamu katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 11:91:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A91%3A7%29)
 
 ## Pertanyaan terbuka
 

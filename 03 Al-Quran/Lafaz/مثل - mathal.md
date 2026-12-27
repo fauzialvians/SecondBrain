@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -417,6 +418,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 14:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]
+  - Bentuk ayat: `۞ مَثَلُ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]
+  - Bentuk ayat: `مَثَلًا ۚ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

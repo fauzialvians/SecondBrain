@@ -3,9 +3,11 @@ type: quran-lexeme
 lemma: "تَتَوَلَّوْا"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "jadikan sabahat/pemimpin"
+meaning: "berpaling; jadikan sahabat/pemimpin"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +18,7 @@ cssclasses:
 > **Lafaz:** تَتَوَلَّوْا
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** jadikan sabahat/pemimpin
+> **Arti ringkas:** berpaling; jadikan sahabat/pemimpin
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `وْا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `تَتَوَلَّوْا`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]
+  - Bentuk ayat: `تَوَلَّوْا`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A57%3A2%29)
 
 ## Pertanyaan terbuka
 

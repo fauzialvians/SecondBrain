@@ -6,6 +6,7 @@ part_of_speech: "adjektiva elative (QAC POS N)"
 meaning: "paling adil dan bijaksana dalam menghakimi"
 occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/أليس الله بأحكم - 95-8#Teks ayat|At-Tin 95:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
   - Sumber: [QAC 95:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]
+  - Bentuk ayat: `أَحْكَمُ`
+  - Makna pada ayat: paling adil menghukum
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 11:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `يَسْتَهْزِئُونَ`
+  - Makna pada ayat: mereka memperolok-olok
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 11:8:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A22%29)
 
 ## Pertanyaan terbuka
 

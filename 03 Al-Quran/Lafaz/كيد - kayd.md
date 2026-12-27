@@ -20,6 +20,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +173,66 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 20:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]
+  - Bentuk ayat: `كَيْدًا ۖ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `كَيْدِكُنَّ ۖ`
+  - Makna pada ayat: tipu daya kamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]
+  - Bentuk ayat: `كَيْدَكُنَّ`
+  - Makna pada ayat: tipu daya kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]
+  - Bentuk ayat: `كَيْدَهُنَّ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]
+  - Bentuk ayat: `كَيْدَهُنَّ ۚ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `بِكَيْدِهِنَّ`
+  - Makna pada ayat: dengan tipu daya mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; جار ومجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; جار ومجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:50:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]
+  - Bentuk ayat: `كَيْدَ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 12:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A11%29)
 
 ## Pertanyaan terbuka
 

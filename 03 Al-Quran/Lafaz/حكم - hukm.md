@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "حُكْم"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "ketetapan"
+meaning: "ketetapan; hikmah"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -36,7 +38,7 @@ cssclasses:
 > **Lafaz:** حُكْم
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** ketetapan
+> **Arti ringkas:** ketetapan; hikmah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -225,6 +227,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 13:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]
+  - Bentuk ayat: `الْحُكْمُ`
+  - Makna pada ayat: keputusan/hukum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 12:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A17%29)
 
 ## Pertanyaan terbuka
 

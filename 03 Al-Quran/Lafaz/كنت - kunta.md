@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنك كنت بنا - 20-35#Teks ayat|Taha 20:35]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +223,38 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 12:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 11:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: adalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 11:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: adalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 11:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 12:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A12%29)
 
 ## Pertanyaan terbuka
 

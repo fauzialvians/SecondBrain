@@ -7,6 +7,7 @@ meaning: "ubun-ubun"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/كلا لئن لم - 96-15#Teks ayat|Al-‘Alaq 96:15]]"
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/ناصية كاذبة خاطئة - 96-16#Teks ayat|Al-‘Alaq 96:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -44,6 +45,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine indefinite noun → Forelock اسم مجرور
   - Morfologi QAC: `N – genitive feminine indefinite noun → Forelock اسم مجرور`
   - Sumber: [QAC 96:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]
+  - Bentuk ayat: `بِنَاصِيَتِهَا ۚ`
+  - Makna pada ayat: dengan ubun-ubunnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun → Forelock ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun → Forelock ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:56:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A56%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ووهبنا له إسحاق - 21-72#Teks ayat|Al-Anbiya 21:72]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +93,37 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 14:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `بِإِسْحَاقَ`
+  - Makna pada ayat: dengan Ishaq
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Isaac ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Isaac ; جار ومجرور`
+  - Sumber: [QAC 11:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]
+  - Bentuk ayat: `إِسْحَاقَ`
+  - Makna pada ayat: Ishaq
+  - Fungsi gramatikal: PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 11:71:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A71%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]
+  - Bentuk ayat: `وَإِسْحَاقَ ۚ`
+  - Makna pada ayat: dan Ishak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 12:6:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]
+  - Bentuk ayat: `وَإِسْحَاقَ`
+  - Makna pada ayat: dan Ishak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 12:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 14:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يوم يأت لا - 11-105#Teks ayat|Hud 11:105]]
+  - Bentuk ayat: `بِإِذْنِهِ ۚ`
+  - Makna pada ayat: dengan izinNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A105%3A7%29)
 
 ## Pertanyaan terbuka
 

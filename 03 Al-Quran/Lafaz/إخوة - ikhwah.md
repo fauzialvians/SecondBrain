@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون إخوة - 49-10#Teks ayat|Al-Hujurat 49:10]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:100:37](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A37%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]
+  - Bentuk ayat: `إِخْوَتِكَ`
+  - Makna pada ayat: saudara-saudaramu
+  - Fungsi gramatikal: N – genitive plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]
+  - Bentuk ayat: `وَإِخْوَتِهِ`
+  - Makna pada ayat: dan saudara-saudaranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/والصبح إذا تنفس - 81-18#Teks ayat|At-Takwir 81:18]]"
   - "[[03 Al-Quran/Ayat/100 Al-Adiyat/فالمغيرات صبحا - 100-3#Teks ayat|Al-'Adiyat 100:3]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/والصبح إذا أسفر - 74-34#Teks ayat|Al-Muddaththir 74:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 74:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `الصُّبْحُ ۚ`
+  - Makna pada ayat: waktu subuh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:81:26](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A26%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `الصُّبْحُ`
+  - Makna pada ayat: waktu subuh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 11:81:28](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A28%29)
 
 ## Pertanyaan terbuka
 

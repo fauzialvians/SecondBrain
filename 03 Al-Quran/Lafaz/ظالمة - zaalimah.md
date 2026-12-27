@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 22:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]
+  - Bentuk ayat: `ظَالِمَةٌ ۚ`
+  - Makna pada ayat: berbuat zalim
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A8%29)
 
 ## Pertanyaan terbuka
 

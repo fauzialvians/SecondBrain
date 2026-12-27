@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +101,29 @@ cssclasses:
   - Imbuhan: `لَّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 24:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A60%3A20%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 11:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A11%29)
 
 ## Pertanyaan terbuka
 

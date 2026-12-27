@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bertanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 41:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-7#Teks ayat|Yusuf 12:7]]
+  - Bentuk ayat: `لِّلسَّائِلِينَ`
+  - Makna pada ayat: bagi orang-orang yang bertanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 12:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A7%3A7%29)
 
 ## Pertanyaan terbuka
 

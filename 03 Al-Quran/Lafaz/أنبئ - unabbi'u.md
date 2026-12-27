@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; حرف استقبال ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]
+  - Bentuk ayat: `أُنَبِّئُكُم`
+  - Makna pada ayat: aku akan beritahukan kepadamu
+  - Fungsi gramatikal: V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

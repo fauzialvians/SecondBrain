@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33#Teks ayat|Adh-Dhariyat 51:33]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فجعلنا عاليها سافلها - 15-74#Teks ayat|Al-Hijr 15:74]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 15:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A74%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-82#Teks ayat|Hud 11:82]]
+  - Bentuk ayat: `حِجَارَةً`
+  - Makna pada ayat: batu
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 11:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A82%3A9%29)
 
 ## Pertanyaan terbuka
 

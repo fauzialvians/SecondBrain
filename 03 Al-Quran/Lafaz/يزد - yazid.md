@@ -7,6 +7,7 @@ meaning: "menambah"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `وَيَزِدْكُمْ`
+  - Makna pada ayat: dan Dia menambah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A11%29)
 
 ## Pertanyaan terbuka
 

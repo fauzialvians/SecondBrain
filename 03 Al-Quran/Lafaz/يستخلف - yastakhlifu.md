@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menjadikan berkuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form X) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]
+  - Bentuk ayat: `وَيَسْتَخْلِفُ`
+  - Makna pada ayat: dan akan mengganti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 11:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A57%3A9%29)
 
 ## Pertanyaan terbuka
 

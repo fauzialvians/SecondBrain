@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,21 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Madyan ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Madyan ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 20:40:29](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A29%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]
+  - Bentuk ayat: `مَدْيَنَ`
+  - Makna pada ayat: Madyan
+  - Fungsi gramatikal: PN – genitive proper noun → Madyan ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Madyan ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 11:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]
+  - Bentuk ayat: `لِّمَدْيَنَ`
+  - Makna pada ayat: bagi Madyana
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Madyan ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Madyan ; جار ومجرور`
+  - Sumber: [QAC 11:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A95%3A7%29)
 
 ## Pertanyaan terbuka
 

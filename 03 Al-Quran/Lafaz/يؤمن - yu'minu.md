@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما يؤمن أكثرهم - 12-106#Teks ayat|Yusuf 12:106]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:106:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A106%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]
+  - Bentuk ayat: `يُؤْمِنَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 11:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A36%3A6%29)
 
 ## Pertanyaan terbuka
 

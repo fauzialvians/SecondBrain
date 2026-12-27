@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +162,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 14:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]
+  - Bentuk ayat: `وَآتَانِي`
+  - Makna pada ayat: dan diberinya aku
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; الواو حالية ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC CIRC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; الواو حالية ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]
+  - Bentuk ayat: `وَآتَانِي`
+  - Makna pada ayat: dan Dia memberi aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 11:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A10%29)
 
 ## Pertanyaan terbuka
 

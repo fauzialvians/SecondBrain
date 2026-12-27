@@ -219,6 +219,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -1958,6 +1963,41 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
   - Sumber: [QAC 14:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 11:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak/belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 11:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak/belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 11:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A95%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 12:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 12:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A4%29)
 
 ## Pertanyaan terbuka
 

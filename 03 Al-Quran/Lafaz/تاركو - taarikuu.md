@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang meninggalkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 37:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]
+  - Bentuk ayat: `بِتَارِكِي`
+  - Makna pada ayat: dengan meninggalkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 11:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A53%3A8%29)
 
 ## Pertanyaan terbuka
 

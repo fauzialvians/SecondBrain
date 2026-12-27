@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -304,6 +305,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:96:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإن كلا لما - 11-111#Teks ayat|Hud 11:111]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A111%3A10%29)
 
 ## Pertanyaan terbuka
 

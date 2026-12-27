@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/واتخذوا من دون - 19-81#Teks ayat|Maryam 19:81]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -287,6 +290,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]
+  - Bentuk ayat: `آلِهَتِنَا`
+  - Makna pada ayat: Tuhan sesembahan kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A53%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]
+  - Bentuk ayat: `آلِهَتِنَا`
+  - Makna pada ayat: Tuhan/sesembahan kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A54%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]
+  - Bentuk ayat: `آلِهَتُهُمُ`
+  - Makna pada ayat: Tuhan-Tuhan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A101%3A9%29)
 
 ## Pertanyaan terbuka
 

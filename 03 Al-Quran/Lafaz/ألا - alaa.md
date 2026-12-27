@@ -21,6 +21,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +172,55 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 13:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ومن أظلم ممن - 11-18#Teks ayat|Hud 11:18]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A18%3A19%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 11:95:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A95%3A5%29)
 
 ## Pertanyaan terbuka
 

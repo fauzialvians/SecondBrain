@@ -97,6 +97,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وقيل يا أرض ابلعي - 11-44#Teks ayat|Hud 11:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -876,6 +878,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 14:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وقيل يا أرض ابلعي - 11-44#Teks ayat|Hud 11:44]]
+  - Bentuk ayat: `وَيَا سَمَاءُ`
+  - Makna pada ayat: dan hai langit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative feminine noun ; الواو عاطفة ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative feminine noun ; الواو عاطفة ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 11:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit/hujan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 11:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mereka kecil/tidak berharga"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 27:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]
+  - Bentuk ayat: `الصَّاغِرِينَ`
+  - Makna pada ayat: orang-orang yang kecil/hina
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -189,6 +190,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:108:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]
+  - Bentuk ayat: `السَّمْعَ`
+  - Makna pada ayat: mendengar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:20:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A21%29)
 
 ## Pertanyaan terbuka
 

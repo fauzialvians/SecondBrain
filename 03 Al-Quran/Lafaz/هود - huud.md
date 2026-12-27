@@ -6,6 +6,11 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Hud"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-124#Teks ayat|Ash-Shu'ara 26:124]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +45,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – nominative indefinite proper noun → Hud ; اسم علم مرفوع`
   - Sumber: [QAC 26:124:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A124%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]
+  - Bentuk ayat: `هُودًا ۚ`
+  - Makna pada ayat: Hud
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Hud ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Hud ; اسم علم منصوب`
+  - Sumber: [QAC 11:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]
+  - Bentuk ayat: `يَا هُودُ`
+  - Makna pada ayat: Hai Huud
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → Hud ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Hud ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 11:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]
+  - Bentuk ayat: `هُودًا`
+  - Makna pada ayat: Hud
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Hud ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Hud ; اسم علم منصوب`
+  - Sumber: [QAC 11:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]
+  - Bentuk ayat: `هُودٍ`
+  - Makna pada ayat: Hud
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Hud ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Hud ; اسم علم مجرور`
+  - Sumber: [QAC 11:60:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A60%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `هُودٍ`
+  - Makna pada ayat: Hud
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Hud ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Hud ; اسم علم مجرور`
+  - Sumber: [QAC 11:89:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A14%29)
 
 ## Pertanyaan terbuka
 

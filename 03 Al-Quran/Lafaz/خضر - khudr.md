@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على رفرف - 55-76#Teks ayat|Ar-Rahman 55:76]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Green ; اسم منصوب`
   - Sumber: [QAC 18:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]
+  - Bentuk ayat: `خُضْرٍ`
+  - Makna pada ayat: hijau
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Green ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Green ; اسم مجرور`
+  - Sumber: [QAC 12:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A43%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]
+  - Bentuk ayat: `خُضْرٍ`
+  - Makna pada ayat: hijau
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Green ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Green ; اسم مجرور`
+  - Sumber: [QAC 12:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A46%3A14%29)
 
 ## Pertanyaan terbuka
 

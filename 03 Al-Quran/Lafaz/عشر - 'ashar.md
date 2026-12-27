@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "belas"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/عليها تسعة عشر - 74-30#Teks ayat|Al-Muddaththir 74:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 74:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]
+  - Bentuk ayat: `عَشَرَ`
+  - Makna pada ayat: sepuluh (ahada asyara = sebelas)
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 12:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

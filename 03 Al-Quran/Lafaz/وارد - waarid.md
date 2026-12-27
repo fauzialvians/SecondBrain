@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "وَارِد"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ورد|ورد]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "yang mendatangi"
+meaning: "yang mendatangi; pengambil air"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن منكم إلا - 19-71#Teks ayat|Maryam 19:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** وَارِد
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ورد|ورد]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** yang mendatangi
+> **Arti ringkas:** yang mendatangi; pengambil air
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]
+  - Bentuk ayat: `وَارِدَهُمْ`
+  - Makna pada ayat: seorang pengambil air
+  - Fungsi gramatikal: N – accusative masculine active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

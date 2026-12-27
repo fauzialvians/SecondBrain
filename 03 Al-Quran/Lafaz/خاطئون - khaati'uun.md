@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-91#Teks ayat|Yusuf 12:91]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 12:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A97%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]
+  - Bentuk ayat: `الْخَاطِئِينَ`
+  - Makna pada ayat: orang-orang yang bersalah
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A29%3A10%29)
 
 ## Pertanyaan terbuka
 

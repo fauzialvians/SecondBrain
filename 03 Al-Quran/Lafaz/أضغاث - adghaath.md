@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "campur aduk/kalut"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 21:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]
+  - Bentuk ayat: `أَضْغَاثُ`
+  - Makna pada ayat: kacau balau
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 12:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A44%3A2%29)
 
 ## Pertanyaan terbuka
 

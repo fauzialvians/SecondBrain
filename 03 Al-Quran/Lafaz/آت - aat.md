@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative active participle ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]
+  - Bentuk ayat: `آتِيهِمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: N – nominative active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A76%3A11%29)
 
 ## Pertanyaan terbuka
 

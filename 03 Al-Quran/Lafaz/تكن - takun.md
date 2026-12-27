@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 16:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: kamu berada
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 11:42:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]
+  - Bentuk ayat: `تَكُ`
+  - Makna pada ayat: kamu berada
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 11:109:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 31:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]
+  - Bentuk ayat: `تَكُ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 11:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A17%3A27%29)
 
 ## Pertanyaan terbuka
 

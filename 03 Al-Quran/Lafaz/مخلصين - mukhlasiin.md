@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لكنا عباد الله - 37-169#Teks ayat|As-Saffat 37:169]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إلا عبادك منهم - 38-83#Teks ayat|Sad 38:83]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا عبادك منهم - 15-40#Teks ayat|Al-Hijr 15:40]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural (form IV) passive participle ; صفة منصوبة`
   - Sumber: [QAC 15:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]
+  - Bentuk ayat: `الْمُخْلَصِينَ`
+  - Makna pada ayat: orang-orang yang ikhlas
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) passive participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 12:24:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A19%29)
 
 ## Pertanyaan terbuka
 

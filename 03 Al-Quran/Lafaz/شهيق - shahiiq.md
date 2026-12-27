@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "jeritan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 67:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]
+  - Bentuk ayat: `وَشَهِيقٌ`
+  - Makna pada ayat: dan merintih
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 11:106:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A106%3A9%29)
 
 ## Pertanyaan terbuka
 

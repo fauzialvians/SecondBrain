@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا فأتوا به - 21-61#Teks ayat|Al-Anbiya 21:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +158,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]
+  - Bentuk ayat: `أَعْيُنُكُمْ`
+  - Makna pada ayat: pandanganmu/penglihatanmu
+  - Fungsi gramatikal: N – nominative feminine plural noun → Eye ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Eye ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]
+  - Bentuk ayat: `بِأَعْيُنِنَا`
+  - Makna pada ayat: dengan pengawasan Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun → Eye ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun → Eye ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A37%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang menunggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فأعرض عنهم وانتظر - 32-30#Teks ayat|As-Sajdah 32:30]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وانتظروا إنا منتظرون - 11-122#Teks ayat|Hud 11:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 32:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وانتظروا إنا منتظرون - 11-122#Teks ayat|Hud 11:122]]
+  - Bentuk ayat: `مُنتَظِرُونَ`
+  - Makna pada ayat: orang-orang yang menunggu
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A122%3A3%29)
 
 ## Pertanyaan terbuka
 

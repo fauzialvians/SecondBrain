@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هذا صراط - 15-41#Teks ayat|Al-Hijr 15:41]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +222,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
   - Sumber: [QAC 16:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A121%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 11:56:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A56%3A18%29)
 
 ## Pertanyaan terbuka
 

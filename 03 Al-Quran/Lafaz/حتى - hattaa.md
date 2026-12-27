@@ -53,6 +53,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -415,6 +416,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 13:31:43](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A43%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A10%29)
 
 ## Pertanyaan terbuka
 

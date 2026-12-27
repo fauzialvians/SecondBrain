@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun → Camel ; اسم منصوب`
   - Sumber: [QAC 17:59:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]
+  - Bentuk ayat: `نَاقَةُ`
+  - Makna pada ayat: unta betina
+  - Fungsi gramatikal: N – nominative feminine noun → Camel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Camel ; اسم مرفوع`
+  - Sumber: [QAC 11:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A64%3A3%29)
 
 ## Pertanyaan terbuka
 

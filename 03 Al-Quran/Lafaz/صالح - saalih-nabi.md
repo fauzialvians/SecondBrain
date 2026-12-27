@@ -7,6 +7,10 @@ meaning: "Saleh"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-142#Teks ayat|Ash-Shu'ara 26:142]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +54,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – accusative proper noun → Salih ; اسم علم منصوب`
   - Sumber: [QAC 27:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]
+  - Bentuk ayat: `صَالِحًا ۚ`
+  - Makna pada ayat: Saleh
+  - Fungsi gramatikal: PN – accusative proper noun → Salih ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Salih ; اسم علم منصوب`
+  - Sumber: [QAC 11:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]
+  - Bentuk ayat: `يَا صَالِحُ`
+  - Makna pada ayat: Wahai Sholeh
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → Salih ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Salih ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 11:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: Saleh
+  - Fungsi gramatikal: PN – accusative proper noun → Salih ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Salih ; اسم علم منصوب`
+  - Sumber: [QAC 11:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `صَالِحٍ ۚ`
+  - Makna pada ayat: Sholeh
+  - Fungsi gramatikal: PN – genitive proper noun → Salih ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Salih ; اسم علم مجرور`
+  - Sumber: [QAC 11:89:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "khamar"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Wine ; اسم مجرور`
   - Sumber: [QAC 47:15:20](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]
+  - Bentuk ayat: `خَمْرًا ۖ`
+  - Makna pada ayat: anggur
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Wine ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Wine ; اسم منصوب`
+  - Sumber: [QAC 12:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]
+  - Bentuk ayat: `خَمْرًا ۖ`
+  - Makna pada ayat: minuman keras
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Wine ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Wine ; اسم منصوب`
+  - Sumber: [QAC 12:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A7%29)
 
 ## Pertanyaan terbuka
 

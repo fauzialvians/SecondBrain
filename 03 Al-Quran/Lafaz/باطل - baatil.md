@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +175,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 13:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A27%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]
+  - Bentuk ayat: `وَبَاطِلٌ`
+  - Makna pada ayat: dan batil/sia-sia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 11:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A13%29)
 
 ## Pertanyaan terbuka
 

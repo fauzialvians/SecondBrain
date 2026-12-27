@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا سنراود عنه - 12-61#Teks ayat|Yusuf 12:61]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 12:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: yang berbuat
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 12:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A16%29)
 
 ## Pertanyaan terbuka
 

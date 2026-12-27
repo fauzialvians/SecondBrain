@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وقوم إبراهيم وقوم - 22-43#Teks ayat|Al-Hajj 22:43]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +218,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
   - Sumber: [QAC 15:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما رأى أيديهم - 11-70#Teks ayat|Hud 11:70]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 11:70:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A70%3A18%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 11:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A74%3A11%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]
+  - Bentuk ayat: `لُوطًا`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – accusative proper noun → Lut ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Lut ; اسم علم منصوب`
+  - Sumber: [QAC 11:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]
+  - Bentuk ayat: `يَا لُوطُ`
+  - Makna pada ayat: Hai Luth
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → Lut ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Lut ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 11:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 11:89:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إن إبراهيم لحليم - 11-75#Teks ayat|Hud 11:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 34:9:29](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A29%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إن إبراهيم لحليم - 11-75#Teks ayat|Hud 11:75]]
+  - Bentuk ayat: `مُّنِيبٌ`
+  - Makna pada ayat: orang yang suka kembali
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 11:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A75%3A5%29)
 
 ## Pertanyaan terbuka
 

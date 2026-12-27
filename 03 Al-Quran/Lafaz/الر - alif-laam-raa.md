@@ -7,6 +7,7 @@ meaning: "Alif Lām Rā (huruf pembuka surah)"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 14:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]
+  - Bentuk ayat: `الر ۚ`
+  - Makna pada ayat: Alif Lam Ra
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 12:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

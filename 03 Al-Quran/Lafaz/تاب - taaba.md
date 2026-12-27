@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "تَابَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/توب|توب]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "Dia kembali memberi keringanan"
+meaning: "bertobat; Dia menerima tobat/memberi keringanan"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** تَابَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/توب|توب]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** Dia kembali memberi keringanan
+> **Arti ringkas:** bertobat; Dia menerima tobat/memberi keringanan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -99,6 +100,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 20:122:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A122%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]
+  - Bentuk ayat: `تَابَ`
+  - Makna pada ayat: bertaubat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 11:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A112%3A5%29)
 
 ## Pertanyaan terbuka
 

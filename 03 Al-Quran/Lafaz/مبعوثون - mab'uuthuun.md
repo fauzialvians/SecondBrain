@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 17:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `مَّبْعُوثُونَ`
+  - Makna pada ayat: orang yang dibangkitkan
+  - Fungsi gramatikal: N – nominative masculine plural passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural passive participle ; اسم مرفوع`
+  - Sumber: [QAC 11:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mimpi-mimpi"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 21:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]
+  - Bentuk ayat: `أَحْلَامٍ ۖ`
+  - Makna pada ayat: mimpi
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]
+  - Bentuk ayat: `الْأَحْلَامِ`
+  - Makna pada ayat: mimpi
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A44%3A7%29)
 
 ## Pertanyaan terbuka
 

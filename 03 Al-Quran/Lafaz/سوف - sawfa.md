@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -267,6 +269,21 @@ cssclasses:
   - Fungsi gramatikal: FUT – future particle ; حرف استقبال
   - Morfologi QAC: `FUT – future particle ; حرف استقبال`
   - Sumber: [QAC 12:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; FUT – future particle ; الفاء عاطفة ; حرف استقبال
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; FUT – future particle ; الفاء عاطفة ; حرف استقبال`
+  - Sumber: [QAC 11:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak/bakal
+  - Fungsi gramatikal: FUT – future particle ; حرف استقبال
+  - Morfologi QAC: `FUT – future particle ; حرف استقبال`
+  - Sumber: [QAC 11:93:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A93%3A7%29)
 
 ## Pertanyaan terbuka
 

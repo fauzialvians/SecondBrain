@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا نفقد صواع - 12-72#Teks ayat|Yusuf 12:72]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +113,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun → King ; اسم مجرور`
   - Sumber: [QAC 12:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – nominative masculine singular noun → King ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
+  - Sumber: [QAC 12:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – nominative masculine singular noun → King ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
+  - Sumber: [QAC 12:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A2%29)
 
 ## Pertanyaan terbuka
 

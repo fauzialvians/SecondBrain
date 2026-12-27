@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 18:19:28](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A28%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]
+  - Bentuk ayat: `أَيُّكُمْ`
+  - Makna pada ayat: siapa diantara kamu
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "شِدَاد"
 root: "[[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "kuat/kokoh"
+meaning: "kuat/kokoh; amat sulit"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وبنينا فوقكم سبعا - 78-12#Teks ayat|An-Naba 78:12]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** شِدَاد
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** kuat/kokoh
+> **Arti ringkas:** kuat/kokoh; amat sulit
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 66:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]
+  - Bentuk ayat: `شِدَادٌ`
+  - Makna pada ayat: amat sulit
+  - Fungsi gramatikal: ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

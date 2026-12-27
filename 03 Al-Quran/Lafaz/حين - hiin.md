@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولكم فيها جمال - 16-6#Teks ayat|An-Nahl 16:6]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +255,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 14:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: beberapa waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A11%29)
 
 ## Pertanyaan terbuka
 

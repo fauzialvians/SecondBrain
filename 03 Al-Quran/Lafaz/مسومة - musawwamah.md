@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang ditandai"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34#Teks ayat|Adh-Dhariyat 51:34]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite (form II) passive participle ; اسم منصوب`
   - Sumber: [QAC 51:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]
+  - Bentuk ayat: `مُّسَوَّمَةً`
+  - Makna pada ayat: diberi tanda
+  - Fungsi gramatikal: N – accusative feminine indefinite (form II) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite (form II) passive participle ; اسم منصوب`
+  - Sumber: [QAC 11:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine plural (form IV) active participle → Islam ; جار ومجرور`
   - Sumber: [QAC 16:102:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A13%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]
+  - Bentuk ayat: `مُّسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 11:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A14%3A16%29)
 
 ## Pertanyaan terbuka
 
