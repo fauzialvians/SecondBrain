@@ -27,6 +27,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا جعلناها فتنة - 37-63#Teks ayat|As-Saffat 37:63]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +234,45 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 35:37:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A23%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 28:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 28:25:26](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A26%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 28:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A40%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 28:50:23](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A50%3A23%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]
+  - Bentuk ayat: `ظَالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 29:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A15%29)
 
 ## Pertanyaan terbuka
 

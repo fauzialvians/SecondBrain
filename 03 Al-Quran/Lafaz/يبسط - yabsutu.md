@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الله يبسط الرزق - 29-62#Teks ayat|Al-Ankabut 29:62]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 30:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `يَبْسُطُ`
+  - Makna pada ayat: melapangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -132,6 +132,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليسأل الصادقين عن - 33-8#Teks ayat|Al-Ahzab 33:8]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -1217,6 +1221,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 33:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]
+  - Bentuk ayat: `الْعَذَابَ ۚ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]
+  - Bentuk ayat: `كَعَذَابِ`
+  - Makna pada ayat: seperti azab
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 29:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 29:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]
+  - Bentuk ayat: `بِعَذَابِ`
+  - Makna pada ayat: dengan azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 29:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A18%29)
 
 ## Pertanyaan terbuka
 

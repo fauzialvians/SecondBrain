@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka nyatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك ليعلم - 27-74#Teks ayat|An-Naml 27:74]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يعلم ما - 28-69#Teks ayat|Al-Qasas 28:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:76:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A76%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإن ربك ليعلم - 27-74#Teks ayat|An-Naml 27:74]]
+  - Bentuk ayat: `يُعْلِنُونَ`
+  - Makna pada ayat: mereka nyatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وربك يعلم ما - 28-69#Teks ayat|Al-Qasas 28:69]]
+  - Bentuk ayat: `يُعْلِنُونَ`
+  - Makna pada ayat: mereka lahirkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A69%3A7%29)
 
 ## Pertanyaan terbuka
 

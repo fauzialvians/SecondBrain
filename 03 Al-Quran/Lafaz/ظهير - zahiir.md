@@ -7,6 +7,8 @@ meaning: "pembantu/penolong"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 34:22:26](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A26%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]
+  - Bentuk ayat: `ظَهِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]
+  - Bentuk ayat: `ظَهِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:86:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A86%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 56:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]
+  - Bentuk ayat: `اللَّغْوَ`
+  - Makna pada ayat: perkara yang sia-sia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A55%3A3%29)
 
 ## Pertanyaan terbuka
 

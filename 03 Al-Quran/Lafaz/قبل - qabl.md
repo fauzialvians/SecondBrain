@@ -88,6 +88,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد فتنا الذين - 29-3#Teks ayat|Al-Ankabut 29:3]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -801,6 +810,81 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 33:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: dahulu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 27:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum itu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 28:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]
+  - Bentuk ayat: `قَبْلُ ۖ`
+  - Makna pada ayat: sebelum/dahulu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 28:48:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A48%3A19%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد فتنا الذين - 29-3#Teks ayat|Al-Ankabut 29:3]]
+  - Bentuk ayat: `قَبْلِهِمْ ۖ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]
+  - Bentuk ayat: `قَبْلِكُمْ ۖ`
+  - Makna pada ayat: sebelum kalian
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka menafkahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين استجابوا لربهم - 42-38#Teks ayat|Ash-Shuraa 42:38]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/تتجافى جنوبهم عن - 32-16#Teks ayat|As-Sajdah 32:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 32:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A54%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia memberi minum"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 76:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]
+  - Bentuk ayat: `فَسَقَىٰ`
+  - Makna pada ayat: maka (Musa) memberi minum
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 28:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A1%29)
 
 ## Pertanyaan terbuka
 

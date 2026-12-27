@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +89,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 33:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]
+  - Bentuk ayat: `بِالْحَسَنَةِ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 27:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A89%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]
+  - Bentuk ayat: `بِالْحَسَنَةِ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 28:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A54%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `بِالْحَسَنَةِ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 28:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A3%29)
 
 ## Pertanyaan terbuka
 

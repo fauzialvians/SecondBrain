@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "غَافِل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/غفل|غفل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "lalai"
+occurrences:
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
+cssclasses:
+  - arabic-note
+---
+
+# غَافِل — ghaafil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** غَافِل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/غفل|غفل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** lalai
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** غَافِل  
+**Transliterasi:** ghaafil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/غفل|غفل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]
+  - Bentuk ayat: `بِغَافِلٍ`
+  - Makna pada ayat: dengan lalai
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 27:93:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A93%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/غفل|غفل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

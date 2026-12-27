@@ -7,6 +7,7 @@ meaning: "Harun"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد مننا على - 37-114#Teks ayat|As-Saffat 37:114]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 37:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A120%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]
+  - Bentuk ayat: `هَارُونُ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Harun ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Harun ; اسم علم مرفوع`
+  - Sumber: [QAC 28:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A2%29)
 
 ## Pertanyaan terbuka
 

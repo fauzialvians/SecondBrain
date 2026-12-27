@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +106,48 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `الدَّارِ ۖ`
+  - Makna pada ayat: tempat (dunia)
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 28:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]
+  - Bentuk ayat: `الدَّارَ`
+  - Makna pada ayat: rumah/kampung
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 28:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `وَبِدَارِهِ`
+  - Makna pada ayat: dan dengan rumahnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]
+  - Bentuk ayat: `الدَّارُ`
+  - Makna pada ayat: rumah/kampung
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]
+  - Bentuk ayat: `دَارِهِمْ`
+  - Makna pada ayat: rumah-rumah mereka
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A37%3A6%29)
 
 ## Pertanyaan terbuka
 

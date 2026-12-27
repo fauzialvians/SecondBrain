@@ -61,6 +61,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجعلناهم أئمة يدعون - 28-41#Teks ayat|Al-Qasas 28:41]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -548,6 +553,62 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 32:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 27:90:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A90%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `نَارًا`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `نَارًا`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:29:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 28:29:25](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A25%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وجعلناهم أئمة يدعون - 28-41#Teks ayat|Al-Qasas 28:41]]
+  - Bentuk ayat: `النَّارِ ۖ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 28:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]
+  - Bentuk ayat: `النَّارِ ۚ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 29:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 29:25:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله يبدأ الخلق - 30-11#Teks ayat|Ar-Rum 30:11]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 30:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]
+  - Bentuk ayat: `يُعِيدُهُ`
+  - Makna pada ayat: mengulanginya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]
+  - Bentuk ayat: `يُعِيدُهُ ۚ`
+  - Makna pada ayat: Dia mengulanginya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 29:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

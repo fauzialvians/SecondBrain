@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bangunan yang tinggi/istana"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `صَرْحًا`
+  - Makna pada ayat: menara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A18%29)
 
 ## Pertanyaan terbuka
 

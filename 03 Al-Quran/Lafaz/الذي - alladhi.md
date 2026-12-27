@@ -134,6 +134,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -1077,6 +1086,77 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; REL – masculine singular relative pronoun ; جار ومجرور`
   - Sumber: [QAC 33:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A72%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:76:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A76%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:91:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:15:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A19%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: (orang) yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:15:23](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A23%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: (orang) yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `بِالَّذِي`
+  - Makna pada ayat: dengan/kepada orang yang
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A7%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "samping"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 37:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `جَانِبِ`
+  - Makna pada ayat: sebelah
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 28:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]
+  - Bentuk ayat: `بِجَانِبِ`
+  - Makna pada ayat: disebelah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 28:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]
+  - Bentuk ayat: `بِجَانِبِ`
+  - Makna pada ayat: disebelah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 28:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

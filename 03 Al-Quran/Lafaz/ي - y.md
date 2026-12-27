@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +241,46 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 31:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:38:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `بِي`
+  - Makna pada ayat: dengan-Ku
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A8%29)
 
 ## Pertanyaan terbuka
 

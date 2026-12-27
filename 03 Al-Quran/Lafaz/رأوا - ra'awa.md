@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولئن أرسلنا ريحا - 30-51#Teks ayat|Ar-Rum 30:51]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 30:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]
+  - Bentuk ayat: `وَرَأَوُا`
+  - Makna pada ayat: dan mereka melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A64%3A8%29)
 
 ## Pertanyaan terbuka
 

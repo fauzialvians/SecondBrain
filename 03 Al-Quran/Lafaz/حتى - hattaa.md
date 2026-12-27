@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]"
   - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +193,20 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 38:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 28:23:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A22%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga/sebelum
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 28:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A6%29)
 
 ## Pertanyaan terbuka
 

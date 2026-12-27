@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولكنا أنشأنا قرونا - 28-45#Teks ayat|Al-Qasas 28:45]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +61,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 32:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]
+  - Bentuk ayat: `الْقُرُونَ`
+  - Makna pada ayat: kurun/generasi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 28:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولكنا أنشأنا قرونا - 28-45#Teks ayat|Al-Qasas 28:45]]
+  - Bentuk ayat: `قُرُونًا`
+  - Makna pada ayat: generasi-generasi
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `الْقُرُونِ`
+  - Makna pada ayat: kurun/umat-umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 28:78:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A16%29)
 
 ## Pertanyaan terbuka
 

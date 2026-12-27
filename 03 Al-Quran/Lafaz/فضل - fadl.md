@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +267,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 30:46:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]
+  - Bentuk ayat: `فَضْلٍ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]
+  - Bentuk ayat: `فَضْلِهِ`
+  - Makna pada ayat: karunianya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

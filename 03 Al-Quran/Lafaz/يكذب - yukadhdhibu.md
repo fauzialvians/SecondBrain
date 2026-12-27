@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/107 Al-Maun/أرأيت الذي يكذب - 107-1#Teks ayat|Al-Ma'un 107:1]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 55:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]
+  - Bentuk ayat: `يُكَذِّبُ`
+  - Makna pada ayat: mereka mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A8%29)
 
 ## Pertanyaan terbuka
 

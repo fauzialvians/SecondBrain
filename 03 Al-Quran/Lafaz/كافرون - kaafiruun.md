@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +190,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 32:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]
+  - Bentuk ayat: `كَافِرُونَ`
+  - Makna pada ayat: ingkar/tidak mempercayai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:48:26](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A48%3A26%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang yang ingkar
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:82:26](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A26%29)
 
 ## Pertanyaan terbuka
 

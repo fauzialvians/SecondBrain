@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 20
+
+- [[03 Al-Quran/Surah/027 An-Naml|27 An-Naml]] (ayat 56–93) · [[03 Al-Quran/Surah/028 Al-Qasas|28 Al-Qasas]] · [[03 Al-Quran/Surah/029 Al-Ankabut|29 Al-Ankabut]] (ayat 1–45)
+
 ### Juz 21
 
 - [[03 Al-Quran/Surah/029 Al-Ankabut|29 Al-Ankabut]] (ayat 46–69) · [[03 Al-Quran/Surah/030 Ar-Rum|30 Ar-Rum]] · [[03 Al-Quran/Surah/031 Luqman|31 Luqman]] · [[03 Al-Quran/Surah/032 As-Sajdah|32 As-Sajdah]] · [[03 Al-Quran/Surah/033 Al-Ahzab|33 Al-Ahzab]] (ayat 1–30)

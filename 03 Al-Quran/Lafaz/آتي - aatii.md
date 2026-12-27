@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `آتِيكُم`
+  - Makna pada ayat: aku datang/membawa kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:29:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A19%29)
 
 ## Pertanyaan terbuka
 

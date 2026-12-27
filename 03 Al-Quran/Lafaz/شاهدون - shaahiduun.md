@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang menyaksikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 37:150:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A150%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]
+  - Bentuk ayat: `الشَّاهِدِينَ`
+  - Makna pada ayat: orang-orang yang menyaksikan
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 28:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A44%3A13%29)
 
 ## Pertanyaan terbuka
 

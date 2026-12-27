@@ -7,6 +7,7 @@ meaning: "mereka dibangkitkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 38:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 27:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A14%29)
 
 ## Pertanyaan terbuka
 

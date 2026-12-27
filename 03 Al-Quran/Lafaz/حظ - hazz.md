@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "keberuntungan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `حَظٍّ`
+  - Makna pada ayat: nasib baik/peruntungan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:79:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A19%29)
 
 ## Pertanyaan terbuka
 

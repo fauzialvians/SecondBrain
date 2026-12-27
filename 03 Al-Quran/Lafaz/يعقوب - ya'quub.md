@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Ya‘qub"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 38:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]
+  - Bentuk ayat: `وَيَعْقُوبَ`
+  - Makna pada ayat: dan Ya'qub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 29:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A4%29)
 
 ## Pertanyaan terbuka
 

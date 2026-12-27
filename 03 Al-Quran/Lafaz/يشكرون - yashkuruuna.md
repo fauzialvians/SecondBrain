@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولهم فيها منافع - 36-73#Teks ayat|Ya-Sin 36:73]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]
+  - Bentuk ayat: `يَشْكُرُونَ`
+  - Makna pada ayat: mereka mensyukuri
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A73%3A10%29)
 
 ## Pertanyaan terbuka
 

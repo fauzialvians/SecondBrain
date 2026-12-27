@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +90,39 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 36:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]
+  - Bentuk ayat: `قَرْيَتِكُمْ ۖ`
+  - Makna pada ayat: negerimu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: sesuatu negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]
+  - Bentuk ayat: `الْقَرْيَةِ ۖ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 29:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]
+  - Bentuk ayat: `الْقَرْيَةِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 29:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A34%3A6%29)
 
 ## Pertanyaan terbuka
 

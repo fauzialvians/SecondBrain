@@ -7,6 +7,7 @@ meaning: "kejadian"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن عليه النشأة - 53-47#Teks ayat|An-Najm 53:47]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 56:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]
+  - Bentuk ayat: `النَّشْأَةَ`
+  - Makna pada ayat: kejadian
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 29:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A20%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الفاء استئنافية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 32:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]
+  - Bentuk ayat: `وَمَأْوَاكُمُ`
+  - Makna pada ayat: dan tempat kembalimu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:25:22](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A22%29)
 
 ## Pertanyaan terbuka
 

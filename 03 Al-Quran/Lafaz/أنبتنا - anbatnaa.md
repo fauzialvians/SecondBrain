@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأنبتنا عليه شجرة - 37-146#Teks ayat|As-Saffat 37:146]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 31:10:22](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A22%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `فَأَنبَتْنَا`
+  - Makna pada ayat: dan Kami tumbuhkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A10%29)
 
 ## Pertanyaan terbuka
 

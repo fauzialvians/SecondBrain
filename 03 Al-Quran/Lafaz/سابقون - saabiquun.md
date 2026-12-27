@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang terdahulu"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/والسابقون السابقون - 56-10#Teks ayat|Al-Waqi'ah 56:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 56:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]
+  - Bentuk ayat: `سَابِقِينَ`
+  - Makna pada ayat: orang-orang yang luput
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 29:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -181,6 +181,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -1699,6 +1714,131 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 33:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 27:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia (Fir'aun)
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 28:56:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: lalu dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 28:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 28:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `هُوَ ۖ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:78:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A18%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:85:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A16%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `هُوَ ۚ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 29:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 29:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 29:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A42%3A10%29)
 
 ## Pertanyaan terbuka
 

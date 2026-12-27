@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +179,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 31:33:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A20%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]
+  - Bentuk ayat: `الْوَعْدُ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 27:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A13%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `وَعْدًا`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A3%29)
 
 ## Pertanyaan terbuka
 

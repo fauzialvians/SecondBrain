@@ -7,6 +7,8 @@ meaning: "mungkar"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 31:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]
+  - Bentuk ayat: `الْمُنكَرَ ۖ`
+  - Makna pada ayat: kemungkaran
+  - Fungsi gramatikal: N – accusative masculine (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 29:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]
+  - Bentuk ayat: `وَالْمُنكَرِ ۗ`
+  - Makna pada ayat: dan mungkar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 29:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

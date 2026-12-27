@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 53:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: dia berpaling/kembali
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

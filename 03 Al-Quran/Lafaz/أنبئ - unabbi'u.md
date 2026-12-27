@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Aku beritahukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 31:15:26](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A26%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `فَأُنَبِّئُكُم`
+  - Makna pada ayat: lalu akan Aku jelaskan kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 29:8:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A18%29)
 
 ## Pertanyaan terbuka
 

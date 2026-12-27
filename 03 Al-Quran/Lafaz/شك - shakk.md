@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 34:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]
+  - Bentuk ayat: `شَكٍّ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A66%3A9%29)
 
 ## Pertanyaan terbuka
 

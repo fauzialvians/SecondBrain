@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:6:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A23%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 29:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A41%3A7%29)
 
 ## Pertanyaan terbuka
 

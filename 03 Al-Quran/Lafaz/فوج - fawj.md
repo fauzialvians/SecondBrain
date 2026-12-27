@@ -7,6 +7,7 @@ meaning: "sekumpulan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 38:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]
+  - Bentuk ayat: `فَوْجًا`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 27:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +99,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 33:36:22](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A22%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]
+  - Bentuk ayat: `ضَلَّ`
+  - Makna pada ayat: sesat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A92%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]
+  - Bentuk ayat: `وَضَلَّ`
+  - Makna pada ayat: dan sesat/hilang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A13%29)
 
 ## Pertanyaan terbuka
 

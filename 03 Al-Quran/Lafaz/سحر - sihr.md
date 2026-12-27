@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا إن هذا - 37-15#Teks ayat|As-Saffat 37:15]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 34:43:33](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A33%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]
+  - Bentuk ayat: `سِحْرٌ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 28:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

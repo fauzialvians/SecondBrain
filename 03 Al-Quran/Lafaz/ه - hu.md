@@ -156,6 +156,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1495,6 +1515,182 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 33:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A20%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]
+  - Bentuk ayat: `فَلَهُ`
+  - Makna pada ayat: maka baginya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 27:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `وَلَهُ`
+  - Makna pada ayat: dan bagi-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 27:91:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (Musa)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `لَهُ ۚ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya/mendapat
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: bagi-Nya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `وَلَهُ`
+  - Makna pada ayat: dan bagi-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 28:70:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:76:21](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A21%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `فَلَهُ`
+  - Makna pada ayat: maka baginya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 28:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: bagi-Nya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:88:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A16%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/tentang itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]
+  - Bentuk ayat: `لَهُ ۖ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:17:25](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A25%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:40:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A16%29)
 
 ## Pertanyaan terbuka
 

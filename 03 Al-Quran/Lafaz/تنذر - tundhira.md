@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 32:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]
+  - Bentuk ayat: `لِتُنذِرَ`
+  - Makna pada ayat: supaya kamu memberi peringatan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 28:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A11%29)
 
 ## Pertanyaan terbuka
 

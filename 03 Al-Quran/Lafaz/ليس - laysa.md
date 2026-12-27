@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +256,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 33:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 29:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]
+  - Bentuk ayat: `أَوَلَيْسَ`
+  - Makna pada ayat: ataukah bukan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو زائدة ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو زائدة ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 29:10:25](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "celah-celah"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 30:48:18](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A18%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]
+  - Bentuk ayat: `خِلَالَهَا`
+  - Makna pada ayat: dicelah-celahnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A6%29)
 
 ## Pertanyaan terbuka
 

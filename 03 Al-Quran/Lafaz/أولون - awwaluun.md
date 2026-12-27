@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 37:126:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A126%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 28:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A17%29)
 
 ## Pertanyaan terbuka
 

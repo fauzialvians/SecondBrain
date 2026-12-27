@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +105,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `أُمَّةً`
+  - Makna pada ayat: suatu umat (sekumpulan)
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

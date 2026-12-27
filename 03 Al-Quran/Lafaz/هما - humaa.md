@@ -6,6 +6,8 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "keduanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person dual personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 46:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `لَّهُمَا`
+  - Makna pada ayat: bagi keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]
+  - Bentuk ayat: `لَهُمَا`
+  - Makna pada ayat: kepada keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتلك الجنة التي - 43-72#Teks ayat|Az-Zukhruf 43:72]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/تلك آيات الكتاب - 31-2#Teks ayat|Luqman 31:2]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك آيات الكتاب - 28-2#Teks ayat|Al-Qasas 28:2]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +104,36 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 31:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك آيات الكتاب - 28-2#Teks ayat|Al-Qasas 28:2]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 28:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]
+  - Bentuk ayat: `فَتِلْكَ`
+  - Makna pada ayat: maka itulah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; DEM – feminine singular demonstrative pronoun ; الفاء عاطفة ; اسم اشارة
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; DEM – feminine singular demonstrative pronoun ; الفاء عاطفة ; اسم اشارة`
+  - Sumber: [QAC 28:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 28:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan ini/itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 29:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A1%29)
 
 ## Pertanyaan terbuka
 

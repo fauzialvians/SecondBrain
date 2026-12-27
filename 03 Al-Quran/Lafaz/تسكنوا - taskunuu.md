@@ -7,6 +7,7 @@ meaning: "kamu beristirahat"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]
+  - Bentuk ayat: `لِتَسْكُنُوا`
+  - Makna pada ayat: supaya kamu beristirahat
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:73:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A73%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka ada-adakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليحملن أثقالهم وأثقالا - 29-13#Teks ayat|Al-Ankabut 29:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka ada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:75:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وليحملن أثقالهم وأثقالا - 29-13#Teks ayat|Al-Ankabut 29:13]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka ada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A13%3A11%29)
 
 ## Pertanyaan terbuka
 

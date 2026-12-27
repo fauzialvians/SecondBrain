@@ -54,6 +54,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إني إذا لفي - 36-24#Teks ayat|Ya-Sin 36:24]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما من غائبة - 27-75#Teks ayat|An-Naml 27:75]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتوكل على الله - 27-79#Teks ayat|An-Naml 27:79]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك آيات الكتاب - 28-2#Teks ayat|Al-Qasas 28:2]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -473,6 +480,62 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 31:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما من غائبة - 27-75#Teks ayat|An-Naml 27:75]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 27:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتوكل على الله - 27-79#Teks ayat|An-Naml 27:79]]
+  - Bentuk ayat: `الْمُبِينِ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 27:79:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A79%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك آيات الكتاب - 28-2#Teks ayat|Al-Qasas 28:2]]
+  - Bentuk ayat: `الْمُبِينِ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 28:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:15:38](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A38%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:18:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A18%3A16%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 28:85:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A19%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – nominative masculine (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 29:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A13%29)
 
 ## Pertanyaan terbuka
 

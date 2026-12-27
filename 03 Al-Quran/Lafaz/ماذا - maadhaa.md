@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 31:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 28:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A4%29)
 
 ## Pertanyaan terbuka
 

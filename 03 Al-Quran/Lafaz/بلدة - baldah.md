@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
   - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 34:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `الْبَلْدَةِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 27:91:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A7%29)
 
 ## Pertanyaan terbuka
 

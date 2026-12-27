@@ -7,6 +7,8 @@ meaning: "Kami menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,23 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 38:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]
+  - Bentuk ayat: `وَنَجْعَلُ`
+  - Makna pada ayat: dan Kami jadikan/berikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]
+  - Bentuk ayat: `نَجْعَلُهَا`
+  - Makna pada ayat: Kami jadikannya
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A83%3A4%29)
 
 ## Pertanyaan terbuka
 

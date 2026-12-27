@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +295,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 33:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: untuknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:84:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A84%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A28%3A10%29)
 
 ## Pertanyaan terbuka
 

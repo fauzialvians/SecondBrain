@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua kali"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 33:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]
+  - Bentuk ayat: `مَّرَّتَيْنِ`
+  - Makna pada ayat: dua kali
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 28:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A54%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فسبحان الله حين - 30-17#Teks ayat|Ar-Rum 30:17]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 30:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `حِينِ`
+  - Makna pada ayat: sewaktu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

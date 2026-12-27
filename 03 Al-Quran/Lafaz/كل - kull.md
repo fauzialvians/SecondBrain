@@ -125,6 +125,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1087,6 +1097,82 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 33:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]
+  - Bentuk ayat: `وَكُلٌّ`
+  - Makna pada ayat: dan masing-masing/semua
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 27:87:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 27:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 27:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]
+  - Bentuk ayat: `بِكُلٍّ`
+  - Makna pada ayat: dengan/kepada masing-masing
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 28:48:25](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A48%3A25%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A57%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 29:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `فَكُلًّا`
+  - Makna pada ayat: maka masing-masing
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine indefinite noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine indefinite noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 29:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A1%29)
 
 ## Pertanyaan terbuka
 

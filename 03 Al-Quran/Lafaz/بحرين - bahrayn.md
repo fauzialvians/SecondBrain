@@ -7,6 +7,7 @@ meaning: "dua lautan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/مرج البحرين يلتقيان - 55-19#Teks ayat|Ar-Rahman 55:19]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 35:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]
+  - Bentuk ayat: `الْبَحْرَيْنِ`
+  - Makna pada ayat: dua laut
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 27:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A13%29)
 
 ## Pertanyaan terbuka
 

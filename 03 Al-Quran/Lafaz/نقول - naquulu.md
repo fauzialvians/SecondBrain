@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 34:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]
+  - Bentuk ayat: `نَقُولُ`
+  - Makna pada ayat: kita katakan/ucapkan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A28%3A14%29)
 
 ## Pertanyaan terbuka
 

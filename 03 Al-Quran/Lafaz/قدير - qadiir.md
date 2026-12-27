@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +195,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 29:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A20%3A19%29)
 
 ## Pertanyaan terbuka
 

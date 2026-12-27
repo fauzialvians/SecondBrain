@@ -6,6 +6,10 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang berbuat kerusakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +44,37 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 38:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 28:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A4%3A19%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 28:77:26](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A26%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 29:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]
+  - Bentuk ayat: `مُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 29:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A16%29)
 
 ## Pertanyaan terbuka
 

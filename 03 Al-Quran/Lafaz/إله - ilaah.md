@@ -29,6 +29,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -262,6 +272,104 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A21%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `أَإِلَٰهٌ`
+  - Makna pada ayat: apakah ada tuhan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 27:60:21](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A21%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]
+  - Bentuk ayat: `أَإِلَٰهٌ`
+  - Makna pada ayat: apakah ada tuhan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 27:61:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]
+  - Bentuk ayat: `أَإِلَٰهٌ`
+  - Makna pada ayat: apakah ada tuhan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 27:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A62%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]
+  - Bentuk ayat: `أَإِلَٰهٌ`
+  - Makna pada ayat: apakah ada tuhan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 27:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]
+  - Bentuk ayat: `أَإِلَٰهٌ`
+  - Makna pada ayat: apakah ada Tuhan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 27:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `إِلَٰهِ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 28:38:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A22%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 28:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 28:71:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A71%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 28:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A72%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 28:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A8%29)
 
 ## Pertanyaan terbuka
 

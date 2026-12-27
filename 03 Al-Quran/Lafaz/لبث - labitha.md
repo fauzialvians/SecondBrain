@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tetap tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 37:144:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A144%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]
+  - Bentuk ayat: `فَلَبِثَ`
+  - Makna pada ayat: maka dia tinggal
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

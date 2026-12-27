@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]
+  - Bentuk ayat: `وَآبَاؤُنَا`
+  - Makna pada ayat: dan bapak-bapak kita
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `وَآبَاؤُنَا`
+  - Makna pada ayat: dan bapak-bapak kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A5%29)
 
 ## Pertanyaan terbuka
 

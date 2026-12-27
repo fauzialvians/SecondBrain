@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وثمود فما أبقى - 53-51#Teks ayat|An-Najm 53:51]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 42:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]
+  - Bentuk ayat: `وَأَبْقَىٰ ۚ`
+  - Makna pada ayat: dan lebih kekal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 28:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A13%29)
 
 ## Pertanyaan terbuka
 

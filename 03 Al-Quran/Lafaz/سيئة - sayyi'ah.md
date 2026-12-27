@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +87,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 30:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]
+  - Bentuk ayat: `بِالسَّيِّئَةِ`
+  - Makna pada ayat: dengan kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 27:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]
+  - Bentuk ayat: `السَّيِّئَةَ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 28:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `بِالسَّيِّئَةِ`
+  - Makna pada ayat: dengan kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 28:84:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A9%29)
 
 ## Pertanyaan terbuka
 

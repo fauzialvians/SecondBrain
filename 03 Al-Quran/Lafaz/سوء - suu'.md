@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +117,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]
+  - Bentuk ayat: `السُّوءَ`
+  - Makna pada ayat: kejelekan/kesusahan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 27:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]
+  - Bentuk ayat: `سُوءٍ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

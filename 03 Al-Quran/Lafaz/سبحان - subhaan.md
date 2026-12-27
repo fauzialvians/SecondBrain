@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فسبحان الله حين - 30-17#Teks ayat|Ar-Rum 30:17]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 30:40:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A40%3A19%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A10%29)
 
 ## Pertanyaan terbuka
 

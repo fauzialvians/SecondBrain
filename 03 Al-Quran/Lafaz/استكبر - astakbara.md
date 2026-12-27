@@ -7,6 +7,7 @@ meaning: "ia menyombongkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم أدبر واستكبر - 74-23#Teks ayat|Al-Muddaththir 74:23]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
   - Sumber: [QAC 38:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]
+  - Bentuk ayat: `وَاسْتَكْبَرَ`
+  - Makna pada ayat: dan berlaku sombonglah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

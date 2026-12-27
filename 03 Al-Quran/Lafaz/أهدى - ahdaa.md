@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 35:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]
+  - Bentuk ayat: `أَهْدَىٰ`
+  - Makna pada ayat: lebih memberi petunjuk
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A49%3A8%29)
 
 ## Pertanyaan terbuka
 

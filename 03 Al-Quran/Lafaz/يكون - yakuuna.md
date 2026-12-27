@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 33:50:55](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A55%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]
+  - Bentuk ayat: `يَكُونَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 27:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]
+  - Bentuk ayat: `لِيَكُونَ`
+  - Makna pada ayat: agar dia adalah/menjadi
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 28:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]
+  - Bentuk ayat: `يَكُونَ`
+  - Makna pada ayat: dia adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 28:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A67%3A9%29)
 
 ## Pertanyaan terbuka
 

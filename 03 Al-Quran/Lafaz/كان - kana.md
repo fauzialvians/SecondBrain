@@ -126,6 +126,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل سيروا في - 27-69#Teks ayat|An-Naml 27:69]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1134,6 +1147,104 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 33:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل سيروا في - 27-69#Teks ayat|An-Naml 27:69]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:81:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:40:22](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A22%29)
 
 ## Pertanyaan terbuka
 

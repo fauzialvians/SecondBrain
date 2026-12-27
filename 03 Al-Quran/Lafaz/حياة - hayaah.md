@@ -28,6 +28,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يعلمون ظاهرا من - 30-7#Teks ayat|Ar-Rum 30:7]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -251,6 +255,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 33:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 28:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 28:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `الْحَيَاةَ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 28:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 29:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا يا ويلنا هذا - 37-20#Teks ayat|As-Saffat 37:20]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -272,6 +273,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 39:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `وَيْلَكُمْ`
+  - Makna pada ayat: kecelakaan kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A5%29)
 
 ## Pertanyaan terbuka
 

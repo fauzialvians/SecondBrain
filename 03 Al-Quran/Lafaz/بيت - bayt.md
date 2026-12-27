@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36#Teks ayat|Adh-Dhariyat 51:36]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/والبيت المعمور - 52-4#Teks ayat|At-Tur 52:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,31 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 33:33:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A23%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]
+  - Bentuk ayat: `بَيْتٍ`
+  - Makna pada ayat: rumah-tangga
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]
+  - Bentuk ayat: `بَيْتًا ۖ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]
+  - Bentuk ayat: `لَبَيْتُ`
+  - Makna pada ayat: sungguh rumah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 29:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A41%3A15%29)
 
 ## Pertanyaan terbuka
 

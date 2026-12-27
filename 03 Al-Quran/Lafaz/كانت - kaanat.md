@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +127,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 36:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:40:24](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A24%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]
+  - Bentuk ayat: `بَيِّنَةً`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 29:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

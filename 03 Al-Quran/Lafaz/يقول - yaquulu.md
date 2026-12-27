@@ -30,6 +30,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +251,37 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 33:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]
+  - Bentuk ayat: `فَيَقُولُ`
+  - Makna pada ayat: lalu Dia berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]
+  - Bentuk ayat: `فَيَقُولُ`
+  - Makna pada ayat: lalu Dia berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]
+  - Bentuk ayat: `فَيَقُولُ`
+  - Makna pada ayat: lalu Dia berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 29:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A4%29)
 
 ## Pertanyaan terbuka
 

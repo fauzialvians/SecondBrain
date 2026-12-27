@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 35:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `حَسَنًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 28:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

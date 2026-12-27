@@ -9,6 +9,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +69,41 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
   - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
   - Sumber: [QAC 39:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `أَمَّنْ`
+  - Makna pada ayat: atau siapakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 27:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: atau apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 27:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: atau siapakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 27:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: atau siapakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 27:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: atau siapakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 27:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A1%29)
 
 ## Pertanyaan terbuka
 

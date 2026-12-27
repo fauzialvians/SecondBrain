@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 33:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]
+  - Bentuk ayat: `يُعَذِّبُ`
+  - Makna pada ayat: Dia mengazab
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 29:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A21%3A1%29)
 
 ## Pertanyaan terbuka
 

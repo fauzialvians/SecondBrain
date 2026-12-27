@@ -6,6 +6,7 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "kamu berdua"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `لَّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 46:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]
+  - Bentuk ayat: `لَكُمَا`
+  - Makna pada ayat: kepadamu berdua
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A6%29)
 
 ## Pertanyaan terbuka
 

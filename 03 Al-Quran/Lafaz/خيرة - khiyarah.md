@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pilihan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 33:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]
+  - Bentuk ayat: `الْخِيَرَةُ ۚ`
+  - Makna pada ayat: pilihan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A9%29)
 
 ## Pertanyaan terbuka
 

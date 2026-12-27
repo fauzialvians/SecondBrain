@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما بلغ أشده - 28-14#Teks ayat|Al-Qasas 28:14]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +99,39 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `الْ` (artikel penentu isim)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 40:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]
+  - Bentuk ayat: `بِحُكْمِهِ ۚ`
+  - Makna pada ayat: dengan hukum-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A78%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما بلغ أشده - 28-14#Teks ayat|Al-Qasas 28:14]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `الْحُكْمُ`
+  - Makna pada ayat: segala hukum (penentuan)
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `الْحُكْمُ`
+  - Makna pada ayat: hukum/penentuan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:88:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A17%29)
 
 ## Pertanyaan terbuka
 

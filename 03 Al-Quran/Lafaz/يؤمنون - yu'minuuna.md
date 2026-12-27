@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألم يروا أنا - 27-86#Teks ayat|An-Naml 27:86]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/نتلو عليك من - 28-3#Teks ayat|Al-Qasas 28:3]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +216,38 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A37%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألم يروا أنا - 27-86#Teks ayat|An-Naml 27:86]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:86:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A86%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/نتلو عليك من - 28-3#Teks ayat|Al-Qasas 28:3]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/الذين آتيناهم الكتاب - 28-52#Teks ayat|Al-Qasas 28:52]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:24:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A24%3A20%29)
 
 ## Pertanyaan terbuka
 

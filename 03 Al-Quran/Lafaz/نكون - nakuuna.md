@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "نَكُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كون|كون]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kami adalah/menjadi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَكُونَ — nakuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَكُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kami adalah/menjadi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَكُونَ  
+**Transliterasi:** nakuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]
+  - Bentuk ayat: `وَنَكُونَ`
+  - Makna pada ayat: dan adalah/jadilah kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 28:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A47%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

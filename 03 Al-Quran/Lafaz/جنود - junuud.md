@@ -11,6 +11,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +97,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]
+  - Bentuk ayat: `وَجُنُودَهُمَا`
+  - Makna pada ayat: dan bala tentara keduanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine dual possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine dual possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]
+  - Bentuk ayat: `وَجُنُودَهُمَا`
+  - Makna pada ayat: dan bala tentara keduanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine dual possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine dual possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/واستكبر هو وجنوده - 28-39#Teks ayat|Al-Qasas 28:39]]
+  - Bentuk ayat: `وَجُنُودُهُ`
+  - Makna pada ayat: dan bala tentaranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]
+  - Bentuk ayat: `وَجُنُودَهُ`
+  - Makna pada ayat: dan bala tentaranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

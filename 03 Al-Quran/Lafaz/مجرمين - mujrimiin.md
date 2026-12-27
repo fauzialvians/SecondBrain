@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل سيروا في - 27-69#Teks ayat|An-Naml 27:69]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +138,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 32:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل سيروا في - 27-69#Teks ayat|An-Naml 27:69]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 27:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]
+  - Bentuk ayat: `لِّلْمُجْرِمِينَ`
+  - Makna pada ayat: bagi orang-orang yang berdosa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 28:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

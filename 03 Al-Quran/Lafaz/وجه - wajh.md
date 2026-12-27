@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما آتيتم من - 30-39#Teks ayat|Ar-Rum 30:39]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 31:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `وَجْهَهُ ۚ`
+  - Makna pada ayat: wajah/dzat-Nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:88:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +83,35 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 49:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A18%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]
+  - Bentuk ayat: `عَسَىٰ`
+  - Makna pada ayat: boleh jadi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]
+  - Bentuk ayat: `عَسَىٰ`
+  - Makna pada ayat: mudah-mudahan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]
+  - Bentuk ayat: `عَسَىٰ`
+  - Makna pada ayat: mudah-mudahan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]
+  - Bentuk ayat: `فَعَسَىٰ`
+  - Makna pada ayat: maka mudah-mudahan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 28:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A67%3A7%29)
 
 ## Pertanyaan terbuka
 

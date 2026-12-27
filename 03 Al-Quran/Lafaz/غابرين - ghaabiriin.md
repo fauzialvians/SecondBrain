@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang tertinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عجوزا في - 37-135#Teks ayat|As-Saffat 37:135]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 37:135:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A135%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]
+  - Bentuk ayat: `الْغَابِرِينَ`
+  - Makna pada ayat: orang-orang yang tertinggal
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 27:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `الْغَابِرِينَ`
+  - Makna pada ayat: orang-orang yang tertinggal
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 29:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A16%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]
+  - Bentuk ayat: `الْغَابِرِينَ`
+  - Makna pada ayat: orang-orang yang tertinggal
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 29:33:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A23%29)
 
 ## Pertanyaan terbuka
 

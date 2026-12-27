@@ -7,6 +7,7 @@ meaning: "memilih"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form VIII) perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 39:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]
+  - Bentuk ayat: `اصْطَفَىٰ ۗ`
+  - Makna pada ayat: Dia memilih
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A59%3A8%29)
 
 ## Pertanyaan terbuka
 

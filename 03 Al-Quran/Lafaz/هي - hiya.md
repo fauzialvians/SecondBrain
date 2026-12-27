@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولو دخلت عليهم - 33-14#Teks ayat|Al-Ahzab 33:14]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +257,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 33:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]
+  - Bentuk ayat: `وَهِيَ`
+  - Makna pada ayat: dan/padahal dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 27:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A5%29)
 
 ## Pertanyaan terbuka
 

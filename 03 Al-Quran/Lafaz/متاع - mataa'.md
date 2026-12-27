@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:53:41](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A41%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]
+  - Bentuk ayat: `فَمَتَاعُ`
+  - Makna pada ayat: maka kesenangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 28:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `مَتَاعَ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A9%29)
 
 ## Pertanyaan terbuka
 

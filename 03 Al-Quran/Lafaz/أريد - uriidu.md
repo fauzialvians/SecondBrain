@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Aku menghendaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57#Teks ayat|Adh-Dhariyat 51:57]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 51:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `أُرِيدُ`
+  - Makna pada ayat: aku bermaksud
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `أُرِيدُ`
+  - Makna pada ayat: bermaksud
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A20%29)
 
 ## Pertanyaan terbuka
 

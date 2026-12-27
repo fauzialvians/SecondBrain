@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -43,7 +44,18 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A15%29)
 
+- [[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]
+  - Bentuk ayat: `تَحْسَبُهَا`
+  - Makna pada ayat: kamu mengiranya
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A3%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَحْسَبُهَا` (27:88:3) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

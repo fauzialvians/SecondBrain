@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +88,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
   - Sumber: [QAC 38:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 27:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]
+  - Bentuk ayat: `لُوطٌ ۘ`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – nominative proper noun → Lut ; اسم علم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – nominative proper noun → Lut ; اسم علم مرفوع`
+  - Sumber: [QAC 29:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]
+  - Bentuk ayat: `وَلُوطًا`
+  - Makna pada ayat: dan Lut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Lut ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Lut ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 29:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `لُوطًا ۚ`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – accusative proper noun → Lut ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Lut ; اسم علم منصوب`
+  - Sumber: [QAC 29:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]
+  - Bentuk ayat: `لُوطًا`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – accusative proper noun → Lut ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Lut ; اسم علم منصوب`
+  - Sumber: [QAC 29:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

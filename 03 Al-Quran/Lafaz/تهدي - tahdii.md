@@ -7,6 +7,7 @@ meaning: "kamu memberi petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,7 +51,16 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 43:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A40%3A5%29)
 
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]
+  - Bentuk ayat: `تَهْدِي`
+  - Makna pada ayat: kamu dapat memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A3%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَهْدِي` (28:56:3) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

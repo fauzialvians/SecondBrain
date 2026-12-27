@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/كأنهن بيض مكنون - 37-49#Teks ayat|As-Saffat 37:49]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,15 @@ cssclasses:
   - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
   - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 31:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]
+  - Bentuk ayat: `كَأَنَّهَا`
+  - Makna pada ayat: seakan-akan ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 28:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A7%29)
 
 ## Pertanyaan terbuka
 

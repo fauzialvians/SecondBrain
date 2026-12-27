@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami mengharap"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 76:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]
+  - Bentuk ayat: `وَنُرِيدُ`
+  - Makna pada ayat: dan Kami hendak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A5%3A1%29)
 
 ## Pertanyaan terbuka
 

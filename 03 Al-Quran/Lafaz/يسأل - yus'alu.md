@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ditanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 55:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `يُسْأَلُ`
+  - Makna pada ayat: ditanya
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 28:78:25](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A25%29)
 
 ## Pertanyaan terbuka
 

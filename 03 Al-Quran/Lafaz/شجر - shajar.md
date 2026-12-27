@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والنجم والشجر يسجدان - 55-6#Teks ayat|Ar-Rahman 55:6]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لآكلون من شجر - 56-52#Teks ayat|Al-Waqi'ah 56:52]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Tree ; اسم مجرور`
   - Sumber: [QAC 36:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `شَجَرَهَا ۗ`
+  - Makna pada ayat: pohon-pohonnya
+  - Fungsi gramatikal: N – accusative masculine noun → Tree ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun → Tree ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 35:43:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A23%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `سَتَجِدُنِي`
+  - Makna pada ayat: kamu akan mendapatiku
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:27:24](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ujung"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 36:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]
+  - Bentuk ayat: `أَقْصَى`
+  - Makna pada ayat: ujung
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 28:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

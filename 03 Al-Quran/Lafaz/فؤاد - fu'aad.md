@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hati itu"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما كذب الفؤاد - 53-11#Teks ayat|An-Najm 53:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 53:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]
+  - Bentuk ayat: `فُؤَادُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A10%3A2%29)
 
 ## Pertanyaan terbuka
 

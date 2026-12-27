@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/وهذا البلد الأمين - 95-3#Teks ayat|At-Tin 95:3]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 44:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]
+  - Bentuk ayat: `الْأَمِينُ`
+  - Makna pada ayat: dapat dipercaya
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 28:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A10%29)
 
 ## Pertanyaan terbuka
 

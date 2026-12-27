@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +113,28 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
   - Sumber: [QAC 30:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]
+  - Bentuk ayat: `مُّسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 27:81:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 27:91:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang muslim
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 28:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A53%3A15%29)
 
 ## Pertanyaan terbuka
 

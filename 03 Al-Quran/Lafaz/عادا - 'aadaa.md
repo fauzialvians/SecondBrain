@@ -6,6 +6,7 @@ part_of_speech: "nomina khusus (QAC POS PN)"
 meaning: "kaum'Ad"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه أهلك عادا - 53-50#Teks ayat|An-Najm 53:50]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Aad ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → Aad ; اسم علم منصوب`
   - Sumber: [QAC 53:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]
+  - Bentuk ayat: `وَعَادًا`
+  - Makna pada ayat: dan (kaum) Ad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Aad ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Aad ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 29:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A38%3A1%29)
 
 ## Pertanyaan terbuka
 

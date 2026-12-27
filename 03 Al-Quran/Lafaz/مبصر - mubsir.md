@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "terang benderang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألم يروا أنا - 27-86#Teks ayat|An-Naml 27:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 40:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألم يروا أنا - 27-86#Teks ayat|An-Naml 27:86]]
+  - Bentuk ayat: `مُبْصِرًا ۚ`
+  - Makna pada ayat: menerangi
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 27:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A86%3A9%29)
 
 ## Pertanyaan terbuka
 

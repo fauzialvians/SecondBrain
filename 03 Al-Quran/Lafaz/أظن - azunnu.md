@@ -7,6 +7,7 @@ meaning: "aku mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `لَأَظُنُّهُ`
+  - Makna pada ayat: benar-benar aku mengira dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:38:25](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A25%29)
 
 ## Pertanyaan terbuka
 

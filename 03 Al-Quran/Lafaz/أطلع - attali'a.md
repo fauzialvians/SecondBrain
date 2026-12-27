@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person singular (form VIII) imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
   - Sumber: [QAC 40:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `أَطَّلِعُ`
+  - Makna pada ayat: aku melihat
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:38:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A20%29)
 
 ## Pertanyaan terbuka
 

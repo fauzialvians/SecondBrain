@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memberi karunia/menganugerahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 52:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `مَّنَّ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:82:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A18%29)
 
 ## Pertanyaan terbuka
 

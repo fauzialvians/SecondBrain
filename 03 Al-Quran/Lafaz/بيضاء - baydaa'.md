@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "putih"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/بيضاء لذة للشاربين - 37-46#Teks ayat|As-Saffat 37:46]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 37:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]
+  - Bentuk ayat: `بَيْضَاءَ`
+  - Makna pada ayat: putih
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 28:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم إني أخاف - 40-32#Teks ayat|Ghafir 40:32]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-33#Teks ayat|Al-Qasas 28:33]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +82,21 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-33#Teks ayat|Al-Qasas 28:33]]
+  - Bentuk ayat: `فَأَخَافُ`
+  - Makna pada ayat: maka aku takut
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]
+  - Bentuk ayat: `أَخَافُ`
+  - Makna pada ayat: aku takut
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A12%29)
 
 ## Pertanyaan terbuka
 

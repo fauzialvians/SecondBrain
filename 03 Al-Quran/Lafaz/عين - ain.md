@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا فيها تسمى - 76-18#Teks ayat|Al-Insan 76:18]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +96,23 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 34:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]
+  - Bentuk ayat: `عَيْنٍ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Eye ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 28:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]
+  - Bentuk ayat: `عَيْنُهَا`
+  - Makna pada ayat: matanya
+  - Fungsi gramatikal: N – nominative feminine noun → Eye ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun → Eye ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

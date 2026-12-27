@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "malu"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 33:53:36](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A36%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]
+  - Bentuk ayat: `وَيَسْتَحْيِي`
+  - Makna pada ayat: dan dia membiarkan hidup
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 28:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A4%3A14%29)
 
 ## Pertanyaan terbuka
 
