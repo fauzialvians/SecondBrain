@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +135,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna/mampu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 20:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `رَّضِيَ`
+  - Makna pada ayat: ridha
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:100:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A9%29)
 
 ## Pertanyaan terbuka
 

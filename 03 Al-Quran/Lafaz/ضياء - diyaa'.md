@@ -7,6 +7,7 @@ meaning: "cahaya (sinar terang)"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 21:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `ضِيَاءً`
+  - Makna pada ayat: bersinar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A5%29)
 
 ## Pertanyaan terbuka
 

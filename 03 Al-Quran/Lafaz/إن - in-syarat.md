@@ -233,6 +233,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون متى هذا - 10-48#Teks ayat|Yunus 10:48]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -2121,6 +2137,141 @@ cssclasses:
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 12:43:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A43%3A21%29)
 
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:15:34](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A34%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A38%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 10:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون متى هذا - 10-48#Teks ayat|Yunus 10:48]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 10:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 10:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 10:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 10:106:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A106%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 10:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 10:107:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A10%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 11:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A18%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `إِن` (25:42:1) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “sesungguhnya”. Perlu dibandingkan dengan rujukan i‘rab.
@@ -2128,6 +2279,7 @@ cssclasses:
 - QAC menandai `إِنْ` (26:113:1) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “tidak lain”. Perlu dibandingkan dengan rujukan i‘rab.
 - QAC menandai `وَإِن` (26:186:6) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “dan sesungguhnya”. Perlu dibandingkan dengan rujukan i‘rab.
 - Gloss Quran.com untuk `وَإِن` (14:46:7) adalah “dan meskipun”, sedangkan terjemahan Kemenag memaknainya sebagai penafian (“Sekali-kali … tidak akan mampu”). Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `إِن` (10:29:6) sebagai partikel syarat, sedangkan gloss dan terjemahan Kemenag memaknainya “bahwa”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

@@ -7,6 +7,7 @@ meaning: "jelek/jahat"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]
+  - Bentuk ayat: `سَيِّئًا`
+  - Makna pada ayat: yang buruk
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 9:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -96,6 +96,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -893,6 +899,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:119:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A119%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:123:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A123%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]
+  - Bentuk ayat: `مَعَكُم`
+  - Makna pada ayat: bersama kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `مَّعَهُ`
+  - Makna pada ayat: bersamanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `مَعَكُم`
+  - Makna pada ayat: beserta kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:102:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A13%29)
 
 ## Pertanyaan terbuka
 

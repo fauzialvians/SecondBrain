@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +261,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `عَدُوٌّ`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:114:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `عَدُوٍّ`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:120:39](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A39%29)
 
 ## Pertanyaan terbuka
 

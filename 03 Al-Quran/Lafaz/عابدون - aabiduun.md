@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
   - Sumber: [QAC 21:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A106%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `الْعَابِدُونَ`
+  - Makna pada ayat: orang-orang yang beribadat
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:112:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A2%29)
 
 ## Pertanyaan terbuka
 

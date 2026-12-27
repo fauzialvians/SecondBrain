@@ -74,6 +74,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
   - "[[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -627,6 +632,42 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 11:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 9:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 10:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 10:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 10:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `فَهَلْ`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
+  - Sumber: [QAC 10:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A1%29)
 
 ## Pertanyaan terbuka
 

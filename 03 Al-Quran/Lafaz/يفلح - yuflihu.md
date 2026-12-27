@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:23:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A22%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]
+  - Bentuk ayat: `يُفْلِحُ`
+  - Makna pada ayat: beruntung
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]
+  - Bentuk ayat: `يُفْلِحُ`
+  - Makna pada ayat: beruntung/menang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A77%3A10%29)
 
 ## Pertanyaan terbuka
 

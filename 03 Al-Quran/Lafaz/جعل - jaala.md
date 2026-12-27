@@ -72,6 +72,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -739,6 +741,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 11:118:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A67%3A3%29)
 
 ## Pertanyaan terbuka
 

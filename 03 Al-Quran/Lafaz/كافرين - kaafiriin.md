@@ -51,6 +51,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ونجنا برحمتك من - 10-86#Teks ayat|Yunus 10:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +452,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 11:42:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ونجنا برحمتك من - 10-86#Teks ayat|Yunus 10:86]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 10:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A86%3A5%29)
 
 ## Pertanyaan terbuka
 

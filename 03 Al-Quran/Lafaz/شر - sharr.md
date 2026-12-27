@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ويدع الإنسان بالشر - 17-11#Teks ayat|Al-Isra 17:11]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -226,6 +227,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:77:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `الشَّرَّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 10:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

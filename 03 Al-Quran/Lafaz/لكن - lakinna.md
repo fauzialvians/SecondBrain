@@ -42,6 +42,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -381,6 +384,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 12:40:28](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 10:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 10:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 10:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A16%29)
 
 ## Pertanyaan terbuka
 

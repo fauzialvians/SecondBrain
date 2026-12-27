@@ -59,6 +59,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاءت رسلنا - 11-77#Teks ayat|Hud 11:77]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -559,6 +563,41 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 11:120:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]
+  - Bentuk ayat: `رُسُلُهُم`
+  - Makna pada ayat: Rasul-Rasul mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `رُسُلَنَا`
+  - Makna pada ayat: utusan-utusan Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:21:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]
+  - Bentuk ayat: `رُسُلًا`
+  - Makna pada ayat: beberapa Rasul
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]
+  - Bentuk ayat: `رُسُلَنَا`
+  - Makna pada ayat: Rasul-Rasul Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A103%3A3%29)
 
 ## Pertanyaan terbuka
 

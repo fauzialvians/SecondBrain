@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang melemparkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 26:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]
+  - Bentuk ayat: `مُّلْقُونَ`
+  - Makna pada ayat: orang yang melemparkan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A80%3A10%29)
 
 ## Pertanyaan terbuka
 

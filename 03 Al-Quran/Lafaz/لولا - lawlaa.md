@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -267,6 +269,22 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 12:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:122:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A122%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan jikalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 10:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

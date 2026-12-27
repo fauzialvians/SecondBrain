@@ -145,6 +145,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -1330,6 +1346,168 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 12:51:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `حَقًّا`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:111:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `حَقًّا ۚ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `بِالْحَقِّ ۚ`
+  - Makna pada ayat: dengan benar/hak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 10:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `الْحَقِّ ۗ`
+  - Makna pada ayat: benar/hak
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]
+  - Bentuk ayat: `الْحَقِّ ۖ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `الْحَقُّ ۖ`
+  - Makna pada ayat: sebenarnya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `الْحَقِّ ۚ`
+  - Makna pada ayat: hak/kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `لِلْحَقِّ ۗ`
+  - Makna pada ayat: kepada hak/kebenaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 10:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:35:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]
+  - Bentuk ayat: `أَحَقٌّ`
+  - Makna pada ayat: apakah benar
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 10:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]
+  - Bentuk ayat: `لَحَقٌّ ۖ`
+  - Makna pada ayat: sungguh benar
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 10:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]
+  - Bentuk ayat: `حَقٌّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 10:55:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]
+  - Bentuk ayat: `لِلْحَقِّ`
+  - Makna pada ayat: terhadap kebenaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 10:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]
+  - Bentuk ayat: `الْحَقَّ`
+  - Makna pada ayat: yang benar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A82%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:94:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]
+  - Bentuk ayat: `حَقًّا`
+  - Makna pada ayat: menjadikan kewajiban
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:108:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A6%29)
 
 ## Pertanyaan terbuka
 

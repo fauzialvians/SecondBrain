@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 18:49:25](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]
+  - Bentuk ayat: `يَظْلِمُ`
+  - Makna pada ayat: menganiaya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A44%3A4%29)
 
 ## Pertanyaan terbuka
 

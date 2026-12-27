@@ -3,12 +3,13 @@ type: quran-lexeme
 lemma: "دَعْوَة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "seruan"
+meaning: "seruan; permohonan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -19,7 +20,7 @@ cssclasses:
 > **Lafaz:** دَعْوَة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** seruan
+> **Arti ringkas:** seruan; permohonan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -67,6 +68,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]
+  - Bentuk ayat: `دَّعْوَتُكُمَا`
+  - Makna pada ayat: permohonan kamu berdua
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A89%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 11:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: hari/masa
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `أَيَّامِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 10:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A5%29)
 
 ## Pertanyaan terbuka
 

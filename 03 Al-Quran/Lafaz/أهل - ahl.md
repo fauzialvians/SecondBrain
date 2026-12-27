@@ -78,6 +78,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -761,6 +764,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `أَهْلِ`
+  - Makna pada ayat: penduduk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `لِأَهْلِ`
+  - Makna pada ayat: bagi penduduk
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 9:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `أَهْلُهَا`
+  - Makna pada ayat: penduduknya/pemiliknya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:24:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A24%29)
 
 ## Pertanyaan terbuka
 

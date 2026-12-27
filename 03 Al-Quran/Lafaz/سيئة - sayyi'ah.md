@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +148,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 13:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `سَيِّئَةٍ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A5%29)
 
 ## Pertanyaan terbuka
 

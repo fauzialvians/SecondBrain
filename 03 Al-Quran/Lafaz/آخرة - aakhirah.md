@@ -80,6 +80,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/لا جرم أنهم - 11-22#Teks ayat|Hud 11:22]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -718,6 +719,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 12:37:24](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `الْآخِرَةِ ۚ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 10:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A7%29)
 
 ## Pertanyaan terbuka
 

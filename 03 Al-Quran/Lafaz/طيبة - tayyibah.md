@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 14:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `طَيِّبَةٍ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 10:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A15%29)
 
 ## Pertanyaan terbuka
 

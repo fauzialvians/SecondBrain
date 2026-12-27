@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; اللام لام التوكيد ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]
+  - Bentuk ayat: `يَحْزُنكَ`
+  - Makna pada ayat: menyedihkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A65%3A2%29)
 
 ## Pertanyaan terbuka
 

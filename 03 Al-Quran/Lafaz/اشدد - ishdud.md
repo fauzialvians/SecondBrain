@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "teguhkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/اشدد به أزري - 20-31#Teks ayat|Taha 20:31]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 20:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `وَاشْدُدْ`
+  - Makna pada ayat: dan keraskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 10:88:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A21%29)
 
 ## Pertanyaan terbuka
 

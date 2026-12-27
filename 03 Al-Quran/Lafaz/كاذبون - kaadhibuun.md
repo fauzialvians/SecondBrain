@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا فما جزاؤه - 12-74#Teks ayat|Yusuf 12:74]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +215,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 12:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: sungguh orang-orang pendusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 9:107:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-58#Teks ayat|Hud 11:58]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,15 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `فَنَجَّيْنَاهُ`
+  - Makna pada ayat: maka/lalu Kami selamatkan dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A2%29)
 
 ## Pertanyaan terbuka
 

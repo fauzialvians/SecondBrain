@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +152,24 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `اتَّبَعُوهُم`
+  - Makna pada ayat: mengikuti mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `اتَّبَعُوهُ`
+  - Makna pada ayat: (mereka) mengikutinya
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:117:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A9%29)
 
 ## Pertanyaan terbuka
 

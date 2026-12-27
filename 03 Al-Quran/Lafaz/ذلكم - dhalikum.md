@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +234,21 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 14:6:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A22%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 10:3:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `فَذَٰلِكُمُ`
+  - Makna pada ayat: maka demikianlah/itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – 2nd person masculine plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – 2nd person masculine plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 10:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A1%29)
 
 ## Pertanyaan terbuka
 

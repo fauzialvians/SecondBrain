@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "arah/jurusan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `تِلْقَاءِ`
+  - Makna pada ayat: pihakku
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:15:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A24%29)
 
 ## Pertanyaan terbuka
 

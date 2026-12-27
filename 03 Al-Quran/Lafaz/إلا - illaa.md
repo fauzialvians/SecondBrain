@@ -410,6 +410,33 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -3513,6 +3540,209 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 12:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:107:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:110:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A110%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:118:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:120:41](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A41%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:121:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: selain/kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 9:129:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A129%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:3:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:15:28](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:35:23](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:61:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:61:39](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A39%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:66:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:66:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:90:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 10:107:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 11:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A3%29)
 
 ## Pertanyaan terbuka
 

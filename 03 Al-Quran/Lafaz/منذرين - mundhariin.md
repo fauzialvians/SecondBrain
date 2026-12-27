@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأمطرنا عليهم مطرا - 27-58#Teks ayat|An-Naml 27:58]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 26:173:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A173%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `الْمُنذَرِينَ`
+  - Makna pada ayat: orang-orang yang diberi peringatan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 10:73:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A17%29)
 
 ## Pertanyaan terbuka
 

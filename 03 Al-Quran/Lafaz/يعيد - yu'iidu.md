@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +121,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `يُعِيدُهُ`
+  - Makna pada ayat: Dia mengembalikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]
+  - Bentuk ayat: `يُعِيدُهُ ۚ`
+  - Makna pada ayat: Dia mengembalikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]
+  - Bentuk ayat: `يُعِيدُهُ ۖ`
+  - Makna pada ayat: Dia mengembalikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A34%3A15%29)
 
 ## Pertanyaan terbuka
 

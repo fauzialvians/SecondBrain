@@ -7,6 +7,7 @@ meaning: "senantiasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:31:31](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A31%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]
+  - Bentuk ayat: `يَزَالُ`
+  - Makna pada ayat: senantiasa
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:110:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A110%3A2%29)
 
 ## Pertanyaan terbuka
 

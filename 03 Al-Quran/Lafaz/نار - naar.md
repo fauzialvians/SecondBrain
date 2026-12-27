@@ -91,6 +91,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فأما الذين شقوا - 11-106#Teks ayat|Hud 11:106]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -849,6 +852,29 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 11:113:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]
+  - Bentuk ayat: `نَارِ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 9:109:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A109%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `النَّارِ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 10:27:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A24%29)
 
 ## Pertanyaan terbuka
 

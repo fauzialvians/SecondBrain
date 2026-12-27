@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:80:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]
+  - Bentuk ayat: `نَصِيرٍ`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:116:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A116%3A17%29)
 
 ## Pertanyaan terbuka
 

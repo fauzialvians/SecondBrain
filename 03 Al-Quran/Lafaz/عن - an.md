@@ -221,6 +221,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -2063,6 +2079,171 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 12:51:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]
+  - Bentuk ayat: `عَنْهُمْ ۖ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:95:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A95%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]
+  - Bentuk ayat: `عَنْهُمْ ۖ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `عَنْهُمْ ۖ`
+  - Makna pada ayat: dari/kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari/kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:96:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari/kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari/kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:100:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: dari/kepadaNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:100:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:104:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:112:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari/karena
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:114:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari/dengan
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:120:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:120:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:61:23](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:88:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:92:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:98:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A101%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -106,6 +106,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -883,6 +884,13 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 12:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 10:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

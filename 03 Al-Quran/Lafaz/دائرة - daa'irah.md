@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "giliran"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 48:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]
+  - Bentuk ayat: `دَائِرَةُ`
+  - Makna pada ayat: giliran/bencana
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 9:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A12%29)
 
 ## Pertanyaan terbuka
 

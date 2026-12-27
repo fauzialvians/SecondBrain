@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]
+  - Bentuk ayat: `يَحْشُرُهُمْ`
+  - Makna pada ayat: (Allah) mengumpulkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A45%3A2%29)
 
 ## Pertanyaan terbuka
 

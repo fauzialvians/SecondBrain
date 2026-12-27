@@ -85,6 +85,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -728,6 +730,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 11:109:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `غَيْرِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak/tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 10:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

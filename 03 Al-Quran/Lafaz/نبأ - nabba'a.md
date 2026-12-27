@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memberitakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 66:3:27](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A27%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `نَبَّأَنَا`
+  - Makna pada ayat: telah memberitahukan kepada kami
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:94:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A13%29)
 
 ## Pertanyaan terbuka
 

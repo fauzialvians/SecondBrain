@@ -7,6 +7,7 @@ meaning: "adalah/jadilah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»`
   - Sumber: [QAC 17:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]
+  - Bentuk ayat: `وَكُونُوا`
+  - Makna pada ayat: dan jadilah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»`
+  - Sumber: [QAC 9:119:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A119%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -264,6 +264,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وإن كان قميصه - 12-27#Teks ayat|Yusuf 12:27]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -2322,6 +2334,91 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada/patut
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:113:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A113%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:115:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada/patut
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:120:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada/patut
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:122:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A122%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `أَكَانَ`
+  - Makna pada ayat: adakah/patutkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض`
+  - Sumber: [QAC 10:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:39:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:73:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A2%29)
 
 ## Pertanyaan terbuka
 

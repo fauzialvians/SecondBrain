@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]
+  - Bentuk ayat: `أَحْسَنُوا`
+  - Makna pada ayat: (mereka) berbuat baik
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A26%3A2%29)
 
 ## Pertanyaan terbuka
 

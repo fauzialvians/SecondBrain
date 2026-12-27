@@ -903,6 +903,52 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -9137,6 +9183,478 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 12:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A49%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:99:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:100:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `فِيهِ ۚ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:108:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:108:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:109:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A109%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:111:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:111:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:117:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:120:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A28%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:122:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A122%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]
+  - Bentuk ayat: `فِيكُمْ`
+  - Makna pada ayat: pada kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:123:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A123%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A125%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:126:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A126%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `فِيكُمْ`
+  - Makna pada ayat: padamu/bersamamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:18:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:18:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `فِيمَا`
+  - Makna pada ayat: dalam/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 10:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:19:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A26%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:27:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A26%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A57%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `فِيهِ ۚ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:61:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:61:28](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:61:31](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A31%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:61:40](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A40%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan dalam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 10:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:66:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:67:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A67%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:68:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di(muka)
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:83:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `فِيمَا`
+  - Makna pada ayat: dalam/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 10:93:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:93:23](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:94:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:98:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -65,6 +65,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -585,6 +589,39 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 12:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `وَالْقُرْآنِ ۚ`
+  - Makna pada ayat: dan Al Quran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Quran ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Quran ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 9:111:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `بِقُرْآنٍ`
+  - Makna pada ayat: dengan Al Quran
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive masculine indefinite proper noun → Quran ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive masculine indefinite proper noun → Quran ; جار ومجرور`
+  - Sumber: [QAC 10:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 10:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `قُرْآنٍ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – genitive masculine indefinite proper noun → Quran ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine indefinite proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 10:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A9%29)
 
 ## Pertanyaan terbuka
 

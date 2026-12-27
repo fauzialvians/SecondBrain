@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,14 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Harun ; أداة نداء ; اسم علم مرفوع`
   - Sumber: [QAC 20:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `وَهَارُونَ`
+  - Makna pada ayat: dan Harun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 10:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -106,6 +106,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -946,6 +953,55 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 9:116:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A116%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:66:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:104:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:106:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A106%3A4%29)
 
 ## Pertanyaan terbuka
 

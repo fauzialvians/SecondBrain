@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 20:127:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A127%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `أَشَدُّ`
+  - Makna pada ayat: amat/sangat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A2%29)
 
 ## Pertanyaan terbuka
 

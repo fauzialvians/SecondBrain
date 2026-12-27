@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -198,6 +201,33 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 12:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `وَمَلَئِهِ`
+  - Makna pada ayat: dan pemuka-pemukanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `وَمَلَئِهِمْ`
+  - Makna pada ayat: dan pemuka-pemuka mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:83:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `وَمَلَأَهُ`
+  - Makna pada ayat: dan pemuka-pemukanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A7%29)
 
 ## Pertanyaan terbuka
 

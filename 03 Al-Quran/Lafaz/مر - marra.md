@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berjalan melewati"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]
+  - Bentuk ayat: `مَرَّ`
+  - Makna pada ayat: dia melewati
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A15%29)
 
 ## Pertanyaan terbuka
 

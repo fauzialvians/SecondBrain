@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +199,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 15:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: dia mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A11%29)
 
 ## Pertanyaan terbuka
 

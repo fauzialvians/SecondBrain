@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-124#Teks ayat|At-Tawbah 9:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-124#Teks ayat|At-Tawbah 9:124]]
+  - Bentuk ayat: `أَيُّكُمْ`
+  - Makna pada ayat: siapa diantara kamu
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:124:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A124%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -125,6 +125,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -1177,6 +1190,126 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 12:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 10:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 10:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 10:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 10:92:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:99:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 10:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A3%29)
 
 ## Pertanyaan terbuka
 

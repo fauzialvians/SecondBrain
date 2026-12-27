@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -295,6 +297,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 12:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:97:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A4%29)
 
 ## Pertanyaan terbuka
 

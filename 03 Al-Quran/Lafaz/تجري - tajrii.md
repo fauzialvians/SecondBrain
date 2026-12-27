@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهي تجري بهم - 11-42#Teks ayat|Hud 11:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -291,6 +293,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:100:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

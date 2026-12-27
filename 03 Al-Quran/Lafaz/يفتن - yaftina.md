@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "يَفْتِنَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "memfitnah/menyiksa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَفْتِنَ — yaftina
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَفْتِنَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** memfitnah/menyiksa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَفْتِنَ  
+**Transliterasi:** yaftina  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `يَفْتِنَهُمْ ۚ`
+  - Makna pada ayat: memfitnah/menyiksa mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:83:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

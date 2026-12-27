@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -335,6 +337,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]
+  - Bentuk ayat: `لِلنَّبِيِّ`
+  - Makna pada ayat: bagi Nabi
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 9:113:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A113%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:117:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A5%29)
 
 ## Pertanyaan terbuka
 

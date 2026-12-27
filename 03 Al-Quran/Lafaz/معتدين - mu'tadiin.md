@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُعْتَدِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang melampaui batas"
+occurrences:
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُعْتَدِين — mu'tadiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُعْتَدِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang melampaui batas
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُعْتَدِين  
+**Transliterasi:** mu'tadiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]
+  - Bentuk ayat: `الْمُعْتَدِينَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 10:74:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A74%3A22%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -7,6 +7,7 @@ meaning: "penjelasan yang terperinci"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 12:111:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `وَتَفْصِيلَ`
+  - Makna pada ayat: dan menjelaskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form II) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 10:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A15%29)
 
 ## Pertanyaan terbuka
 

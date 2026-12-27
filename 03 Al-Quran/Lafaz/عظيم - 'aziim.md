@@ -65,6 +65,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رأى قميصه - 12-28#Teks ayat|Yusuf 12:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -572,6 +578,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:100:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 9:101:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:111:37](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A37%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: besar/agung
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 9:129:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A129%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 10:15:39](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A39%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 10:64:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A15%29)
 
 ## Pertanyaan terbuka
 

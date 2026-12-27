@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +285,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 16:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `بُيُوتًا`
+  - Makna pada ayat: beberapa rumah
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `بُيُوتَكُمْ`
+  - Makna pada ayat: beberapa rumah
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:87:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A11%29)
 
 ## Pertanyaan terbuka
 

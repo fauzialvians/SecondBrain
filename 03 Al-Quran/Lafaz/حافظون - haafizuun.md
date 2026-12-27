@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 12:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `وَالْحَافِظُونَ`
+  - Makna pada ayat: dan orang-orang yang memelihara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 9:112:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A12%29)
 
 ## Pertanyaan terbuka
 

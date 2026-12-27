@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يا أيها الذين آمنوا - 57-28#Teks ayat|Al-Hadid 57:28]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]
+  - Bentuk ayat: `وَيُؤْتِ`
+  - Makna pada ayat: dan Dia akan memberikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 11:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A13%29)
 
 ## Pertanyaan terbuka
 

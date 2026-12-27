@@ -116,6 +116,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -1100,6 +1105,57 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 12:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `لِأَمْرِ`
+  - Makna pada ayat: bagi/sampai keputusan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 9:106:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `الْأَمْرَ ۖ`
+  - Makna pada ayat: segala urusan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `أَمْرُنَا`
+  - Makna pada ayat: perintah/azab Kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:24:29](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A29%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `الْأَمْرَ ۚ`
+  - Makna pada ayat: (segala) urusan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:31:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A22%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `أَمْرَكُمْ`
+  - Makna pada ayat: keputusanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:71:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `أَمْرُكُمْ`
+  - Makna pada ayat: keputusanmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:71:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A26%29)
 
 ## Pertanyaan terbuka
 

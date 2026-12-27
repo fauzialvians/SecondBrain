@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -225,6 +226,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 18:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada/isi
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 11:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال فرعون ائتوني - 10-79#Teks ayat|Yunus 10:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,23 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 20:69:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `لَسَاحِرٌ`
+  - Makna pada ayat: sungguh tukang sihir
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 10:2:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال فرعون ائتوني - 10-79#Teks ayat|Yunus 10:79]]
+  - Bentuk ayat: `سَاحِرٍ`
+  - Makna pada ayat: ahli sihir
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 10:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A79%3A5%29)
 
 ## Pertanyaan terbuka
 

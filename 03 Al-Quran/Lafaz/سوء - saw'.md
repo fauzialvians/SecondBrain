@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 16:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]
+  - Bentuk ayat: `السَّوْءِ ۗ`
+  - Makna pada ayat: buruk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:98:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A13%29)
 
 ## Pertanyaan terbuka
 

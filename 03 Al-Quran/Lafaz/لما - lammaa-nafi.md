@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 38:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan belum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 10:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A7%29)
 
 ## Pertanyaan terbuka
 

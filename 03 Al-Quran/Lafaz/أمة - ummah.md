@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -281,6 +284,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 11:118:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `أُمَّةً`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A13%29)
 
 ## Pertanyaan terbuka
 

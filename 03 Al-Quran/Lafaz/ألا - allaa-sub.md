@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +170,20 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 12:40:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 9:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: agar tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 11:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A1%29)
 
 ## Pertanyaan terbuka
 

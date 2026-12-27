@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/فأراد أن يستفزهم - 17-103#Teks ayat|Al-Isra 17:103]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `وَأَغْرَقْنَا`
+  - Makna pada ayat: dan Kami tenggelamkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:73:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A9%29)
 
 ## Pertanyaan terbuka
 

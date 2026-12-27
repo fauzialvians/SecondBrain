@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "عَزِيز"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "Maha Perkasa; yang mulia/terhormat"
+meaning: "Maha Perkasa; yang mulia/terhormat; terasa berat"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وما نقموا منهم - 85-8#Teks ayat|Al-Buruj 85:8]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
@@ -79,6 +79,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,7 +90,7 @@ cssclasses:
 > **Lafaz:** عَزِيز
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** Maha Perkasa; yang mulia/terhormat
+> **Arti ringkas:** Maha Perkasa; yang mulia/terhormat; terasa berat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -702,6 +703,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 12:51:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: terasa berat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:128:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A128%3A6%29)
 
 ## Pertanyaan terbuka
 

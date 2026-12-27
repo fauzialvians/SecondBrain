@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
   - "[[03 Al-Quran/Ayat/020 Taha/أفلا يرون ألا - 20-89#Teks ayat|Taha 20:89]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,14 @@ cssclasses:
   - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]
+  - Bentuk ayat: `يَرَوْنَ`
+  - Makna pada ayat: tidak mereka memperhatikan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:126:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A126%3A2%29)
 
 ## Pertanyaan terbuka
 

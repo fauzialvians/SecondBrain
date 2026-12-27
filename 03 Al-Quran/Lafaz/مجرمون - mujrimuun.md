@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +132,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 18:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: orang-orang yang berbuat dosa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A50%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: orang-orang yang berbuat dosa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A82%3A7%29)
 
 ## Pertanyaan terbuka
 

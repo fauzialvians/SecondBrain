@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `فَأَتْبَعَهُمْ`
+  - Makna pada ayat: maka/lalu mereka diikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A5%29)
 
 ## Pertanyaan terbuka
 

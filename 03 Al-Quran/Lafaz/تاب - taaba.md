@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ثم اجتباه ربه - 20-122#Teks ayat|Taha 20:122]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +109,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A112%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `تَّابَ`
+  - Makna pada ayat: telah menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `تَابَ`
+  - Makna pada ayat: Dia menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:117:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]
+  - Bentuk ayat: `تَابَ`
+  - Makna pada ayat: Dia menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:118:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A24%29)
 
 ## Pertanyaan terbuka
 

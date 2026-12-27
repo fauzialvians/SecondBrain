@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "عُمُر"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "umur"
+meaning: "umur; beberapa masa"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولكنا أنشأنا قرونا - 28-45#Teks ayat|Al-Qasas 28:45]]"
@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -21,7 +22,7 @@ cssclasses:
 > **Lafaz:** عُمُر
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** umur
+> **Arti ringkas:** umur; beberapa masa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 16:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `عُمُرًا`
+  - Makna pada ayat: beberapa masa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A14%29)
 
 ## Pertanyaan terbuka
 

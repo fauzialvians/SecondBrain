@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 31:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `مُخْلِصِينَ`
+  - Makna pada ayat: mengikhlaskan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 10:22:32](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A32%29)
 
 ## Pertanyaan terbuka
 

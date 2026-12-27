@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -319,6 +321,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 14:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `لَذُو`
+  - Makna pada ayat: benar-benar mempunyai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 10:60:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A12%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 11:3:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A15%29)
 
 ## Pertanyaan terbuka
 

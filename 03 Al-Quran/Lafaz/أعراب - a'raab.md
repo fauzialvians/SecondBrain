@@ -9,6 +9,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +72,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
   - Sumber: [QAC 33:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `الْأَعْرَابُ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – nominative masculine plural noun → Bedouin ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun → Bedouin ; اسم مرفوع`
+  - Sumber: [QAC 9:97:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 9:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 9:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 9:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 9:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A8%29)
 
 ## Pertanyaan terbuka
 

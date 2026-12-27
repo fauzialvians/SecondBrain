@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative feminine noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 12:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `الْبُشْرَىٰ`
+  - Makna pada ayat: kabar gembira
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
   - "[[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `يَبْغُونَ`
+  - Makna pada ayat: mereka melampaui batas/membuat kezaliman
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

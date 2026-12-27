@@ -7,6 +7,8 @@ meaning: "orang-orang yang menunggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فأعرض عنهم وانتظر - 32-30#Teks ayat|As-Sajdah 32:30]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وانتظروا إنا منتظرون - 11-122#Teks ayat|Hud 11:122]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 11:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A122%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]
+  - Bentuk ayat: `الْمُنتَظِرِينَ`
+  - Makna pada ayat: orang-orang yang menunggu
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 10:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A20%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `الْمُنتَظِرِينَ`
+  - Makna pada ayat: orang-orang yang menunggu
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 10:102:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A15%29)
 
 ## Pertanyaan terbuka
 

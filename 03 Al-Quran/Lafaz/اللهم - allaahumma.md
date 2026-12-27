@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "ya Allah"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `مَّ` (segmen QAC VOC)
   - Morfologi QAC: `PN – accusative proper noun → Allah ; VOC – vocative suffix ; لفظ الجلالة منصوب`
   - Sumber: [QAC 39:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]
+  - Bentuk ayat: `اللَّهُمَّ`
+  - Makna pada ayat: ya Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; VOC – vocative suffix ; لفظ الجلالة منصوب
+  - Imbuhan: `مَّ` (segmen QAC VOC)
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; VOC – vocative suffix ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +230,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 16:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A2%29)
 
 ## Pertanyaan terbuka
 

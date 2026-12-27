@@ -7,6 +7,7 @@ meaning: "pelindung/penyelamat"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
   - Sumber: [QAC 11:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `عَاصِمٍ ۖ`
+  - Makna pada ayat: seorang pelindung
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 10:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A14%29)
 
 ## Pertanyaan terbuka
 

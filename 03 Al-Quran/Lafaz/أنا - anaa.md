@@ -56,6 +56,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -465,6 +468,29 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 12:51:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 10:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan saya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 10:90:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 10:108:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A20%29)
 
 ## Pertanyaan terbuka
 

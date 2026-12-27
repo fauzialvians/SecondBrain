@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أنهم - 16-109#Teks ayat|An-Nahl 16:109]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 12:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 10:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A10%29)
 
 ## Pertanyaan terbuka
 

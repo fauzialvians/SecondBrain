@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `يَكْتُبُونَ`
+  - Makna pada ayat: mereka menulis
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:21:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A20%29)
 
 ## Pertanyaan terbuka
 

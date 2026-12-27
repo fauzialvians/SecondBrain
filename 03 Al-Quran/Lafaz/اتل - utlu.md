@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 18:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `۞ وَاتْلُ`
+  - Makna pada ayat: dan bacakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 10:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A1%29)
 
 ## Pertanyaan terbuka
 

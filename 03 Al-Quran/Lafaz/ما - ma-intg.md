@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -502,6 +503,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
   - Sumber: [QAC 14:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 10:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A1%29)
 
 ## Pertanyaan terbuka
 

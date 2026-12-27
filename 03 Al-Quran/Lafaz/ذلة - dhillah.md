@@ -7,6 +7,8 @@ meaning: "kehinaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 70:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]
+  - Bentuk ayat: `ذِلَّةٌ ۚ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 10:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `ذِلَّةٌ ۖ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 10:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

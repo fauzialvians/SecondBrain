@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +213,29 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
   - Sumber: [QAC 11:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A14%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 10:72:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A72%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]
+  - Bentuk ayat: `مُّسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 10:84:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 10:90:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A27%29)
 
 ## Pertanyaan terbuka
 

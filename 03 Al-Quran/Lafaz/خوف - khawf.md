@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 13:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: khawatir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 10:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `خَوْفٍ`
+  - Makna pada ayat: rasa takut
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A9%29)
 
 ## Pertanyaan terbuka
 

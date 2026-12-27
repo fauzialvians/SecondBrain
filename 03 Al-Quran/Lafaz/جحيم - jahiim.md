@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا من هو - 37-163#Teks ayat|As-Saffat 37:163]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وبرزت الجحيم للغاوين - 26-91#Teks ayat|Ash-Shu'ara 26:91]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +234,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 22:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 9:113:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A113%3A20%29)
 
 ## Pertanyaan terbuka
 

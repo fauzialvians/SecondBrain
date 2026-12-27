@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال لو أن - 11-80#Teks ayat|Hud 11:80]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -363,6 +364,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 11:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]
+  - Bentuk ayat: `الشَّدِيدَ`
+  - Makna pada ayat: keras/berat
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 10:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A70%3A10%29)
 
 ## Pertanyaan terbuka
 

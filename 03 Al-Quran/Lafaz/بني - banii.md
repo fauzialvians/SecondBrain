@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +272,28 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `بِبَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 10:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `بَنُو`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 10:90:23](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 10:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,22 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 13:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]
+  - Bentuk ayat: `وَأُمِرْتُ`
+  - Makna pada ayat: dan aku diperintah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 10:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A72%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `وَأُمِرْتُ`
+  - Makna pada ayat: dan aku diperintahkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 10:104:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A22%29)
 
 ## Pertanyaan terbuka
 

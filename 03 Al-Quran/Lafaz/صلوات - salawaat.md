@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "صَلَوَات"
 root: "[[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "salat-salat"
+meaning: "salat-salat; doa-doa"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** صَلَوَات
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** salat-salat
+> **Arti ringkas:** salat-salat; doa-doa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun → Synagogue ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:40:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `وَصَلَوَاتِ`
+  - Makna pada ayat: dan salawat/doa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:99:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A14%29)
 
 ## Pertanyaan terbuka
 

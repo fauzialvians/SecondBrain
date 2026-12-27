@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما يؤمن أكثرهم - 12-106#Teks ayat|Yusuf 12:106]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يؤمن - 10-40#Teks ayat|Yunus 10:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 11:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `يُؤْمِنُ`
+  - Makna pada ayat: ia beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ومنهم من يؤمن - 10-40#Teks ayat|Yunus 10:40]]
+  - Bentuk ayat: `يُؤْمِنُ`
+  - Makna pada ayat: ia beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ومنهم من يؤمن - 10-40#Teks ayat|Yunus 10:40]]
+  - Bentuk ayat: `يُؤْمِنُ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A40%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/كذلك حقت كلمت - 10-33#Teks ayat|Yunus 10:33]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين حقت - 10-96#Teks ayat|Yunus 10:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +173,28 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 11:119:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `كَلِمَةٌ`
+  - Makna pada ayat: kalimat/ketetapan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 10:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/كذلك حقت كلمت - 10-33#Teks ayat|Yunus 10:33]]
+  - Bentuk ayat: `كَلِمَتُ`
+  - Makna pada ayat: beberapa kalimat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين حقت - 10-96#Teks ayat|Yunus 10:96]]
+  - Bentuk ayat: `كَلِمَتُ`
+  - Makna pada ayat: beberapa kalimat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A96%3A5%29)
 
 ## Pertanyaan terbuka
 

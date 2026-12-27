@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) verbal noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 16:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `بِإِحْسَانٍ`
+  - Makna pada ayat: dengan baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 9:100:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A8%29)
 
 ## Pertanyaan terbuka
 

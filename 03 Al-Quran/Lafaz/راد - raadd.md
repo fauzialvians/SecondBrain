@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang mengembalikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اللام لام التوكيد ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `رَادَّ`
+  - Makna pada ayat: menolak
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 10:107:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A14%29)
 
 ## Pertanyaan terbuka
 

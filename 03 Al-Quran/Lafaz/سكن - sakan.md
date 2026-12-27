@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "سَكَن"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "tempat tinggal"
+meaning: "tempat tinggal; ketenteraman"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** سَكَن
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** tempat tinggal
+> **Arti ringkas:** tempat tinggal; ketenteraman
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 16:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `سَكَنٌ`
+  - Makna pada ayat: ketentraman
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ويقولون متى هذا - 21-38#Teks ayat|Al-Anbiya 21:38]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون متى هذا - 10-48#Teks ayat|Yunus 10:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 17:51:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون متى هذا - 10-48#Teks ayat|Yunus 10:48]]
+  - Bentuk ayat: `مَتَىٰ`
+  - Makna pada ayat: bilakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 10:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A48%3A2%29)
 
 ## Pertanyaan terbuka
 

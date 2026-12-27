@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "membenarkan/pembenar"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form II) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 12:111:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `تَصْدِيقَ`
+  - Makna pada ayat: ia membenarkan
+  - Fungsi gramatikal: N – accusative masculine (form II) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 10:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "سُلْطَان"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kekuasaan"
+meaning: "kekuasaan; hujah/keterangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/هلك عني سلطانيه - 69-29#Teks ayat|Al-Haqqah 69:29]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -44,7 +45,7 @@ cssclasses:
 > **Lafaz:** سُلْطَان
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kekuasaan
+> **Arti ringkas:** kekuasaan; hujah/keterangan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -306,6 +307,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 12:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `سُلْطَانٍ`
+  - Makna pada ayat: hujjah/keterangan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:68:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A18%29)
 
 ## Pertanyaan terbuka
 

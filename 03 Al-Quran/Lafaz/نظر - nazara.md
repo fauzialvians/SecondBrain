@@ -7,6 +7,7 @@ meaning: "dia memperhatikan/memikirkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم نظر - 74-21#Teks ayat|Al-Muddaththir 74:21]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 37:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `نَّظَرَ`
+  - Makna pada ayat: memandang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:127:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 11
+
+- [[03 Al-Quran/Surah/009 At-Tawbah|9 At-Tawbah]] (ayat 93–129) · [[03 Al-Quran/Surah/010 Yunus|10 Yunus]] · [[03 Al-Quran/Surah/011 Hud|11 Hud]] (ayat 1–5)
+
 ### Juz 12
 
 - [[03 Al-Quran/Surah/011 Hud|11 Hud]] (ayat 6–123) · [[03 Al-Quran/Surah/012 Yusuf|12 Yusuf]] (ayat 1–52)

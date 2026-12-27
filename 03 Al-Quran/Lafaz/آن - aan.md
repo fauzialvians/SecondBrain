@@ -7,6 +7,8 @@ meaning: "sekarang"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 12:51:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]
+  - Bentuk ayat: `آلْآنَ`
+  - Makna pada ayat: apakah sekarang
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – accusative time adverb ; الهمزة همزة استفهام ; ظرف زمان منصوب
+  - Imbuhan: `آ` (segmen QAC INTG), `لْآ` (artikel penentu isim)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – accusative time adverb ; الهمزة همزة استفهام ; ظرف زمان منصوب`
+  - Sumber: [QAC 10:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]
+  - Bentuk ayat: `آلْآنَ`
+  - Makna pada ayat: apakah sekarang
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – accusative time adverb ; الهمزة همزة استفهام ; ظرف زمان منصوب
+  - Imbuhan: `آ` (segmen QAC INTG), `لْآ` (artikel penentu isim)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – accusative time adverb ; الهمزة همزة استفهام ; ظرف زمان منصوب`
+  - Sumber: [QAC 10:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A91%3A1%29)
 
 ## Pertanyaan terbuka
 

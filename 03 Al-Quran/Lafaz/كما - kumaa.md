@@ -7,6 +7,7 @@ meaning: "kamu berdua"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 28:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]
+  - Bentuk ayat: `لَكُمَا`
+  - Makna pada ayat: bagi kamu berdua
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]
+  - Bentuk ayat: `لَكُمَا`
+  - Makna pada ayat: bagi kamu berdua
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 10:78:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A15%29)
 
 ## Pertanyaan terbuka
 

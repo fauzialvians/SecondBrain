@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 11:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `يُوحَىٰ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 10:15:30](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A30%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]
+  - Bentuk ayat: `يُوحَىٰ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 10:109:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,7 +156,40 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 11:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A21%29)
 
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `تَكُونُ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]
+  - Bentuk ayat: `وَتَكُونَ`
+  - Makna pada ayat: dan adalah/jadilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 10:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]
+  - Bentuk ayat: `لِتَكُونَ`
+  - Makna pada ayat: supaya kamu adalah/jadi
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 10:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]
+  - Bentuk ayat: `فَتَكُونَ`
+  - Makna pada ayat: maka kamu adalah/jadi
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
+  - Sumber: [QAC 10:95:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A8%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `وَتَكُونَ` (10:78:8) sebagai orang kedua maskulin tunggal, sedangkan gloss dan terjemahan Kemenag mengaitkannya dengan “bagi kamu berdua”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

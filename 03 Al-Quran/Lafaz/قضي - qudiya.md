@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وقيل يا أرض ابلعي - 11-44#Teks ayat|Hud 11:44]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +142,39 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 12:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `لَقُضِيَ`
+  - Makna pada ayat: pasti diputus/diakhiri
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 10:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `لَقُضِيَ`
+  - Makna pada ayat: pasti telah diputuskan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 10:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]
+  - Bentuk ayat: `قُضِيَ`
+  - Makna pada ayat: diputuskan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 10:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]
+  - Bentuk ayat: `وَقُضِيَ`
+  - Makna pada ayat: dan diberi keputusan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 10:54:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A16%29)
 
 ## Pertanyaan terbuka
 

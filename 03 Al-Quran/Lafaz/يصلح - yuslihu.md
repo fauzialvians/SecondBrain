@@ -7,6 +7,7 @@ meaning: "memperbaiki"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/سيهديهم ويصلح بالهم - 47-5#Teks ayat|Muhammad 47:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 33:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]
+  - Bentuk ayat: `يُصْلِحُ`
+  - Makna pada ayat: membiarkan berhasil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:81:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A81%3A15%29)
 
 ## Pertanyaan terbuka
 

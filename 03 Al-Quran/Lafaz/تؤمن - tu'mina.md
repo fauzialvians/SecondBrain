@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "تُؤْمِنَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia beriman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُؤْمِنَ — tu'mina
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُؤْمِنَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia beriman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُؤْمِنَ  
+**Transliterasi:** tu'mina  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]
+  - Bentuk ayat: `تُؤْمِنَ`
+  - Makna pada ayat: dia beriman
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 10:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

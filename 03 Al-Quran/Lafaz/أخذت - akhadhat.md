@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,7 +113,16 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 11:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A11%29)
 
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `أَخَذَتِ`
+  - Makna pada ayat: menampakkan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:24:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A19%29)
+
 ## Pertanyaan terbuka
+
+- Gloss Quran.com untuk `أَخَذَتِ` (10:24:19) adalah “menampakkan”, sedangkan terjemahan Kemenag memakai “telah sempurna”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 
