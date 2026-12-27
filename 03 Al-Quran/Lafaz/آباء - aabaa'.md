@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأتوا بآبائنا إن - 44-36#Teks ayat|Ad-Dukhan 44:36]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +124,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]
+  - Bentuk ayat: `آبَاءَهُمْ`
+  - Makna pada ayat: bapak-bapak mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:69:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A69%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]
+  - Bentuk ayat: `آبَائِكُمُ`
+  - Makna pada ayat: bapak-bapak kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:126:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A126%3A4%29)
 
 ## Pertanyaan terbuka
 

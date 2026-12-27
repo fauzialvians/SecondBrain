@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +196,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 41:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `لَّهَا ۚ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A71%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 38:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A15%3A8%29)
 
 ## Pertanyaan terbuka
 

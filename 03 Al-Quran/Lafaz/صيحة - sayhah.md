@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ما ينظرون إلا - 36-49#Teks ayat|Ya-Sin 36:49]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +63,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 50:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]
+  - Bentuk ayat: `صَيْحَةً`
+  - Makna pada ayat: suara keras
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ما ينظرون إلا - 36-49#Teks ayat|Ya-Sin 36:49]]
+  - Bentuk ayat: `صَيْحَةً`
+  - Makna pada ayat: teriakan/suara keras
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]
+  - Bentuk ayat: `صَيْحَةً`
+  - Makna pada ayat: teriakan/suara keras
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]
+  - Bentuk ayat: `صَيْحَةً`
+  - Makna pada ayat: suara keras/teriakan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 38:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A15%3A5%29)
 
 ## Pertanyaan terbuka
 

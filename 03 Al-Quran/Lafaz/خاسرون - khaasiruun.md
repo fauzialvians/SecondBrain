@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد أوحي إليك - 39-65#Teks ayat|Az-Zumar 39:65]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 41:25:25](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A25%3A25%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 39:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A8%29)
 
 ## Pertanyaan terbuka
 

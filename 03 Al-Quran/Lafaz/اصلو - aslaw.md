@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "masukilah api"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/اصلوها اليوم بما - 36-64#Teks ayat|Ya-Sin 36:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 52:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/اصلوها اليوم بما - 36-64#Teks ayat|Ya-Sin 36:64]]
+  - Bentuk ayat: `اصْلَوْهَا`
+  - Makna pada ayat: masuklah ke dalamnya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A64%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "bapak-bapak; para leluhur/nenek moyang"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 56:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]
+  - Bentuk ayat: `أَوَآبَاؤُنَا`
+  - Makna pada ayat: atau bapak-bapak kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kamu mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ثم جعلناك على - 45-18#Teks ayat|Al-Jathiyah 45:18]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 45:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `تَتَّبِعِ`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 38:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A12%29)
 
 ## Pertanyaan terbuka
 

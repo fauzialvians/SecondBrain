@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang memenuhi"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فمالئون منها البطون - 56-53#Teks ayat|Al-Waqi'ah 56:53]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural active participle ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 56:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]
+  - Bentuk ayat: `فَمَالِئُونَ`
+  - Makna pada ayat: maka mereka memenuhi
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; N – nominative masculine plural active participle ; الفاء عاطفة ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; N – nominative masculine plural active participle ; الفاء عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 37:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A66%3A4%29)
 
 ## Pertanyaan terbuka
 

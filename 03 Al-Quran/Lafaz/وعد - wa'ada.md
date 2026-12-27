@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 48:29:45](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A45%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]
+  - Bentuk ayat: `وَعَدَ`
+  - Makna pada ayat: dijanjikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

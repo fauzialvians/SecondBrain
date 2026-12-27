@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 41:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]
+  - Bentuk ayat: `بَاطِلًا ۚ`
+  - Makna pada ayat: batil/palsu/sia-sia
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 38:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A7%29)
 
 ## Pertanyaan terbuka
 

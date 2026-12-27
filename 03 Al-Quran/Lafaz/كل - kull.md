@@ -82,6 +82,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/والطير محشورة كل - 38-19#Teks ayat|Sad 38:19]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/والشياطين كل بناء - 38-37#Teks ayat|Sad 38:37]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -703,6 +717,117 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 41:39:20](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A20%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: setiap mereka
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]
+  - Bentuk ayat: `كُلَّهَا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]
+  - Bentuk ayat: `وَكُلٌّ`
+  - Makna pada ayat: dan masing-masing
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A40%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan/tentang segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 36:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 36:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: semua itu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/والطير محشورة كل - 38-19#Teks ayat|Sad 38:19]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: masing-masing/semuanya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/والشياطين كل بناء - 38-37#Teks ayat|Sad 38:37]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 38:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]
+  - Bentuk ayat: `وَكُلٌّ`
+  - Makna pada ayat: dan semuanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 38:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]
+  - Bentuk ayat: `كُلُّهُمْ`
+  - Makna pada ayat: semua mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 39:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

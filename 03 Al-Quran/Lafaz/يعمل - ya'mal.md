@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 65:11:19](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A19%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]
+  - Bentuk ayat: `فَلْيَعْمَلِ`
+  - Makna pada ayat: maka hendaklah berusaha
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 37:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A61%3A3%29)
 
 ## Pertanyaan terbuka
 

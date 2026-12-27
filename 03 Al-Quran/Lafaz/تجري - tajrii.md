@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +148,27 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 45:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: berjalan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 36:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir berhembus
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 38:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A11%29)
 
 ## Pertanyaan terbuka
 

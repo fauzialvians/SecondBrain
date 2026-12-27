@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فإذا سويته ونفخت - 38-72#Teks ayat|Sad 38:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 40:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فإذا سويته ونفخت - 38-72#Teks ayat|Sad 38:72]]
+  - Bentuk ayat: `رُّوحِي`
+  - Makna pada ayat: roh-Ku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A72%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tiga"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 77:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `ثَلَاثٍ ۚ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:6:25](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A25%29)
 
 ## Pertanyaan terbuka
 

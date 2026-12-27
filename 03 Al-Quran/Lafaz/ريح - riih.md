@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 41:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]
+  - Bentuk ayat: `الرِّيحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 38:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A36%3A3%29)
 
 ## Pertanyaan terbuka
 

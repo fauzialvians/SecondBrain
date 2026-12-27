@@ -7,6 +7,8 @@ meaning: "kedustaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]
+  - Bentuk ayat: `أَئِفْكًا`
+  - Makna pada ayat: apakah kebohongan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – accusative masculine indefinite noun ; الهمزة همزة استفهام ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – accusative masculine indefinite noun ; الهمزة همزة استفهام ; اسم منصوب`
+  - Sumber: [QAC 37:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A86%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]
+  - Bentuk ayat: `إِفْكِهِمْ`
+  - Makna pada ayat: kebohongan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:151:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A151%3A4%29)
 
 ## Pertanyaan terbuka
 

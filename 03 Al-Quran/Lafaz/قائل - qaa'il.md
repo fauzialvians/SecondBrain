@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "قَائِل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قول|قول]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "seorang yang berkata"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَائِل — qaa'il
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَائِل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** seorang yang berkata
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَائِل  
+**Transliterasi:** qaa'il  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]
+  - Bentuk ayat: `قَائِلٌ`
+  - Makna pada ayat: seorang yang berkata
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A51%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

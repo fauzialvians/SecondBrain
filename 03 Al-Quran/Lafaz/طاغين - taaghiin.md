@@ -7,6 +7,7 @@ meaning: "orang-orang yang melampui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/للطاغين مآبا - 78-22#Teks ayat|An-Naba 78:22]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/قالوا يا ويلنا إنا - 68-31#Teks ayat|Al-Qalam 68:31]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 68:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]
+  - Bentuk ayat: `لِلطَّاغِينَ`
+  - Makna pada ayat: bagi orang-orang yang durhaka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 38:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A55%3A3%29)
 
 ## Pertanyaan terbuka
 

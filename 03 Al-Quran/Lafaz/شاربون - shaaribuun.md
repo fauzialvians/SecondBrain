@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون عليه من - 56-54#Teks ayat|Al-Waqi'ah 56:54]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون شرب الهيم - 56-55#Teks ayat|Al-Waqi'ah 56:55]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بيضاء لذة للشاربين - 37-46#Teks ayat|As-Saffat 37:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 47:15:22](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A22%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بيضاء لذة للشاربين - 37-46#Teks ayat|As-Saffat 37:46]]
+  - Bentuk ayat: `لِّلشَّارِبِينَ`
+  - Makna pada ayat: bagi orang-orang yang meminum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 37:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

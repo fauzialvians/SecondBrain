@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat|Adh-Dhariyat 51:5]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat|Adh-Dhariyat 51:22]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا ما توعدون - 38-53#Teks ayat|Sad 38:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 41:30:19](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A19%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: kamu diancam
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 36:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا ما توعدون - 38-53#Teks ayat|Sad 38:53]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: yang kamu dijanjikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 38:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A53%3A3%29)
 
 ## Pertanyaan terbuka
 

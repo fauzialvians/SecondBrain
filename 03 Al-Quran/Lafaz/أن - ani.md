@@ -9,6 +9,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن لا يدخلنها - 68-24#Teks ayat|Al-Qalam 68:24]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وناديناه أن يا إبراهيم - 37-104#Teks ayat|As-Saffat 37:104]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +69,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INT – particle of interpretation ; الواو عاطفة ; حرف تفسير`
   - Sumber: [QAC 44:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 36:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]
+  - Bentuk ayat: `وَأَنِ`
+  - Makna pada ayat: dan hendaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INT – particle of interpretation ; الواو عاطفة ; حرف تفسير
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INT – particle of interpretation ; الواو عاطفة ; حرف تفسير`
+  - Sumber: [QAC 36:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وناديناه أن يا إبراهيم - 37-104#Teks ayat|As-Saffat 37:104]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 37:104:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A104%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 38:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

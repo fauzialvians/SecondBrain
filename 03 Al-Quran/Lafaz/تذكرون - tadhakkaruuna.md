@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أفلا تذكرون - 37-155#Teks ayat|As-Saffat 37:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:23:24](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A24%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أفلا تذكرون - 37-155#Teks ayat|As-Saffat 37:155]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu ingat/memikirkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:155:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A155%3A2%29)
 
 ## Pertanyaan terbuka
 

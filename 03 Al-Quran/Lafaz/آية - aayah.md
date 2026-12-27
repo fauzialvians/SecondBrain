@@ -12,6 +12,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الليل - 36-37#Teks ayat|Ya-Sin 36:37]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +101,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 40:78:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A20%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]
+  - Bentuk ayat: `وَآيَةٌ`
+  - Makna pada ayat: dan suatu tanda
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الليل - 36-37#Teks ayat|Ya-Sin 36:37]]
+  - Bentuk ayat: `وَآيَةٌ`
+  - Makna pada ayat: dan suatu tanda
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]
+  - Bentuk ayat: `وَآيَةٌ`
+  - Makna pada ayat: dan suatu tanda
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]
+  - Bentuk ayat: `آيَةٍ`
+  - Makna pada ayat: suatu tanda
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A14%3A3%29)
 
 ## Pertanyaan terbuka
 

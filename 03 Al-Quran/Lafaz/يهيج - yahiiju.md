@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia menjadi kering"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:20:20](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A20%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `يَهِيجُ`
+  - Makna pada ayat: menjadi kering
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:21:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A20%29)
 
 ## Pertanyaan terbuka
 

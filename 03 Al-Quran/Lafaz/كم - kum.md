@@ -80,6 +80,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-25#Teks ayat|As-Saffat 37:25]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-92#Teks ayat|As-Saffat 37:92]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أم لكم سلطان - 37-156#Teks ayat|As-Saffat 37:156]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -795,6 +804,78 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 41:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]
+  - Bentuk ayat: `لَكُم`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-25#Teks ayat|As-Saffat 37:25]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-92#Teks ayat|As-Saffat 37:92]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:154:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A154%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أم لكم سلطان - 37-156#Teks ayat|As-Saffat 37:156]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:156:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A156%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `بِكُمْ ۖ`
+  - Makna pada ayat: dengan/untuk kalian
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 38:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `لَكُم`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 39:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `لَكُمْ ۗ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 39:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A14%29)
 
 ## Pertanyaan terbuka
 

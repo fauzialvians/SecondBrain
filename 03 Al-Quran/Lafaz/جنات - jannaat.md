@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -261,6 +264,28 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural noun → Garden of Eden ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural noun → Garden of Eden ; اسم منصوب`
   - Sumber: [QAC 40:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: kebun-kebun
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – accusative feminine plural noun → Garden of Eden ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun → Garden of Eden ; اسم منصوب`
+  - Sumber: [QAC 38:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A50%3A1%29)
 
 ## Pertanyaan terbuka
 

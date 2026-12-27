@@ -29,6 +29,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قل نعم وأنتم - 37-18#Teks ayat|As-Saffat 37:18]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما أنتم عليه - 37-162#Teks ayat|As-Saffat 37:162]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أنتم عنه معرضون - 38-68#Teks ayat|Sad 38:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +243,63 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 40:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 36:47:20](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A47%3A20%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 36:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قل نعم وأنتم - 37-18#Teks ayat|As-Saffat 37:18]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 37:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 37:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما أنتم عليه - 37-162#Teks ayat|As-Saffat 37:162]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 37:162:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A162%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 38:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 38:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أنتم عنه معرضون - 38-68#Teks ayat|Sad 38:68]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 38:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A68%3A1%29)
 
 ## Pertanyaan terbuka
 

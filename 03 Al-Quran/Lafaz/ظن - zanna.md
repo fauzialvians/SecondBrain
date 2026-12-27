@@ -7,6 +7,7 @@ meaning: "dia menyangka"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وظن أنه الفراق - 75-28#Teks ayat|Al-Qiyamah 75:28]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 75:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `وَظَنَّ`
+  - Makna pada ayat: dan mengira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 38:24:24](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A24%29)
 
 ## Pertanyaan terbuka
 

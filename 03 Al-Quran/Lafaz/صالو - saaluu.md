@@ -6,6 +6,7 @@ part_of_speech: "partisip aktif jamak maskulin (QAC POS N)"
 meaning: "orang-orang yang masuk dan berada dalam api"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم إنهم لصالو - 83-16#Teks ayat|Al-Mutaffifin 83:16]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 83:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]
+  - Bentuk ayat: `صَالُو`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 38:59:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A59%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang durhaka"
 occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإن الفجار لفي - 82-14#Teks ayat|Al-Infitar 82:14]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-7#Teks ayat|Al-Mutaffifin 83:7]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 83:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]
+  - Bentuk ayat: `كَالْفُجَّارِ`
+  - Makna pada ayat: seperti orang-orang yang durhaka
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 38:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A13%29)
 
 ## Pertanyaan terbuka
 

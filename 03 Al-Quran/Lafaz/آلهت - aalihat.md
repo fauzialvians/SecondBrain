@@ -10,6 +10,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واتخذوا من دون - 36-74#Teks ayat|Ya-Sin 36:74]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +86,57 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واتخذوا من دون - 36-74#Teks ayat|Ya-Sin 36:74]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]
+  - Bentuk ayat: `آلِهَتِنَا`
+  - Makna pada ayat: tuhan-tuhan kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:86:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A86%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]
+  - Bentuk ayat: `آلِهَتِهِمْ`
+  - Makna pada ayat: berhala-berhala mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A91%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]
+  - Bentuk ayat: `الْآلِهَةَ`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 38:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]
+  - Bentuk ayat: `آلِهَتِكُمْ ۖ`
+  - Makna pada ayat: tuhan-tuhan kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A6%3A8%29)
 
 ## Pertanyaan terbuka
 

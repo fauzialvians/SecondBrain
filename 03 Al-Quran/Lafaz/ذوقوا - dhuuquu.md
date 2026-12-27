@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/يوم يسحبون في - 54-48#Teks ayat|Al-Qamar 54:48]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]
+  - Bentuk ayat: `ذُوقُوا`
+  - Makna pada ayat: rasakanlah olehmu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A24%3A10%29)
 
 ## Pertanyaan terbuka
 

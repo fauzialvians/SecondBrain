@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما كذب الفؤاد - 53-11#Teks ayat|An-Najm 53:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 39:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 39:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A25%3A1%29)
 
 ## Pertanyaan terbuka
 

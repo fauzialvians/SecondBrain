@@ -7,6 +7,7 @@ meaning: "berilah kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]
+  - Bentuk ayat: `فَبَشِّرْ`
+  - Makna pada ayat: maka sampaikan berita gembira
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 39:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A17%3A11%29)
 
 ## Pertanyaan terbuka
 

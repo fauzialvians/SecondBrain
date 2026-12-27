@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "samping"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]
+  - Bentuk ayat: `جَانِبٍ`
+  - Makna pada ayat: penjuru
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 37:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A8%3A9%29)
 
 ## Pertanyaan terbuka
 

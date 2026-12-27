@@ -7,6 +7,7 @@ meaning: "dengan ukuran"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/قوارير من فضة - 76-16#Teks ayat|Al-Insan 76:16]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 41:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `تَقْدِيرُ`
+  - Makna pada ayat: ketetapan
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 36:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A6%29)
 
 ## Pertanyaan terbuka
 

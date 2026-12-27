@@ -54,6 +54,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وآتيناهما الكتاب المستبين - 37-117#Teks ayat|As-Saffat 37:117]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -504,6 +510,55 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 41:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وآتيناهما الكتاب المستبين - 37-117#Teks ayat|As-Saffat 37:117]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 37:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A117%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]
+  - Bentuk ayat: `بِكِتَابِكُمْ`
+  - Makna pada ayat: dengan kitabmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:157:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A157%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab/Al Quran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 39:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `كِتَابًا`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 39:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

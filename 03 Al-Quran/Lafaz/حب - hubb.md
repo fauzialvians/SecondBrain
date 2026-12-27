@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وتحبون المال حبا - 89-20#Teks ayat|Al-Fajr 89:20]]"
   - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 76:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `حُبَّ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 38:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

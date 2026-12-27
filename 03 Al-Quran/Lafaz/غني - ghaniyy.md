@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 47:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A18%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `غَنِيٌّ`
+  - Makna pada ayat: Maha Kaya/tidak membutuhkan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 39:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

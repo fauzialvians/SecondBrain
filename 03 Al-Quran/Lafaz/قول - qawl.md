@@ -27,6 +27,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8#Teks ayat|Adh-Dhariyat 51:8]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فحق علينا قول - 37-31#Teks ayat|As-Saffat 37:31]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +238,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 41:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan/kata
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 36:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]
+  - Bentuk ayat: `الْقَوْلُ`
+  - Makna pada ayat: perkataan/azab
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 36:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]
+  - Bentuk ayat: `قَوْلُهُمْ ۘ`
+  - Makna pada ayat: perkataan mereka
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فحق علينا قول - 37-31#Teks ayat|As-Saffat 37:31]]
+  - Bentuk ayat: `قَوْلُ`
+  - Makna pada ayat: perkataan/putusan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 37:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]
+  - Bentuk ayat: `الْقَوْلَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 39:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

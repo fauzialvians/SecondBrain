@@ -7,6 +7,7 @@ meaning: "pemberi petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 40:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `هَادٍ`
+  - Makna pada ayat: seorang petunjuk/pemimpin
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 39:23:34](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A34%29)
 
 ## Pertanyaan terbuka
 

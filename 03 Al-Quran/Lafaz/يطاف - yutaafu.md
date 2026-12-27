@@ -7,6 +7,7 @@ meaning: "diedarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطاف عليهم بآنية - 76-15#Teks ayat|Al-Insan 76:15]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 43:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]
+  - Bentuk ayat: `يُطَافُ`
+  - Makna pada ayat: dikelilingkan/diedarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 37:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

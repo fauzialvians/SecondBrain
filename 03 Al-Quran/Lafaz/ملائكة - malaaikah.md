@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +171,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 41:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]
+  - Bentuk ayat: `الْمَلَائِكَةَ`
+  - Makna pada ayat: malaikat-malaikat
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:150:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A150%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]
+  - Bentuk ayat: `لِلْمَلَائِكَةِ`
+  - Makna pada ayat: kepada para malaikat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 38:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: Malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A73%3A2%29)
 
 ## Pertanyaan terbuka
 

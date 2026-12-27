@@ -7,6 +7,7 @@ meaning: "mereka berhadap-hadapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/متكئين عليها متقابلين - 56-16#Teks ayat|Al-Waqi'ah 56:16]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/على سرر متقابلين - 37-44#Teks ayat|As-Saffat 37:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
   - Sumber: [QAC 44:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/على سرر متقابلين - 37-44#Teks ayat|As-Saffat 37:44]]
+  - Bentuk ayat: `مُّتَقَابِلِينَ`
+  - Makna pada ayat: mereka berhadap-hadapan
+  - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A44%3A3%29)
 
 ## Pertanyaan terbuka
 

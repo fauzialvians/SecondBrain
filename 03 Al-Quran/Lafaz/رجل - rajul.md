@@ -7,6 +7,7 @@ meaning: "seorang laki-laki"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `رَّجُلًا`
+  - Makna pada ayat: seorang laki-laki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 39:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `وَرَجُلًا`
+  - Makna pada ayat: dan seorang laki-laki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 39:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `لِّرَجُلٍ`
+  - Makna pada ayat: kepunyaan seorang laki-laki
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 39:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A10%29)
 
 ## Pertanyaan terbuka
 

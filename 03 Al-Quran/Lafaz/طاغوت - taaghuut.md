@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "طَاغُوت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طغي|طغي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "taghut"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
+cssclasses:
+  - arabic-note
+---
+
+# طَاغُوت — taaghuut
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** طَاغُوت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طغي|طغي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** taghut
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** طَاغُوت  
+**Transliterasi:** taaghuut  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طغي|طغي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]
+  - Bentuk ayat: `الطَّاغُوتَ`
+  - Makna pada ayat: taghut
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 39:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A17%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طغي|طغي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

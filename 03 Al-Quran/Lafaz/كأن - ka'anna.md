@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/كأنهن الياقوت والمرجان - 55-58#Teks ayat|Ar-Rahman 55:58]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/كأنهن بيض مكنون - 37-49#Teks ayat|As-Saffat 37:49]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +164,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»`
   - Sumber: [QAC 41:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A15%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/كأنهن بيض مكنون - 37-49#Teks ayat|As-Saffat 37:49]]
+  - Bentuk ayat: `كَأَنَّهُنَّ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine plural object pronoun ; حرف نصب من اخوات «ان» و«هن» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine plural object pronoun ; حرف نصب من اخوات «ان» و«هن» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 37:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]
+  - Bentuk ayat: `كَأَنَّهُ`
+  - Makna pada ayat: seakan-akan seperti
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 37:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A65%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -133,6 +133,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الليل - 36-37#Teks ayat|Ya-Sin 36:37]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-45#Teks ayat|Ya-Sin 36:45]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فإذا سويته ونفخت - 38-72#Teks ayat|Sad 38:72]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -1172,6 +1189,147 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 41:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الليل - 36-37#Teks ayat|Ya-Sin 36:37]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 36:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-45#Teks ayat|Ya-Sin 36:45]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 36:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 36:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
+  - Sumber: [QAC 36:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 36:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 36:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
+  - Sumber: [QAC 36:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 36:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A82%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 37:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 37:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]
+  - Bentuk ayat: `أَإِذَا`
+  - Makna pada ayat: apakah bila
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
+  - Sumber: [QAC 37:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 37:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]
+  - Bentuk ayat: `أَإِذَا`
+  - Makna pada ayat: apakah bila
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
+  - Sumber: [QAC 37:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 37:177:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A177%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فإذا سويته ونفخت - 38-72#Teks ayat|Sad 38:72]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 38:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `۞ وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 39:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 39:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A10%29)
 
 ## Pertanyaan terbuka
 

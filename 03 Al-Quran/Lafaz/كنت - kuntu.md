@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 39:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]
+  - Bentuk ayat: `لَكُنتُ`
+  - Makna pada ayat: pastilah aku adalah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `لَ` (penanda taukid), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 37:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A57%3A4%29)
 
 ## Pertanyaan terbuka
 

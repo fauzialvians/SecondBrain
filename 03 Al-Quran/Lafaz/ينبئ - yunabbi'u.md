@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 62:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `فَيُنَبِّئُكُم`
+  - Makna pada ayat: lalu Dia menerangkan kepadamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A24%29)
 
 ## Pertanyaan terbuka
 

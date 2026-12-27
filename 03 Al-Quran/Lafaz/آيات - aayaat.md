@@ -64,6 +64,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -605,6 +607,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayatnya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

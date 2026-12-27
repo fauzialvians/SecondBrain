@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فجعلناه في قرار - 77-21#Teks ayat|Al-Mursalat 77:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `الْقَرَارُ`
+  - Makna pada ayat: tempat menetap/tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 38:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A11%29)
 
 ## Pertanyaan terbuka
 

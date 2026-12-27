@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا له من - 43-15#Teks ayat|Az-Zukhruf 43:15]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]
+  - Bentuk ayat: `وَجَعَلُوا`
+  - Makna pada ayat: dan mereka menjadikan/adakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:158:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A158%3A1%29)
 
 ## Pertanyaan terbuka
 

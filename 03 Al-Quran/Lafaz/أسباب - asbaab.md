@@ -7,6 +7,7 @@ meaning: "pintu-pintu"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم لهم ملك - 38-10#Teks ayat|Sad 38:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 40:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم لهم ملك - 38-10#Teks ayat|Sad 38:10]]
+  - Bentuk ayat: `الْأَسْبَابِ`
+  - Makna pada ayat: jalan/tangga-tangga
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

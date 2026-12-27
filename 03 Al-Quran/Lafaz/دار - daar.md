@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 41:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: rumah/kampung
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 38:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A46%3A5%29)
 
 ## Pertanyaan terbuka
 

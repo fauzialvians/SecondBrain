@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 42:23:25](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A23%3A25%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]
+  - Bentuk ayat: `وَحُسْنَ`
+  - Makna pada ayat: dan amat baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]
+  - Bentuk ayat: `وَحُسْنَ`
+  - Makna pada ayat: dan amat baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]
+  - Bentuk ayat: `لَحُسْنَ`
+  - Makna pada ayat: benar-benar baik
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 38:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

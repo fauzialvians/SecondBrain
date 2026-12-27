@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
   - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
   - Sumber: [QAC 67:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `أَمَّنْ`
+  - Makna pada ayat: apakah orang yang
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 39:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

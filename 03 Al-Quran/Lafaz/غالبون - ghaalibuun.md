@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "غَالِبُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/غلب|غلب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang menang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ونصرناهم فكانوا هم - 37-116#Teks ayat|As-Saffat 37:116]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]"
+cssclasses:
+  - arabic-note
+---
+
+# غَالِبُون — ghaalibuun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** غَالِبُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/غلب|غلب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang menang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** غَالِبُون  
+**Transliterasi:** ghaalibuun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/غلب|غلب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ونصرناهم فكانوا هم - 37-116#Teks ayat|As-Saffat 37:116]]
+  - Bentuk ayat: `الْغَالِبِينَ`
+  - Makna pada ayat: orang-orang yang menang
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 37:116:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A116%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]
+  - Bentuk ayat: `الْغَالِبُونَ`
+  - Makna pada ayat: yang mengalahkan/menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:173:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A173%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/غلب|غلب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

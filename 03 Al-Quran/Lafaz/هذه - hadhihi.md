@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,20 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 40:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 36:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/إن الذين يخشون - 67-12#Teks ayat|Al-Mulk 67:12]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 67:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `يَخْشَوْنَ`
+  - Makna pada ayat: (mereka) takut
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A12%29)
 
 ## Pertanyaan terbuka
 

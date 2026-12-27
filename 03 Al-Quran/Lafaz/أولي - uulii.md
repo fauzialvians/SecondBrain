@@ -11,6 +11,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +89,50 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 40:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]
+  - Bentuk ayat: `لِأُولِي`
+  - Makna pada ayat: bagi orang yang mempunyai
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 38:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 39:9:23](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A23%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 39:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `لِأُولِي`
+  - Makna pada ayat: bagi orang-orang yang mempunyai
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 39:21:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A30%29)
 
 ## Pertanyaan terbuka
 

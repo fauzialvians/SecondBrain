@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
   - Sumber: [QAC 45:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]
+  - Bentuk ayat: `بِالْمُجْرِمِينَ`
+  - Makna pada ayat: terhadap orang-orang yang berdosa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 37:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A34%3A4%29)
 
 ## Pertanyaan terbuka
 

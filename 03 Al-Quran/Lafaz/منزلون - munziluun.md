@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menurunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما أنزلنا على - 36-28#Teks ayat|Ya-Sin 36:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 56:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما أنزلنا على - 36-28#Teks ayat|Ya-Sin 36:28]]
+  - Bentuk ayat: `مُنزِلِينَ`
+  - Makna pada ayat: yang menurunkan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 36:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A28%3A13%29)
 
 ## Pertanyaan terbuka
 

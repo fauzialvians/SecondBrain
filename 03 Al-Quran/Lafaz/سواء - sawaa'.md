@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/خذوه فاعتلوه إلى - 44-47#Teks ayat|Ad-Dukhan 44:47]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +86,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 41:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]
+  - Bentuk ayat: `سَوَاءِ`
+  - Makna pada ayat: tengah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `سَوَاءِ`
+  - Makna pada ayat: sama/lurus
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 38:22:22](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "menghadap"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فأقبل بعضهم على - 68-30#Teks ayat|Al-Qalam 68:30]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وأقبل بعضهم على - 52-25#Teks ayat|At-Tur 52:25]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 52:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]
+  - Bentuk ayat: `وَأَقْبَلَ`
+  - Makna pada ayat: dan menghadap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]
+  - Bentuk ayat: `فَأَقْبَلَ`
+  - Makna pada ayat: Maka menghadap
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A50%3A1%29)
 
 ## Pertanyaan terbuka
 

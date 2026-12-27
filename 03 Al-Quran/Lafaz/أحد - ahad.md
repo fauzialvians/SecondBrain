@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +196,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]
+  - Bentuk ayat: `لِأَحَدٍ`
+  - Makna pada ayat: bagi seorang
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 38:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A10%29)
 
 ## Pertanyaan terbuka
 

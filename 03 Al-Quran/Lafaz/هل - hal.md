@@ -33,6 +33,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -282,6 +286,35 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
   - Sumber: [QAC 40:47:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A13%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah/maukah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 37:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]
+  - Bentuk ayat: `۞ وَهَلْ`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative particle ; الواو عاطفة ; حرف استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative particle ; الواو عاطفة ; حرف استفهام`
+  - Sumber: [QAC 38:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 39:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 39:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A11%29)
 
 ## Pertanyaan terbuka
 

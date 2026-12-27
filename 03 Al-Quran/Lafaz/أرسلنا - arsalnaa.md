@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأرسلناه إلى مائة - 37-147#Teks ayat|As-Saffat 37:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +216,23 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: Kami telah mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأرسلناه إلى مائة - 37-147#Teks ayat|As-Saffat 37:147]]
+  - Bentuk ayat: `وَأَرْسَلْنَاهُ`
+  - Makna pada ayat: dan Kami utus dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:147:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A147%3A1%29)
 
 ## Pertanyaan terbuka
 

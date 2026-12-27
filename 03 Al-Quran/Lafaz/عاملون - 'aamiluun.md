@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bekerja"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 41:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]
+  - Bentuk ayat: `الْعَامِلُونَ`
+  - Makna pada ayat: orang-orang yang bekerja
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

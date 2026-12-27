@@ -363,6 +363,97 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن إلهكم لواحد - 37-4#Teks ayat|As-Saffat 37:4]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقفوهم إنهم مسئولون - 37-24#Teks ayat|As-Saffat 37:24]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فحق علينا قول - 37-31#Teks ayat|As-Saffat 37:31]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأغويناكم إنا كنا - 37-32#Teks ayat|As-Saffat 37:32]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنكم لذائقو العذاب - 37-38#Teks ayat|As-Saffat 37:38]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/يقول أإنك لمن - 37-52#Teks ayat|As-Saffat 37:52]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا جعلناها فتنة - 37-63#Teks ayat|As-Saffat 37:63]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن لهم - 37-67#Teks ayat|As-Saffat 37:67]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن من شيعته - 37-83#Teks ayat|As-Saffat 37:83]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فقال إني سقيم - 37-89#Teks ayat|As-Saffat 37:89]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقال إني ذاهب - 37-99#Teks ayat|As-Saffat 37:99]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-106#Teks ayat|As-Saffat 37:106]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن إلياس لمن - 37-123#Teks ayat|As-Saffat 37:123]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنكم لتمرون عليهم - 37-137#Teks ayat|As-Saffat 37:137]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن يونس لمن - 37-139#Teks ayat|As-Saffat 37:139]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولد الله وإنهم - 37-152#Teks ayat|As-Saffat 37:152]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنكم وما تعبدون - 37-161#Teks ayat|As-Saffat 37:161]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن الصافون - 37-165#Teks ayat|As-Saffat 37:165]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن المسبحون - 37-166#Teks ayat|As-Saffat 37:166]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم لهم المنصورون - 37-172#Teks ayat|As-Saffat 37:172]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإنهم عندنا لمن - 38-47#Teks ayat|Sad 38:47]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هذا لرزقنا - 38-54#Teks ayat|Sad 38:54]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإن عليك لعنتي - 38-78#Teks ayat|Sad 38:78]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أمرت - 39-11#Teks ayat|Az-Zumar 39:11]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -3536,6 +3627,817 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
   - Sumber: [QAC 41:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A45%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 36:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 36:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 36:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 36:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن إلهكم لواحد - 37-4#Teks ayat|As-Saffat 37:4]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 37:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]
+  - Bentuk ayat: `أَإِنَّا`
+  - Makna pada ayat: apakah sesungguhnya kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]
+  - Bentuk ayat: `فَإِنَّمَا`
+  - Makna pada ayat: maka sesungguhnya hanyalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء استئنافية ; كافة ومكفوفة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء استئنافية ; كافة ومكفوفة`
+  - Sumber: [QAC 37:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقفوهم إنهم مسئولون - 37-24#Teks ayat|As-Saffat 37:24]]
+  - Bentuk ayat: `إِنَّهُم`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]
+  - Bentuk ayat: `إِنَّكُمْ`
+  - Makna pada ayat: sesungguhnya kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فحق علينا قول - 37-31#Teks ayat|As-Saffat 37:31]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأغويناكم إنا كنا - 37-32#Teks ayat|As-Saffat 37:32]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]
+  - Bentuk ayat: `فَإِنَّهُمْ`
+  - Makna pada ayat: maka sesungguhnya mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]
+  - Bentuk ayat: `أَئِنَّا`
+  - Makna pada ayat: apakah sesungguhnya kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنكم لذائقو العذاب - 37-38#Teks ayat|As-Saffat 37:38]]
+  - Bentuk ayat: `إِنَّكُمْ`
+  - Makna pada ayat: sesungguhnya kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/يقول أإنك لمن - 37-52#Teks ayat|As-Saffat 37:52]]
+  - Bentuk ayat: `أَإِنَّكَ`
+  - Makna pada ayat: apakah sesungguhnya kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الهمزة همزة استفهام ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الهمزة همزة استفهام ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]
+  - Bentuk ayat: `أَإِنَّا`
+  - Makna pada ayat: apakah sesungguhnya kita
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 37:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا جعلناها فتنة - 37-63#Teks ayat|As-Saffat 37:63]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]
+  - Bentuk ayat: `إِنَّهَا`
+  - Makna pada ayat: sesungguhnya ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]
+  - Bentuk ayat: `فَإِنَّهُمْ`
+  - Makna pada ayat: maka sesungguhnya mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A66%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم إن لهم - 37-67#Teks ayat|As-Saffat 37:67]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 37:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 37:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن من شيعته - 37-83#Teks ayat|As-Saffat 37:83]]
+  - Bentuk ayat: `۞ وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 37:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فقال إني سقيم - 37-89#Teks ayat|As-Saffat 37:89]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقال إني ذاهب - 37-99#Teks ayat|As-Saffat 37:99]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-106#Teks ayat|As-Saffat 37:106]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 37:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A106%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:111:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A111%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:121:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A121%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]
+  - Bentuk ayat: `إِنَّهُمَا`
+  - Makna pada ayat: sesungguhnya keduanya
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine dual object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine dual object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:122:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A122%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن إلياس لمن - 37-123#Teks ayat|As-Saffat 37:123]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 37:123:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A123%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]
+  - Bentuk ayat: `فَإِنَّهُمْ`
+  - Makna pada ayat: maka sesungguhnya mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:127:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A127%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:131:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A131%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:132:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A132%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 37:133:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A133%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإنكم لتمرون عليهم - 37-137#Teks ayat|As-Saffat 37:137]]
+  - Bentuk ayat: `وَإِنَّكُمْ`
+  - Makna pada ayat: dan sesungguhnya kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:137:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A137%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن يونس لمن - 37-139#Teks ayat|As-Saffat 37:139]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 37:139:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A139%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]
+  - Bentuk ayat: `إِنَّهُم`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:151:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A151%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولد الله وإنهم - 37-152#Teks ayat|As-Saffat 37:152]]
+  - Bentuk ayat: `وَإِنَّهُمْ`
+  - Makna pada ayat: dan sesungguhnya mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:152:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A152%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:158:9](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A158%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنكم وما تعبدون - 37-161#Teks ayat|As-Saffat 37:161]]
+  - Bentuk ayat: `فَإِنَّكُمْ`
+  - Makna pada ayat: maka sesungguhnya kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (segmen QAC REM), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:161:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A161%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن الصافون - 37-165#Teks ayat|As-Saffat 37:165]]
+  - Bentuk ayat: `وَإِنَّا`
+  - Makna pada ayat: dan sesungguhnya kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو عاطفة ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو عاطفة ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:165:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A165%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن المسبحون - 37-166#Teks ayat|As-Saffat 37:166]]
+  - Bentuk ayat: `وَإِنَّا`
+  - Makna pada ayat: dan sesungguhnya kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو عاطفة ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو عاطفة ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:166:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A166%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم لهم المنصورون - 37-172#Teks ayat|As-Saffat 37:172]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 37:172:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A172%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 37:173:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A173%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A18%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya Engkau
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A13%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإنهم عندنا لمن - 38-47#Teks ayat|Sad 38:47]]
+  - Bentuk ayat: `وَإِنَّهُمْ`
+  - Makna pada ayat: dan sesungguhnya mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هذا لرزقنا - 38-54#Teks ayat|Sad 38:54]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 38:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 38:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]
+  - Bentuk ayat: `فَإِنَّكَ`
+  - Makna pada ayat: maka sesungguhnya kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (segmen QAC REM), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإن عليك لعنتي - 38-78#Teks ayat|Sad 38:78]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 38:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]
+  - Bentuk ayat: `فَإِنَّكَ`
+  - Makna pada ayat: maka sesungguhnya kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (segmen QAC REM), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 38:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 39:3:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A17%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 39:3:26](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A26%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `فَإِنَّ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الفاء استئنافية ; حرف نصب
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الفاء استئنافية ; حرف نصب`
+  - Sumber: [QAC 39:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:7:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A28%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya kamu
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:8:31](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A31%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 39:9:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A21%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 39:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أمرت - 39-11#Teks ayat|Az-Zumar 39:11]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 39:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 39:21:26](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A26%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya kamu
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]
+  - Bentuk ayat: `وَإِنَّهُم`
+  - Makna pada ayat: dan sesungguhnya mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]
+  - Bentuk ayat: `إِنَّكُمْ`
+  - Makna pada ayat: sesungguhnya kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 39:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A31%3A2%29)
 
 ## Pertanyaan terbuka
 

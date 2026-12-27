@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menguatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَآ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 76:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]
+  - Bentuk ayat: `وَشَدَدْنَا`
+  - Makna pada ayat: dan Kami kuatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

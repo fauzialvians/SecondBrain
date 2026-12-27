@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد آتينا موسى - 40-53#Teks ayat|Ghafir 40:53]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وآتيناهما الكتاب المستبين - 37-117#Teks ayat|As-Saffat 37:117]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +101,24 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وآتيناهما الكتاب المستبين - 37-117#Teks ayat|As-Saffat 37:117]]
+  - Bentuk ayat: `وَآتَيْنَاهُمَا`
+  - Makna pada ayat: dan Kami berikan kepada keduanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:117:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A117%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]
+  - Bentuk ayat: `وَآتَيْنَاهُ`
+  - Makna pada ayat: dan Kami berikan kepadanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 38:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A20%3A3%29)
 
 ## Pertanyaan terbuka
 

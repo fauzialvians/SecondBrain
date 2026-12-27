@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tidur"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `الْمَنَامِ`
+  - Makna pada ayat: tidurku
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:102:10](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A10%29)
 
 ## Pertanyaan terbuka
 

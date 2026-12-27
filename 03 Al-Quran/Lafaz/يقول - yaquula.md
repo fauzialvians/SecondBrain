@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 40:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]
+  - Bentuk ayat: `يَقُولَ`
+  - Makna pada ayat: Dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 36:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A82%3A7%29)
 
 ## Pertanyaan terbuka
 

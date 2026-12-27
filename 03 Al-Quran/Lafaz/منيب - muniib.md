@@ -7,6 +7,7 @@ meaning: "orang yang kembali/bertobat"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/تبصرة وذكرى لكل - 50-8#Teks ayat|Qaf 50:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 50:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `مُنِيبًا`
+  - Makna pada ayat: kembali
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 39:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

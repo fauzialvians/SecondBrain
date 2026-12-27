@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 44:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]
+  - Bentuk ayat: `الْعُيُونِ`
+  - Makna pada ayat: mata air
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A10%29)
 
 ## Pertanyaan terbuka
 

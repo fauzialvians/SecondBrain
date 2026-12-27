@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 40:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]
+  - Bentuk ayat: `اصْبِرْ`
+  - Makna pada ayat: bersabarlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 38:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

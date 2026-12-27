@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فحشر فنادى - 79-23#Teks ayat|An-Nazi'at 79:23]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 43:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]
+  - Bentuk ayat: `نَادَانَا`
+  - Makna pada ayat: telah menyeru Kami
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A75%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: dia menyeru
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A5%29)
 
 ## Pertanyaan terbuka
 

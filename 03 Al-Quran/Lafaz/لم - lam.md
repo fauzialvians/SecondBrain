@@ -88,6 +88,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -771,6 +778,61 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
   - Sumber: [QAC 41:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 36:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `۞ أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 36:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]
+  - Bentuk ayat: `أَفَلَمْ`
+  - Makna pada ayat: maka apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 36:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 36:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 36:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 37:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 39:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A1%29)
 
 ## Pertanyaan terbuka
 

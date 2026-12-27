@@ -65,6 +65,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/رب السماوات والأرض - 37-5#Teks ayat|As-Saffat 37:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم لهم ملك - 38-10#Teks ayat|Sad 38:10]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/رب السماوات والأرض - 38-66#Teks ayat|Sad 38:66]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -572,6 +577,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/رب السماوات والأرض - 37-5#Teks ayat|As-Saffat 37:5]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم لهم ملك - 38-10#Teks ayat|Sad 38:10]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/رب السماوات والأرض - 38-66#Teks ayat|Sad 38:66]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A2%29)
 
 ## Pertanyaan terbuka
 

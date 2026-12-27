@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويسقون فيها كأسا - 76-17#Teks ayat|Al-Insan 76:17]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بأكواب وأباريق وكأس - 56-18#Teks ayat|Al-Waqi'ah 56:18]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 56:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]
+  - Bentuk ayat: `بِكَأْسٍ`
+  - Makna pada ayat: piala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 37:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A45%3A3%29)
 
 ## Pertanyaan terbuka
 

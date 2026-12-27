@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +108,45 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 43:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A64%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]
+  - Bentuk ayat: `صِرَاطٌ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]
+  - Bentuk ayat: `الصِّرَاطَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 36:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]
+  - Bentuk ayat: `صِرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]
+  - Bentuk ayat: `الصِّرَاطَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 37:118:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A118%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `الصِّرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 38:22:23](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A23%29)
 
 ## Pertanyaan terbuka
 

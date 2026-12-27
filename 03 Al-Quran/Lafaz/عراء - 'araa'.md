@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tanah terbuka"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فنبذناه بالعراء وهو - 37-145#Teks ayat|As-Saffat 37:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 68:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فنبذناه بالعراء وهو - 37-145#Teks ayat|As-Saffat 37:145]]
+  - Bentuk ayat: `بِالْعَرَاءِ`
+  - Makna pada ayat: tanah kosong/tandus
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 37:145:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A145%3A2%29)
 
 ## Pertanyaan terbuka
 

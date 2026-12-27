@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penuh keberkahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
   - Sumber: [QAC 50:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `مُبَارَكٌ`
+  - Makna pada ayat: penuh keberkatan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 38:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A4%29)
 
 ## Pertanyaan terbuka
 

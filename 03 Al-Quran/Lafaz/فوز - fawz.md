@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 40:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan/kemenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 37:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A60%3A4%29)
 
 ## Pertanyaan terbuka
 

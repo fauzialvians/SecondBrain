@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +144,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:67:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A13%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]
+  - Bentuk ayat: `الْيَمِينِ`
+  - Makna pada ayat: kanan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]
+  - Bentuk ayat: `بِالْيَمِينِ`
+  - Makna pada ayat: dengan tangan kanan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 37:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A93%3A4%29)
 
 ## Pertanyaan terbuka
 

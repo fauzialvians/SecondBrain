@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 40:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 36:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]
+  - Bentuk ayat: `يُحْيِيهَا`
+  - Makna pada ayat: menghidupkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A79%3A2%29)
 
 ## Pertanyaan terbuka
 

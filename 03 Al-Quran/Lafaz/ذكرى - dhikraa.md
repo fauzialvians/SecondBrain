@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أنى لهم الذكرى - 44-13#Teks ayat|Ad-Dukhan 44:13]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +136,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 40:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]
+  - Bentuk ayat: `وَذِكْرَىٰ`
+  - Makna pada ayat: dan pelajaran/peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 38:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]
+  - Bentuk ayat: `ذِكْرَى`
+  - Makna pada ayat: ingat/mengingat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 38:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `لَذِكْرَىٰ`
+  - Makna pada ayat: benar-benar peringatan/pengajaran
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative feminine noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 39:21:29](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A29%29)
 
 ## Pertanyaan terbuka
 

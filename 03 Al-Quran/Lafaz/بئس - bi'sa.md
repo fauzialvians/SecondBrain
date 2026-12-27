@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,22 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 40:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A76%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]
+  - Bentuk ayat: `فَبِئْسَ`
+  - Makna pada ayat: maka alangkah buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 38:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `فَبِئْسَ`
+  - Makna pada ayat: maka amat buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 38:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A10%29)
 
 ## Pertanyaan terbuka
 

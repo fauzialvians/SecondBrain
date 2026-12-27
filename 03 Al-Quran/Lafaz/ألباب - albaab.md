@@ -7,6 +7,11 @@ meaning: "pikiran/akal"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +55,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 40:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: hati/pikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: pikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: akal/pikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:9:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A24%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: akal/fikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: akal/fikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:21:31](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A31%29)
 
 ## Pertanyaan terbuka
 

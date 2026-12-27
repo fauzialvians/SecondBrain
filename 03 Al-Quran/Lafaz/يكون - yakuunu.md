@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
   - Sumber: [QAC 40:68:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]
+  - Bentuk ayat: `فَيَكُونُ`
+  - Makna pada ayat: maka jadilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 36:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A82%3A10%29)
 
 ## Pertanyaan terbuka
 

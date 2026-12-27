@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "di tengah"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 48:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]
+  - Bentuk ayat: `بَطْنِهِ`
+  - Makna pada ayat: perutnya (ikan)
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:144:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A144%3A3%29)
 
 ## Pertanyaan terbuka
 

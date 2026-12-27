@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وبنين شهودا - 74-13#Teks ayat|Al-Muddaththir 74:13]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 43:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]
+  - Bentuk ayat: `الْبَنِينَ`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:153:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A153%3A4%29)
 
 ## Pertanyaan terbuka
 

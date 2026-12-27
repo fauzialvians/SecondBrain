@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على نوح - 37-79#Teks ayat|As-Saffat 37:79]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/والحمد لله رب - 37-182#Teks ayat|As-Saffat 37:182]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +180,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 41:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سلام على نوح - 37-79#Teks ayat|As-Saffat 37:79]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: seluruh alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A79%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/والحمد لله رب - 37-182#Teks ayat|As-Saffat 37:182]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:182:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A182%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 38:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A87%3A5%29)
 
 ## Pertanyaan terbuka
 

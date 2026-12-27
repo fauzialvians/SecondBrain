@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن يسألكموها فيحفكم - 47-37#Teks ayat|Muhammad 47:37]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:67:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `يُخْرِجُ`
+  - Makna pada ayat: Dia mengeluarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A14%29)
 
 ## Pertanyaan terbuka
 

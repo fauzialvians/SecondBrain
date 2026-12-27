@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن شجرت الزقوم - 44-43#Teks ayat|Ad-Dukhan 44:43]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأنبتنا عليه شجرة - 37-146#Teks ayat|As-Saffat 37:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 44:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]
+  - Bentuk ayat: `شَجَرَةُ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – nominative feminine noun → Tree ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Tree ; اسم مرفوع`
+  - Sumber: [QAC 37:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]
+  - Bentuk ayat: `شَجَرَةٌ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – nominative feminine indefinite noun → Tree ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun → Tree ; اسم مرفوع`
+  - Sumber: [QAC 37:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأنبتنا عليه شجرة - 37-146#Teks ayat|As-Saffat 37:146]]
+  - Bentuk ayat: `شَجَرَةً`
+  - Makna pada ayat: sebatang pohon
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:146:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A146%3A3%29)
 
 ## Pertanyaan terbuka
 

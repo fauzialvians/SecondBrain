@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/حكمة بالغة فما - 54-5#Teks ayat|Al-Qamar 54:5]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 43:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]
+  - Bentuk ayat: `الْحِكْمَةَ`
+  - Makna pada ayat: kebijaksanaan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 38:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

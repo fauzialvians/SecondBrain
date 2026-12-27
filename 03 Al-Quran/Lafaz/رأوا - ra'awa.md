@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]
+  - Bentuk ayat: `رَأَوْا`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A14%3A2%29)
 
 ## Pertanyaan terbuka
 

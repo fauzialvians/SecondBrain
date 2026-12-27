@@ -7,6 +7,7 @@ meaning: "mengetahu"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/علمت نفس ما - 81-14#Teks ayat|At-Takwir 81:14]]"
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/علمت نفس ما - 82-5#Teks ayat|Al-Infitar 82:5]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 82:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]
+  - Bentuk ayat: `عَلِمَتِ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:158:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A158%3A7%29)
 
 ## Pertanyaan terbuka
 

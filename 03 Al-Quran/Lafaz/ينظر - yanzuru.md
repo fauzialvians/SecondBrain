@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]"
   - "[[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 86:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]
+  - Bentuk ayat: `يَنظُرُ`
+  - Makna pada ayat: menunggu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 38:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A15%3A2%29)
 
 ## Pertanyaan terbuka
 

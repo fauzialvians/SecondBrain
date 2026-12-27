@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17#Teks ayat|Adh-Dhariyat 51:17]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا كاشفو العذاب - 44-15#Teks ayat|Ad-Dukhan 44:15]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +152,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 40:58:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `وَقَلِيلٌ`
+  - Makna pada ayat: dan sedikit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 38:24:21](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A21%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `قَلِيلًا ۖ`
+  - Makna pada ayat: sedikit (sementara)
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 39:8:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A30%29)
 
 ## Pertanyaan terbuka
 

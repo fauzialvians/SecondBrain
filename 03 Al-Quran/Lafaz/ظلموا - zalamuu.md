@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/احشروا الذين ظلموا - 37-22#Teks ayat|As-Saffat 37:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/احشروا الذين ظلموا - 37-22#Teks ayat|As-Saffat 37:22]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

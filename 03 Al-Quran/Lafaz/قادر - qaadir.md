@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/إنه على رجعه - 86-8#Teks ayat|At-Tariq 86:8]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
   - Sumber: [QAC 46:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]
+  - Bentuk ayat: `بِقَادِرٍ`
+  - Makna pada ayat: berkuasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 36:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A81%3A6%29)
 
 ## Pertanyaan terbuka
 

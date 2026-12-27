@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perselisihan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 41:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A52%3A16%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]
+  - Bentuk ayat: `وَشِقَاقٍ`
+  - Makna pada ayat: dan perpecahan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite (form III) verbal noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite (form III) verbal noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 38:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A2%3A6%29)
 
 ## Pertanyaan terbuka
 

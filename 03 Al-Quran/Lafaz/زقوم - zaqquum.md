@@ -7,6 +7,7 @@ meaning: "zaqqum"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لآكلون من شجر - 56-52#Teks ayat|Al-Waqi'ah 56:52]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن شجرت الزقوم - 44-43#Teks ayat|Ad-Dukhan 44:43]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Zaqqum ; اسم علم مجرور`
   - Sumber: [QAC 44:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]
+  - Bentuk ayat: `الزَّقُّومِ`
+  - Makna pada ayat: zaqqum
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Zaqqum ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Zaqqum ; اسم علم مجرور`
+  - Sumber: [QAC 37:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A62%3A6%29)
 
 ## Pertanyaan terbuka
 

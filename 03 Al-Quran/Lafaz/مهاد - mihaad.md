@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hamparan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/ألم نجعل الأرض - 78-6#Teks ayat|An-Naba 78:6]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 78:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]
+  - Bentuk ayat: `الْمِهَادُ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 38:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A56%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ومن نعمره ننكسه - 36-68#Teks ayat|Ya-Sin 36:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ومن نعمره ننكسه - 36-68#Teks ayat|Ya-Sin 36:68]]
+  - Bentuk ayat: `يَعْقِلُونَ`
+  - Makna pada ayat: mereka menggunakan akal/berpikir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A68%3A7%29)
 
 ## Pertanyaan terbuka
 

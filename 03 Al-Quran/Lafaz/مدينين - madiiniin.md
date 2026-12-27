@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "menyerah pada kekuasaan/dikuasai"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إن كنتم - 56-86#Teks ayat|Al-Waqi'ah 56:86]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural passive participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural passive participle ; اسم مجرور`
   - Sumber: [QAC 56:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]
+  - Bentuk ayat: `لَمَدِينُونَ`
+  - Makna pada ayat: sungguh diberi pembalasan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 37:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A53%3A7%29)
 
 ## Pertanyaan terbuka
 

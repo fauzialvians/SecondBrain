@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `هُدَى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:23:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A22%29)
 
 ## Pertanyaan terbuka
 

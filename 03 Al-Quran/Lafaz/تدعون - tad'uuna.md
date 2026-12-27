@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]
+  - Bentuk ayat: `أَتَدْعُونَ`
+  - Makna pada ayat: apakah kamu menyeru/menyembah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A125%3A1%29)
 
 ## Pertanyaan terbuka
 

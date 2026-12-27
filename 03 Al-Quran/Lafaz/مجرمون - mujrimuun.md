@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يعرف المجرمون بسيماهم - 55-41#Teks ayat|Ar-Rahman 55:41]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وامتازوا اليوم أيها - 36-59#Teks ayat|Ya-Sin 36:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 44:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وامتازوا اليوم أيها - 36-59#Teks ayat|Ya-Sin 36:59]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A59%3A4%29)
 
 ## Pertanyaan terbuka
 

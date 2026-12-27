@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kemuliaan/kekuatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,31 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 63:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]
+  - Bentuk ayat: `الْعِزَّةِ`
+  - Makna pada ayat: keperkasaan/kemuliaan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:180:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A180%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]
+  - Bentuk ayat: `عِزَّةٍ`
+  - Makna pada ayat: kesombongan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 38:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]
+  - Bentuk ayat: `فَبِعِزَّتِكَ`
+  - Makna pada ayat: maka demi kemuliaan Engkau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A82%3A2%29)
 
 ## Pertanyaan terbuka
 

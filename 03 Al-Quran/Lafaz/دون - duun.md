@@ -33,6 +33,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واتخذوا من دون - 36-74#Teks ayat|Ya-Sin 36:74]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +279,45 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 40:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واتخذوا من دون - 36-74#Teks ayat|Ya-Sin 36:74]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 36:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 37:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]
+  - Bentuk ayat: `دُونَ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 37:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]
+  - Bentuk ayat: `دُونِهِ ۗ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A5%29)
 
 ## Pertanyaan terbuka
 

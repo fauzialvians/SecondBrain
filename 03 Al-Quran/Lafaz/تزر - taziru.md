@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu memikul dosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 53:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `تَزِرُ`
+  - Makna pada ayat: memikul dosa
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A16%29)
 
 ## Pertanyaan terbuka
 

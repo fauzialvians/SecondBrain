@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -295,6 +298,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]
+  - Bentuk ayat: `لِّنَفْسِهِ`
+  - Makna pada ayat: terhadap diri-dirinya sendiri
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِّ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:113:9](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A113%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `نَّفْسٍ`
+  - Makna pada ayat: diri/jiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A3%29)
 
 ## Pertanyaan terbuka
 

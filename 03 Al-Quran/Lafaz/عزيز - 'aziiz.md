@@ -36,6 +36,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/رب السماوات والأرض - 38-66#Teks ayat|Sad 38:66]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -312,6 +317,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 41:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 36:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 38:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/رب السماوات والأرض - 38-66#Teks ayat|Sad 38:66]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 38:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 39:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:5:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "yang menciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا من - 52-35#Teks ayat|At-Tur 52:35]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 56:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]
+  - Bentuk ayat: `الْخَالِقِينَ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 37:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A125%3A5%29)
 
 ## Pertanyaan terbuka
 

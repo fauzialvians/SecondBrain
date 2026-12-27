@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/تنزيل من الرحمن - 41-2#Teks ayat|Fussilat 41:2]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +222,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 41:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]
+  - Bentuk ayat: `رَّحِيمٍ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 36:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A58%3A5%29)
 
 ## Pertanyaan terbuka
 

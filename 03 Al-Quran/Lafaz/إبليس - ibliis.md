@@ -1,0 +1,56 @@
+---
+type: quran-lexeme
+lemma: "إِبْلِيس"
+root: null
+part_of_speech: "nama khusus (QAC POS PN)"
+meaning: "Iblis"
+occurrences:
+  - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِبْلِيس — ibliis
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِبْلِيس
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">nama khusus (QAC POS PN)</span>
+> **Arti ringkas:** Iblis
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِبْلِيس  
+**Transliterasi:** ibliis  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]
+  - Bentuk ayat: `إِبْلِيسَ`
+  - Makna pada ayat: iblis
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Iblis ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
+  - Sumber: [QAC 38:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]
+  - Bentuk ayat: `يَا إِبْلِيسُ`
+  - Makna pada ayat: hai iblis
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Iblis ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Iblis ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 38:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

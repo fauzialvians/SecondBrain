@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "ضِعْف"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ضعف|ضعف]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "berlipat ganda"
+occurrences:
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
+cssclasses:
+  - arabic-note
+---
+
+# ضِعْف — di'f
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ضِعْف
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضعف|ضعف]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** berlipat ganda
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ضِعْف  
+**Transliterasi:** di'f  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضعف|ضعف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]
+  - Bentuk ayat: `ضِعْفًا`
+  - Makna pada ayat: berlipat ganda
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 38:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A61%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ضعف|ضعف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا الجبال نسفت - 77-10#Teks ayat|Al-Mursalat 77:10]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وتسير الجبال سيرا - 52-10#Teks ayat|At-Tur 52:10]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وبست الجبال بسا - 56-5#Teks ayat|Al-Waqi'ah 56:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 56:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]
+  - Bentuk ayat: `الْجِبَالَ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 38:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

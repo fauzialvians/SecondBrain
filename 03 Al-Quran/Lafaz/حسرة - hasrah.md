@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penyesalan mendalam"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحسرة على - 69-50#Teks ayat|Al-Haqqah 69:50]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 69:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]
+  - Bentuk ayat: `يَا حَسْرَةً`
+  - Makna pada ayat: alangkah besarnya penyesalan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative feminine indefinite noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative feminine indefinite noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 36:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A30%3A1%29)
 
 ## Pertanyaan terbuka
 

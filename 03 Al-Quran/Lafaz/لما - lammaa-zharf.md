@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما أسلما وتله - 37-103#Teks ayat|As-Saffat 37:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -281,6 +284,29 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 41:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]
+  - Bentuk ayat: `لَّمَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 36:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 37:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما أسلما وتله - 37-103#Teks ayat|As-Saffat 37:103]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 37:103:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A103%3A1%29)
 
 ## Pertanyaan terbuka
 

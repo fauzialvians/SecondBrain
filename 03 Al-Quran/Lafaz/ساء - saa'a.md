@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 45:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]
+  - Bentuk ayat: `فَسَاءَ`
+  - Makna pada ayat: maka amat buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 37:177:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A177%3A4%29)
 
 ## Pertanyaan terbuka
 

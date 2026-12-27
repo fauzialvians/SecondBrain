@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هذا لرزقنا - 38-54#Teks ayat|Sad 38:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +166,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]
+  - Bentuk ayat: `رِزْقٌ`
+  - Makna pada ayat: rezeki
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هذا لرزقنا - 38-54#Teks ayat|Sad 38:54]]
+  - Bentuk ayat: `لَرِزْقُنَا`
+  - Makna pada ayat: benar-benar rizki Kami
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لَ` (penanda taukid), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A54%3A3%29)
 
 ## Pertanyaan terbuka
 

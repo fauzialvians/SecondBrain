@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فجعلناهم سلفا ومثلا - 43-56#Teks ayat|Az-Zukhruf 43:56]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +184,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 43:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]
+  - Bentuk ayat: `مَثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]
+  - Bentuk ayat: `مَثَلٍ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `مَثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 39:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `مَثَلًا ۚ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 39:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

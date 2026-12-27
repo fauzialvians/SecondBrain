@@ -7,6 +7,7 @@ meaning: "kamu mengambil keputusan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/ما لكم كيف - 68-36#Teks ayat|Al-Qalam 68:36]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم أيمان - 68-39#Teks ayat|Al-Qalam 68:39]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]
+  - Bentuk ayat: `تَحْكُمُونَ`
+  - Makna pada ayat: kamu menghukumi/menetapkan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:154:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A154%3A4%29)
 
 ## Pertanyaan terbuka
 

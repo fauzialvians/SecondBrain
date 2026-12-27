@@ -7,6 +7,7 @@ meaning: "Islam"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine (form IV) verbal noun → Islam ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 49:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `لِلْإِسْلَامِ`
+  - Makna pada ayat: untuk Islam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور`
+  - Sumber: [QAC 39:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A5%29)
 
 ## Pertanyaan terbuka
 

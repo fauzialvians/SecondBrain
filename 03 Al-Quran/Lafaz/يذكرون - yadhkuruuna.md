@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mengingat"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما يذكرون إلا - 74-56#Teks ayat|Al-Muddaththir 74:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 74:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]
+  - Bentuk ayat: `يَذْكُرُونَ`
+  - Makna pada ayat: mereka mau ingat/memperhatikan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

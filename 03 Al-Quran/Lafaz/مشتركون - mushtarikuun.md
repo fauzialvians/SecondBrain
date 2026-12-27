@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bersekutu"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 43:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]
+  - Bentuk ayat: `مُشْتَرِكُونَ`
+  - Makna pada ayat: orang-orang yang bersekutu
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

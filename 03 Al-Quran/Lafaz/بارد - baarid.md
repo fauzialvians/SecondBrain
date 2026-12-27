@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sejuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 56:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]
+  - Bentuk ayat: `بَارِدٌ`
+  - Makna pada ayat: sejuk
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 38:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A42%3A5%29)
 
 ## Pertanyaan terbuka
 

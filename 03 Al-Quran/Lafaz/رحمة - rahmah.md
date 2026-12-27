@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +214,36 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:7:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A18%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]
+  - Bentuk ayat: `رَحْمَةً`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]
+  - Bentuk ayat: `رَحْمَةِ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 38:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]
+  - Bentuk ayat: `رَحْمَةً`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 38:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `رَحْمَةَ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 39:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A11%29)
 
 ## Pertanyaan terbuka
 

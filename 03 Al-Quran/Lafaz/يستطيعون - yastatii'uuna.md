@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mampu/kuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا يستطيعون نصرهم - 36-75#Teks ayat|Ya-Sin 36:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka kuasa (membuat)
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لا يستطيعون نصرهم - 36-75#Teks ayat|Ya-Sin 36:75]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mampu (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A75%3A2%29)
 
 ## Pertanyaan terbuka
 

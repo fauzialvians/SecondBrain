@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
   - Sumber: [QAC 40:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A80%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu/bahtera
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 36:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 37:140:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A140%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -81,6 +81,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن نشأ نغرقهم - 36-43#Teks ayat|Ya-Sin 36:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال تالله إن - 37-56#Teks ayat|As-Saffat 37:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن كانوا ليقولون - 37-167#Teks ayat|As-Saffat 37:167]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -745,6 +754,80 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
   - Sumber: [QAC 41:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan tidak lain
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 36:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن نشأ نغرقهم - 36-43#Teks ayat|Ya-Sin 36:43]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 36:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 36:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال تالله إن - 37-56#Teks ayat|As-Saffat 37:56]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 37:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 37:102:22](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A22%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 37:157:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A157%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن كانوا ليقولون - 37-167#Teks ayat|As-Saffat 37:167]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 37:167:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A167%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 39:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 39:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 39:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

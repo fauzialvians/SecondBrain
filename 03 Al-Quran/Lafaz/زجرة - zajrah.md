@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "teriakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فإنما هي زجرة - 79-13#Teks ayat|An-Nazi'at 79:13]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 79:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]
+  - Bentuk ayat: `زَجْرَةٌ`
+  - Makna pada ayat: hentakan/teriakan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A3%29)
 
 ## Pertanyaan terbuka
 

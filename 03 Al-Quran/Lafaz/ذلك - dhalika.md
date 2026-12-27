@@ -106,6 +106,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/كذلك نجزي المحسنين - 37-110#Teks ayat|As-Saffat 37:110]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -888,6 +903,118 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 41:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 36:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أذلك خير نزلا - 37-62#Teks ayat|As-Saffat 37:62]]
+  - Bentuk ayat: `أَذَٰلِكَ`
+  - Makna pada ayat: apakah yang demikian itu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; DEM – masculine singular demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – masculine singular demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
+  - Sumber: [QAC 37:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikian
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:105:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A105%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/كذلك نجزي المحسنين - 37-110#Teks ayat|As-Saffat 37:110]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A110%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:121:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A121%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:131:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A131%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]
+  - Bentuk ayat: `ذَٰلِكَ ۖ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 38:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 38:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 38:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:21:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A28%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A21%29)
 
 ## Pertanyaan terbuka
 

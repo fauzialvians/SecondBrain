@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +204,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 40:74:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A17%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 36:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 38:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A74%3A6%29)
 
 ## Pertanyaan terbuka
 

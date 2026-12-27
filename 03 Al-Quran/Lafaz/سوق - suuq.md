@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "batang"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ردوها علي فطفق - 38-33#Teks ayat|Sad 38:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 48:29:39](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A39%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ردوها علي فطفق - 38-33#Teks ayat|Sad 38:33]]
+  - Bentuk ayat: `بِالسُّوقِ`
+  - Makna pada ayat: dengan kaki
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

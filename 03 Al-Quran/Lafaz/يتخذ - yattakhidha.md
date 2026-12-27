@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 43:32:17](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A32%3A17%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]
+  - Bentuk ayat: `يَتَّخِذَ`
+  - Makna pada ayat: Dia mengambil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 39:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A5%29)
 
 ## Pertanyaan terbuka
 

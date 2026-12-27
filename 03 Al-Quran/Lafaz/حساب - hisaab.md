@@ -15,6 +15,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا ما توعدون - 38-53#Teks ayat|Sad 38:53]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +130,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 40:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A23%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:26:30](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A30%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا ما توعدون - 38-53#Teks ayat|Sad 38:53]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 39:10:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A21%29)
 
 ## Pertanyaan terbuka
 

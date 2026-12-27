@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "memancung"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine noun ; الفاء استئنافية ; اسم منصوب`
   - Sumber: [QAC 47:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]
+  - Bentuk ayat: `ضَرْبًا`
+  - Makna pada ayat: dengan pukulan/memukul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A93%3A3%29)
 
 ## Pertanyaan terbuka
 

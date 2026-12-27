@@ -7,6 +7,7 @@ meaning: "Kami menentukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فقدرنا فنعم القادرون - 77-23#Teks ayat|Al-Mursalat 77:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن قدرنا بينكم - 56-60#Teks ayat|Al-Waqi'ah 56:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 56:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]
+  - Bentuk ayat: `قَدَّرْنَاهُ`
+  - Makna pada ayat: telah Kami tetapkannya
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A39%3A2%29)
 
 ## Pertanyaan terbuka
 

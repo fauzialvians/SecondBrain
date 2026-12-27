@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anak-anak laki-laki"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 52:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]
+  - Bentuk ayat: `الْبَنُونَ`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 37:149:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A149%3A5%29)
 
 ## Pertanyaan terbuka
 

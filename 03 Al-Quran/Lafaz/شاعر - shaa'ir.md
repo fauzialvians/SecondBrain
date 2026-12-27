@@ -7,6 +7,7 @@ meaning: "seorang penyair"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما هو بقول - 69-41#Teks ayat|Al-Haqqah 69:41]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 52:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]
+  - Bentuk ayat: `لِشَاعِرٍ`
+  - Makna pada ayat: karena seorang penyair
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 37:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A5%29)
 
 ## Pertanyaan terbuka
 

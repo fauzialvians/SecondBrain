@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "أَلْقُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "lemparkanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلْقُوا — alquu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلْقُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** lemparkanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلْقُوا  
+**Transliterasi:** alquu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]
+  - Bentuk ayat: `فَأَلْقُوهُ`
+  - Makna pada ayat: lalu lemparkan dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A97%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لقي|لقي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

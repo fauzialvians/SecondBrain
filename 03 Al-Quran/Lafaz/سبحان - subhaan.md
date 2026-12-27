@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان الله عما - 37-159#Teks ayat|As-Saffat 37:159]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +87,44 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:67:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 36:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]
+  - Bentuk ayat: `فَسُبْحَانَ`
+  - Makna pada ayat: maka Maha Suci
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 36:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سبحان الله عما - 37-159#Teks ayat|As-Saffat 37:159]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 37:159:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A159%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 37:180:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A180%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]
+  - Bentuk ayat: `سُبْحَانَهُ ۖ`
+  - Makna pada ayat: Maha Suci Dia
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A12%29)
 
 ## Pertanyaan terbuka
 

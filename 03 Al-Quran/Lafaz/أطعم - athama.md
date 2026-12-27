@@ -6,6 +6,7 @@ part_of_speech: "fiil madhi bentuk IV orang ketiga tunggal maskulin"
 meaning: "dia memberi makan"
 occurrences:
   - "[[03 Al-Quran/Ayat/106 Quraysh/الذي أطعمهم من - 106-4#Teks ayat|Quraysh 106:4]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `هُم` (pronoun objek orang ketiga jamak maskulin)
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 106:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%28106%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]
+  - Bentuk ayat: `أَطْعَمَهُ`
+  - Makna pada ayat: Dia memberinya makan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A47%3A18%29)
 
 ## Pertanyaan terbuka
 

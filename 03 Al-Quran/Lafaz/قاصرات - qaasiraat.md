@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pendek/menundukkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وعندهم قاصرات الطرف - 37-48#Teks ayat|As-Saffat 37:48]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وعندهم قاصرات الطرف - 38-52#Teks ayat|Sad 38:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 55:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وعندهم قاصرات الطرف - 37-48#Teks ayat|As-Saffat 37:48]]
+  - Bentuk ayat: `قَاصِرَاتُ`
+  - Makna pada ayat: tidak liar pandangan
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 37:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وعندهم قاصرات الطرف - 38-52#Teks ayat|Sad 38:52]]
+  - Bentuk ayat: `قَاصِرَاتُ`
+  - Makna pada ayat: tidak liar
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 38:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A52%3A2%29)
 
 ## Pertanyaan terbuka
 

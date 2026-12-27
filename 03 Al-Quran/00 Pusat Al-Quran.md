@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 23
+
+- [[03 Al-Quran/Surah/036 Ya-Sin|36 Ya-Sin]] (ayat 28–83) · [[03 Al-Quran/Surah/037 As-Saffat|37 As-Saffat]] · [[03 Al-Quran/Surah/038 Sad|38 Sad]] · [[03 Al-Quran/Surah/039 Az-Zumar|39 Az-Zumar]] (ayat 1–31)
+
 ### Juz 24
 
 - [[03 Al-Quran/Surah/039 Az-Zumar|39 Az-Zumar]] (ayat 32–75) · [[03 Al-Quran/Surah/040 Ghafir|40 Ghafir]] · [[03 Al-Quran/Surah/041 Fussilat|41 Fussilat]] (ayat 1–46)

@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فكفروا به فسوف - 37-170#Teks ayat|As-Saffat 37:170]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +134,30 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 40:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فكفروا به فسوف - 37-170#Teks ayat|As-Saffat 37:170]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 37:170:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A170%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 37:175:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A175%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 37:179:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A179%3A2%29)
 
 ## Pertanyaan terbuka
 

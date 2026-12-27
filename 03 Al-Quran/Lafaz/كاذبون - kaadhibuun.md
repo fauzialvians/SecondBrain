@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولد الله وإنهم - 37-152#Teks ayat|As-Saffat 37:152]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 63:1:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A1%3A17%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولد الله وإنهم - 37-152#Teks ayat|As-Saffat 37:152]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: benar-benar berdusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 37:152:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A152%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "أَلْوَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لون|لون]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "warna-warna"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلْوَان — alwaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلْوَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لون|لون]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** warna-warna
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلْوَان  
+**Transliterasi:** alwaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لون|لون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `أَلْوَانُهُ`
+  - Makna pada ayat: warnanya
+  - Fungsi gramatikal: N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A18%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لون|لون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

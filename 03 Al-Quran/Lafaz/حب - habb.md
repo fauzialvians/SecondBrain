@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/فأنبتنا فيها حبا - 80-27#Teks ayat|'Abasa 80:27]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Grain ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 50:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]
+  - Bentuk ayat: `حَبًّا`
+  - Makna pada ayat: biji-bijian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Grain ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Grain ; اسم منصوب`
+  - Sumber: [QAC 36:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

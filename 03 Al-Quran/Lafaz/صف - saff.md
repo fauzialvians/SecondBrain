@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجاء ربك والملك - 89-22#Teks ayat|Al-Fajr 89:22]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/والصافات صفا - 37-1#Teks ayat|As-Saffat 37:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 61:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/والصافات صفا - 37-1#Teks ayat|As-Saffat 37:1]]
+  - Bentuk ayat: `صَفًّا`
+  - Makna pada ayat: barisan teratur
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 37:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A1%3A2%29)
 
 ## Pertanyaan terbuka
 

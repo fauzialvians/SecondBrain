@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يصدنكم الشيطان - 43-62#Teks ayat|Az-Zukhruf 43:62]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +123,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 41:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `الشَّيْطَانَ ۖ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 36:60:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]
+  - Bentuk ayat: `شَيْطَانٍ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Satan ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Satan ; اسم مجرور`
+  - Sumber: [QAC 37:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 38:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A9%29)
 
 ## Pertanyaan terbuka
 

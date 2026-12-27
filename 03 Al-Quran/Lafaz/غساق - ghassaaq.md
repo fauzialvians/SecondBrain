@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "air luka dan nanah"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/إلا حميما وغساقا - 78-25#Teks ayat|An-Naba 78:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا فليذوقوه حميم - 38-57#Teks ayat|Sad 38:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 78:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا فليذوقوه حميم - 38-57#Teks ayat|Sad 38:57]]
+  - Bentuk ayat: `وَغَسَّاقٌ`
+  - Makna pada ayat: dan air sangat dingin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 38:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A57%3A4%29)
 
 ## Pertanyaan terbuka
 

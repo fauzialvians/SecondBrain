@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; REL – feminine singular relative pronoun ; جار ومجرور`
   - Sumber: [QAC 41:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 36:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A63%3A3%29)
 
 ## Pertanyaan terbuka
 

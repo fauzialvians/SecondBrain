@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/سبح اسم ربك - 87-1#Teks ayat|Al-A'la 87:1]]"
   - "[[03 Al-Quran/Ayat/092 Al-Layl/إلا ابتغاء وجه - 92-20#Teks ayat|Al-Layl 92:20]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وهو بالأفق الأعلى - 53-7#Teks ayat|An-Najm 53:7]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 53:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لا يسمعون إلى - 37-8#Teks ayat|As-Saffat 37:8]]
+  - Bentuk ayat: `الْأَعْلَىٰ`
+  - Makna pada ayat: tertinggi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 37:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]
+  - Bentuk ayat: `الْأَعْلَىٰ`
+  - Makna pada ayat: tertinggi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 38:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A69%3A7%29)
 
 ## Pertanyaan terbuka
 

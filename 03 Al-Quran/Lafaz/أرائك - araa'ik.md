@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/على الأرائك ينظرون - 83-23#Teks ayat|Al-Mutaffifin 83:23]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/على الأرائك ينظرون - 83-35#Teks ayat|Al-Mutaffifin 83:35]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 76:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]
+  - Bentuk ayat: `الْأَرَائِكِ`
+  - Makna pada ayat: tempat duduk/pelamin
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A56%3A6%29)
 
 ## Pertanyaan terbuka
 

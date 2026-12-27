@@ -6,6 +6,7 @@ part_of_speech: "partikel tanya (QAC POS INTG)"
 meaning: "kapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ويقولون متى هذا - 67-25#Teks ayat|Al-Mulk 67:25]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 67:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]
+  - Bentuk ayat: `مَتَىٰ`
+  - Makna pada ayat: bilakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 36:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A48%3A2%29)
 
 ## Pertanyaan terbuka
 

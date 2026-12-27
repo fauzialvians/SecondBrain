@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – nominative proper noun → Aad ; اسم علم مرفوع`
   - Sumber: [QAC 41:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]
+  - Bentuk ayat: `وَعَادٌ`
+  - Makna pada ayat: dan 'Ad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 38:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

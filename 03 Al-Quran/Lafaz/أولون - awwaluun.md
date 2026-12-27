@@ -7,6 +7,9 @@ meaning: "terdahulu"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 44:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]
+  - Bentuk ayat: `الْأَوَّلُونَ`
+  - Makna pada ayat: yang terdahulu
+  - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 37:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:126:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A126%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "timur"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فلا أقسم برب - 70-40#Teks ayat|Al-Ma'arij 70:40]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/رب السماوات والأرض - 37-5#Teks ayat|As-Saffat 37:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 70:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/رب السماوات والأرض - 37-5#Teks ayat|As-Saffat 37:5]]
+  - Bentuk ayat: `الْمَشَارِقِ`
+  - Makna pada ayat: tempat-tempat terbit matahari
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A5%3A7%29)
 
 ## Pertanyaan terbuka
 

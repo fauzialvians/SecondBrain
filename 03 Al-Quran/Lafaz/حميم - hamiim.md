@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن لهم - 37-67#Teks ayat|As-Saffat 37:67]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا فليذوقوه حميم - 38-57#Teks ayat|Sad 38:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 41:34:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A17%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم إن لهم - 37-67#Teks ayat|As-Saffat 37:67]]
+  - Bentuk ayat: `حَمِيمٍ`
+  - Makna pada ayat: air yang sangat panas/mendidih
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا فليذوقوه حميم - 38-57#Teks ayat|Sad 38:57]]
+  - Bentuk ayat: `حَمِيمٌ`
+  - Makna pada ayat: air sangat panas
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

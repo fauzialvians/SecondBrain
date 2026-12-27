@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia kerjakan/dahulukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ينبأ الإنسان يومئذ - 75-13#Teks ayat|Al-Qiyamah 75:13]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 75:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]
+  - Bentuk ayat: `قَدَّمَ`
+  - Makna pada ayat: menyediakan/membawa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

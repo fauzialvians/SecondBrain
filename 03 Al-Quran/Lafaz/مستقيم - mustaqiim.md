@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
   - Sumber: [QAC 43:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]
+  - Bentuk ayat: `مُّسْتَقِيمٌ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]
+  - Bentuk ayat: `الْمُسْتَقِيمَ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – accusative masculine (form X) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine (form X) active participle ; صفة منصوبة`
+  - Sumber: [QAC 37:118:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A118%3A3%29)
 
 ## Pertanyaan terbuka
 

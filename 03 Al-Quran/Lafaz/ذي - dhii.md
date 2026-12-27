@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +75,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 39:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 38:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A4%29)
 
 ## Pertanyaan terbuka
 

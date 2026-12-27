@@ -7,6 +7,7 @@ meaning: "beban"
 occurrences:
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/ووضعنا عنك وزرك - 94-2#Teks ayat|Ash-Sharh 94:2]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 53:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `وِزْرَ`
+  - Makna pada ayat: dosa
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 39:7:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A18%29)
 
 ## Pertanyaan terbuka
 

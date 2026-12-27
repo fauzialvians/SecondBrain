@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "terkutuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/وما هو بقول - 81-25#Teks ayat|At-Takwir 81:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 81:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]
+  - Bentuk ayat: `رَجِيمٌ`
+  - Makna pada ayat: terkutuk
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A77%3A5%29)
 
 ## Pertanyaan terbuka
 

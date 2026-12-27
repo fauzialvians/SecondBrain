@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "يُبْعَثُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka dibangkitkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُبْعَثُونَ — yub'athuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُبْعَثُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka dibangkitkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُبْعَثُونَ  
+**Transliterasi:** yub'athuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 37:144:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A144%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 38:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A79%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

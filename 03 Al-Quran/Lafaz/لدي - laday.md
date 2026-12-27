@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,24 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 40:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]
+  - Bentuk ayat: `لَّدَيْنَا`
+  - Makna pada ayat: disisi Kami
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]
+  - Bentuk ayat: `لَّدَيْنَا`
+  - Makna pada ayat: di sisi/di hadapan Kami
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/۞ ويطوف عليهم غلمان - 52-24#Teks ayat|At-Tur 52:24]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/كأمثال اللؤلؤ المكنون - 56-23#Teks ayat|Al-Waqi'ah 56:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في كتاب مكنون - 56-78#Teks ayat|Al-Waqi'ah 56:78]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/كأنهن بيض مكنون - 37-49#Teks ayat|As-Saffat 37:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 56:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/كأنهن بيض مكنون - 37-49#Teks ayat|As-Saffat 37:49]]
+  - Bentuk ayat: `مَّكْنُونٌ`
+  - Makna pada ayat: terpelihara/tersimpan baik
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 37:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A49%3A3%29)
 
 ## Pertanyaan terbuka
 

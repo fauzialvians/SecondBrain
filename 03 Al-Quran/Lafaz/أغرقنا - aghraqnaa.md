@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami tenggelamkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم أغرقنا الآخرين - 37-82#Teks ayat|As-Saffat 37:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم أغرقنا الآخرين - 37-82#Teks ayat|As-Saffat 37:82]]
+  - Bentuk ayat: `أَغْرَقْنَا`
+  - Makna pada ayat: Kami tenggelamkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A82%3A2%29)
 
 ## Pertanyaan terbuka
 
