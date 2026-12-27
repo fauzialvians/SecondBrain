@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ونبئهم أن الماء - 54-28#Teks ayat|Al-Qamar 54:28]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وماء مسكوب - 56-31#Teks ayat|Al-Waqi'ah 56:31]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفرأيتم الماء الذي - 56-68#Teks ayat|Al-Waqi'ah 56:68]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +173,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 56:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `مَّاءٍ`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 47:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 47:15:41](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A41%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 50:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A4%29)
 
 ## Pertanyaan terbuka
 

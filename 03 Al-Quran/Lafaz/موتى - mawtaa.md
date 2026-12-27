@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
   - Sumber: [QAC 75:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `الْمَوْتَىٰ ۚ`
+  - Makna pada ayat: orang mati
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 46:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A16%29)
 
 ## Pertanyaan terbuka
 

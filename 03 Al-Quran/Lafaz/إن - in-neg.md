@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هو إلا - 53-4#Teks ayat|An-Najm 53:4]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +129,20 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 53:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 46:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 46:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A4%29)
 
 ## Pertanyaan terbuka
 

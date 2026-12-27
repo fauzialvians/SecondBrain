@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/والذين كفروا وكذبوا - 64-10#Teks ayat|At-Taghabun 64:10]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/إنا نحن نحيي - 50-43#Teks ayat|Qaf 50:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 57:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `مَصِيرًا`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 48:6:21](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A21%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/إنا نحن نحيي - 50-43#Teks ayat|Qaf 50:43]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 50:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A43%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "saudara laki-laki"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/يوم يفر المرء - 80-34#Teks ayat|'Abasa 80:34]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وصاحبته وأخيه - 70-12#Teks ayat|Al-Ma'arij 70:12]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 70:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `أَخَا`
+  - Makna pada ayat: saudara
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 46:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]
+  - Bentuk ayat: `أَخِيهِ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A23%29)
 
 ## Pertanyaan terbuka
 

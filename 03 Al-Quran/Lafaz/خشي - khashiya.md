@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 98:8:20](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A8%3A20%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]
+  - Bentuk ayat: `خَشِيَ`
+  - Makna pada ayat: dia takut
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 50:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami mengazab"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 65:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `لَعَذَّبْنَا`
+  - Makna pada ayat: pasti Kami mengazab
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:25:35](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A35%29)
 
 ## Pertanyaan terbuka
 

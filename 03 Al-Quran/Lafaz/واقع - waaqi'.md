@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/سأل سائل بعذاب - 70-1#Teks ayat|Al-Ma'arij 70:1]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إنما توعدون لواقع - 77-7#Teks ayat|Al-Mursalat 77:7]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/إن عذاب ربك - 52-7#Teks ayat|At-Tur 52:7]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6#Teks ayat|Adh-Dhariyat 51:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 52:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6#Teks ayat|Adh-Dhariyat 51:6]]
+  - Bentuk ayat: `لَوَاقِعٌ`
+  - Makna pada ayat: pasti terjadi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 51:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A6%3A3%29)
 
 ## Pertanyaan terbuka
 

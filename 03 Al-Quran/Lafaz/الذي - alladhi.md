@@ -55,6 +55,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/الذي جعل مع - 50-26#Teks ayat|Qaf 50:26]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -426,6 +434,63 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 57:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 46:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A16%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 46:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 46:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 48:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 48:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 48:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/الذي جعل مع - 50-26#Teks ayat|Qaf 50:26]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 50:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 51:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A14%3A4%29)
 
 ## Pertanyaan terbuka
 

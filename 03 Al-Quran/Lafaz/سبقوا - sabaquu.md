@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mendahului"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]
+  - Bentuk ayat: `سَبَقُونَا`
+  - Makna pada ayat: mereka mendahului kami
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 46:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A11%3A10%29)
 
 ## Pertanyaan terbuka
 

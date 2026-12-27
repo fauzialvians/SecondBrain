@@ -7,6 +7,7 @@ meaning: "sebutlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/واذكر اسم ربك - 73-8#Teks ayat|Al-Muzzammil 73:8]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/واذكر اسم ربك - 76-25#Teks ayat|Al-Insan 76:25]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 76:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `۞ وَاذْكُرْ`
+  - Makna pada ayat: dan ingatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 46:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A1%29)
 
 ## Pertanyaan terbuka
 

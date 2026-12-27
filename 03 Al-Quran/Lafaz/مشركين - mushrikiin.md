@@ -7,6 +7,7 @@ meaning: "orang-orang musyrik"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]"
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 98:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `وَالْمُشْرِكِينَ`
+  - Makna pada ayat: dan orang-orang musyrik laki-laki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 48:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

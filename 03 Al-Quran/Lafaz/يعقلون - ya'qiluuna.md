@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menggunakan akal"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 59:14:23](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A23%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]
+  - Bentuk ayat: `يَعْقِلُونَ`
+  - Makna pada ayat: mengerti
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 49:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 54:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]
+  - Bentuk ayat: `ضَيْفِ`
+  - Makna pada ayat: tamu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 51:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/ومن الليل فسبحه - 52-49#Teks ayat|At-Tur 52:49]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-74#Teks ayat|Al-Waqi'ah 56:74]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +108,23 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 56:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]
+  - Bentuk ayat: `وَسَبِّحْ`
+  - Makna pada ayat: dan bertasbihlah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 50:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]
+  - Bentuk ayat: `فَسَبِّحْهُ`
+  - Makna pada ayat: maka bertasbihlah kepada-Nya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 50:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

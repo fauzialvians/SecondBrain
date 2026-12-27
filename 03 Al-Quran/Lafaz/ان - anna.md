@@ -55,6 +55,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وتجعلون رزقكم أنكم - 56-82#Teks ayat|Al-Waqi'ah 56:82]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم كرهوا - 47-9#Teks ayat|Muhammad 47:9]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -519,6 +529,106 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 57:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 46:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]
+  - Bentuk ayat: `بِأَنَّ`
+  - Makna pada ayat: bahwa sesungguhnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 47:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]
+  - Bentuk ayat: `وَأَنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 47:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم كرهوا - 47-9#Teks ayat|Muhammad 47:9]]
+  - Bentuk ayat: `بِأَنَّهُمْ`
+  - Makna pada ayat: karena sesungguhnya mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 47:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]
+  - Bentuk ayat: `بِأَنَّ`
+  - Makna pada ayat: karena sesungguhnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 47:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]
+  - Bentuk ayat: `وَأَنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 47:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `أَنَّهُ`
+  - Makna pada ayat: bahwa sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 47:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]
+  - Bentuk ayat: `بِأَنَّهُمْ`
+  - Makna pada ayat: karena sesungguhnya mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 47:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]
+  - Bentuk ayat: `بِأَنَّهُمُ`
+  - Makna pada ayat: karena sesungguhnya mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف جر ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 47:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]
+  - Bentuk ayat: `أَنَّهُمْ`
+  - Makna pada ayat: sekiranya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 49:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 49:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]
+  - Bentuk ayat: `أَنَّكُمْ`
+  - Makna pada ayat: bahwasanya kamu
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 51:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

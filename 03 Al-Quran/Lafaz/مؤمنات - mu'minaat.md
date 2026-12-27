@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +97,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 57:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `وَالْمُؤْمِنَاتِ ۗ`
+  - Makna pada ayat: dan orang-orang perempuan beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form IV) active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form IV) active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 47:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]
+  - Bentuk ayat: `وَالْمُؤْمِنَاتِ`
+  - Makna pada ayat: dan orang-orang mukmin perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 48:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `مُّؤْمِنَاتٌ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: N – nominative feminine plural indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 48:25:17](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A17%29)
 
 ## Pertanyaan terbuka
 

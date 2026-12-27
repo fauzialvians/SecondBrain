@@ -6,6 +6,7 @@ part_of_speech: "isim"
 meaning: "tali"
 occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/في جيدها حبل - 111-5#Teks ayat|Al-Masad 111:5]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending|Tanwin dan case ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 111:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%28111%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]
+  - Bentuk ayat: `حَبْلِ`
+  - Makna pada ayat: tali/urat
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 50:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A16%3A13%29)
 
 ## Pertanyaan terbuka
 

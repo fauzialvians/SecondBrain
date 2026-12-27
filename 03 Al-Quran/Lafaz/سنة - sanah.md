@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tahun"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 70:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `سَنَةً`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 46:15:20](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A20%29)
 
 ## Pertanyaan terbuka
 

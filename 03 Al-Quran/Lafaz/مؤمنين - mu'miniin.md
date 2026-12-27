@@ -16,6 +16,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55#Teks ayat|Adh-Dhariyat 51:55]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +137,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 57:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `وَلِلْمُؤْمِنِينَ`
+  - Makna pada ayat: dan bagi orang-orang mukmin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 47:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 48:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 48:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 48:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]
+  - Bentuk ayat: `لِّلْمُؤْمِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 48:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 48:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A26%3A16%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 49:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A4%29)
 
 ## Pertanyaan terbuka
 

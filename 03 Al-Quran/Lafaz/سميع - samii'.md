@@ -7,6 +7,7 @@ meaning: "mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا خلقنا الإنسان - 76-2#Teks ayat|Al-Insan 76:2]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 58:1:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A17%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]
+  - Bentuk ayat: `سَمِيعٌ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:1:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A1%3A14%29)
 
 ## Pertanyaan terbuka
 

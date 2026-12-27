@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/هذه النار التي - 52-14#Teks ayat|At-Tur 52:14]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفرأيتم النار التي - 56-71#Teks ayat|Al-Waqi'ah 56:71]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +101,41 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 56:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 46:15:27](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A27%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 47:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 47:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 48:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 49:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A14%29)
 
 ## Pertanyaan terbuka
 

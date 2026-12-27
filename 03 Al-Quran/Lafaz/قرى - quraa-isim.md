@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "negri/kota"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 59:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri-negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 46:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A27%3A6%29)
 
 ## Pertanyaan terbuka
 

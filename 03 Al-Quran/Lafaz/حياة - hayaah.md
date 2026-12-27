@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 57:20:35](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A35%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]
+  - Bentuk ayat: `حَيَاتِكُمُ`
+  - Makna pada ayat: kehidupanmu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]
+  - Bentuk ayat: `الْحَيَاةُ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A2%29)
 
 ## Pertanyaan terbuka
 

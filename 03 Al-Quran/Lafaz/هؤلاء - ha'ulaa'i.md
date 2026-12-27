@@ -7,6 +7,7 @@ meaning: "mereka itu (orang-orang beriman)"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا رأوهم قالوا - 83-32#Teks ayat|Al-Mutaffifin 83:32]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هؤلاء يحبون - 76-27#Teks ayat|Al-Insan 76:27]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 76:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka/orang-orang ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 47:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A2%29)
 
 ## Pertanyaan terbuka
 

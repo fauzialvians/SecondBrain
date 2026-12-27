@@ -24,6 +24,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31#Teks ayat|Adh-Dhariyat 51:31]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قال إنما العلم - 46-23#Teks ayat|Al-Ahqaf 46:23]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وقال قرينه هذا - 50-23#Teks ayat|Qaf 50:23]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/قال قرينه ربنا - 50-27#Teks ayat|Qaf 50:27]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat|Adh-Dhariyat 51:27]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -205,6 +220,114 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 51:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 46:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قال إنما العلم - 46-23#Teks ayat|Al-Ahqaf 46:23]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A34%3A13%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 47:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 48:15:19](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A19%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 50:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وقال قرينه هذا - 50-23#Teks ayat|Qaf 50:23]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 50:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/قال قرينه ربنا - 50-27#Teks ayat|Qaf 50:27]]
+  - Bentuk ayat: `۞ قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 50:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 50:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 51:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat|Adh-Dhariyat 51:27]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim)berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 51:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 51:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

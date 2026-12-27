@@ -6,6 +6,7 @@ part_of_speech: "partikel pemerinci (QAC POS EXL)"
 meaning: "terkadang/adakalanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 76:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 47:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 47:4:15](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A15%29)
 
 ## Pertanyaan terbuka
 

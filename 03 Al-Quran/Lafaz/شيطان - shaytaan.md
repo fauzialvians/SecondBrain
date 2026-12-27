@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين ارتدوا - 47-25#Teks ayat|Muhammad 47:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 59:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين ارتدوا - 47-25#Teks ayat|Muhammad 47:25]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 47:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A25%3A12%29)
 
 ## Pertanyaan terbuka
 

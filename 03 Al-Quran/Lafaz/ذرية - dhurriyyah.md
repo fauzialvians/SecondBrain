@@ -7,6 +7,7 @@ meaning: "keturunan; anak cucu"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `ذُرِّيَّتِي ۖ`
+  - Makna pada ayat: keturunanku
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:15:39](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A39%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "مُنذِرِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang memberi peringatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُنذِرِين — mundhiriin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُنذِرِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang memberi peringatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُنذِرِين  
+**Transliterasi:** mundhiriin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]
+  - Bentuk ayat: `مُّنذِرِينَ`
+  - Makna pada ayat: orang-orang yang memberi peringatan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 46:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A29%3A18%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

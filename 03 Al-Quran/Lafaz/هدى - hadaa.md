@@ -7,6 +7,7 @@ meaning: "Dia memberi petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والذي قدر فهدى - 87-3#Teks ayat|Al-A'la 87:3]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ووجدك ضالا فهدى - 93-7#Teks ayat|Ad-Duhaa 93:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 93:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]
+  - Bentuk ayat: `هَدَاكُمْ`
+  - Makna pada ayat: Dia memberi petunjuk kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 49:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "besi"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Iron ; اسم منصوب`
   - Sumber: [QAC 57:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]
+  - Bentuk ayat: `حَدِيدٌ`
+  - Makna pada ayat: amat tajam
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 50:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A22%3A12%29)
 
 ## Pertanyaan terbuka
 

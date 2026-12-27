@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "جِئْتَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جيأ|جيأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu datang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# جِئْتَ — ji'ta
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جِئْتَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جيأ|جيأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu datang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جِئْتَ  
+**Transliterasi:** ji'ta  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جيأ|جيأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]
+  - Bentuk ayat: `أَجِئْتَنَا`
+  - Makna pada ayat: apakah kamu datang kepada kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 46:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A22%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جيأ|جيأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

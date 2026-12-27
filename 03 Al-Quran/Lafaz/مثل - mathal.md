@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +111,31 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 57:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `مَّثَلُ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `مَثَلُهُمْ`
+  - Makna pada ayat: perumpamaan mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:29:26](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A26%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `وَمَثَلُهُمْ`
+  - Makna pada ayat: dan perumpamaan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:29:29](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A29%29)
 
 ## Pertanyaan terbuka
 

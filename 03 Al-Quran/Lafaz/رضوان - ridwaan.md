@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,24 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 57:27:26](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A26%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]
+  - Bentuk ayat: `رِضْوَانَهُ`
+  - Makna pada ayat: keridaan-Nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `وَرِضْوَانًا ۖ`
+  - Makna pada ayat: dan keridhaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 48:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A18%29)
 
 ## Pertanyaan terbuka
 

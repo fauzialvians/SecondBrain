@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
   - "[[03 Al-Quran/Ayat/086 At-Tariq/فما له من - 86-10#Teks ayat|At-Tariq 86:10]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 51:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]
+  - Bentuk ayat: `قُوَّةً`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 47:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

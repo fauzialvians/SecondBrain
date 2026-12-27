@@ -7,6 +7,7 @@ meaning: "mata air"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إن المتقين في - 77-41#Teks ayat|Al-Mursalat 77:41]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 51:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A15%3A5%29)
 
 ## Pertanyaan terbuka
 

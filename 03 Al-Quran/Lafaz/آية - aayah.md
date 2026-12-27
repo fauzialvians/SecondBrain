@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد تركناها آية - 54-15#Teks ayat|Al-Qamar 54:15]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: ayat/bukti
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 48:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A14%29)
 
 ## Pertanyaan terbuka
 

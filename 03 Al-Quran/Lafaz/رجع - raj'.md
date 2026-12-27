@@ -7,6 +7,7 @@ meaning: "air/hujan"
 occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/إنه على رجعه - 86-8#Teks ayat|At-Tariq 86:8]]"
   - "[[03 Al-Quran/Ayat/086 At-Tariq/والسماء ذات الرجع - 86-11#Teks ayat|At-Tariq 86:11]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 86:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]
+  - Bentuk ayat: `رَجْعٌ`
+  - Makna pada ayat: pengembalian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 50:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A3%3A6%29)
 
 ## Pertanyaan terbuka
 

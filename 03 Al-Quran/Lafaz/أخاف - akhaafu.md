@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 59:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `أَخَافُ`
+  - Makna pada ayat: aku takut
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 46:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A21%29)
 
 ## Pertanyaan terbuka
 

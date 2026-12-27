@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami membangun"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وبنينا فوقكم سبعا - 78-12#Teks ayat|An-Naba 78:12]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 78:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]
+  - Bentuk ayat: `بَنَيْنَاهَا`
+  - Makna pada ayat: Kami membangunnya (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 50:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A7%29)
 
 ## Pertanyaan terbuka
 

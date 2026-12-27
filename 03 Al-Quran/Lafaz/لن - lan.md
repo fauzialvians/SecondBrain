@@ -19,6 +19,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ولن يؤخر الله - 63-11#Teks ayat|Al-Munafiqun 63:11]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -163,6 +171,66 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 64:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 47:4:36](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A36%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 47:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 47:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A32%3A16%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 47:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 47:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 48:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 48:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 48:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

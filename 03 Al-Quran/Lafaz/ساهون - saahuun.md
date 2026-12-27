@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lalai"
 occurrences:
   - "[[03 Al-Quran/Ayat/107 Al-Maun/الذين هم عن - 107-5#Teks ayat|Al-Ma'un 107:5]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11#Teks ayat|Adh-Dhariyat 51:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 107:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11#Teks ayat|Adh-Dhariyat 51:11]]
+  - Bentuk ayat: `سَاهُونَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 51:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

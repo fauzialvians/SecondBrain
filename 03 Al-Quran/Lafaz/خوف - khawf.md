@@ -6,6 +6,7 @@ part_of_speech: "isim"
 meaning: "ketakutan"
 occurrences:
   - "[[03 Al-Quran/Ayat/106 Quraysh/الذي أطعمهم من - 106-4#Teks ayat|Quraysh 106:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/إن الذين قالوا - 46-13#Teks ayat|Al-Ahqaf 46:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite noun; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite noun; اسم مجرور`
   - Sumber: [QAC 106:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%28106%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/إن الذين قالوا - 46-13#Teks ayat|Al-Ahqaf 46:13]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: rasa takut
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 46:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A13%3A9%29)
 
 ## Pertanyaan terbuka
 

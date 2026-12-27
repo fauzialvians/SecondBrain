@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "didekatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 81:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]
+  - Bentuk ayat: `وَأُزْلِفَتِ`
+  - Makna pada ayat: dan didekatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 50:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

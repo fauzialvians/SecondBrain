@@ -58,6 +58,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل عسيتم إن - 47-22#Teks ayat|Muhammad 47:22]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله ملك السماوات - 48-14#Teks ayat|Al-Fath 48:14]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/قد علمنا ما - 50-4#Teks ayat|Qaf 50:4]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/يوم تشقق الأرض - 50-44#Teks ayat|Qaf 50:44]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -517,6 +535,150 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
   - Sumber: [QAC 57:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 46:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 46:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 46:20:22](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A22%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 46:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 46:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 47:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل عسيتم إن - 47-22#Teks ayat|Muhammad 47:22]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 47:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 48:4:15](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 48:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولله ملك السماوات - 48-14#Teks ayat|Al-Fath 48:14]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 48:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]
+  - Bentuk ayat: `الْأَرْضِ ۚ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 49:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 49:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/قد علمنا ما - 50-4#Teks ayat|Qaf 50:4]]
+  - Bentuk ayat: `الْأَرْضُ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
+  - Sumber: [QAC 50:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 50:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 50:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/يوم تشقق الأرض - 50-44#Teks ayat|Qaf 50:44]]
+  - Bentuk ayat: `الْأَرْضُ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
+  - Sumber: [QAC 50:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi itu
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 51:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 51:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A23%3A3%29)
 
 ## Pertanyaan terbuka
 

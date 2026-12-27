@@ -17,6 +17,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +170,111 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; اسم مجرور`
   - Sumber: [QAC 57:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `قُلُوبِهِمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:16:22](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A22%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `قُلُوبِهِم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]
+  - Bentuk ayat: `قُلُوبٍ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun → Heart ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun → Heart ; اسم مجرور`
+  - Sumber: [QAC 47:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]
+  - Bentuk ayat: `قُلُوبِهِم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `قُلُوبِ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; اسم مجرور`
+  - Sumber: [QAC 48:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `قُلُوبِهِمْ ۚ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `قُلُوبِكُمْ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]
+  - Bentuk ayat: `قُلُوبِهِمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]
+  - Bentuk ayat: `قُلُوبِهِمُ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]
+  - Bentuk ayat: `قُلُوبَهُمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A3%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `قُلُوبِكُمْ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A20%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `قُلُوبِكُمْ ۖ`
+  - Makna pada ayat: hati kamu
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A14%29)
 
 ## Pertanyaan terbuka
 

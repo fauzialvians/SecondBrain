@@ -7,6 +7,7 @@ meaning: "debu/tanah"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
   - Sumber: [QAC 56:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]
+  - Bentuk ayat: `تُرَابًا ۖ`
+  - Makna pada ayat: tanah/debu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 50:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A3%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "gunung-gunung"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وجعلنا فيها رواسي - 77-27#Teks ayat|Al-Mursalat 77:27]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 77:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]
+  - Bentuk ayat: `رَوَاسِيَ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 50:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

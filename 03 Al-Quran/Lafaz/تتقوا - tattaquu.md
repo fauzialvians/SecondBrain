@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَتَّقُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu bertakwa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَتَّقُوا — tattaquu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَتَّقُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu bertakwa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَتَّقُوا  
+**Transliterasi:** tattaquu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]
+  - Bentuk ayat: `وَتَتَّقُوا`
+  - Makna pada ayat: dan bertaqwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

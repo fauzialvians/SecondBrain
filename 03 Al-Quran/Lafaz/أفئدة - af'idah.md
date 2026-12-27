@@ -7,6 +7,7 @@ meaning: "hati"
 occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/التي تطلع على - 104-7#Teks ayat|Al-Humazah 104:7]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 67:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `وَأَفْئِدَةً`
+  - Makna pada ayat: dan hati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 46:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `أَفْئِدَتُهُم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولكن كذب وتولى - 75-32#Teks ayat|Al-Qiyamah 75:32]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما كذب الفؤاد - 53-11#Teks ayat|An-Najm 53:11]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 53:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 50:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

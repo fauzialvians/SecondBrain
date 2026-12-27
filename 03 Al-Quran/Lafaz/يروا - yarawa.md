@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وإن يروا كسفا - 52-44#Teks ayat|At-Tur 52:44]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وْا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 54:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `يَرَوْا`
+  - Makna pada ayat: mereka memperhatikan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

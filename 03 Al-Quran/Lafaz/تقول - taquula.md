@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mengatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 72:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]
+  - Bentuk ayat: `وَتَقُولُ`
+  - Makna pada ayat: dan ia berkata (menjawab)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 50:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A30%3A6%29)
 
 ## Pertanyaan terbuka
 

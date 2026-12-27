@@ -7,6 +7,7 @@ meaning: "ibu; sumber/tempat kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وأمه وأبيه - 80-35#Teks ayat|'Abasa 80:35]]"
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأمه هاوية - 101-9#Teks ayat|Al-Qari'ah 101:9]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 101:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `أُمُّهُ`
+  - Makna pada ayat: ibunya
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

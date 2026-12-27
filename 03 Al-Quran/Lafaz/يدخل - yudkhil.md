@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 65:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `يُدْخِلْهُ`
+  - Makna pada ayat: Dia memasukkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A17%29)
 
 ## Pertanyaan terbuka
 

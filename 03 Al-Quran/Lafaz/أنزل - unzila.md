@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "أُنزِلَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "diturunkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُنزِلَ — unzila
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُنزِلَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** diturunkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُنزِلَ  
+**Transliterasi:** unzila  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 46:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

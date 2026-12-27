@@ -16,6 +16,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/فضلا من الله - 49-8#Teks ayat|Al-Hujurat 49:8]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat|Adh-Dhariyat 51:28]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +139,70 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 57:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 48:4:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A18%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:26:28](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A26%3A28%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:1:15](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A1%3A15%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/فضلا من الله - 49-8#Teks ayat|Al-Hujurat 49:8]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:13:19](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A19%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A16%3A16%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat|Adh-Dhariyat 51:28]]
+  - Bentuk ayat: `عَلِيمٍ`
+  - Makna pada ayat: pandai
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 51:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 51:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A30%3A8%29)
 
 ## Pertanyaan terbuka
 

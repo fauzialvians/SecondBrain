@@ -7,6 +7,8 @@ meaning: "yang menyaksikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وشاهد ومشهود - 85-3#Teks ayat|Al-Buruj 85:3]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite active participle ; صفة منصوبة`
   - Sumber: [QAC 73:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]
+  - Bentuk ayat: `شَاهِدٌ`
+  - Makna pada ayat: seorang saksi
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 46:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]
+  - Bentuk ayat: `شَاهِدًا`
+  - Makna pada ayat: sebagai saksi
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 48:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A8%3A3%29)
 
 ## Pertanyaan terbuka
 

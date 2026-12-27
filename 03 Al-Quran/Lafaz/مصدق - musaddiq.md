@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang membenarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
   - Sumber: [QAC 61:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]
+  - Bentuk ayat: `مُّصَدِّقٌ`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form II) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form II) active participle ; اسم مرفوع`
+  - Sumber: [QAC 46:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 46:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A10%29)
 
 ## Pertanyaan terbuka
 

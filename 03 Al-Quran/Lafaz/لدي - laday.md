@@ -7,6 +7,11 @@ meaning: "di sisi"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن لدينا أنكالا - 73-12#Teks ayat|Al-Muzzammil 73:12]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وقال قرينه هذا - 50-23#Teks ayat|Qaf 50:23]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +57,51 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 73:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]
+  - Bentuk ayat: `لَدَيْهِ`
+  - Makna pada ayat: di sisinya
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وقال قرينه هذا - 50-23#Teks ayat|Qaf 50:23]]
+  - Bentuk ayat: `لَدَيَّ`
+  - Makna pada ayat: di sisiku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]
+  - Bentuk ayat: `لَدَيَّ`
+  - Makna pada ayat: dihadapan-Ku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]
+  - Bentuk ayat: `لَدَيَّ`
+  - Makna pada ayat: di sisi-Ku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]
+  - Bentuk ayat: `وَلَدَيْنَا`
+  - Makna pada ayat: dan pada sisi Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

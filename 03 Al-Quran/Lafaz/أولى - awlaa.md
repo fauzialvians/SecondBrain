@@ -7,6 +7,7 @@ meaning: "lebih utama/kecelakaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أولى لك فأولى - 75-34#Teks ayat|Al-Qiyamah 75:34]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم أولى لك - 75-35#Teks ayat|Al-Qiyamah 75:35]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; N – nominative masculine singular noun ; الفاء عاطفة ; اسم مرفوع`
   - Sumber: [QAC 75:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `فَأَوْلَىٰ`
+  - Makna pada ayat: maka lebih utama
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine singular noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine singular noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 47:20:26](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A26%29)
 
 ## Pertanyaan terbuka
 

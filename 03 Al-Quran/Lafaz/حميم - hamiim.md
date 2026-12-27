@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في سموم وحميم - 56-42#Teks ayat|Al-Waqi'ah 56:42]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون عليه من - 56-54#Teks ayat|Al-Waqi'ah 56:54]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 56:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A93%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `حَمِيمًا`
+  - Makna pada ayat: mendidih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 47:15:42](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A42%29)
 
 ## Pertanyaan terbuka
 

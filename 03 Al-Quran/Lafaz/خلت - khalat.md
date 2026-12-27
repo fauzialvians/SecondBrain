@@ -1,0 +1,72 @@
+---
+type: quran-lexeme
+lemma: "خَلَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خلو|خلو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "telah berlalu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَلَتْ — khalat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَلَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلو|خلو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** telah berlalu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَلَتْ  
+**Transliterasi:** khalat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلو|خلو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `خَلَتِ`
+  - Makna pada ayat: telah berlalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]
+  - Bentuk ayat: `خَلَتْ`
+  - Makna pada ayat: telah berlalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `خَلَتِ`
+  - Makna pada ayat: telah berlalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]
+  - Bentuk ayat: `خَلَتْ`
+  - Makna pada ayat: telah berlalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 48:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A23%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خلو|خلو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

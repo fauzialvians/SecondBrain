@@ -20,6 +20,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +178,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A17%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]
+  - Bentuk ayat: `آيَاتُنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: terhadap ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 46:26:25](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A25%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]
+  - Bentuk ayat: `الْآيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 46:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]
+  - Bentuk ayat: `آيَاتٌ`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 51:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A20%3A3%29)
 
 ## Pertanyaan terbuka
 

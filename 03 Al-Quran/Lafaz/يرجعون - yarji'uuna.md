@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَرْجِعُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka kembali"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَرْجِعُونَ — yarji'uuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَرْجِعُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka kembali
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَرْجِعُونَ  
+**Transliterasi:** yarji'uuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A27%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

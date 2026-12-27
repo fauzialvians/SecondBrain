@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/أخرج منها ماءها - 79-31#Teks ayat|An-Nazi'at 79:31]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والذي أخرج المرعى - 87-4#Teks ayat|Al-A'la 87:4]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 59:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `أَخْرَجَ`
+  - Makna pada ayat: ia mengeluarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 48:29:33](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A33%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka ingin/menghendaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يريدون كيدا - 52-42#Teks ayat|At-Tur 52:42]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `يُرِيدُونَ`
+  - Makna pada ayat: mereka hendak
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

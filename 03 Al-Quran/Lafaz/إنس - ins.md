@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 55:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]
+  - Bentuk ayat: `وَالْإِنسِ ۖ`
+  - Makna pada ayat: dan manusia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 46:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A18%3A14%29)
 
 ## Pertanyaan terbuka
 

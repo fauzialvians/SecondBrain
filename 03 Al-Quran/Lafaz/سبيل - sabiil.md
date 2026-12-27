@@ -19,6 +19,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ذلك مبلغهم من - 53-30#Teks ayat|An-Najm 53:30]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +171,48 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 57:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:4:34](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A34%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A14%29)
 
 ## Pertanyaan terbuka
 

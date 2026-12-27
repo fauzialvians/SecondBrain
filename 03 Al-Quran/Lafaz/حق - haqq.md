@@ -16,6 +16,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إن هذا لهو - 56-95#Teks ayat|Al-Waqi'ah 56:95]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت سكرة الموت - 50-19#Teks ayat|Qaf 50:19]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +143,127 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 57:27:30](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A30%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 46:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]
+  - Bentuk ayat: `لِلْحَقِّ`
+  - Makna pada ayat: pada kebenaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 46:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `حَقٌّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 46:17:22](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A22%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 46:20:24](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A24%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 46:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]
+  - Bentuk ayat: `بِالْحَقِّ ۖ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 46:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]
+  - Bentuk ayat: `الْحَقَّ`
+  - Makna pada ayat: yang benar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 47:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]
+  - Bentuk ayat: `بِالْحَقِّ ۖ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 48:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]
+  - Bentuk ayat: `الْحَقِّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 48:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 50:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وجاءت سكرة الموت - 50-19#Teks ayat|Qaf 50:19]]
+  - Bentuk ayat: `بِالْحَقِّ ۖ`
+  - Makna pada ayat: dengan sebenarnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 50:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]
+  - Bentuk ayat: `بِالْحَقِّ ۚ`
+  - Makna pada ayat: dengan sebenarnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 50:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]
+  - Bentuk ayat: `حَقٌّ`
+  - Makna pada ayat: hak
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 51:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]
+  - Bentuk ayat: `لَحَقٌّ`
+  - Makna pada ayat: sungguh benar
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 51:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

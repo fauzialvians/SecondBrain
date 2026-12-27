@@ -7,6 +7,7 @@ meaning: "orang-orang Islam"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36#Teks ayat|Adh-Dhariyat 51:36]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
   - Sumber: [QAC 51:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 46:15:45](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A45%29)
 
 ## Pertanyaan terbuka
 

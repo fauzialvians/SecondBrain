@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فذوقوا عذابي ونذر - 54-39#Teks ayat|Al-Qamar 54:39]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 54:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `النُّذُرُ`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 46:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A10%29)
 
 ## Pertanyaan terbuka
 

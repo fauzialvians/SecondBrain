@@ -16,6 +16,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +129,38 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `فَيَقُولُ`
+  - Makna pada ayat: maka dia berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 46:17:23](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A23%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `وَيَقُولُ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 47:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `سَيَقُولُ`
+  - Makna pada ayat: akan mengatakan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 48:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `سَيَقُولُ`
+  - Makna pada ayat: akan berkata
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 48:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A1%29)
 
 ## Pertanyaan terbuka
 

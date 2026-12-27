@@ -14,6 +14,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +117,41 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 47:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 47:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 47:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 49:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 49:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

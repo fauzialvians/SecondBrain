@@ -7,6 +7,8 @@ meaning: "kalian memperhatikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 67:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]
+  - Bentuk ayat: `أَرَأَيْتُم`
+  - Makna pada ayat: adakah kamu perhatikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]
+  - Bentuk ayat: `أَرَأَيْتُمْ`
+  - Makna pada ayat: apakah kamu lihat
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A2%29)
 
 ## Pertanyaan terbuka
 

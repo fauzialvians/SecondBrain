@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berita-berita"
 occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ تحدث أخبارها - 99-4#Teks ayat|Az-Zalzalah 99:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 99:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]
+  - Bentuk ayat: `أَخْبَارَكُمْ`
+  - Makna pada ayat: beritahu/hal ihwalmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A31%3A8%29)
 
 ## Pertanyaan terbuka
 

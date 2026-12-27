@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 65:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `وَأَعَدَّ`
+  - Makna pada ayat: dan Dia menyediakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 48:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A17%29)
 
 ## Pertanyaan terbuka
 

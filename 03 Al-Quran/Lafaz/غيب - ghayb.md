@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أعنده علم الغيب - 53-35#Teks ayat|An-Najm 53:35]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,21 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 57:25:24](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A24%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]
+  - Bentuk ayat: `غَيْبَ`
+  - Makna pada ayat: kegaiban
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 49:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]
+  - Bentuk ayat: `بِالْغَيْبِ`
+  - Makna pada ayat: dengan yang gaib
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 50:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A33%3A4%29)
 
 ## Pertanyaan terbuka
 

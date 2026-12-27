@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 54:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 50:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A2%3A8%29)
 
 ## Pertanyaan terbuka
 

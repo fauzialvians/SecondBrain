@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ولربك فاصبر - 74-7#Teks ayat|Al-Muddaththir 74:7]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 52:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `فَاصْبِرْ`
+  - Makna pada ayat: maka bersabarlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 46:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]
+  - Bentuk ayat: `فَاصْبِرْ`
+  - Makna pada ayat: maka bersabarlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 50:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

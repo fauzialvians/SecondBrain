@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيعذبه الله العذاب - 88-24#Teks ayat|Al-Ghashiyah 88:24]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله ملك السماوات - 48-14#Teks ayat|Al-Fath 48:14]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +64,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 58:8:30](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A30%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `وَيُعَذِّبَ`
+  - Makna pada ayat: dan Dia hendak mengazab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 48:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولله ملك السماوات - 48-14#Teks ayat|Al-Fath 48:14]]
+  - Bentuk ayat: `وَيُعَذِّبُ`
+  - Makna pada ayat: dan Dia mengazab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 48:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `يُعَذِّبْكُمْ`
+  - Makna pada ayat: Dia akan mengazab kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:16:26](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A26%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `يُعَذِّبْهُ`
+  - Makna pada ayat: Dia mengazabnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:17:25](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A25%29)
 
 ## Pertanyaan terbuka
 

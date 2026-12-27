@@ -16,6 +16,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/فضلا من الله - 49-8#Teks ayat|Al-Hujurat 49:8]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +137,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 57:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 46:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `حَكِيمًا`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A19%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]
+  - Bentuk ayat: `حَكِيمًا`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]
+  - Bentuk ayat: `حَكِيمًا`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/فضلا من الله - 49-8#Teks ayat|Al-Hujurat 49:8]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 49:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 51:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A30%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "akibat/kesudahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/فكان عاقبتهما أنهما - 59-17#Teks ayat|Al-Hashr 59:17]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فذاقت وبال أمرها - 65-9#Teks ayat|At-Talaq 65:9]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 65:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

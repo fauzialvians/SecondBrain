@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما عاد فأهلكوا - 69-6#Teks ayat|Al-Haqqah 69:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,23 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Aad ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Aad ; اسم علم مرفوع`
   - Sumber: [QAC 54:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `عَادٍ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Aad ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Aad ; اسم علم مجرور`
+  - Sumber: [QAC 46:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]
+  - Bentuk ayat: `وَعَادٌ`
+  - Makna pada ayat: dan 'Ad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 50:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

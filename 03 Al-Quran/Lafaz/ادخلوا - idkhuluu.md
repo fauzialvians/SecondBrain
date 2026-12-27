@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "ادْخُلُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "masuklah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]"
+cssclasses:
+  - arabic-note
+---
+
+# ادْخُلُوا — idkhuluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ادْخُلُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** masuklah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ادْخُلُوا  
+**Transliterasi:** idkhuluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]
+  - Bentuk ayat: `ادْخُلُوهَا`
+  - Makna pada ayat: masuklah kedalamnya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 50:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A34%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

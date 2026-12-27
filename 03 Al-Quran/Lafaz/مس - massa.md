@@ -7,6 +7,7 @@ meaning: "ia menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 70:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]
+  - Bentuk ayat: `مَسَّنَا`
+  - Makna pada ayat: menimpa Kami
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 50:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A11%29)
 
 ## Pertanyaan terbuka
 

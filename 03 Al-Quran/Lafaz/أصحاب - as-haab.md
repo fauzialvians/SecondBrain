@@ -27,6 +27,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +263,36 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 57:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A19%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 46:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 46:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan penduduk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Companions of the Rass ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Companions of the Rass ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 50:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan penduduk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Companions of the Wood ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Companions of the Wood ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 50:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A14%3A1%29)
 
 ## Pertanyaan terbuka
 

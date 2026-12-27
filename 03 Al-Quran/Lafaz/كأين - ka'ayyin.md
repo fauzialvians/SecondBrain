@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "betapa banyak"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 65:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]
+  - Bentuk ayat: `وَكَأَيِّن`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 47:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

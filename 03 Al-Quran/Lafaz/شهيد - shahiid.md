@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/الذي له ملك - 85-9#Teks ayat|Al-Buruj 85:9]]"
   - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه على ذلك - 100-7#Teks ayat|Al-'Adiyat 100:7]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت كل نفس - 50-21#Teks ayat|Qaf 50:21]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +64,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 58:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 46:8:20](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A8%3A20%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: saksi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وجاءت كل نفس - 50-21#Teks ayat|Qaf 50:21]]
+  - Bentuk ayat: `وَشَهِيدٌ`
+  - Makna pada ayat: dan seorang saksi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 50:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]
+  - Bentuk ayat: `شَهِيدٌ`
+  - Makna pada ayat: menyaksikan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 50:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A13%29)
 
 ## Pertanyaan terbuka
 

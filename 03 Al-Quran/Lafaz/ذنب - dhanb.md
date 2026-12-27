@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/فكذبوه فعقروها فدمدم - 91-14#Teks ayat|Ash-Shams 91:14]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/فاعترفوا بذنبهم فسحقا - 67-11#Teks ayat|Al-Mulk 67:11]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 55:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `لِذَنبِكَ`
+  - Makna pada ayat: bagi dosamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]
+  - Bentuk ayat: `ذَنبِكَ`
+  - Makna pada ayat: dosa-dosamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A2%3A7%29)
 
 ## Pertanyaan terbuka
 

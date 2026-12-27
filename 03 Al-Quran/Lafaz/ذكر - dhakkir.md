@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فذكر إنما أنت - 88-21#Teks ayat|Al-Ghashiyah 88:21]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55#Teks ayat|Adh-Dhariyat 51:55]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فذكر فما أنت - 52-29#Teks ayat|At-Tur 52:29]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 52:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]
+  - Bentuk ayat: `فَذَكِّرْ`
+  - Makna pada ayat: maka berilah peringatan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 50:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +162,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 57:25:28](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A28%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 46:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: kuat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A19%3A6%29)
 
 ## Pertanyaan terbuka
 

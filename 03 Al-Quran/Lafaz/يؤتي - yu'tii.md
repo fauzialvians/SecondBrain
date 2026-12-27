@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mendermakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/الذي يؤتي ماله - 92-18#Teks ayat|Al-Layl 92:18]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 92:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]
+  - Bentuk ayat: `فَسَيُؤْتِيهِ`
+  - Makna pada ayat: maka Dia akan memberinya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:10:23](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A10%3A23%29)
 
 ## Pertanyaan terbuka
 

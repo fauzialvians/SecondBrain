@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/إنا نحن نحيي - 50-43#Teks ayat|Qaf 50:43]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +163,28 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 56:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 50:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/إنا نحن نحيي - 50-43#Teks ayat|Qaf 50:43]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 50:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 50:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "suka/rida/puas"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 58:22:38](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A38%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]
+  - Bentuk ayat: `رَضِيَ`
+  - Makna pada ayat: meridhai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 48:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A2%29)
 
 ## Pertanyaan terbuka
 

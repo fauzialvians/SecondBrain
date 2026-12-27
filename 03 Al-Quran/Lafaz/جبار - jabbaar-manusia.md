@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "جَبَّار"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جبر|جبر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "pemaksa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَبَّار — jabbaar-manusia
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَبَّار
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جبر|جبر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** pemaksa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَبَّار  
+**Transliterasi:** jabbaar-manusia  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جبر|جبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Dipisah dari [[03 Al-Quran/Lafaz/جبار - jabbaar]] karena catatan itu memuat makna “Maha Kuasa”, sedangkan 50:45 memakainya untuk manusia (Kemenag: “pemaksa”). QAC POS N.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]
+  - Bentuk ayat: `بِجَبَّارٍ ۖ`
+  - Makna pada ayat: dengan memaksa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 50:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جبر|جبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

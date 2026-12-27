@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]
+  - Bentuk ayat: `مَوْلَى`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]
+  - Bentuk ayat: `مَوْلَىٰ`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 47:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A11%3A10%29)
 
 ## Pertanyaan terbuka
 

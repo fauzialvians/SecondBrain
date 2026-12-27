@@ -17,6 +17,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويدخلهم الجنة عرفها - 47-6#Teks ayat|Muhammad 47:6]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +153,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 57:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 46:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]
+  - Bentuk ayat: `الْجَنَّةِ ۖ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 46:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويدخلهم الجنة عرفها - 47-6#Teks ayat|Muhammad 47:6]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 47:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 47:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]
+  - Bentuk ayat: `الْجَنَّةُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع`
+  - Sumber: [QAC 50:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A31%3A2%29)
 
 ## Pertanyaan terbuka
 

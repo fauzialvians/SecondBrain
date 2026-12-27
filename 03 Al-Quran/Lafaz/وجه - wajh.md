@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 55:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]
+  - Bentuk ayat: `وَجْهَهَا`
+  - Makna pada ayat: mukanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 51:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

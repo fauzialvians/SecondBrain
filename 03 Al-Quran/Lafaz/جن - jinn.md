@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان رجال - 72-6#Teks ayat|Al-Jinn 72:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وما خلقت الجن - 51-56#Teks ayat|Adh-Dhariyat 51:56]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
   - Sumber: [QAC 55:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 46:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 46:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

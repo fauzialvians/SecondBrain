@@ -7,6 +7,7 @@ meaning: "di waktu pagi"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/واذكر اسم ربك - 76-25#Teks ayat|Al-Insan 76:25]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]
+  - Bentuk ayat: `بُكْرَةً`
+  - Makna pada ayat: di waktu pagi
+  - Fungsi gramatikal: T – accusative feminine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 48:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A9%3A7%29)
 
 ## Pertanyaan terbuka
 

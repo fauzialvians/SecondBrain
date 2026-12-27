@@ -20,6 +20,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/علم القرآن - 55-2#Teks ayat|Ar-Rahman 55:2]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنه لقرآن كريم - 56-77#Teks ayat|Al-Waqi'ah 56:77]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ق والقرآن المجيد - 50-1#Teks ayat|Qaf 50:1]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +174,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; PN – nominative masculine indefinite proper noun → Quran ; اللام لام التوكيد ; اسم علم مرفوع`
   - Sumber: [QAC 56:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 46:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 47:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ق والقرآن المجيد - 50-1#Teks ayat|Qaf 50:1]]
+  - Bentuk ayat: `وَالْقُرْآنِ`
+  - Makna pada ayat: demi Al Qur'an
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; PN – genitive masculine proper noun → Quran ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
+  - Sumber: [QAC 50:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]
+  - Bentuk ayat: `بِالْقُرْآنِ`
+  - Makna pada ayat: dengan Al Qur'an
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
+  - Sumber: [QAC 50:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A10%29)
 
 ## Pertanyaan terbuka
 

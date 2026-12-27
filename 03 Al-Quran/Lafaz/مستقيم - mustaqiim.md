@@ -6,6 +6,9 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang lurus"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
   - Sumber: [QAC 67:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 46:30:19](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A19%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]
+  - Bentuk ayat: `مُّسْتَقِيمًا`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 48:2:15](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A2%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]
+  - Bentuk ayat: `مُّسْتَقِيمًا`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 48:20:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A18%29)
 
 ## Pertanyaan terbuka
 

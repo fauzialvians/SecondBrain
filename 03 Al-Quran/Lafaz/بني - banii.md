@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وصاحبته وبنيه - 80-36#Teks ayat|'Abasa 80:36]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 61:14:25](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A25%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 46:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A13%29)
 
 ## Pertanyaan terbuka
 

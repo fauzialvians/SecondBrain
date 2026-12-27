@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kekuatan (azab)"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن بطش ربك - 85-12#Teks ayat|Al-Buruj 85:12]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 85:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]
+  - Bentuk ayat: `بَطْشًا`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 50:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A36%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "إِخْوَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bersaudara"
+occurrences:
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون إخوة - 49-10#Teks ayat|Al-Hujurat 49:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِخْوَة — ikhwah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِخْوَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bersaudara
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِخْوَة  
+**Transliterasi:** ikhwah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون إخوة - 49-10#Teks ayat|Al-Hujurat 49:10]]
+  - Bentuk ayat: `إِخْوَةٌ`
+  - Makna pada ayat: bersaudara
+  - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 49:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A10%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

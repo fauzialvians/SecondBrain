@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memberitahukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويدخلهم الجنة عرفها - 47-6#Teks ayat|Muhammad 47:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 66:3:14](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A14%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويدخلهم الجنة عرفها - 47-6#Teks ayat|Muhammad 47:6]]
+  - Bentuk ayat: `عَرَّفَهَا`
+  - Makna pada ayat: telah Dia perkenalkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 47:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A6%3A3%29)
 
 ## Pertanyaan terbuka
 

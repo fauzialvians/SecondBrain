@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 26
+
+- [[03 Al-Quran/Surah/046 Al-Ahqaf|46 Al-Ahqaf]] · [[03 Al-Quran/Surah/047 Muhammad|47 Muhammad]] · [[03 Al-Quran/Surah/048 Al-Fath|48 Al-Fath]] · [[03 Al-Quran/Surah/049 Al-Hujurat|49 Al-Hujurat]] · [[03 Al-Quran/Surah/050 Qaf|50 Qaf]] · [[03 Al-Quran/Surah/051 Adh-Dhariyat|51 Adh-Dhariyat]] (ayat 1–30)
+
 ### Juz 30
 
 - [[03 Al-Quran/Surah/078 An-Naba|78 An-Naba]] · [[03 Al-Quran/Surah/079 An-Naziat|79 An-Nazi'at]] · [[03 Al-Quran/Surah/080 Abasa|80 'Abasa]] · [[03 Al-Quran/Surah/081 At-Takwir|81 At-Takwir]] · [[03 Al-Quran/Surah/082 Al-Infitar|82 Al-Infitar]] · [[03 Al-Quran/Surah/083 Al-Mutaffifin|83 Al-Mutaffifin]] · [[03 Al-Quran/Surah/084 Al-Inshiqaq|84 Al-Inshiqaq]] · [[03 Al-Quran/Surah/085 Al-Buruj|85 Al-Buruj]] · [[03 Al-Quran/Surah/086 At-Tariq|86 At-Tariq]] · [[03 Al-Quran/Surah/087 Al-Ala|87 Al-A'la]]

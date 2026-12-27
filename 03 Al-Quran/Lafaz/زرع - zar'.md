@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "زَرْع"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زرع|زرع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tanaman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# زَرْع — zar'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زَرْع
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زرع|زرع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tanaman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زَرْع  
+**Transliterasi:** zar'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زرع|زرع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `كَزَرْعٍ`
+  - Makna pada ayat: seperti tanaman
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 48:29:32](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A32%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زرع|زرع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

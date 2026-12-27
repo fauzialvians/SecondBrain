@@ -6,6 +6,7 @@ part_of_speech: "partikel tanya (QAC POS INTG)"
 meaning: "berapa/betapa banyak"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
   - Sumber: [QAC 53:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]
+  - Bentuk ayat: `وَكَمْ`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 50:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A36%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-74#Teks ayat|Al-Waqi'ah 56:74]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 56:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A96%3A2%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `الِاسْمُ`
+  - Makna pada ayat: nama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الِ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 49:11:30](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A30%29)
 
 ## Pertanyaan terbuka
 

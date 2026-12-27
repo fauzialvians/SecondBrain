@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "أَضَلَّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menyesatkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَضَلَّ — adalla
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَضَلَّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menyesatkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَضَلَّ  
+**Transliterasi:** adalla  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]
+  - Bentuk ayat: `أَضَلَّ`
+  - Makna pada ayat: sesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 47:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]
+  - Bentuk ayat: `وَأَضَلَّ`
+  - Makna pada ayat: dan Dia menyesatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 47:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A8%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

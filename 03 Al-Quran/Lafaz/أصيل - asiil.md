@@ -6,6 +6,7 @@ part_of_speech: "zharf (QAC POS T)"
 meaning: "petang"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/واذكر اسم ربك - 76-25#Teks ayat|Al-Insan 76:25]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
   - Sumber: [QAC 76:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]
+  - Bentuk ayat: `وَأَصِيلًا`
+  - Makna pada ayat: dan petang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 48:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A9%3A8%29)
 
 ## Pertanyaan terbuka
 

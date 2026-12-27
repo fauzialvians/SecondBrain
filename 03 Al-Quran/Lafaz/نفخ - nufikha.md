@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ditiup"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فإذا نفخ في - 69-13#Teks ayat|Al-Haqqah 69:13]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 69:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]
+  - Bentuk ayat: `وَنُفِخَ`
+  - Makna pada ayat: dan ditiup
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 50:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

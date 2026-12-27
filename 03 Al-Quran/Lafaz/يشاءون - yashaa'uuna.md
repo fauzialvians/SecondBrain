@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَشَاءُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka kehendaki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَشَاءُونَ — yashaa'uuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَشَاءُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka kehendaki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَشَاءُونَ  
+**Transliterasi:** yashaa'uuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]
+  - Bentuk ayat: `يَشَاءُونَ`
+  - Makna pada ayat: mereka kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 50:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A35%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

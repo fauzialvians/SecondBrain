@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كذلك نفعل بالمجرمين - 77-18#Teks ayat|Al-Mursalat 77:18]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32#Teks ayat|Adh-Dhariyat 51:32]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إن المجرمين في - 54-47#Teks ayat|Al-Qamar 54:47]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 54:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 46:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A14%29)
 
 ## Pertanyaan terbuka
 

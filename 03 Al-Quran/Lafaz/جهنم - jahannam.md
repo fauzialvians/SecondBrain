@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يوم يدعون إلى - 52-13#Teks ayat|At-Tur 52:13]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +126,28 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
   - Sumber: [QAC 55:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `جَهَنَّمَ ۖ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 48:6:19](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A19%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 50:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]
+  - Bentuk ayat: `لِجَهَنَّمَ`
+  - Makna pada ayat: kepada jahanam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Hell ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Hell ; جار ومجرور`
+  - Sumber: [QAC 50:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

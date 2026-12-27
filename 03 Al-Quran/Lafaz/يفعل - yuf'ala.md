@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "akan dibuat/ditimpakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/تظن أن يفعل - 75-25#Teks ayat|Al-Qiyamah 75:25]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 75:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]
+  - Bentuk ayat: `يُفْعَلُ`
+  - Makna pada ayat: akan diperbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 46:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A9%3A10%29)
 
 ## Pertanyaan terbuka
 

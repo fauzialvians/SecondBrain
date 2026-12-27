@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seorang buta"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/أن جاءه الأعمى - 80-2#Teks ayat|'Abasa 80:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 80:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `الْأَعْمَىٰ`
+  - Makna pada ayat: orang buta
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 48:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A3%29)
 
 ## Pertanyaan terbuka
 

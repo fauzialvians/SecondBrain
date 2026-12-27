@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يسأل أيان يوم - 75-6#Teks ayat|Al-Qiyamah 75:6]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يسأله من في - 55-29#Teks ayat|Ar-Rahman 55:29]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن يسألكموها فيحفكم - 47-37#Teks ayat|Muhammad 47:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 55:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]
+  - Bentuk ayat: `يَسْأَلْكُمْ`
+  - Makna pada ayat: meminta kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 47:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن يسألكموها فيحفكم - 47-37#Teks ayat|Muhammad 47:37]]
+  - Bentuk ayat: `يَسْأَلْكُمُوهَا`
+  - Makna pada ayat: Dia meminta kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural first object pronoun ; PRON – 3rd person feminine singular second object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به اول و«ها» ضمير متصل في محل نصب مفعول به ثان
+  - Imbuhan: `كُمُو` (pronomina terikat), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural first object pronoun ; PRON – 3rd person feminine singular second object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به اول و«ها» ضمير متصل في محل نصب مفعول به ثان`
+  - Sumber: [QAC 47:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 
