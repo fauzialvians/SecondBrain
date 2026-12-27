@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "warna-warna"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A18%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `أَلْوَانُهَا ۚ`
+  - Makna pada ayat: warnanya
+  - Fungsi gramatikal: N – nominative masculine plural noun → Color ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `أَلْوَانُهَا`
+  - Makna pada ayat: warnanya
+  - Fungsi gramatikal: N – nominative masculine plural noun → Color ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A20%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]
+  - Bentuk ayat: `أَلْوَانُهُ`
+  - Makna pada ayat: warnanya
+  - Fungsi gramatikal: N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A6%29)
 
 ## Pertanyaan terbuka
 

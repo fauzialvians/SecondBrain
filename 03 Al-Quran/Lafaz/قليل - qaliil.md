@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +172,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 39:8:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A30%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:60:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A19%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]
+  - Bentuk ayat: `وَقَلِيلٌ`
+  - Makna pada ayat: dan sedikit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 34:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]
+  - Bentuk ayat: `قَلِيلٍ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 34:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A16%29)
 
 ## Pertanyaan terbuka
 

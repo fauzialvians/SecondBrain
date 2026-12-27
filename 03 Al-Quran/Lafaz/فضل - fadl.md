@@ -18,6 +18,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +184,57 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 40:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]
+  - Bentuk ayat: `فَضْلًا`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `فَضْلًا ۖ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `فَضْلِهِ`
+  - Makna pada ayat: karunia-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:12:26](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A26%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]
+  - Bentuk ayat: `فَضْلِهِ ۚ`
+  - Makna pada ayat: karunia-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `الْفَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:32:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A20%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]
+  - Bentuk ayat: `فَضْلِهِ`
+  - Makna pada ayat: karunia-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A6%29)
 
 ## Pertanyaan terbuka
 

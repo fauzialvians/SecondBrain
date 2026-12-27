@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -334,6 +336,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 39:8:33](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A33%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 35:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `أَصْحَابَ`
+  - Makna pada ayat: penghuni/penduduk
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 36:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

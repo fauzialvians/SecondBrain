@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/من نطفة إذا - 53-46#Teks ayat|An-Najm 53:46]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 36:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `نُّطْفَةٍ`
+  - Makna pada ayat: air mani
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 35:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A7%29)
 
 ## Pertanyaan terbuka
 

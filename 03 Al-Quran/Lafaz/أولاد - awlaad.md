@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يا أيها الذين آمنوا - 64-14#Teks ayat|At-Taghabun 64:14]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +103,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 57:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]
+  - Bentuk ayat: `وَأَوْلَادًا`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 34:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `أَوْلَادُكُم`
+  - Makna pada ayat: anak-anakmu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

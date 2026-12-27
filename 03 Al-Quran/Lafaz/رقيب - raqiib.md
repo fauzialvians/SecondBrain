@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penjaga/pengawas"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 50:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `رَّقِيبًا`
+  - Makna pada ayat: Maha Pengawas
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:52:25](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا فوج مقتحم - 38-59#Teks ayat|Sad 38:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +293,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `مَعَكَ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:50:27](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A27%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `مَعَهُ`
+  - Makna pada ayat: bersamanya (Daud)1
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]
+  - Bentuk ayat: `مَّعَكُمْ ۚ`
+  - Makna pada ayat: bersamamu/karena kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A3%29)
 
 ## Pertanyaan terbuka
 

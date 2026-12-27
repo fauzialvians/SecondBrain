@@ -31,6 +31,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +278,38 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:29:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A19%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:14:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A26%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tahanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 38:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `أَمْسِكْ`
+  - Makna pada ayat: tahanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 33:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A9%29)
 
 ## Pertanyaan terbuka
 

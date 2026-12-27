@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -261,6 +265,35 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 39:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 33:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `غَيْرُ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: bukan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 35:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A8%29)
 
 ## Pertanyaan terbuka
 

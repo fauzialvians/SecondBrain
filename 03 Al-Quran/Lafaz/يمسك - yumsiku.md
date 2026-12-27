@@ -7,6 +7,8 @@ meaning: "ia menahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,20 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
   - Sumber: [QAC 39:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]
+  - Bentuk ayat: `يُمْسِكْ`
+  - Makna pada ayat: Dia menahan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 35:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]
+  - Bentuk ayat: `يُمْسِكُ`
+  - Makna pada ayat: (Dia) menahan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A41%3A3%29)
 
 ## Pertanyaan terbuka
 

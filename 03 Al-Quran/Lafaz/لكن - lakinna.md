@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الساعة لآتية - 40-59#Teks ayat|Ghafir 40:59]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +162,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 40:61:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 34:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 34:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A9%29)
 
 ## Pertanyaan terbuka
 

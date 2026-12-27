@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/والله خلقكم وما - 37-96#Teks ayat|As-Saffat 37:96]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -372,6 +373,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `خَلَقَكُم`
+  - Makna pada ayat: menciptakan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

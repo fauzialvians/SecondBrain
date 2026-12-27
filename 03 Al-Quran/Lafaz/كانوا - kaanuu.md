@@ -73,6 +73,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونصرناهم فكانوا هم - 37-116#Teks ayat|As-Saffat 37:116]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن كانوا ليقولون - 37-167#Teks ayat|As-Saffat 37:167]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -676,6 +682,54 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 39:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 34:14:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 34:33:33](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A33%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 34:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 34:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 34:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `وَكَانُوا`
+  - Makna pada ayat: dan adalah orang-orang itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 35:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A12%29)
 
 ## Pertanyaan terbuka
 

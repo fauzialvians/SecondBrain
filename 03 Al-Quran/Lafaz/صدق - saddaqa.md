@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فلا صدق ولا - 75-31#Teks ayat|Al-Qiyamah 75:31]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 37:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `صَدَّقَ`
+  - Makna pada ayat: telah membenarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 34:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

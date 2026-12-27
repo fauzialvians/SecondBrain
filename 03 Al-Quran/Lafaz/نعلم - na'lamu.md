@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 36:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `لِنَعْلَمَ`
+  - Makna pada ayat: untuk Kami ketahui
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 34:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A8%29)
 
 ## Pertanyaan terbuka
 

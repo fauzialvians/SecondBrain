@@ -7,6 +7,7 @@ meaning: "pembawa kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 48:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]
+  - Bentuk ayat: `وَمُبَشِّرًا`
+  - Makna pada ayat: dan pembawa kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A45%3A6%29)
 
 ## Pertanyaan terbuka
 

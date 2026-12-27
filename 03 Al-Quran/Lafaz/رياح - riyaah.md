@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "angin"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 45:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `الرِّيَاحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 35:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A4%29)
 
 ## Pertanyaan terbuka
 

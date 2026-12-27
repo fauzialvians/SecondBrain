@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dusta/fitnah"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 60:12:22](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A22%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]
+  - Bentuk ayat: `بُهْتَانًا`
+  - Makna pada ayat: kebohongan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A58%3A10%29)
 
 ## Pertanyaan terbuka
 

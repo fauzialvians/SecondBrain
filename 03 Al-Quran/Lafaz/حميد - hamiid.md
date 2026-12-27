@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس أنتم - 35-15#Teks ayat|Fatir 35:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 41:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `الْحَمِيدِ`
+  - Makna pada ayat: Maha Terpuji
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 34:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A16%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس أنتم - 35-15#Teks ayat|Fatir 35:15]]
+  - Bentuk ayat: `الْحَمِيدُ`
+  - Makna pada ayat: Maha Terpuji
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menghendaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن نشأ نغرقهم - 36-43#Teks ayat|Ya-Sin 36:43]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 36:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `نَّشَأْ`
+  - Makna pada ayat: Kami kehendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 34:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A13%29)
 
 ## Pertanyaan terbuka
 

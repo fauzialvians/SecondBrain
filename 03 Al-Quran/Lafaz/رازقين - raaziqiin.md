@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemberi rizki/imbalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 62:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `الرَّازِقِينَ`
+  - Makna pada ayat: pemberi rizki
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 34:39:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A20%29)
 
 ## Pertanyaan terbuka
 

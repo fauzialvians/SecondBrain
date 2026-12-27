@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dibangkitkan kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 67:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `النُّشُورُ`
+  - Makna pada ayat: kebangkitan itu
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A17%29)
 
 ## Pertanyaan terbuka
 

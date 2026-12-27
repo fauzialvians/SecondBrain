@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن كانوا ليقولون - 37-167#Teks ayat|As-Saffat 37:167]]"
   - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويقولون متى هذا - 34-29#Teks ayat|Saba 34:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -327,6 +329,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 38:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]
+  - Bentuk ayat: `يَقُولُونَ`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويقولون متى هذا - 34-29#Teks ayat|Saba 34:29]]
+  - Bentuk ayat: `وَيَقُولُونَ`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A29%3A1%29)
 
 ## Pertanyaan terbuka
 

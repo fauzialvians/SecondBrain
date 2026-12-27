@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فلا تطع المكذبين - 68-8#Teks ayat|Al-Qalam 68:8]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,7 +67,16 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 76:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A24%3A5%29)
 
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]
+  - Bentuk ayat: `تُطِعِ`
+  - Makna pada ayat: mengikuti
+  - Fungsi gramatikal: V – 2nd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 33:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A2%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تُطِعِ` (33:48:2) sebagai 2FS, sedangkan terjemahan Kemenag, yang ditujukan kepada Nabi Muhammad, memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

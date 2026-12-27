@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -216,6 +217,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 39:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `مَّثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A3%29)
 
 ## Pertanyaan terbuka
 

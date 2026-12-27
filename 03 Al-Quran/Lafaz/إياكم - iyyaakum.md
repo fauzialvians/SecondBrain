@@ -6,6 +6,8 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "kamu sekalian"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 60:1:20](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `إِيَّاكُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `إِيَّاكُمْ`
+  - Makna pada ayat: kepada kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
   - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `الْعِزَّةَ`
+  - Makna pada ayat: kemuliaan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 35:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `الْعِزَّةُ`
+  - Makna pada ayat: kemuliaan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

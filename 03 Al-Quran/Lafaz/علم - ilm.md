@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -266,6 +269,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 38:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]
+  - Bentuk ayat: `عِلْمُهَا`
+  - Makna pada ayat: pengetahuannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `الْعِلْمَ`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `بِعِلْمِهِ ۚ`
+  - Makna pada ayat: dengan pengetahuan-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A18%29)
 
 ## Pertanyaan terbuka
 

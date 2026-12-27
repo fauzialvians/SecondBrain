@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون إخوة - 49-10#Teks ayat|Al-Hujurat 49:10]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ربنا اكشف عنا - 44-12#Teks ayat|Ad-Dukhan 44:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 44:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]
+  - Bentuk ayat: `مُّؤْمِنُونَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 34:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A13%29)
 
 ## Pertanyaan terbuka
 

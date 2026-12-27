@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka bekerja
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:33:34](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A34%29)
 
 ## Pertanyaan terbuka
 

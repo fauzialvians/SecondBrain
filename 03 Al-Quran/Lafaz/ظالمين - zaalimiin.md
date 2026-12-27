@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا جعلناها فتنة - 37-63#Teks ayat|As-Saffat 37:63]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +221,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 39:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `لِلظَّالِمِينَ`
+  - Makna pada ayat: bagi orang-orang zalim
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 35:37:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 39:38:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A28%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `بِهِنَّ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A10%29)
 
 ## Pertanyaan terbuka
 

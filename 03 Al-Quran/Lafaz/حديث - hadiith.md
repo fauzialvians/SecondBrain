@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +138,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 39:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `لِحَدِيثٍ ۚ`
+  - Makna pada ayat: untuk percakapan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 33:53:26](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A26%29)
 
 ## Pertanyaan terbuka
 

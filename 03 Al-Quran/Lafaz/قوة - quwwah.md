@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 41:15:22](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A22%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `قُوَّةً ۚ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A24%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]
+  - Bentuk ayat: `يُنَبِّئُكُمْ`
+  - Makna pada ayat: ia akan menjelaskan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 34:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `يُنَبِّئُكَ`
+  - Makna pada ayat: yang menjelaskan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A16%29)
 
 ## Pertanyaan terbuka
 

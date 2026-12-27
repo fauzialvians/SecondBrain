@@ -30,6 +30,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قل ما أسألكم - 38-86#Teks ayat|Sad 38:86]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +272,75 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `أَجْرَهَا`
+  - Makna pada ayat: pahalanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]
+  - Bentuk ayat: `وَأَجْرًا`
+  - Makna pada ayat: dan pahala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:35:29](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A29%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `أَجْرٍ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]
+  - Bentuk ayat: `وَأَجْرٌ`
+  - Makna pada ayat: dan pahala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 35:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]
+  - Bentuk ayat: `وَأَجْرٍ`
+  - Makna pada ayat: dan pahala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 36:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A21%3A5%29)
 
 ## Pertanyaan terbuka
 

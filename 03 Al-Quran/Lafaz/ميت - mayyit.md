@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang akan mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `مَّيِّتٍ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 35:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A10%29)
 
 ## Pertanyaan terbuka
 

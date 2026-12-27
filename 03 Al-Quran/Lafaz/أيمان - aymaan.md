@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +104,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `أَيْمَانُهُمْ`
+  - Makna pada ayat: tangan kanan mereka (hamba sahaya)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:50:53](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A53%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]
+  - Bentuk ayat: `أَيْمَانُهُنَّ ۗ`
+  - Makna pada ayat: tangan kanan mereka (hamba sahaya)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:55:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A21%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `أَيْمَانِهِمْ`
+  - Makna pada ayat: sumpah mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

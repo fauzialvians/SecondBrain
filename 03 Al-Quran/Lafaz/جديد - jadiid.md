@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang baru"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/أفعيينا بالخلق الأول - 50-15#Teks ayat|Qaf 50:15]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 50:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]
+  - Bentuk ayat: `جَدِيدٍ`
+  - Makna pada ayat: baru
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 34:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A7%3A16%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]
+  - Bentuk ayat: `جَدِيدٍ`
+  - Makna pada ayat: baru
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 35:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A16%3A6%29)
 
 ## Pertanyaan terbuka
 

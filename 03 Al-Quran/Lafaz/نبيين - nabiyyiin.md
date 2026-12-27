@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para nabi"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 39:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]
+  - Bentuk ayat: `النَّبِيِّينَ ۗ`
+  - Makna pada ayat: para nabi
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 33:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

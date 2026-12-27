@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang taat"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 66:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]
+  - Bentuk ayat: `وَالْقَانِتِينَ`
+  - Makna pada ayat: dan laki-laki yang taat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +166,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine dual noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: hadapannya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `يَدَيْهِ ۗ`
+  - Makna pada ayat: dihadapannya/sebelumnya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: dihadapannya/sebelumnya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 34:46:22](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A22%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `يَدَيْهِ ۗ`
+  - Makna pada ayat: yang dihadapannya/sebelumnya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

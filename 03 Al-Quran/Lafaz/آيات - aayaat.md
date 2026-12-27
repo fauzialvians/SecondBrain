@@ -66,6 +66,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -623,6 +628,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 33:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]
+  - Bentuk ayat: `آيَاتِنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 34:19:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A19%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]
+  - Bentuk ayat: `آيَاتِنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `آيَاتُنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم تشقق الأرض - 50-44#Teks ayat|Qaf 50:44]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 50:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `يَسِيرٌ`
+  - Makna pada ayat: mudah
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:11:34](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A34%29)
 
 ## Pertanyaan terbuka
 

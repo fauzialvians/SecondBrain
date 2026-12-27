@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 48:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]
+  - Bentuk ayat: `شَاهِدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 33:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

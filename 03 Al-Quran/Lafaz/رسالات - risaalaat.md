@@ -7,6 +7,7 @@ meaning: "amanat/risalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 72:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]
+  - Bentuk ayat: `رِسَالَاتِ`
+  - Makna pada ayat: risalah-risalah
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 33:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

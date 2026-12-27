@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menambah"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,36 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 42:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]
+  - Bentuk ayat: `يَزِيدُ`
+  - Makna pada ayat: Dia menambahkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:1:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]
+  - Bentuk ayat: `وَيَزِيدَهُم`
+  - Makna pada ayat: dan Dia akan menambah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `يَزِيدُ`
+  - Makna pada ayat: menambah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `يَزِيدُ`
+  - Makna pada ayat: menambah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:39:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -52,6 +52,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -496,6 +502,60 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
   - Sumber: [QAC 38:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 33:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 33:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 33:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 33:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 33:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 35:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak/janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 35:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A5%3A11%29)
 
 ## Pertanyaan terbuka
 

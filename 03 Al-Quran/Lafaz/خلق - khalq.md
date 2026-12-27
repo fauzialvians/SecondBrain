@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +178,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 39:6:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A22%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]
+  - Bentuk ayat: `خَلْقٍ`
+  - Makna pada ayat: ciptaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]
+  - Bentuk ayat: `الْخَلْقِ`
+  - Makna pada ayat: ciptaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 35:1:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A16%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]
+  - Bentuk ayat: `بِخَلْقٍ`
+  - Makna pada ayat: dengan makhluk
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 35:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A16%3A5%29)
 
 ## Pertanyaan terbuka
 

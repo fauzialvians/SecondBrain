@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +153,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]
+  - Bentuk ayat: `أَمْوَالًا`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `أَمْوَالُكُمْ`
+  - Makna pada ayat: hartamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

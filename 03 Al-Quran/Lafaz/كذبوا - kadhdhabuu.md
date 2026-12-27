@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +135,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:127:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A127%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]
+  - Bentuk ayat: `فَكَذَّبُوا`
+  - Makna pada ayat: lalu mereka mendustakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]
+  - Bentuk ayat: `فَكَذَّبُوهُمَا`
+  - Makna pada ayat: lalu mereka mendustakan keduanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A14%3A5%29)
 
 ## Pertanyaan terbuka
 

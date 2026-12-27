@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 36:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `تَأْتِينَا`
+  - Makna pada ayat: akan datang pada kami
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 34:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `لَتَأْتِيَنَّكُمْ`
+  - Makna pada ayat: pasti ia akan datang kepadamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 34:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إني إذا لفي - 36-24#Teks ayat|Ya-Sin 36:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +162,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 39:22:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A19%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `ضَلَالًا`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A23%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]
+  - Bentuk ayat: `وَالضَّلَالِ`
+  - Makna pada ayat: dan kesesatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 34:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إني إذا لفي - 36-24#Teks ayat|Ya-Sin 36:24]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

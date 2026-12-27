@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 39:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `أَرَادَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:50:35](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A35%29)
 
 ## Pertanyaan terbuka
 

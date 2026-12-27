@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 37:158:10](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A158%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]
+  - Bentuk ayat: `مُحْضَرُونَ`
+  - Makna pada ayat: mereka dihadapkan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 34:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A38%3A9%29)
 
 ## Pertanyaan terbuka
 

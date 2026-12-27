@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah mereka"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه لما قام - 72-19#Teks ayat|Al-Jinn 72:19]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع اسم «يكون»`
   - Sumber: [QAC 72:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `لَّيَكُونُنَّ`
+  - Makna pada ayat: niscaya mereka adalah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَّ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 35:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

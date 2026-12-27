@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +144,32 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 39:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `الْمَوْتَ`
+  - Makna pada ayat: kematian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `مَوْتِهِ`
+  - Makna pada ayat: kematiannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `مَوْتِهَا ۚ`
+  - Makna pada ayat: matinya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A15%29)
 
 ## Pertanyaan terbuka
 

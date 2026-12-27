@@ -69,6 +69,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
   - "[[03 Al-Quran/Ayat/038 Sad/رب السماوات والأرض - 38-66#Teks ayat|Sad 38:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -755,6 +765,107 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:3:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: antara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `وَبَيْنَ`
+  - Makna pada ayat: dan antara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `بَيْنَنَا`
+  - Makna pada ayat: diantara kita
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `بَيْنَنَا`
+  - Makna pada ayat: diantara kita
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]
+  - Bentuk ayat: `وَبَيْنَ`
+  - Makna pada ayat: dan antara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب`
+  - Sumber: [QAC 34:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 35:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]
+  - Bentuk ayat: `بَيْنِ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 36:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A3%29)
 
 ## Pertanyaan terbuka
 

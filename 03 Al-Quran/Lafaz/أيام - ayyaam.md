@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `وَأَيَّامًا`
+  - Makna pada ayat: dan siang hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 34:18:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A16%29)
 
 ## Pertanyaan terbuka
 

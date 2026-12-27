@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/وأهديك إلى ربك - 79-19#Teks ayat|An-Nazi'at 79:19]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,7 +43,26 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 79:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A19%3A4%29)
 
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `وَتَخْشَى`
+  - Makna pada ayat: dan kamu takut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 33:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A20%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `تَخْشَاهُ ۖ`
+  - Makna pada ayat: kamu takuti-Nya
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:37:25](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A25%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `وَتَخْشَى` (33:37:20) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag (“engkau takut”) memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

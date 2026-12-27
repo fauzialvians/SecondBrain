@@ -158,6 +158,33 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ذلك جزيناهم بما - 34-17#Teks ayat|Saba 34:17]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علينا إلا - 36-17#Teks ayat|Ya-Sin 36:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -1341,6 +1368,237 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 39:6:33](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A33%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 33:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 33:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A16%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 33:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 33:60:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A18%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:3:29](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A29%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ذلك جزيناهم بما - 34-17#Teks ayat|Saba 34:17]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:33:31](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A31%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:43:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:43:32](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A32%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 34:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:11:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:11:27](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A27%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:39:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:39:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A23%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:40:32](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A32%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:42:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A18%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 35:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 36:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 36:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما علينا إلا - 36-17#Teks ayat|Ya-Sin 36:17]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 36:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A17%3A3%29)
 
 ## Pertanyaan terbuka
 

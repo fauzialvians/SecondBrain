@@ -7,6 +7,7 @@ meaning: "kamu menyembah/berseru"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأن المساجد لله - 72-18#Teks ayat|Al-Jinn 72:18]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 47:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `تَدْعُوهُمْ`
+  - Makna pada ayat: kamu menyeru mereka
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A2%29)
 
 ## Pertanyaan terbuka
 

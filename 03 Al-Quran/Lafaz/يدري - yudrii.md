@@ -7,6 +7,7 @@ meaning: "dia memberitahukan/menjadikan tahu"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وما يدريك لعله - 80-3#Teks ayat|'Abasa 80:3]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 42:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]
+  - Bentuk ayat: `يُدْرِيكَ`
+  - Makna pada ayat: akan memberitakan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:63:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A63%3A11%29)
 
 ## Pertanyaan terbuka
 

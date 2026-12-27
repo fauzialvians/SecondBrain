@@ -30,6 +30,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +260,44 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 40:34:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A18%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 33:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 34:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 35:29:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidaklah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 35:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 35:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -100,6 +100,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -921,6 +932,97 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
   - Sumber: [QAC 39:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 33:36:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A21%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 33:50:44](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A44%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]
+  - Bentuk ayat: `فَقَدِ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 33:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A58%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 33:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A71%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `۞ وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 34:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 34:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 34:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 34:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 35:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 35:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 36:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "makhluk melata"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 45:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]
+  - Bentuk ayat: `دَابَّةُ`
+  - Makna pada ayat: binatang merayap
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: makhluk/binatang melata
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 35:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,27 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:102:21](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A21%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: mendapati
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 33:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu dapati
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 35:43:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A18%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu dapati
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 35:43:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A23%29)
 
 ## Pertanyaan terbuka
 

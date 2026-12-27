@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/فكان قاب قوسين - 53-9#Teks ayat|An-Najm 53:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 53:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `أَدْنَىٰ`
+  - Makna pada ayat: lebih dekat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 33:51:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]
+  - Bentuk ayat: `أَدْنَىٰ`
+  - Makna pada ayat: lebih dekat/mudah
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 33:59:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A13%29)
 
 ## Pertanyaan terbuka
 

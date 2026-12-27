@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang musyrik perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 48:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]
+  - Bentuk ayat: `وَالْمُشْرِكَاتِ`
+  - Makna pada ayat: dan orang musyrik perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وزروع ومقام كريم - 44-26#Teks ayat|Ad-Dukhan 44:26]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +126,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 44:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `كَرِيمًا`
+  - Makna pada ayat: mulia
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `كَرِيمًا`
+  - Makna pada ayat: mulia
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 34:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]
+  - Bentuk ayat: `كَرِيمٍ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 36:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "ia kafir"
 occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/إلا من تولى - 88-23#Teks ayat|Al-Ghashiyah 88:23]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 59:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 35:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A8%29)
 
 ## Pertanyaan terbuka
 

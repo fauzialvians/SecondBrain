@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي يقبل - 42-25#Teks ayat|Ash-Shuraa 42:25]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ربنا يعلم - 36-16#Teks ayat|Ya-Sin 36:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +180,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 41:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 33:51:28](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A28%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 34:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ربنا يعلم - 36-16#Teks ayat|Ya-Sin 36:16]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 36:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 39:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 35:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A12%29)
 
 ## Pertanyaan terbuka
 

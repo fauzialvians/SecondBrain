@@ -7,6 +7,7 @@ meaning: "mereka mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `سَمِعُوا`
+  - Makna pada ayat: mereka mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 35:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A7%29)
 
 ## Pertanyaan terbuka
 

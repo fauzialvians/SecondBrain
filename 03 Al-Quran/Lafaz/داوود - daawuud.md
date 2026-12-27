@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +75,20 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → David ; جار ومجرور`
   - Sumber: [QAC 38:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 34:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 34:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A13%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/تبصرة وذكرى لكل - 50-8#Teks ayat|Qaf 50:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 39:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `مُّنِيبٍ`
+  - Makna pada ayat: kembali
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 34:9:29](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A29%29)
 
 ## Pertanyaan terbuka
 

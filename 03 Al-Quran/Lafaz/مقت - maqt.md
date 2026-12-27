@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `مَقْتًا ۖ`
+  - Makna pada ayat: kemurkaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:39:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A18%29)
 
 ## Pertanyaan terbuka
 

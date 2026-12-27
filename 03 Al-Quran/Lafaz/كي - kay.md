@@ -6,6 +6,7 @@ part_of_speech: "partikel mashdari (QAC POS SUB)"
 meaning: "supaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 59:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `لِكَيْ`
+  - Makna pada ayat: supaya
+  - Fungsi gramatikal: P – prefixed preposition lām ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 33:37:32](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A32%29)
 
 ## Pertanyaan terbuka
 

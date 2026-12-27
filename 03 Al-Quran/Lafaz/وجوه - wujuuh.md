@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فكيف إذا توفتهم - 47-27#Teks ayat|Muhammad 47:27]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A60%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]
+  - Bentuk ayat: `وُجُوهُهُمْ`
+  - Makna pada ayat: muka mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A66%3A3%29)
 
 ## Pertanyaan terbuka
 

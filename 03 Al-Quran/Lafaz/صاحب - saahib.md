@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما ضل صاحبكم - 53-2#Teks ayat|An-Najm 53:2]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فنادوا صاحبهم فتعاطى - 54-29#Teks ayat|Al-Qamar 54:29]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 54:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `بِصَاحِبِكُم`
+  - Makna pada ayat: kawanmu itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:46:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A13%29)
 
 ## Pertanyaan terbuka
 

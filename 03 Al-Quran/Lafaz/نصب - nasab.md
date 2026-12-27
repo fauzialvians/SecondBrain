@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "نَصَب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نصب|نصب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penat/lelah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَصَب — nasab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَصَب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نصب|نصب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penat/lelah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَصَب  
+**Transliterasi:** nasab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نصب|نصب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]
+  - Bentuk ayat: `نَصَبٌ`
+  - Makna pada ayat: penat/lelah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 35:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نصب|نصب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

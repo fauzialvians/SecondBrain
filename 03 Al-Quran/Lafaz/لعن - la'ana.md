@@ -7,6 +7,8 @@ meaning: "mengutuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الذين يؤذون - 33-57#Teks ayat|Al-Ahzab 33:57]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A16%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الذين يؤذون - 33-57#Teks ayat|Al-Ahzab 33:57]]
+  - Bentuk ayat: `لَعَنَهُمُ`
+  - Makna pada ayat: mengutuk mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]
+  - Bentuk ayat: `لَعَنَ`
+  - Makna pada ayat: mengutuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A64%3A3%29)
 
 ## Pertanyaan terbuka
 

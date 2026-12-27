@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن حق عليه - 39-19#Teks ayat|Az-Zumar 39:19]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -189,6 +192,27 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
   - Sumber: [QAC 39:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A23%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 39:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]
+  - Bentuk ayat: `شُرَكَاءَ ۖ`
+  - Makna pada ayat: sekutu-sekutu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 34:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `شُرَكَاءَكُمُ`
+  - Makna pada ayat: sekutu-sekutumu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

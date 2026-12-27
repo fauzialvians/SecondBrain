@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "اثْنَيْن"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "dua orang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# اثْنَيْن — ithnayn
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اثْنَيْن
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** dua orang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اثْنَيْن  
+**Transliterasi:** ithnayn  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]
+  - Bentuk ayat: `اثْنَيْنِ`
+  - Makna pada ayat: dua orang
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 36:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A14%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menipu"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]
+  - Bentuk ayat: `يَغُرَّنَّكُم`
+  - Makna pada ayat: sekali-kali menipu/memperdayakan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A5%3A12%29)
 
 ## Pertanyaan terbuka
 

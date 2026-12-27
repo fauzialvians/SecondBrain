@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:9:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A22%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `يَتَذَكَّرُ`
+  - Makna pada ayat: untuk mengingat/berfikir
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 38:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]
+  - Bentuk ayat: `الْبَاطِلُ`
+  - Makna pada ayat: kebatilan
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 34:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A49%3A6%29)
 
 ## Pertanyaan terbuka
 

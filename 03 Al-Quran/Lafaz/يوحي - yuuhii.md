@@ -7,6 +7,7 @@ meaning: "mewahyukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/كذلك يوحي إليك - 42-3#Teks ayat|Ash-Shuraa 42:3]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الفاء استئنافية ; فعل مضارع منصوب`
   - Sumber: [QAC 42:51:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]
+  - Bentuk ayat: `يُوحِي`
+  - Makna pada ayat: mewahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 34:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A50%3A11%29)
 
 ## Pertanyaan terbuka
 

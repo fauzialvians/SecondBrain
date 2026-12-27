@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا لا وزر - 75-11#Teks ayat|Al-Qiyamah 75:11]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا بل تحبون - 75-20#Teks ayat|Al-Qiyamah 75:20]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا إذا بلغت - 75-26#Teks ayat|Al-Qiyamah 75:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -248,6 +249,13 @@ cssclasses:
   - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
   - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
   - Sumber: [QAC 75:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]
+  - Bentuk ayat: `كَلَّا ۚ`
+  - Makna pada ayat: tidak sekali-kali
+  - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
+  - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
+  - Sumber: [QAC 34:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A27%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "يُخَفَّفُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خفف|خفف]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "diringankan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُخَفَّفُ — yukhaffafu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُخَفَّفُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خفف|خفف]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** diringankan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُخَفَّفُ  
+**Transliterasi:** yukhaffafu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خفف|خفف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]
+  - Bentuk ayat: `يُخَفَّفُ`
+  - Makna pada ayat: diringankan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 35:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خفف|خفف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

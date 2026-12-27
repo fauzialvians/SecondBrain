@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memberi izin"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 78:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `أَذِنَ`
+  - Makna pada ayat: Dia izinkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 34:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A7%29)
 
 ## Pertanyaan terbuka
 

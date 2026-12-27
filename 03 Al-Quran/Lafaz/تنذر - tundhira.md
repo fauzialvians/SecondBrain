@@ -6,6 +6,10 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu memberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +53,37 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 42:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `تُنذِرُ`
+  - Makna pada ayat: kamu beri peringatan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A20%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]
+  - Bentuk ayat: `لِتُنذِرَ`
+  - Makna pada ayat: agar kamu memberi peringatan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 36:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]
+  - Bentuk ayat: `تُنذِرْهُمْ`
+  - Makna pada ayat: kamu beri peringatan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]
+  - Bentuk ayat: `تُنذِرُ`
+  - Makna pada ayat: kamu memberi peringatan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 36:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

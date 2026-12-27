@@ -7,6 +7,7 @@ meaning: "Dia mengulangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إنه هو يبدئ - 85-13#Teks ayat|Al-Buruj 85:13]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]
+  - Bentuk ayat: `يُعِيدُ`
+  - Makna pada ayat: akan kembali
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 34:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A49%3A8%29)
 
 ## Pertanyaan terbuka
 

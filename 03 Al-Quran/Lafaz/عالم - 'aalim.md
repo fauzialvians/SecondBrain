@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
   - Sumber: [QAC 39:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `عَالِمِ`
+  - Makna pada ayat: Yang mengetahui
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 34:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]
+  - Bentuk ayat: `عَالِمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 35:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

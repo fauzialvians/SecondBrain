@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/الذين لا يؤتون - 41-7#Teks ayat|Fussilat 41:7]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 41:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]
+  - Bentuk ayat: `الزَّكَاةَ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 33:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A12%29)
 
 ## Pertanyaan terbuka
 

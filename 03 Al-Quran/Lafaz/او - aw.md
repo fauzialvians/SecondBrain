@@ -48,6 +48,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأرسلناه إلى مائة - 37-147#Teks ayat|As-Saffat 37:147]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن تبدوا شيئا - 33-54#Teks ayat|Al-Ahzab 33:54]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +399,34 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 38:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن تبدوا شيئا - 33-54#Teks ayat|Al-Ahzab 33:54]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 33:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A14%29)
 
 ## Pertanyaan terbuka
 

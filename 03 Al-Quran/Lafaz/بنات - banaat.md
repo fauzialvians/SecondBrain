@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,47 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 37:153:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A153%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `وَبَنَاتِ`
+  - Makna pada ayat: dan anak-anak perempuanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:50:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `وَبَنَاتِ`
+  - Makna pada ayat: dan anak-anak perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:50:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A19%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `وَبَنَاتِ`
+  - Makna pada ayat: dan anak-anak perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:50:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A21%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `وَبَنَاتِ`
+  - Makna pada ayat: dan anak-anak perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:50:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A23%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]
+  - Bentuk ayat: `وَبَنَاتِكَ`
+  - Makna pada ayat: dan anak-anak perempuanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A5%29)
 
 ## Pertanyaan terbuka
 

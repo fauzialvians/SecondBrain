@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على إل ياسين - 37-130#Teks ayat|As-Saffat 37:130]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +176,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 37:181:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A181%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `سَلَامٌ ۚ`
+  - Makna pada ayat: salam/sejahtera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 33:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A4%29)
 
 ## Pertanyaan terbuka
 

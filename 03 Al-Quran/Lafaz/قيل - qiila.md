@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -189,6 +190,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 39:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 36:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

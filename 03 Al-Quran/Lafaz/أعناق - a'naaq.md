@@ -7,6 +7,8 @@ meaning: "leher-leher"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ردوها علي فطفق - 38-33#Teks ayat|Sad 38:33]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 38:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `أَعْنَاقِ`
+  - Makna pada ayat: leher
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 34:33:26](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A26%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]
+  - Bentuk ayat: `أَعْنَاقِهِمْ`
+  - Makna pada ayat: leher-leher mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

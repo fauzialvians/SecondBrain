@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 37:102:14](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 34:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 35:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A10%29)
 
 ## Pertanyaan terbuka
 

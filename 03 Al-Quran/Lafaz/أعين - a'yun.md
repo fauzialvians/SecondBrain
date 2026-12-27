@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `أَعْيُنُهُنَّ`
+  - Makna pada ayat: mata mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun → Eye ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Eye ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:51:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A20%29)
 
 ## Pertanyaan terbuka
 

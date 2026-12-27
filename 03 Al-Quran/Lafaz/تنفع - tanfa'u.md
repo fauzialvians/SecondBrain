@@ -7,6 +7,7 @@ meaning: "ia bermanfaat"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما تنفعهم شفاعة - 74-48#Teks ayat|Al-Muddaththir 74:48]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55#Teks ayat|Adh-Dhariyat 51:55]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 51:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `تَنفَعُ`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 34:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أن اعمل سابغات - 34-11#Teks ayat|Saba 34:11]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأعمى - 35-19#Teks ayat|Fatir 35:19]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +180,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 41:40:26](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A26%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أن اعمل سابغات - 34-11#Teks ayat|Saba 34:11]]
+  - Bentuk ayat: `بَصِيرٌ`
+  - Makna pada ayat: melihat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 34:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأعمى - 35-19#Teks ayat|Fatir 35:19]]
+  - Bentuk ayat: `وَالْبَصِيرُ`
+  - Makna pada ayat: dan orang yang melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 35:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `بَصِيرٌ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]
+  - Bentuk ayat: `بَصِيرًا`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 35:45:25](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A25%29)
 
 ## Pertanyaan terbuka
 

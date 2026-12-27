@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فحق علينا قول - 37-31#Teks ayat|As-Saffat 37:31]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن حق عليه - 39-19#Teks ayat|Az-Zumar 39:19]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 39:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]
+  - Bentuk ayat: `حَقَّ`
+  - Makna pada ayat: pasti berlaku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

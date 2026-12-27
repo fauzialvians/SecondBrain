@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وتسير الجبال سيرا - 52-10#Teks ayat|At-Tur 52:10]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وبست الجبال بسا - 56-5#Teks ayat|Al-Waqi'ah 56:5]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +160,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 38:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]
+  - Bentuk ayat: `وَالْجِبَالِ`
+  - Makna pada ayat: dan gunung-gunung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:72:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A72%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `يَا جِبَالُ`
+  - Makna pada ayat: wahai gunung-gunung
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 34:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `الْجِبَالِ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 35:27:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kitab-kitab"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/فيها كتب قيمة - 98-3#Teks ayat|Al-Bayyinah 98:3]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما آتيناهم من - 34-44#Teks ayat|Saba 34:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 66:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما آتيناهم من - 34-44#Teks ayat|Saba 34:44]]
+  - Bentuk ayat: `كُتُبٍ`
+  - Makna pada ayat: kitab-kitab
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A44%3A4%29)
 
 ## Pertanyaan terbuka
 

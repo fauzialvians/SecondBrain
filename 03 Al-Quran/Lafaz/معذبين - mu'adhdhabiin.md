@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang disiksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form II) passive participle ; جار ومجرور`
   - Sumber: [QAC 37:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]
+  - Bentuk ayat: `بِمُعَذَّبِينَ`
+  - Makna pada ayat: orang-orang yang disiksa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form II) passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form II) passive participle ; جار ومجرور`
+  - Sumber: [QAC 34:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A35%3A8%29)
 
 ## Pertanyaan terbuka
 

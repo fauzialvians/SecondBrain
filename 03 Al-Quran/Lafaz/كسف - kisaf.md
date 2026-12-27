@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "كِسَف"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كسف|كسف]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kepingan/gumpalan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# كِسَف — kisaf
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كِسَف
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كسف|كسف]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kepingan/gumpalan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كِسَف  
+**Transliterasi:** kisaf  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كسف|كسف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `كِسَفًا`
+  - Makna pada ayat: potong/gumpalan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:9:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A20%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كسف|كسف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

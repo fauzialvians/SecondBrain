@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
   - Sumber: [QAC 39:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `الشَّمْسَ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – accusative feminine noun → Sun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
+  - Sumber: [QAC 35:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A10%29)
 
 ## Pertanyaan terbuka
 

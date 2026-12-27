@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "حِمْل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "beban"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+cssclasses:
+  - arabic-note
+---
+
+# حِمْل — himl
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حِمْل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** beban
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حِمْل  
+**Transliterasi:** himl  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `حِمْلِهَا`
+  - Makna pada ayat: memikulnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

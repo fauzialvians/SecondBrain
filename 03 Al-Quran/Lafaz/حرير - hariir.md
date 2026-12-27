@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sutra"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/وجزاهم بما صبروا - 76-12#Teks ayat|Al-Insan 76:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Silk ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 76:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `حَرِيرٌ`
+  - Makna pada ayat: sutera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun → Silk ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun → Silk ; اسم مرفوع`
+  - Sumber: [QAC 35:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A13%29)
 
 ## Pertanyaan terbuka
 

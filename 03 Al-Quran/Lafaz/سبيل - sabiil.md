@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقالوا ربنا إنا - 33-67#Teks ayat|Al-Ahzab 33:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -327,6 +328,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:8:26](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A26%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقالوا ربنا إنا - 33-67#Teks ayat|Al-Ahzab 33:67]]
+  - Bentuk ayat: `السَّبِيلَا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:67:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A67%3A8%29)
 
 ## Pertanyaan terbuka
 

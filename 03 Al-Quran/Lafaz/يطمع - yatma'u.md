@@ -7,6 +7,7 @@ meaning: "dia ingin sekali"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم يطمع أن - 74-15#Teks ayat|Al-Muddaththir 74:15]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 74:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `فَيَطْمَعَ`
+  - Makna pada ayat: maka (sehingga) berkeinginan
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
+  - Sumber: [QAC 33:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A12%29)
 
 ## Pertanyaan terbuka
 

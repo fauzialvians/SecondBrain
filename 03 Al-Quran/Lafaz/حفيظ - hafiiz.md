@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/هذا ما توعدون - 50-32#Teks ayat|Qaf 50:32]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 42:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `حَفِيظٌ`
+  - Makna pada ayat: Penjaga/Pemelihara
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 34:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A21%29)
 
 ## Pertanyaan terbuka
 

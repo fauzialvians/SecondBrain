@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَكْفُرُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mengingkari"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَكْفُرُونَ — yakfuruuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَكْفُرُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mengingkari
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَكْفُرُونَ  
+**Transliterasi:** yakfuruuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: mereka mengingkari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 35:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
   - Sumber: [QAC 37:140:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A140%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `الْفُلْكَ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – accusative masculine noun → Ship ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
+  - Sumber: [QAC 35:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A21%29)
 
 ## Pertanyaan terbuka
 

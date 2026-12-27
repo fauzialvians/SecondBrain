@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "مُنِير"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نور|نور]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bersinar/terang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُنِير — muniir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُنِير
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نور|نور]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bersinar/terang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُنِير  
+**Transliterasi:** muniir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نور|نور]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]
+  - Bentuk ayat: `مُّنِيرًا`
+  - Makna pada ayat: bersinar/terang
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 33:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]
+  - Bentuk ayat: `الْمُنِيرِ`
+  - Makna pada ayat: bercahaya/terang
+  - Fungsi gramatikal: N – genitive masculine (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 35:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نور|نور]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

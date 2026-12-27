@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 42:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]
+  - Bentuk ayat: `أَفْتَرَىٰ`
+  - Makna pada ayat: apakah dia mengada-adakan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form VIII) perfect verb ; الهمزة همزة استفهام ; فعل ماض
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form VIII) perfect verb ; الهمزة همزة استفهام ; فعل ماض`
+  - Sumber: [QAC 34:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A8%3A1%29)
 
 ## Pertanyaan terbuka
 

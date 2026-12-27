@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/يا ليتها كانت القاضية - 69-27#Teks ayat|Al-Haqqah 69:27]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,23 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 43:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]
+  - Bentuk ayat: `يَا لَيْتَنَا`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 33:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]
+  - Bentuk ayat: `يَا لَيْتَ`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 36:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A26%3A5%29)
 
 ## Pertanyaan terbuka
 

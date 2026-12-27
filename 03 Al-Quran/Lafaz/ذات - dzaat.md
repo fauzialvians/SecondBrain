@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7#Teks ayat|Adh-Dhariyat 51:7]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 39:7:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A30%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 35:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A38%3A9%29)
 
 ## Pertanyaan terbuka
 

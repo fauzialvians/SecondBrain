@@ -7,6 +7,8 @@ meaning: "seberat"
 occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]"
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 99:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `مِثْقَالُ`
+  - Makna pada ayat: seberat
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `مِثْقَالَ`
+  - Makna pada ayat: seberat
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A10%29)
 
 ## Pertanyaan terbuka
 

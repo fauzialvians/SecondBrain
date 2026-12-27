@@ -7,6 +7,7 @@ meaning: "kamu membersihkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 87:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `تَزَكَّىٰ`
+  - Makna pada ayat: mensucikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 35:18:28](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A28%29)
 
 ## Pertanyaan terbuka
 

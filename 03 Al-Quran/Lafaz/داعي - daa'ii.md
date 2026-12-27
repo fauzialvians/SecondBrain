@@ -7,6 +7,7 @@ meaning: "orang yang menyeru"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/يا قومنا أجيبوا داعي - 46-31#Teks ayat|Al-Ahqaf 46:31]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
   - Sumber: [QAC 46:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]
+  - Bentuk ayat: `وَدَاعِيًا`
+  - Makna pada ayat: dan penyeru
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A46%3A1%29)
 
 ## Pertanyaan terbuka
 

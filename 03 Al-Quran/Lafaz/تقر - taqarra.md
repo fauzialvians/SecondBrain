@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "تَقَرَّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menyejukkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَقَرَّ — taqarra
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَقَرَّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menyejukkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَقَرَّ  
+**Transliterasi:** taqarra  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `تَقَرَّ`
+  - Makna pada ayat: menyejukkan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 33:51:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

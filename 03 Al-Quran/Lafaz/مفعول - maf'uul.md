@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "terlaksana"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 73:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `مَفْعُولًا`
+  - Makna pada ayat: dikerjakan/terjadi
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 33:37:48](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A48%29)
 
 ## Pertanyaan terbuka
 

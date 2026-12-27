@@ -7,6 +7,7 @@ meaning: "salah satu"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/إنها لإحدى الكبر - 74-35#Teks ayat|Al-Muddaththir 74:35]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 49:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `إِحْدَى`
+  - Makna pada ayat: salah satu
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 35:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A11%29)
 
 ## Pertanyaan terbuka
 

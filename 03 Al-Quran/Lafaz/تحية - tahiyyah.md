@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "تَحِيَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penghormatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَحِيَّة — tahiyyah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَحِيَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penghormatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَحِيَّة  
+**Transliterasi:** tahiyyah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pronomina terikat dilepas; ta’ pada `تَحِيَّتُهُمْ` kembali ditulis ta’ marbutah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `تَحِيَّتُهُمْ`
+  - Makna pada ayat: penghormatan mereka
+  - Fungsi gramatikal: N – nominative feminine (form II) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine (form II) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -7,6 +7,7 @@ meaning: "orang-orang munafik perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form III) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 48:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]
+  - Bentuk ayat: `وَالْمُنَافِقَاتِ`
+  - Makna pada ayat: dan orang munafik perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form III) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form III) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A4%29)
 
 ## Pertanyaan terbuka
 

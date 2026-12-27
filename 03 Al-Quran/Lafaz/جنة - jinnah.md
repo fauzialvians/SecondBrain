@@ -7,6 +7,8 @@ meaning: "golongan jin"
 occurrences:
   - "[[03 Al-Quran/Ayat/114 An-Nas/من الجنة والناس - 114-6#Teks ayat|An-Nas 114:6]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun → Jinn ; اسم مرفوع`
   - Sumber: [QAC 37:158:8](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A158%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]
+  - Bentuk ayat: `جِنَّةٌ ۗ`
+  - Makna pada ayat: penyakit gila
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 34:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `جِنَّةٍ ۚ`
+  - Makna pada ayat: penyakit gila
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:46:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A15%29)
 
 ## Pertanyaan terbuka
 

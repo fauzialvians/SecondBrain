@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia memulai menciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إنه هو يبدئ - 85-13#Teks ayat|Al-Buruj 85:13]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 85:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]
+  - Bentuk ayat: `يُبْدِئُ`
+  - Makna pada ayat: memulai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 34:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

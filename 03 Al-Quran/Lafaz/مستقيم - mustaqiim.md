@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine (form X) active participle ; صفة منصوبة`
   - Sumber: [QAC 37:118:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A118%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 36:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A4%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "emas"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Gold ; اسم مجرور`
   - Sumber: [QAC 43:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `ذَهَبٍ`
+  - Makna pada ayat: emas
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Gold ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Gold ; اسم مجرور`
+  - Sumber: [QAC 35:33:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A9%29)
 
 ## Pertanyaan terbuka
 

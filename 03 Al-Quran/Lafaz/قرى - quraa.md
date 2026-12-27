@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kampung-kampung"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 59:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `قُرًى`
+  - Makna pada ayat: beberapa negeri
+  - Fungsi gramatikal: N – genitive plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A8%29)
 
 ## Pertanyaan terbuka
 

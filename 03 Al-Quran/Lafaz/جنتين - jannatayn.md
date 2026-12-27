@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua surga"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على فرش - 55-54#Teks ayat|Ar-Rahman 55:54]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
   - Sumber: [QAC 55:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A54%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]
+  - Bentuk ayat: `بِجَنَّتَيْهِمْ`
+  - Makna pada ayat: dengan kedua kebun mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine dual noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine dual noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]
+  - Bentuk ayat: `جَنَّتَيْنِ`
+  - Makna pada ayat: dua kebun
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 34:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

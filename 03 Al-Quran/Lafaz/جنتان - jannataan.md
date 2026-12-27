@@ -7,6 +7,7 @@ meaning: "dan surga"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ولمن خاف مقام - 55-46#Teks ayat|Ar-Rahman 55:46]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ومن دونهما جنتان - 55-62#Teks ayat|Ar-Rahman 55:62]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
   - Sumber: [QAC 55:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `جَنَّتَانِ`
+  - Makna pada ayat: dua kebun
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 34:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A7%29)
 
 ## Pertanyaan terbuka
 

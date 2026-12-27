@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/لا أقسم بهذا - 90-1#Teks ayat|Al-Balad 90:1]]"
   - "[[03 Al-Quran/Ayat/090 Al-Balad/وأنت حل بهذا - 90-2#Teks ayat|Al-Balad 90:2]]"
   - "[[03 Al-Quran/Ayat/095 At-Tin/وهذا البلد الأمين - 95-3#Teks ayat|At-Tin 95:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 95:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `بَلَدٍ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 35:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

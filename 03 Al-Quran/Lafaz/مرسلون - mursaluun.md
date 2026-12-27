@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن يونس لمن - 37-139#Teks ayat|As-Saffat 37:139]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنك لمن المرسلين - 36-3#Teks ayat|Ya-Sin 36:3]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ربنا يعلم - 36-16#Teks ayat|Ya-Sin 36:16]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +109,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 37:181:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A181%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنك لمن المرسلين - 36-3#Teks ayat|Ya-Sin 36:3]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 36:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `الْمُرْسَلُونَ`
+  - Makna pada ayat: utusan-utusan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 36:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]
+  - Bentuk ayat: `مُّرْسَلُونَ`
+  - Makna pada ayat: orang-orang yang diutus
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 36:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ربنا يعلم - 36-16#Teks ayat|Ya-Sin 36:16]]
+  - Bentuk ayat: `لَمُرْسَلُونَ`
+  - Makna pada ayat: benar-benar orang yang diutus
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 36:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: utusan-utusan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 36:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A20%3A10%29)
 
 ## Pertanyaan terbuka
 
