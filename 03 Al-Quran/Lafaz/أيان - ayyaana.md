@@ -6,6 +6,7 @@ part_of_speech: "partikel tanya (QAC POS INTG)"
 meaning: "bilakah"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يسأل أيان يوم - 75-6#Teks ayat|Al-Qiyamah 75:6]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 75:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]
+  - Bentuk ayat: `أَيَّانَ`
+  - Makna pada ayat: kapankah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 51:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

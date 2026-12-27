@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 65:11:29](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A29%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `أَبَدًا`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 48:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A10%29)
 
 ## Pertanyaan terbuka
 

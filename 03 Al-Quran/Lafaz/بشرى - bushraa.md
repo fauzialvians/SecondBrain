@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berita gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]
+  - Bentuk ayat: `وَبُشْرَىٰ`
+  - Makna pada ayat: dan memberi kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 46:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A12%3A15%29)
 
 ## Pertanyaan terbuka
 

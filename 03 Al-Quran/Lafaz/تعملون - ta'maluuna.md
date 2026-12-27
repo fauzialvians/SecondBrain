@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +170,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 57:10:36](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A36%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:11:36](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A36%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:24:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A24%3A18%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 49:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A18%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 66:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A9%29)
 
 ## Pertanyaan terbuka
 

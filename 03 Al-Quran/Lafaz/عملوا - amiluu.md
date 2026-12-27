@@ -14,6 +14,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +118,46 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 53:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]
+  - Bentuk ayat: `عَمِلُوا`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]
+  - Bentuk ayat: `عَمِلُوا ۖ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:29:49](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A49%29)
 
 ## Pertanyaan terbuka
 

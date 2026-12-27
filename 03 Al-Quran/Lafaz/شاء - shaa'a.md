@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لمن شاء منكم - 74-37#Teks ayat|Al-Muddaththir 74:37]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فمن شاء ذكره - 74-55#Teks ayat|Al-Muddaththir 74:55]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 76:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 48:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A11%29)
 
 ## Pertanyaan terbuka
 

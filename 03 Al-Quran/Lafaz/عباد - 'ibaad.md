@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +72,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 66:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]
+  - Bentuk ayat: `لِّلْعِبَادِ ۖ`
+  - Makna pada ayat: bagi hamba-hamba
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 50:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]
+  - Bentuk ayat: `لِّلْعَبِيدِ`
+  - Makna pada ayat: terhadap hamba-hamba-ku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 50:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A29%3A8%29)
 
 ## Pertanyaan terbuka
 

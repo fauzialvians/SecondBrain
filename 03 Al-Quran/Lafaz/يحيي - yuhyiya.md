@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `يُحْيِيَ`
+  - Makna pada ayat: menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 46:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A15%29)
 
 ## Pertanyaan terbuka
 

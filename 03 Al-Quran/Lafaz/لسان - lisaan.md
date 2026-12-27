@@ -7,6 +7,7 @@ meaning: "lisan/lidah"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/ولسانا وشفتين - 90-9#Teks ayat|Al-Balad 90:9]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 75:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]
+  - Bentuk ayat: `لِّسَانًا`
+  - Makna pada ayat: lisan/bahasa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Language ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Language ; اسم منصوب`
+  - Sumber: [QAC 46:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A12%3A10%29)
 
 ## Pertanyaan terbuka
 

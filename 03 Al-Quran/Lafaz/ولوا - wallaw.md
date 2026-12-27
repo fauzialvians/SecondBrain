@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "وَلَّوْا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka kembali/berpaling"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# وَلَّوْا — wallaw
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وَلَّوْا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka kembali/berpaling
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وَلَّوْا  
+**Transliterasi:** wallaw  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]
+  - Bentuk ayat: `وَلَّوْا`
+  - Makna pada ayat: dan mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 46:29:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A29%3A15%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]
+  - Bentuk ayat: `لَوَلَّوُا`
+  - Makna pada ayat: pasti mereka berpaling
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

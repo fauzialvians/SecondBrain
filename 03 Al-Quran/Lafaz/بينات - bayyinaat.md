@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 57:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: menjelaskan
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 46:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

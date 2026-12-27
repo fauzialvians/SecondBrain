@@ -7,6 +7,8 @@ meaning: "mereka adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»`
   - Sumber: [QAC 57:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `يَكُونُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «يكون»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «يكون»`
+  - Sumber: [QAC 47:38:28](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A28%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `يَكُونُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»`
+  - Sumber: [QAC 49:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "دَخَلُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka masuk"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# دَخَلُوا — dakhaluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دَخَلُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka masuk
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دَخَلُوا  
+**Transliterasi:** dakhaluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]
+  - Bentuk ayat: `دَخَلُوا`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 51:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

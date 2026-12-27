@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "akan mendapati"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 58:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 48:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

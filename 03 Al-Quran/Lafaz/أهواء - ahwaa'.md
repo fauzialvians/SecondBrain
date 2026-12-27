@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hawa nafsu; keinginan-keinginan"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 54:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]
+  - Bentuk ayat: `أَهْوَاءَهُم`
+  - Makna pada ayat: hawa nafsu mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A14%3A13%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `أَهْوَاءَهُمْ`
+  - Makna pada ayat: hawa nafsu mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:16:24](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang benar"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 59:8:18](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A8%3A18%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]
+  - Bentuk ayat: `الصَّادِقُونَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 49:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أولئك المقربون - 56-11#Teks ayat|Al-Waqi'ah 56:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -228,6 +238,77 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 57:19:18](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A18%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 46:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 46:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 46:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 46:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 47:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A17%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 47:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 49:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 49:7:26](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A26%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 49:11:37](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A37%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 49:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A16%29)
 
 ## Pertanyaan terbuka
 

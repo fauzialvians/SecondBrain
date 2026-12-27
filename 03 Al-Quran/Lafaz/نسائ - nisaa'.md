@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 65:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `وَنِسَاءٌ`
+  - Makna pada ayat: dan orang-orang perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 48:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `نِسَاءٌ`
+  - Makna pada ayat: wanita
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 49:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A15%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `نِّسَاءٍ`
+  - Makna pada ayat: wanita
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 49:11:17](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A17%29)
 
 ## Pertanyaan terbuka
 

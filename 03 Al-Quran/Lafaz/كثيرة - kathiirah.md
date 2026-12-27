@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang banyak"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وفاكهة كثيرة - 56-32#Teks ayat|Al-Waqi'ah 56:32]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 56:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]
+  - Bentuk ayat: `كَثِيرَةً`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]
+  - Bentuk ayat: `كَثِيرَةً`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

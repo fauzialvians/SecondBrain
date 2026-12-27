@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menjadikan/mengambil sebagai kawan akrab"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 60:9:16](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A16%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `تَتَوَلَّوْا`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:38:22](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A22%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `تَتَوَلَّوْا`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:16:21](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A21%29)
 
 ## Pertanyaan terbuka
 

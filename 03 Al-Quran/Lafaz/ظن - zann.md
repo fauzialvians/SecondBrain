@@ -7,6 +7,9 @@ meaning: "sangkaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +61,36 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 53:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]
+  - Bentuk ayat: `ظَنَّ`
+  - Makna pada ayat: sangkaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 48:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `ظَنَّ`
+  - Makna pada ayat: sangkaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 48:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]
+  - Bentuk ayat: `الظَّنِّ`
+  - Makna pada ayat: berprasangka
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]
+  - Bentuk ayat: `الظَّنِّ`
+  - Makna pada ayat: berprasangka
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A10%29)
 
 ## Pertanyaan terbuka
 

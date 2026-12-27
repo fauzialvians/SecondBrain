@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami mengetahui"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنا لنعلم أن - 69-49#Teks ayat|Al-Haqqah 69:49]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; اللام لام التوكيد ; فعل مضارع`
   - Sumber: [QAC 69:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]
+  - Bentuk ayat: `نَعْلَمَ`
+  - Makna pada ayat: Kami mengetahui
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 47:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]
+  - Bentuk ayat: `وَنَعْلَمُ`
+  - Makna pada ayat: dan Kami mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 50:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

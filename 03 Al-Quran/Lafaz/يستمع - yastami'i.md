@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mendengarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 72:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `يَسْتَمِعُ`
+  - Makna pada ayat: dia mendengarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 47:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

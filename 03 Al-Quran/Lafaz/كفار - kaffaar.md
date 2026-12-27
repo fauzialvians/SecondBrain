@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "sangat kufur"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 71:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]
+  - Bentuk ayat: `كَفَّارٍ`
+  - Makna pada ayat: orang-orang yang sangat ingkar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 50:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A24%3A5%29)
 
 ## Pertanyaan terbuka
 

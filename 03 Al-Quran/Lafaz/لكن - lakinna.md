@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قال إنما العلم - 46-23#Teks ayat|Al-Ahqaf 46:23]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لاكن»`
   - Sumber: [QAC 57:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قال إنما العلم - 46-23#Teks ayat|Al-Ahqaf 46:23]]
+  - Bentuk ayat: `وَلَٰكِنِّي`
+  - Makna pada ayat: akan tetapi aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 46:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 49:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A13%29)
 
 ## Pertanyaan terbuka
 

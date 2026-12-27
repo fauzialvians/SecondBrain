@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menyesatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 74:31:40](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A40%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `يُضِلَّ`
+  - Makna pada ayat: Dia menghilangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 47:4:37](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A37%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pohon"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun → Tree ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 56:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]
+  - Bentuk ayat: `الشَّجَرَةِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive feminine noun → Tree ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 48:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/إن مع العسر - 94-6#Teks ayat|Ash-Sharh 94:6]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالجاريات يسرا - 51-3#Teks ayat|Adh-Dhariyat 51:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 65:7:25](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A25%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالجاريات يسرا - 51-3#Teks ayat|Adh-Dhariyat 51:3]]
+  - Bentuk ayat: `يُسْرًا`
+  - Makna pada ayat: dengan mudah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 51:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

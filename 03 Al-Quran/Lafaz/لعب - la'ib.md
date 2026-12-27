@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "permainan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 57:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]
+  - Bentuk ayat: `لَعِبٌ`
+  - Makna pada ayat: permainan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 47:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A4%29)
 
 ## Pertanyaan terbuka
 

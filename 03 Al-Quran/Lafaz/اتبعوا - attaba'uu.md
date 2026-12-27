@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +64,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]
+  - Bentuk ayat: `اتَّبَعُوا`
+  - Makna pada ayat: mereka mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]
+  - Bentuk ayat: `اتَّبَعُوا`
+  - Makna pada ayat: mereka mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]
+  - Bentuk ayat: `وَاتَّبَعُوا`
+  - Makna pada ayat: dan mereka mengikuti
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC CIRC), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]
+  - Bentuk ayat: `وَاتَّبَعُوا`
+  - Makna pada ayat: dan mereka mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:16:23](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A16%3A23%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]
+  - Bentuk ayat: `اتَّبَعُوا`
+  - Makna pada ayat: mereka mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A28%3A3%29)
 
 ## Pertanyaan terbuka
 

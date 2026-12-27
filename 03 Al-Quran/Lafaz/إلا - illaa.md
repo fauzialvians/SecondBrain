@@ -76,6 +76,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -643,6 +653,90 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 57:27:24](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A24%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:9:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A9%3A16%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:9:22](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A9%3A22%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:17:26](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A26%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A18%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:35:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A18%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 46:35:25](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A25%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 47:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 47:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 48:15:30](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A30%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 50:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A18%3A5%29)
 
 ## Pertanyaan terbuka
 

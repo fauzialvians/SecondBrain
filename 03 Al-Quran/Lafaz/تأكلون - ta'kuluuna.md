@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kalian memakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وتأكلون التراث أكلا - 89-19#Teks ayat|Al-Fajr 89:19]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat|Adh-Dhariyat 51:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 89:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat|Adh-Dhariyat 51:27]]
+  - Bentuk ayat: `تَأْكُلُونَ`
+  - Makna pada ayat: kamu makan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 51:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A27%3A5%29)
 
 ## Pertanyaan terbuka
 

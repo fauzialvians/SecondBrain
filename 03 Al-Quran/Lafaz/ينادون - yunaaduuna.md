@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memanggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]
+  - Bentuk ayat: `يُنَادُونَكَ`
+  - Makna pada ayat: mereka memanggil kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 49:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A4%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bertanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 79:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]
+  - Bentuk ayat: `يَسْأَلُونَ`
+  - Makna pada ayat: mereka bertanya
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 51:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

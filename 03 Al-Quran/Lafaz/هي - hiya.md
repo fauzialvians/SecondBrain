@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 57:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/negeri itu
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 47:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

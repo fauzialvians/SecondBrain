@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang kekurangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/للسائل والمحروم - 70-25#Teks ayat|Al-Ma'arij 70:25]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine passive participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 70:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]
+  - Bentuk ayat: `وَالْمَحْرُومِ`
+  - Makna pada ayat: dan orang yang tidak meminta
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine passive participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine passive participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 51:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A19%3A5%29)
 
 ## Pertanyaan terbuka
 

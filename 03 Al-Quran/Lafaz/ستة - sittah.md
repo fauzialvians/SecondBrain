@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "enam"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 57:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]
+  - Bentuk ayat: `سِتَّةِ`
+  - Makna pada ayat: enam
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 50:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A8%29)
 
 ## Pertanyaan terbuka
 

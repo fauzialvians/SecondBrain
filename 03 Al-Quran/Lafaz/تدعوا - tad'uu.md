@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menyembah/berseru"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأن المساجد لله - 72-18#Teks ayat|Al-Jinn 72:18]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 72:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]
+  - Bentuk ayat: `وَتَدْعُوا`
+  - Makna pada ayat: dan kamu menyeru/minta
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A35%3A3%29)
 
 ## Pertanyaan terbuka
 

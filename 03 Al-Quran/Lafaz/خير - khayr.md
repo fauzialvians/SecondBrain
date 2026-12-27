@@ -23,6 +23,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/مناع للخير معتد - 50-25#Teks ayat|Qaf 50:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +212,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 54:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 46:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 47:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 49:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 49:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 49:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/مناع للخير معتد - 50-25#Teks ayat|Qaf 50:25]]
+  - Bentuk ayat: `لِّلْخَيْرِ`
+  - Makna pada ayat: pada kebaikan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 50:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A25%3A2%29)
 
 ## Pertanyaan terbuka
 

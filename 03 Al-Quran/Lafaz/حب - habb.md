@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لنخرج به حبا - 78-15#Teks ayat|An-Naba 78:15]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/فأنبتنا فيها حبا - 80-27#Teks ayat|'Abasa 80:27]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Grain ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 55:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]
+  - Bentuk ayat: `وَحَبَّ`
+  - Makna pada ayat: dan biji-biji
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Grain ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Grain ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 50:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

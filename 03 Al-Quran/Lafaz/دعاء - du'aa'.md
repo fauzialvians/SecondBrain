@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seruan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن أضل ممن - 46-5#Teks ayat|Al-Ahqaf 46:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 71:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن أضل ممن - 46-5#Teks ayat|Al-Ahqaf 46:5]]
+  - Bentuk ayat: `دُعَائِهِمْ`
+  - Makna pada ayat: do'a mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A5%3A17%29)
 
 ## Pertanyaan terbuka
 

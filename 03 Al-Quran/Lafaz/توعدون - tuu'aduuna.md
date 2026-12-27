@@ -7,6 +7,9 @@ meaning: "kamu dijanjikan/diancam"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إنما توعدون لواقع - 77-7#Teks ayat|Al-Mursalat 77:7]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/هذا ما توعدون - 50-32#Teks ayat|Qaf 50:32]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat|Adh-Dhariyat 51:5]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat|Adh-Dhariyat 51:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 77:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/هذا ما توعدون - 50-32#Teks ayat|Qaf 50:32]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: dijanjikan kepadamu
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 50:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat|Adh-Dhariyat 51:5]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: kamu dijanjikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 51:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat|Adh-Dhariyat 51:22]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: dijanjikan padamu
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 51:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A22%3A5%29)
 
 ## Pertanyaan terbuka
 

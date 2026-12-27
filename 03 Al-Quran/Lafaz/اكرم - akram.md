@@ -6,6 +6,7 @@ part_of_speech: "sifat"
 meaning: "paling mulia"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ وربك الأكرم - 96-3#Teks ayat|Al-‘Alaq 96:3]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -36,6 +37,15 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular adjective صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular adjective صفة مرفوعة`
   - Sumber: [QAC 96:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]
+  - Bentuk ayat: `أَكْرَمَكُمْ`
+  - Makna pada ayat: paling mulia diantara kamu
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A13%29)
 
 ## Pertanyaan terbuka
 

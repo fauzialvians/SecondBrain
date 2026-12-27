@@ -7,6 +7,7 @@ meaning: "pertolongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/110 An-Nasr/إذا جاء نصر - 110-1#Teks ayat|An-Nasr 110:1]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 61:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]
+  - Bentuk ayat: `نَصْرًا`
+  - Makna pada ayat: pertolongan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 48:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A3%3A3%29)
 
 ## Pertanyaan terbuka
 

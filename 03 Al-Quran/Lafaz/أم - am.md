@@ -35,6 +35,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -293,6 +297,34 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 56:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 46:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau/bahkan
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 46:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 47:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أم حسب الذين - 47-29#Teks ayat|Muhammad 47:29]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 47:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A29%3A1%29)
 
 ## Pertanyaan terbuka
 

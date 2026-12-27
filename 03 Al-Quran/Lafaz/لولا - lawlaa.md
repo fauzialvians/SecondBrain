@@ -7,6 +7,7 @@ meaning: "kalau tidak"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
   - Sumber: [QAC 59:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan kalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 48:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -54,6 +54,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/إن الذين قالوا - 46-13#Teks ayat|Al-Ahqaf 46:13]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -432,6 +437,41 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 57:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/إن الذين قالوا - 46-13#Teks ayat|Al-Ahqaf 46:13]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 46:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 47:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 47:38:26](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A26%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 48:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 49:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57#Teks ayat|Adh-Dhariyat 51:57]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وتجعلون رزقكم أنكم - 56-82#Teks ayat|Al-Waqi'ah 56:82]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat|Adh-Dhariyat 51:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 56:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]
+  - Bentuk ayat: `رِّزْقًا`
+  - Makna pada ayat: rezeki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 50:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat|Adh-Dhariyat 51:22]]
+  - Bentuk ayat: `رِزْقُكُمْ`
+  - Makna pada ayat: rezekimu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 51:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

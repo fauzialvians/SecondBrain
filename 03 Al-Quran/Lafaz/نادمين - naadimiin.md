@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "نَادِمِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ندم|ندم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang menyesal"
+occurrences:
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-6#Teks ayat|Al-Hujurat 49:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَادِمِين — naadimiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَادِمِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ندم|ندم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang menyesal
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَادِمِين  
+**Transliterasi:** naadimiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ندم|ندم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-6#Teks ayat|Al-Hujurat 49:6]]
+  - Bentuk ayat: `نَادِمِينَ`
+  - Makna pada ayat: orang-orang yang menyesal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 49:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A6%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ندم|ندم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

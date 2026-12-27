@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فهل ترى لهم - 69-8#Teks ayat|Al-Haqqah 69:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:20:21](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A21%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `تَرَاهُمْ`
+  - Makna pada ayat: kamu melihat mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A11%29)
 
 ## Pertanyaan terbuka
 

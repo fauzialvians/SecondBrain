@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إن تقرضوا الله - 64-17#Teks ayat|At-Taghabun 64:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 57:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `حَسَنًا ۖ`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:16:19](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A19%29)
 
 ## Pertanyaan terbuka
 

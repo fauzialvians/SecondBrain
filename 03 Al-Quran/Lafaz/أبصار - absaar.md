@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 54:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `وَأَبْصَارًا`
+  - Makna pada ayat: dan penglihatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 46:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]
+  - Bentuk ayat: `أَبْصَارُهُمْ`
+  - Makna pada ayat: penglihatan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]
+  - Bentuk ayat: `أَبْصَارَهُمْ`
+  - Makna pada ayat: mata mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A23%3A7%29)
 
 ## Pertanyaan terbuka
 

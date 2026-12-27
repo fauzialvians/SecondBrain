@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 57:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `يَتَوَلَّ`
+  - Makna pada ayat: berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 48:17:24](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A24%29)
 
 ## Pertanyaan terbuka
 

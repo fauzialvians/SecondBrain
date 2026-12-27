@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 53:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `رَأَيْتَ`
+  - Makna pada ayat: kamu lihat
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A14%29)
 
 ## Pertanyaan terbuka
 

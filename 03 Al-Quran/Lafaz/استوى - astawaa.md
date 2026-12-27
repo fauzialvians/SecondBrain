@@ -7,6 +7,7 @@ meaning: "Dia menuju"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ذو مرة فاستوى - 53-6#Teks ayat|An-Najm 53:6]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 57:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `فَاسْتَوَىٰ`
+  - Makna pada ayat: maka ia tegak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 48:29:37](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A37%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "تُطِيعُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu menaati"
+occurrences:
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُطِيعُوا — tutii'uu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُطِيعُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu menaati
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُطِيعُوا  
+**Transliterasi:** tutii'uu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `تُطِيعُوا`
+  - Makna pada ayat: kamu mentaati
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 48:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `تُطِيعُوا`
+  - Makna pada ayat: kamu taat
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 49:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

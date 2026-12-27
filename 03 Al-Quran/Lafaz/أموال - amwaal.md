@@ -13,6 +13,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +115,42 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 57:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]
+  - Bentuk ayat: `أَمْوَالَكُمْ`
+  - Makna pada ayat: harta-harta kamu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `أَمْوَالُنَا`
+  - Makna pada ayat: harta kami
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]
+  - Bentuk ayat: `بِأَمْوَالِهِمْ`
+  - Makna pada ayat: dengan harta mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:15:11](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A11%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]
+  - Bentuk ayat: `أَمْوَالِهِمْ`
+  - Makna pada ayat: harta mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 51:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A19%3A2%29)
 
 ## Pertanyaan terbuka
 

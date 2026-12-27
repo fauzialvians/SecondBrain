@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور`
   - Sumber: [QAC 65:6:27](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A6%3A27%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]
+  - Bentuk ayat: `مَّعْرُوفٌ ۚ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 47:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A3%29)
 
 ## Pertanyaan terbuka
 

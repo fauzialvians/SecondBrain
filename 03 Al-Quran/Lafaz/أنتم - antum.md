@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأنتم حينئذ تنظرون - 56-84#Teks ayat|Al-Waqi'ah 56:84]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +170,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 56:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `هَا أَنتُمْ`
+  - Makna pada ayat: ingatlah kamu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ha ; PRON – 2nd person masculine plural personal pronoun ; أداة نداء ; ضمير منفصل
+  - Imbuhan: `هَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ha ; PRON – 2nd person masculine plural personal pronoun ; أداة نداء ; ضمير منفصل`
+  - Sumber: [QAC 47:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 49:2:20](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A20%29)
 
 ## Pertanyaan terbuka
 

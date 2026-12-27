@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هل جزاء الإحسان - 55-60#Teks ayat|Ar-Rahman 55:60]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine (form IV) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 55:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `إِحْسَانًا ۖ`
+  - Makna pada ayat: berbuat baik
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 46:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

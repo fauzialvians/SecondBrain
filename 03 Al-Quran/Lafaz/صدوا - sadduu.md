@@ -7,6 +7,10 @@ meaning: "mereka menghalangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +54,39 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 63:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]
+  - Bentuk ayat: `وَصَدُّوا`
+  - Makna pada ayat: dan mereka menghalang-halangi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]
+  - Bentuk ayat: `وَصَدُّوا`
+  - Makna pada ayat: dan mereka menghalangi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]
+  - Bentuk ayat: `وَصَدُّوا`
+  - Makna pada ayat: dan mereka menghalangi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `وَصَدُّوكُمْ`
+  - Makna pada ayat: dan mereka menghalangi kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 48:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A4%29)
 
 ## Pertanyaan terbuka
 

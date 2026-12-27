@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/اقتربت الساعة وانشق - 54-1#Teks ayat|Al-Qamar 54:1]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 54:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `سَاعَةً`
+  - Makna pada ayat: sesaat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 46:35:19](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A19%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]
+  - Bentuk ayat: `السَّاعَةَ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 47:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A18%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي لم - 66-1#Teks ayat|At-Tahrim 66:1]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا فتحنا لك - 48-1#Teks ayat|Al-Fath 48:1]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +106,30 @@ cssclasses:
   - Imbuhan: `لَّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 56:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A91%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إنا فتحنا لك - 48-1#Teks ayat|Al-Fath 48:1]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagi kamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 48:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 48:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 48:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

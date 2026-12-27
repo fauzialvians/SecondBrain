@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "صَادِق"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "benar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat|Adh-Dhariyat 51:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَادِق — saadiq
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَادِق
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** benar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَادِق  
+**Transliterasi:** saadiq  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat|Adh-Dhariyat 51:5]]
+  - Bentuk ayat: `لَصَادِقٌ`
+  - Makna pada ayat: pasti benar
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 51:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A5%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

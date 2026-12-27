@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ومناة الثالثة الأخرى - 53-20#Teks ayat|An-Najm 53:20]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن عليه النشأة - 53-47#Teks ayat|An-Najm 53:47]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وأخرى لم تقدروا - 48-21#Teks ayat|Al-Fath 48:21]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +85,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 53:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وأخرى لم تقدروا - 48-21#Teks ayat|Al-Fath 48:21]]
+  - Bentuk ayat: `وَأُخْرَىٰ`
+  - Makna pada ayat: dan yang lain
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 48:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]
+  - Bentuk ayat: `الْأُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 49:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A12%29)
 
 ## Pertanyaan terbuka
 

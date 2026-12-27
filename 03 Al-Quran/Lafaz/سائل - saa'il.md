@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما السائل فلا - 93-10#Teks ayat|Ad-Duhaa 93:10]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/سأل سائل بعذاب - 70-1#Teks ayat|Al-Ma'arij 70:1]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/للسائل والمحروم - 70-25#Teks ayat|Al-Ma'arij 70:25]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine active participle ; جار ومجرور`
   - Sumber: [QAC 70:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat|Adh-Dhariyat 51:19]]
+  - Bentuk ayat: `لِّلسَّائِلِ`
+  - Makna pada ayat: untuk orang yang meminta
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 51:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

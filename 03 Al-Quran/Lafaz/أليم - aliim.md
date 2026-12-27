@@ -15,6 +15,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/يا قومنا أجيبوا داعي - 46-31#Teks ayat|Al-Ahqaf 46:31]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +127,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 51:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 46:24:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A24%3A18%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/يا قومنا أجيبوا داعي - 46-31#Teks ayat|Al-Ahqaf 46:31]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 46:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `أَلِيمًا`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:16:28](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A28%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `أَلِيمًا`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A27%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `أَلِيمًا`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 48:25:40](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A40%29)
 
 ## Pertanyaan terbuka
 

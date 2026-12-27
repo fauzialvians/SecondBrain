@@ -7,6 +7,7 @@ meaning: "Kami menghendaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء لجعلناه - 56-65#Teks ayat|Al-Waqi'ah 56:65]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 56:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]
+  - Bentuk ayat: `نَشَاءُ`
+  - Makna pada ayat: Kami menghendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 47:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A30%3A2%29)
 
 ## Pertanyaan terbuka
 

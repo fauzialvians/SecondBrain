@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وثمود فما أبقى - 53-51#Teks ayat|An-Najm 53:51]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت ثمود بالنذر - 54-23#Teks ayat|Al-Qamar 54:23]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,14 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
   - Sumber: [QAC 54:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]
+  - Bentuk ayat: `وَثَمُودُ`
+  - Makna pada ayat: dan Tsamud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 50:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A7%29)
 
 ## Pertanyaan terbuka
 

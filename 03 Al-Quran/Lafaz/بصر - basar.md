@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا برق البصر - 75-7#Teks ayat|Al-Qiyamah 75:7]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما زاغ البصر - 53-17#Teks ayat|An-Najm 53:17]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وما أمرنا إلا - 54-50#Teks ayat|Al-Qamar 54:50]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 54:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]
+  - Bentuk ayat: `فَبَصَرُكَ`
+  - Makna pada ayat: maka pandanganmu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A22%3A10%29)
 
 ## Pertanyaan terbuka
 

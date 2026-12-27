@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/والذين اهتدوا زادهم - 47-17#Teks ayat|Muhammad 47:17]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +83,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/والذين اهتدوا زادهم - 47-17#Teks ayat|Muhammad 47:17]]
+  - Bentuk ayat: `وَآتَاهُمْ`
+  - Makna pada ayat: dan Dia memberi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 47:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]
+  - Bentuk ayat: `آتَاهُمْ`
+  - Makna pada ayat: memberikan pada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 51:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

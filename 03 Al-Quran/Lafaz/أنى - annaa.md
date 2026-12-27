@@ -7,6 +7,7 @@ meaning: "bagaimana"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 63:4:21](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A21%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]
+  - Bentuk ayat: `فَأَنَّىٰ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 47:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A18%3A11%29)
 
 ## Pertanyaan terbuka
 

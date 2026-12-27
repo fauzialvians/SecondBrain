@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 72:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `آمَنَّا ۖ`
+  - Makna pada ayat: kami telah beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 49:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A3%29)
 
 ## Pertanyaan terbuka
 

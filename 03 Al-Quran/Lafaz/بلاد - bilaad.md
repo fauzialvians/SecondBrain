@@ -7,6 +7,7 @@ meaning: "negeri"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/التي لم يخلق - 89-8#Teks ayat|Al-Fajr 89:8]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/الذين طغوا في - 89-11#Teks ayat|Al-Fajr 89:11]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 89:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]
+  - Bentuk ayat: `الْبِلَادِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 50:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A36%3A12%29)
 
 ## Pertanyaan terbuka
 

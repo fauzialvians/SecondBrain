@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/على الأرائك ينظرون - 83-35#Teks ayat|Al-Mutaffifin 83:35]]"
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]
+  - Bentuk ayat: `يَنظُرُونَ`
+  - Makna pada ayat: mereka menunggu-nunggu
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `يَنظُرُونَ`
+  - Makna pada ayat: mereka memandang
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 47:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A19%29)
 
 ## Pertanyaan terbuka
 

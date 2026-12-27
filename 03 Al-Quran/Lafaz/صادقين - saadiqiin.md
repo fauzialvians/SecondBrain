@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ترجعونها إن كنتم - 56-87#Teks ayat|Al-Waqi'ah 56:87]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,28 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 56:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم ما - 46-4#Teks ayat|Al-Ahqaf 46:4]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 46:4:29](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A4%3A29%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 46:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 49:17:19](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A19%29)
 
 ## Pertanyaan terbuka
 

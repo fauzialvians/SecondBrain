@@ -6,6 +6,7 @@ part_of_speech: "nomina khusus (QAC POS PN)"
 meaning: "Injil"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative proper noun → Injeel ; اسم علم منصوب`
   - Sumber: [QAC 57:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]
+  - Bentuk ayat: `الْإِنجِيلِ`
+  - Makna pada ayat: injil
+  - Fungsi gramatikal: PN – genitive proper noun → Injeel ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Injeel ; اسم علم مجرور`
+  - Sumber: [QAC 48:29:31](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A31%29)
 
 ## Pertanyaan terbuka
 

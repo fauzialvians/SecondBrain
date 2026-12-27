@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان من - 55-14#Teks ayat|Ar-Rahman 55:14]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وخلق الجان من - 55-15#Teks ayat|Ar-Rahman 55:15]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +221,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 57:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 46:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

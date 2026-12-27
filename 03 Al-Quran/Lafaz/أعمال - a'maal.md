@@ -6,6 +6,18 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "amal-amal"
 occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم كرهوا - 47-9#Teks ayat|Muhammad 47:9]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-33#Teks ayat|Muhammad 47:33]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +54,114 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 99:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal pekerjaan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:4:38](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A38%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم كرهوا - 47-9#Teks ayat|Muhammad 47:9]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]
+  - Bentuk ayat: `أَعْمَالَكُمْ`
+  - Makna pada ayat: perbuatan/amalan kamu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:32:21](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A32%3A21%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-33#Teks ayat|Muhammad 47:33]]
+  - Bentuk ayat: `أَعْمَالَكُمْ`
+  - Makna pada ayat: amal perbuatan kamu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]
+  - Bentuk ayat: `أَعْمَالَكُمْ`
+  - Makna pada ayat: amal perbuatanmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]
+  - Bentuk ayat: `أَعْمَالُكُمْ`
+  - Makna pada ayat: amal-amal kamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:2:19](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A19%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `أَعْمَالِكُمْ`
+  - Makna pada ayat: amalanmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:14:22](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A22%29)
 
 ## Pertanyaan terbuka
 

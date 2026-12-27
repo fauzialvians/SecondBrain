@@ -15,6 +15,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا من - 52-35#Teks ayat|At-Tur 52:35]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إن كنتم - 56-86#Teks ayat|Al-Waqi'ah 56:86]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +117,45 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 56:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A86%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 46:20:23](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A23%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]
+  - Bentuk ayat: `غَيْرِ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]
+  - Bentuk ayat: `غَيْرَكُمْ`
+  - Makna pada ayat: selain kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 47:38:25](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A25%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 48:25:25](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A25%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 50:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

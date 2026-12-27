@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت ثمود بالنذر - 54-23#Teks ayat|Al-Qamar 54:23]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت قوم لوط - 54-33#Teks ayat|Al-Qamar 54:33]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 54:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 50:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

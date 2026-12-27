@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وجمع الشمس والقمر - 75-9#Teks ayat|Al-Qiyamah 75:9]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الشمس والقمر بحسبان - 55-5#Teks ayat|Ar-Rahman 55:5]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun → Sun ; اسم مرفوع`
   - Sumber: [QAC 55:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]
+  - Bentuk ayat: `الشَّمْسِ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – genitive feminine noun → Sun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
+  - Sumber: [QAC 50:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A39%3A10%29)
 
 ## Pertanyaan terbuka
 

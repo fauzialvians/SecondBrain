@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وبنينا فوقكم سبعا - 78-12#Teks ayat|An-Naba 78:12]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +65,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 69:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 48:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 49:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]
+  - Bentuk ayat: `فَوْقَهُمْ`
+  - Makna pada ayat: di atas mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 50:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A5%29)
 
 ## Pertanyaan terbuka
 

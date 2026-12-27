@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kejahatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 60:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]
+  - Bentuk ayat: `سُوءُ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suami/pasangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 58:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]
+  - Bentuk ayat: `زَوْجٍ`
+  - Makna pada ayat: pasangan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 50:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A7%3A10%29)
 
 ## Pertanyaan terbuka
 

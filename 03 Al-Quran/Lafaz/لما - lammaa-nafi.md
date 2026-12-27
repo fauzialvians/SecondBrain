@@ -7,6 +7,7 @@ meaning: "belum"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/كلا لما يقض - 80-23#Teks ayat|'Abasa 80:23]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 62:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan belum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 49:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

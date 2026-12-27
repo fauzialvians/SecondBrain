@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن قدرنا بينكم - 56-60#Teks ayat|Al-Waqi'ah 56:60]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت سكرة الموت - 50-19#Teks ayat|Qaf 50:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +89,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]
+  - Bentuk ayat: `الْمَوْتِ ۖ`
+  - Makna pada ayat: kematian
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:20:25](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A25%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/وجاءت سكرة الموت - 50-19#Teks ayat|Qaf 50:19]]
+  - Bentuk ayat: `الْمَوْتِ`
+  - Makna pada ayat: mati/maut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 50:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A19%3A3%29)
 
 ## Pertanyaan terbuka
 

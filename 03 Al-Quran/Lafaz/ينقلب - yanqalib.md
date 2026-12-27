@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berbalik/kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 67:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `يَنقَلِبَ`
+  - Makna pada ayat: berbalik/kembali
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 48:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

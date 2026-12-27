@@ -7,6 +7,7 @@ meaning: "penyampaian"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/وأطيعوا الله وأطيعوا - 64-12#Teks ayat|At-Taghabun 64:12]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 64:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `بَلَاغٌ ۚ`
+  - Makna pada ayat: penjelasan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 46:35:22](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "زُيِّنَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زين|زين]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dijadikan memandang baik"
+occurrences:
+  - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# زُيِّنَ — zuyyina
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زُيِّنَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زين|زين]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dijadikan memandang baik
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زُيِّنَ  
+**Transliterasi:** zuyyina  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زين|زين]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]
+  - Bentuk ayat: `زُيِّنَ`
+  - Makna pada ayat: dijadikan memandang baik
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 47:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]
+  - Bentuk ayat: `وَزُيِّنَ`
+  - Makna pada ayat: dan menjadikan memandang baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 48:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زين|زين]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

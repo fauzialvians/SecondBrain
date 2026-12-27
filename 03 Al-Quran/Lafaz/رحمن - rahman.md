@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الرحمن - 55-1#Teks ayat|Ar-Rahman 55:1]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 55:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]
+  - Bentuk ayat: `الرَّحْمَٰنَ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 50:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A33%3A3%29)
 
 ## Pertanyaan terbuka
 

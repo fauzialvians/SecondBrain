@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami telah mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 56:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]
+  - Bentuk ayat: `مِتْنَا`
+  - Makna pada ayat: kami telah mati
+  - Fungsi gramatikal: V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 50:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 51:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]
+  - Bentuk ayat: `أَتَاكَ`
+  - Makna pada ayat: telah sampai kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 51:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A2%29)
 
 ## Pertanyaan terbuka
 

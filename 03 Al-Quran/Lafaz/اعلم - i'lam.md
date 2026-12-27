@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "اعْلَمْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ketahuilah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# اعْلَمْ — i'lam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اعْلَمْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ketahuilah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اعْلَمْ  
+**Transliterasi:** i'lam  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `فَاعْلَمْ`
+  - Makna pada ayat: maka ketahuilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 47:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

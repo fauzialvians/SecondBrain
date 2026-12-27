@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "tertentu"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form II) passive participle ; صفة مجرورة`
   - Sumber: [QAC 71:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]
+  - Bentuk ayat: `مُّسَمًّى ۚ`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 46:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A3%3A10%29)
 
 ## Pertanyaan terbuka
 

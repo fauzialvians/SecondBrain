@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُبَارَك"
+root: "[[03 Al-Quran/Akar Kata/Referensi/برك|برك]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penuh keberkahan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُبَارَك — mubaarak
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُبَارَك
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penuh keberkahan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُبَارَك  
+**Transliterasi:** mubaarak  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]
+  - Bentuk ayat: `مُّبَارَكًا`
+  - Makna pada ayat: penuh keberkatan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
+  - Sumber: [QAC 50:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

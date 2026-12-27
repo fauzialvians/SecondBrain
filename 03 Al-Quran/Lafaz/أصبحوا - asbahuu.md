@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 61:14:34](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A34%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka jadikanlah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 46:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A6%29)
 
 ## Pertanyaan terbuka
 

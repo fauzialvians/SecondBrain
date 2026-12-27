@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +93,55 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور`
   - Sumber: [QAC 52:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `إِيمَانًا`
+  - Makna pada ayat: keimanan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 48:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]
+  - Bentuk ayat: `إِيمَانِهِمْ ۗ`
+  - Makna pada ayat: keimanan mereka
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 48:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `الْإِيمَانَ`
+  - Makna pada ayat: keimanan
+  - Fungsi gramatikal: N – accusative masculine (form IV) verbal noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 49:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]
+  - Bentuk ayat: `الْإِيمَانِ ۚ`
+  - Makna pada ayat: keimanan
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 49:11:33](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A33%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]
+  - Bentuk ayat: `الْإِيمَانُ`
+  - Makna pada ayat: keimanan
+  - Fungsi gramatikal: N – nominative masculine (form IV) verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form IV) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 49:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]
+  - Bentuk ayat: `لِلْإِيمَانِ`
+  - Makna pada ayat: kepada keimanan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 49:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A16%29)
 
 ## Pertanyaan terbuka
 

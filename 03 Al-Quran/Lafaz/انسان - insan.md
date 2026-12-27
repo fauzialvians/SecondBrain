@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن ليس للإنسان - 53-39#Teks ayat|An-Najm 53:39]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان - 55-3#Teks ayat|Ar-Rahman 55:3]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان من - 55-14#Teks ayat|Ar-Rahman 55:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -297,6 +299,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 55:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 46:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 50:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

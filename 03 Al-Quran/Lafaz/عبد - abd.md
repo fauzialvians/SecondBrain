@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/تبصرة وذكرى لكل - 50-8#Teks ayat|Qaf 50:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/تبصرة وذكرى لكل - 50-8#Teks ayat|Qaf 50:8]]
+  - Bentuk ayat: `عَبْدٍ`
+  - Makna pada ayat: hamba
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 50:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

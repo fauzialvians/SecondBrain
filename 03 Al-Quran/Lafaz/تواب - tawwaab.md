@@ -6,6 +6,7 @@ part_of_speech: "isim"
 meaning: "maha penerima tobat"
 occurrences:
   - "[[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular indefinite active participle; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular indefinite active participle; اسم منصوب`
   - Sumber: [QAC 110:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]
+  - Bentuk ayat: `تَوَّابٌ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 49:12:30](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A30%29)
 
 ## Pertanyaan terbuka
 

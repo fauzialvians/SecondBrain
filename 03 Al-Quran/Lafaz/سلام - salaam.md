@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إلا قيلا سلاما - 56-26#Teks ayat|Al-Waqi'ah 56:26]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 56:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]
+  - Bentuk ayat: `بِسَلَامٍ ۖ`
+  - Makna pada ayat: dengan aman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 50:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]
+  - Bentuk ayat: `سَلَامًا ۖ`
+  - Makna pada ayat: selamat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 51:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: selamat
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 51:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A7%29)
 
 ## Pertanyaan terbuka
 

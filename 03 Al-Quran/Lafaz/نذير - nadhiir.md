@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 53:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 46:9:23](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A9%3A23%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]
+  - Bentuk ayat: `وَنَذِيرًا`
+  - Makna pada ayat: dan pemberi peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 48:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A8%3A5%29)
 
 ## Pertanyaan terbuka
 

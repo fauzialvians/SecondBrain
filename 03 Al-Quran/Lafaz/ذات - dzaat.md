@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وحملناه على ذات - 54-13#Teks ayat|Al-Qamar 54:13]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيها فاكهة والنخل - 55-11#Teks ayat|Ar-Rahman 55:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7#Teks ayat|Adh-Dhariyat 51:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +127,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 57:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7#Teks ayat|Adh-Dhariyat 51:7]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 51:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

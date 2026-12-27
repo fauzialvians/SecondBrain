@@ -6,6 +6,7 @@ part_of_speech: "nomina khusus (QAC POS PN)"
 meaning: "Islam"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine (form IV) verbal noun → Islam ; اسم علم مجرور`
   - Sumber: [QAC 61:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]
+  - Bentuk ayat: `إِسْلَامَكُم ۖ`
+  - Makna pada ayat: keislamanmu
+  - Fungsi gramatikal: N – accusative masculine (form IV) verbal noun → Islam ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine (form IV) verbal noun → Islam ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 49:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

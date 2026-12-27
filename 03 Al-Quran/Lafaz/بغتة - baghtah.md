@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "بَغْتَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بغت|بغت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tiba-tiba"
+occurrences:
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَغْتَة — baghtah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَغْتَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغت|بغت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tiba-tiba
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَغْتَة  
+**Transliterasi:** baghtah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغت|بغت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]
+  - Bentuk ayat: `بَغْتَةً ۖ`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 47:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A18%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بغت|بغت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

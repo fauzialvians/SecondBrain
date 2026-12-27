@@ -7,6 +7,7 @@ meaning: "daging"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وأمددناهم بفاكهة ولحم - 52-22#Teks ayat|At-Tur 52:22]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولحم طير مما - 56-21#Teks ayat|Al-Waqi'ah 56:21]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Meat ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 56:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]
+  - Bentuk ayat: `لَحْمَ`
+  - Makna pada ayat: daging
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 49:12:22](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A22%29)
 
 ## Pertanyaan terbuka
 

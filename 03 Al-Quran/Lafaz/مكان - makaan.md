@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مَكَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كون|كون]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tempat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/050 Qaf/واستمع يوم يناد - 50-41#Teks ayat|Qaf 50:41]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَكَان — makaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَكَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tempat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَكَان  
+**Transliterasi:** makaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/050 Qaf/واستمع يوم يناد - 50-41#Teks ayat|Qaf 50:41]]
+  - Bentuk ayat: `مَّكَانٍ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 50:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A41%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن ليس للإنسان - 53-39#Teks ayat|An-Najm 53:39]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ليس لها من - 53-58#Teks ayat|An-Najm 53:58]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ليس لوقعتها كاذبة - 56-2#Teks ayat|Al-Waqi'ah 56:2]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +112,44 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 56:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]
+  - Bentuk ayat: `فَلَيْسَ`
+  - Makna pada ayat: maka tidaklah ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 46:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]
+  - Bentuk ayat: `وَلَيْسَ`
+  - Makna pada ayat: dan tidak ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض من اخوات «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 46:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]
+  - Bentuk ayat: `أَلَيْسَ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 46:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 48:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]
+  - Bentuk ayat: `لَّيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 48:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang berbuat baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إنا كذلك نجزي - 77-44#Teks ayat|Al-Mursalat 77:44]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 77:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]
+  - Bentuk ayat: `لِلْمُحْسِنِينَ`
+  - Makna pada ayat: kepada orang-orang yang berbuat baik
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 46:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]
+  - Bentuk ayat: `مُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 51:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A16%3A9%29)
 
 ## Pertanyaan terbuka
 

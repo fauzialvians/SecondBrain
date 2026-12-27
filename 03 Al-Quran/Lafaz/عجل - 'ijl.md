@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "عِجْل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عجل|عجل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "anak sapi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat|Adh-Dhariyat 51:26]]"
+cssclasses:
+  - arabic-note
+---
+
+# عِجْل — 'ijl
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عِجْل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عجل|عجل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** anak sapi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عِجْل  
+**Transliterasi:** 'ijl  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عجل|عجل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat|Adh-Dhariyat 51:26]]
+  - Bentuk ayat: `بِعِجْلٍ`
+  - Makna pada ayat: dengan anak sapi
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 51:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A26%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عجل|عجل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

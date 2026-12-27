@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60#Teks ayat|Adh-Dhariyat 51:60]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 52:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `وَيْلَكَ`
+  - Makna pada ayat: celaka kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A17%29)
 
 ## Pertanyaan terbuka
 

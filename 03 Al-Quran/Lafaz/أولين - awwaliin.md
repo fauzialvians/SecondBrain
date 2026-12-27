@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-13#Teks ayat|Al-Waqi'ah 56:13]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-39#Teks ayat|Al-Waqi'ah 56:39]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 56:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 46:17:28](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A28%29)
 
 ## Pertanyaan terbuka
 

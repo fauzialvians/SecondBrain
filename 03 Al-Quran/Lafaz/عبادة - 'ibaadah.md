@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "عِبَادَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "pemujaan/penyembahan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا حشر الناس - 46-6#Teks ayat|Al-Ahqaf 46:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# عِبَادَة — 'ibaadah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عِبَادَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** pemujaan/penyembahan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عِبَادَة  
+**Transliterasi:** 'ibaadah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pronomina terikat dilepas; ta’ pada `عِبَادَتِ` kembali ditulis ta’ marbutah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا حشر الناس - 46-6#Teks ayat|Al-Ahqaf 46:6]]
+  - Bentuk ayat: `بِعِبَادَتِهِمْ`
+  - Makna pada ayat: pada pemujaan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 46:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A6%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

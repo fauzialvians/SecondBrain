@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إنما أنت منذر - 79-45#Teks ayat|An-Nazi'at 79:45]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 79:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]
+  - Bentuk ayat: `مُّنذِرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 50:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A2%3A5%29)
 
 ## Pertanyaan terbuka
 

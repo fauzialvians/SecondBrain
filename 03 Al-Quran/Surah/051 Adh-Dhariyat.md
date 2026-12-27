@@ -21,8 +21,128 @@ Sumber teks: [[05 Sumber/Al-Quran/Quran.com API]] — teks Imlaei, surah 51. Bas
 
 <span class="arabic-text">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
 
-<span class="arabic-text">وَالذَّارِيَاتِ ذَرْوًا</span> <span class="verse-marker">۝١</span> <span class="arabic-text">فَالْحَامِلَاتِ وِقْرًا</span> <span class="verse-marker">۝٢</span> <span class="arabic-text">فَالْجَارِيَاتِ يُسْرًا</span> <span class="verse-marker">۝٣</span> <span class="arabic-text">فَالْمُقَسِّمَاتِ أَمْرًا</span> <span class="verse-marker">۝٤</span> <span class="arabic-text">إِنَّمَا تُوعَدُونَ لَصَادِقٌ</span> <span class="verse-marker">۝٥</span> <span class="arabic-text">وَإِنَّ الدِّينَ لَوَاقِعٌ</span> <span class="verse-marker">۝٦</span> <span class="arabic-text">وَالسَّمَاءِ ذَاتِ الْحُبُكِ</span> <span class="verse-marker">۝٧</span> <span class="arabic-text">إِنَّكُمْ لَفِي قَوْلٍ مُّخْتَلِفٍ</span> <span class="verse-marker">۝٨</span> <span class="arabic-text">يُؤْفَكُ عَنْهُ مَنْ أُفِكَ</span> <span class="verse-marker">۝٩</span> <span class="arabic-text">قُتِلَ الْخَرَّاصُونَ</span> <span class="verse-marker">۝١٠</span> <span class="arabic-text">الَّذِينَ هُمْ فِي غَمْرَةٍ سَاهُونَ</span> <span class="verse-marker">۝١١</span> <span class="arabic-text">يَسْأَلُونَ أَيَّانَ يَوْمُ الدِّينِ</span> <span class="verse-marker">۝١٢</span> <span class="arabic-text">يَوْمَ هُمْ عَلَى النَّارِ يُفْتَنُونَ</span> <span class="verse-marker">۝١٣</span> <span class="arabic-text">ذُوقُوا فِتْنَتَكُمْ هَٰذَا الَّذِي كُنتُم بِهِ تَسْتَعْجِلُونَ</span> <span class="verse-marker">۝١٤</span> <span class="arabic-text">إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَعُيُونٍ</span> <span class="verse-marker">۝١٥</span> <span class="arabic-text">آخِذِينَ مَا آتَاهُمْ رَبُّهُمْ ۚ إِنَّهُمْ كَانُوا قَبْلَ ذَٰلِكَ مُحْسِنِينَ</span> <span class="verse-marker">۝١٦</span> <span class="arabic-text">كَانُوا قَلِيلًا مِّنَ اللَّيْلِ مَا يَهْجَعُونَ</span> <span class="verse-marker">۝١٧</span> <span class="arabic-text">وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ</span> <span class="verse-marker">۝١٨</span> <span class="arabic-text">وَفِي أَمْوَالِهِمْ حَقٌّ لِّلسَّائِلِ وَالْمَحْرُومِ</span> <span class="verse-marker">۝١٩</span> <span class="arabic-text">وَفِي الْأَرْضِ آيَاتٌ لِّلْمُوقِنِينَ</span> <span class="verse-marker">۝٢٠</span> <span class="arabic-text">وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ</span> <span class="verse-marker">۝٢١</span> <span class="arabic-text">وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ</span> <span class="verse-marker">۝٢٢</span> <span class="arabic-text">فَوَرَبِّ السَّمَاءِ وَالْأَرْضِ إِنَّهُ لَحَقٌّ مِّثْلَ مَا أَنَّكُمْ تَنطِقُونَ</span> <span class="verse-marker">۝٢٣</span> <span class="arabic-text">هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ</span> <span class="verse-marker">۝٢٤</span> <span class="arabic-text">إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا ۖ قَالَ سَلَامٌ قَوْمٌ مُّنكَرُونَ</span> <span class="verse-marker">۝٢٥</span> <span class="arabic-text">فَرَاغَ إِلَىٰ أَهْلِهِ فَجَاءَ بِعِجْلٍ سَمِينٍ</span> <span class="verse-marker">۝٢٦</span> <span class="arabic-text">فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ</span> <span class="verse-marker">۝٢٧</span> <span class="arabic-text">فَأَوْجَسَ مِنْهُمْ خِيفَةً ۖ قَالُوا لَا تَخَفْ ۖ وَبَشَّرُوهُ بِغُلَامٍ عَلِيمٍ</span> <span class="verse-marker">۝٢٨</span> <span class="arabic-text">فَأَقْبَلَتِ امْرَأَتُهُ فِي صَرَّةٍ فَصَكَّتْ وَجْهَهَا وَقَالَتْ عَجُوزٌ عَقِيمٌ</span> <span class="verse-marker">۝٢٩</span> <span class="arabic-text">قَالُوا كَذَٰلِكِ قَالَ رَبُّكِ ۖ إِنَّهُ هُوَ الْحَكِيمُ الْعَلِيمُ</span> <span class="verse-marker">۝٣٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31| ۞ قَالَ فَمَا خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ]] <span class="verse-marker">۝٣١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32| قَالُوا إِنَّا أُرْسِلْنَا إِلَىٰ قَوْمٍ مُّجْرِمِينَ]] <span class="verse-marker">۝٣٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33| لِنُرْسِلَ عَلَيْهِمْ حِجَارَةً مِّن طِينٍ]] <span class="verse-marker">۝٣٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34| مُّسَوَّمَةً عِندَ رَبِّكَ لِلْمُسْرِفِينَ]] <span class="verse-marker">۝٣٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35| فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ الْمُؤْمِنِينَ]] <span class="verse-marker">۝٣٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36| فَمَا وَجَدْنَا فِيهَا غَيْرَ بَيْتٍ مِّنَ الْمُسْلِمِينَ]] <span class="verse-marker">۝٣٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37| وَتَرَكْنَا فِيهَا آيَةً لِّلَّذِينَ يَخَافُونَ الْعَذَابَ الْأَلِيمَ]] <span class="verse-marker">۝٣٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38| وَفِي مُوسَىٰ إِذْ أَرْسَلْنَاهُ إِلَىٰ فِرْعَوْنَ بِسُلْطَانٍ مُّبِينٍ]] <span class="verse-marker">۝٣٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39| فَتَوَلَّىٰ بِرُكْنِهِ وَقَالَ سَاحِرٌ أَوْ مَجْنُونٌ]] <span class="verse-marker">۝٣٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40| فَأَخَذْنَاهُ وَجُنُودَهُ فَنَبَذْنَاهُمْ فِي الْيَمِّ وَهُوَ مُلِيمٌ]] <span class="verse-marker">۝٤٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41| وَفِي عَادٍ إِذْ أَرْسَلْنَا عَلَيْهِمُ الرِّيحَ الْعَقِيمَ]] <span class="verse-marker">۝٤١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما تذر من - 51-42| مَا تَذَرُ مِن شَيْءٍ أَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَالرَّمِيمِ]] <span class="verse-marker">۝٤٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43| وَفِي ثَمُودَ إِذْ قِيلَ لَهُمْ تَمَتَّعُوا حَتَّىٰ حِينٍ]] <span class="verse-marker">۝٤٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44| فَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ فَأَخَذَتْهُمُ الصَّاعِقَةُ وَهُمْ يَنظُرُونَ]] <span class="verse-marker">۝٤٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45| فَمَا اسْتَطَاعُوا مِن قِيَامٍ وَمَا كَانُوا مُنتَصِرِينَ]] <span class="verse-marker">۝٤٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46| وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا قَوْمًا فَاسِقِينَ]] <span class="verse-marker">۝٤٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء بنيناها بأيد - 51-47| وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ]] <span class="verse-marker">۝٤٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والأرض فرشناها فنعم - 51-48| وَالْأَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ]] <span class="verse-marker">۝٤٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49| وَمِن كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ]] <span class="verse-marker">۝٤٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50| فَفِرُّوا إِلَى اللَّهِ ۖ إِنِّي لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ]] <span class="verse-marker">۝٥٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51| وَلَا تَجْعَلُوا مَعَ اللَّهِ إِلَٰهًا آخَرَ ۖ إِنِّي لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ]] <span class="verse-marker">۝٥١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52| كَذَٰلِكَ مَا أَتَى الَّذِينَ مِن قَبْلِهِم مِّن رَّسُولٍ إِلَّا قَالُوا سَاحِرٌ أَوْ مَجْنُونٌ]] <span class="verse-marker">۝٥٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/أتواصوا به بل - 51-53| أَتَوَاصَوْا بِهِ ۚ بَلْ هُمْ قَوْمٌ طَاغُونَ]] <span class="verse-marker">۝٥٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتول عنهم فما - 51-54| فَتَوَلَّ عَنْهُمْ فَمَا أَنتَ بِمَلُومٍ]] <span class="verse-marker">۝٥٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55| وَذَكِّرْ فَإِنَّ الذِّكْرَىٰ تَنفَعُ الْمُؤْمِنِينَ]] <span class="verse-marker">۝٥٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وما خلقت الجن - 51-56| وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ]] <span class="verse-marker">۝٥٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57| مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ]] <span class="verse-marker">۝٥٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58| إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ]] <span class="verse-marker">۝٥٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59| فَإِنَّ لِلَّذِينَ ظَلَمُوا ذَنُوبًا مِّثْلَ ذَنُوبِ أَصْحَابِهِمْ فَلَا يَسْتَعْجِلُونِ]] <span class="verse-marker">۝٥٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60| فَوَيْلٌ لِّلَّذِينَ كَفَرُوا مِن يَوْمِهِمُ الَّذِي يُوعَدُونَ]] <span class="verse-marker">۝٦٠</span>
+[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والذاريات ذروا - 51-1| وَالذَّارِيَاتِ ذَرْوًا]] <span class="verse-marker">۝١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالحاملات وقرا - 51-2| فَالْحَامِلَاتِ وِقْرًا]] <span class="verse-marker">۝٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالجاريات يسرا - 51-3| فَالْجَارِيَاتِ يُسْرًا]] <span class="verse-marker">۝٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالمقسمات أمرا - 51-4| فَالْمُقَسِّمَاتِ أَمْرًا]] <span class="verse-marker">۝٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5| إِنَّمَا تُوعَدُونَ لَصَادِقٌ]] <span class="verse-marker">۝٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6| وَإِنَّ الدِّينَ لَوَاقِعٌ]] <span class="verse-marker">۝٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7| وَالسَّمَاءِ ذَاتِ الْحُبُكِ]] <span class="verse-marker">۝٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8| إِنَّكُمْ لَفِي قَوْلٍ مُّخْتَلِفٍ]] <span class="verse-marker">۝٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يؤفك عنه من - 51-9| يُؤْفَكُ عَنْهُ مَنْ أُفِكَ]] <span class="verse-marker">۝٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قتل الخراصون - 51-10| قُتِلَ الْخَرَّاصُونَ]] <span class="verse-marker">۝١٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11| الَّذِينَ هُمْ فِي غَمْرَةٍ سَاهُونَ]] <span class="verse-marker">۝١١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12| يَسْأَلُونَ أَيَّانَ يَوْمُ الدِّينِ]] <span class="verse-marker">۝١٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يوم هم على - 51-13| يَوْمَ هُمْ عَلَى النَّارِ يُفْتَنُونَ]] <span class="verse-marker">۝١٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14| ذُوقُوا فِتْنَتَكُمْ هَٰذَا الَّذِي كُنتُم بِهِ تَسْتَعْجِلُونَ]] <span class="verse-marker">۝١٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15| إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَعُيُونٍ]] <span class="verse-marker">۝١٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16| آخِذِينَ مَا آتَاهُمْ رَبُّهُمْ ۚ إِنَّهُمْ كَانُوا قَبْلَ ذَٰلِكَ مُحْسِنِينَ]] <span class="verse-marker">۝١٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17| كَانُوا قَلِيلًا مِّنَ اللَّيْلِ مَا يَهْجَعُونَ]] <span class="verse-marker">۝١٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وبالأسحار هم يستغفرون - 51-18| وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ]] <span class="verse-marker">۝١٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19| وَفِي أَمْوَالِهِمْ حَقٌّ لِّلسَّائِلِ وَالْمَحْرُومِ]] <span class="verse-marker">۝١٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20| وَفِي الْأَرْضِ آيَاتٌ لِّلْمُوقِنِينَ]] <span class="verse-marker">۝٢٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أنفسكم أفلا - 51-21| وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ]] <span class="verse-marker">۝٢١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22| وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ]] <span class="verse-marker">۝٢٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23| فَوَرَبِّ السَّمَاءِ وَالْأَرْضِ إِنَّهُ لَحَقٌّ مِّثْلَ مَا أَنَّكُمْ تَنطِقُونَ]] <span class="verse-marker">۝٢٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24| هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ]] <span class="verse-marker">۝٢٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25| إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا ۖ قَالَ سَلَامٌ قَوْمٌ مُّنكَرُونَ]] <span class="verse-marker">۝٢٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26| فَرَاغَ إِلَىٰ أَهْلِهِ فَجَاءَ بِعِجْلٍ سَمِينٍ]] <span class="verse-marker">۝٢٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27| فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ]] <span class="verse-marker">۝٢٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28| فَأَوْجَسَ مِنْهُمْ خِيفَةً ۖ قَالُوا لَا تَخَفْ ۖ وَبَشَّرُوهُ بِغُلَامٍ عَلِيمٍ]] <span class="verse-marker">۝٢٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29| فَأَقْبَلَتِ امْرَأَتُهُ فِي صَرَّةٍ فَصَكَّتْ وَجْهَهَا وَقَالَتْ عَجُوزٌ عَقِيمٌ]] <span class="verse-marker">۝٢٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30| قَالُوا كَذَٰلِكِ قَالَ رَبُّكِ ۖ إِنَّهُ هُوَ الْحَكِيمُ الْعَلِيمُ]] <span class="verse-marker">۝٣٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31| ۞ قَالَ فَمَا خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ]] <span class="verse-marker">۝٣١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32| قَالُوا إِنَّا أُرْسِلْنَا إِلَىٰ قَوْمٍ مُّجْرِمِينَ]] <span class="verse-marker">۝٣٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33| لِنُرْسِلَ عَلَيْهِمْ حِجَارَةً مِّن طِينٍ]] <span class="verse-marker">۝٣٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34| مُّسَوَّمَةً عِندَ رَبِّكَ لِلْمُسْرِفِينَ]] <span class="verse-marker">۝٣٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35| فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ الْمُؤْمِنِينَ]] <span class="verse-marker">۝٣٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36| فَمَا وَجَدْنَا فِيهَا غَيْرَ بَيْتٍ مِّنَ الْمُسْلِمِينَ]] <span class="verse-marker">۝٣٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37| وَتَرَكْنَا فِيهَا آيَةً لِّلَّذِينَ يَخَافُونَ الْعَذَابَ الْأَلِيمَ]] <span class="verse-marker">۝٣٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38| وَفِي مُوسَىٰ إِذْ أَرْسَلْنَاهُ إِلَىٰ فِرْعَوْنَ بِسُلْطَانٍ مُّبِينٍ]] <span class="verse-marker">۝٣٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39| فَتَوَلَّىٰ بِرُكْنِهِ وَقَالَ سَاحِرٌ أَوْ مَجْنُونٌ]] <span class="verse-marker">۝٣٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40| فَأَخَذْنَاهُ وَجُنُودَهُ فَنَبَذْنَاهُمْ فِي الْيَمِّ وَهُوَ مُلِيمٌ]] <span class="verse-marker">۝٤٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41| وَفِي عَادٍ إِذْ أَرْسَلْنَا عَلَيْهِمُ الرِّيحَ الْعَقِيمَ]] <span class="verse-marker">۝٤١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما تذر من - 51-42| مَا تَذَرُ مِن شَيْءٍ أَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَالرَّمِيمِ]] <span class="verse-marker">۝٤٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43| وَفِي ثَمُودَ إِذْ قِيلَ لَهُمْ تَمَتَّعُوا حَتَّىٰ حِينٍ]] <span class="verse-marker">۝٤٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44| فَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ فَأَخَذَتْهُمُ الصَّاعِقَةُ وَهُمْ يَنظُرُونَ]] <span class="verse-marker">۝٤٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45| فَمَا اسْتَطَاعُوا مِن قِيَامٍ وَمَا كَانُوا مُنتَصِرِينَ]] <span class="verse-marker">۝٤٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46| وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا قَوْمًا فَاسِقِينَ]] <span class="verse-marker">۝٤٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء بنيناها بأيد - 51-47| وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ]] <span class="verse-marker">۝٤٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والأرض فرشناها فنعم - 51-48| وَالْأَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ]] <span class="verse-marker">۝٤٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49| وَمِن كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ]] <span class="verse-marker">۝٤٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50| فَفِرُّوا إِلَى اللَّهِ ۖ إِنِّي لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ]] <span class="verse-marker">۝٥٠</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51| وَلَا تَجْعَلُوا مَعَ اللَّهِ إِلَٰهًا آخَرَ ۖ إِنِّي لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ]] <span class="verse-marker">۝٥١</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52| كَذَٰلِكَ مَا أَتَى الَّذِينَ مِن قَبْلِهِم مِّن رَّسُولٍ إِلَّا قَالُوا سَاحِرٌ أَوْ مَجْنُونٌ]] <span class="verse-marker">۝٥٢</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/أتواصوا به بل - 51-53| أَتَوَاصَوْا بِهِ ۚ بَلْ هُمْ قَوْمٌ طَاغُونَ]] <span class="verse-marker">۝٥٣</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتول عنهم فما - 51-54| فَتَوَلَّ عَنْهُمْ فَمَا أَنتَ بِمَلُومٍ]] <span class="verse-marker">۝٥٤</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55| وَذَكِّرْ فَإِنَّ الذِّكْرَىٰ تَنفَعُ الْمُؤْمِنِينَ]] <span class="verse-marker">۝٥٥</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وما خلقت الجن - 51-56| وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ]] <span class="verse-marker">۝٥٦</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57| مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ]] <span class="verse-marker">۝٥٧</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58| إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ]] <span class="verse-marker">۝٥٨</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59| فَإِنَّ لِلَّذِينَ ظَلَمُوا ذَنُوبًا مِّثْلَ ذَنُوبِ أَصْحَابِهِمْ فَلَا يَسْتَعْجِلُونِ]] <span class="verse-marker">۝٥٩</span> [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60| فَوَيْلٌ لِّلَّذِينَ كَفَرُوا مِن يَوْمِهِمُ الَّذِي يُوعَدُونَ]] <span class="verse-marker">۝٦٠</span>
 ## Ayat yang dipelajari
+
+### 1. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والذاريات ذروا - 51-1|وَالذَّارِيَاتِ ذَرْوًا]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/والذاريات ذروا - 51-1#Teks ayat]]
+
+### 2. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالحاملات وقرا - 51-2|فَالْحَامِلَاتِ وِقْرًا]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالحاملات وقرا - 51-2#Teks ayat]]
+
+### 3. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالجاريات يسرا - 51-3|فَالْجَارِيَاتِ يُسْرًا]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالجاريات يسرا - 51-3#Teks ayat]]
+
+### 4. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالمقسمات أمرا - 51-4|فَالْمُقَسِّمَاتِ أَمْرًا]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالمقسمات أمرا - 51-4#Teks ayat]]
+
+### 5. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5|إِنَّمَا تُوعَدُونَ لَصَادِقٌ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنما توعدون لصادق - 51-5#Teks ayat]]
+
+### 6. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6|وَإِنَّ الدِّينَ لَوَاقِعٌ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6#Teks ayat]]
+
+### 7. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7|وَالسَّمَاءِ ذَاتِ الْحُبُكِ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7#Teks ayat]]
+
+### 8. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8|إِنَّكُمْ لَفِي قَوْلٍ مُّخْتَلِفٍ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8#Teks ayat]]
+
+### 9. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يؤفك عنه من - 51-9|يُؤْفَكُ عَنْهُ مَنْ أُفِكَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/يؤفك عنه من - 51-9#Teks ayat]]
+
+### 10. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قتل الخراصون - 51-10|قُتِلَ الْخَرَّاصُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/قتل الخراصون - 51-10#Teks ayat]]
+
+### 11. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11|الَّذِينَ هُمْ فِي غَمْرَةٍ سَاهُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11#Teks ayat]]
+
+### 12. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12|يَسْأَلُونَ أَيَّانَ يَوْمُ الدِّينِ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat]]
+
+### 13. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/يوم هم على - 51-13|يَوْمَ هُمْ عَلَى النَّارِ يُفْتَنُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/يوم هم على - 51-13#Teks ayat]]
+
+### 14. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14|ذُوقُوا فِتْنَتَكُمْ هَٰذَا الَّذِي كُنتُم بِهِ تَسْتَعْجِلُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat]]
+
+### 15. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15|إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَعُيُونٍ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat]]
+
+### 16. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16|آخِذِينَ مَا آتَاهُمْ رَبُّهُمْ ۚ إِنَّهُمْ كَانُوا قَبْلَ ذَٰلِكَ مُحْسِنِينَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat]]
+
+### 17. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17|كَانُوا قَلِيلًا مِّنَ اللَّيْلِ مَا يَهْجَعُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17#Teks ayat]]
+
+### 18. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وبالأسحار هم يستغفرون - 51-18|وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وبالأسحار هم يستغفرون - 51-18#Teks ayat]]
+
+### 19. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19|وَفِي أَمْوَالِهِمْ حَقٌّ لِّلسَّائِلِ وَالْمَحْرُومِ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أموالهم حق - 51-19#Teks ayat]]
+
+### 20. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20|وَفِي الْأَرْضِ آيَاتٌ لِّلْمُوقِنِينَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat]]
+
+### 21. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أنفسكم أفلا - 51-21|وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أنفسكم أفلا - 51-21#Teks ayat]]
+
+### 22. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22|وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي السماء رزقكم - 51-22#Teks ayat]]
+
+### 23. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23|فَوَرَبِّ السَّمَاءِ وَالْأَرْضِ إِنَّهُ لَحَقٌّ مِّثْلَ مَا أَنَّكُمْ تَنطِقُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat]]
+
+### 24. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24|هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat]]
+
+### 25. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25|إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا ۖ قَالَ سَلَامٌ قَوْمٌ مُّنكَرُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat]]
+
+### 26. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26|فَرَاغَ إِلَىٰ أَهْلِهِ فَجَاءَ بِعِجْلٍ سَمِينٍ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat]]
+
+### 27. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27|فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat]]
+
+### 28. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28|فَأَوْجَسَ مِنْهُمْ خِيفَةً ۖ قَالُوا لَا تَخَفْ ۖ وَبَشَّرُوهُ بِغُلَامٍ عَلِيمٍ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat]]
+
+### 29. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29|فَأَقْبَلَتِ امْرَأَتُهُ فِي صَرَّةٍ فَصَكَّتْ وَجْهَهَا وَقَالَتْ عَجُوزٌ عَقِيمٌ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat]]
+
+### 30. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30|قَالُوا كَذَٰلِكِ قَالَ رَبُّكِ ۖ إِنَّهُ هُوَ الْحَكِيمُ الْعَلِيمُ]]
+
+![[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat]]
 
 ### 31. [[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31|۞ قَالَ فَمَا خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ]]
 
@@ -154,5 +274,5 @@ Sumber teks: [[05 Sumber/Al-Quran/Quran.com API]] — teks Imlaei, surah 51. Bas
 
 ## Kemajuan
 
-- **Ayat dipelajari:** 30 dari 60
+- **Ayat dipelajari:** 60 dari 60
 - **Catatan hafalan:**

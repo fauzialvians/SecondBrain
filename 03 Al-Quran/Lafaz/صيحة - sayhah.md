@@ -7,6 +7,7 @@ meaning: "teriakan keras"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]
+  - Bentuk ayat: `الصَّيْحَةَ`
+  - Makna pada ayat: suara teriakan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 50:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A42%3A3%29)
 
 ## Pertanyaan terbuka
 

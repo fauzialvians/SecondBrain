@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هل جزاء الإحسان - 55-60#Teks ayat|Ar-Rahman 55:60]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/جزاء بما كانوا - 56-24#Teks ayat|Al-Waqi'ah 56:24]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 56:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]
+  - Bentuk ayat: `جَزَاءً`
+  - Makna pada ayat: balasan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 46:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

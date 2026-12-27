@@ -22,6 +22,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وما أمرنا إلا - 54-50#Teks ayat|Al-Qamar 54:50]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالمقسمات أمرا - 51-4#Teks ayat|Adh-Dhariyat 51:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +201,61 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 57:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A16%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]
+  - Bentuk ayat: `بِأَمْرِ`
+  - Makna pada ayat: dengan perintah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 46:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]
+  - Bentuk ayat: `الْأَمْرُ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 47:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم قالوا - 47-26#Teks ayat|Muhammad 47:26]]
+  - Bentuk ayat: `الْأَمْرِ ۖ`
+  - Makna pada ayat: urusan/perkara
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 47:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]
+  - Bentuk ayat: `الْأَمْرِ`
+  - Makna pada ayat: urusan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]
+  - Bentuk ayat: `أَمْرِ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 49:9:19](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A19%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]
+  - Bentuk ayat: `أَمْرٍ`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 50:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فالمقسمات أمرا - 51-4#Teks ayat|Adh-Dhariyat 51:4]]
+  - Bentuk ayat: `أَمْرًا`
+  - Makna pada ayat: perkara/urusan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 51:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A4%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/يوم ينفخ في - 78-18#Teks ayat|An-Naba 78:18]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فإذا نفخ في - 69-13#Teks ayat|Al-Haqqah 69:13]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 64:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]
+  - Bentuk ayat: `الصُّورِ ۚ`
+  - Makna pada ayat: sangkakala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 50:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A20%3A3%29)
 
 ## Pertanyaan terbuka
 

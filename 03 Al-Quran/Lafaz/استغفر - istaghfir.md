@@ -7,6 +7,8 @@ meaning: "mohonlah ampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 60:12:32](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A32%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]
+  - Bentuk ayat: `وَاسْتَغْفِرْ`
+  - Makna pada ayat: dan mohonlah ampun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 47:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]
+  - Bentuk ayat: `فَاسْتَغْفِرْ`
+  - Makna pada ayat: maka mohon ampunan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 48:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A9%29)
 
 ## Pertanyaan terbuka
 

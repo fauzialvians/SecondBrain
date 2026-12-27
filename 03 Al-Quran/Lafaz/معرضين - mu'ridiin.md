@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang berpaling"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما لهم عن - 74-49#Teks ayat|Al-Muddaththir 74:49]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 74:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]
+  - Bentuk ayat: `مُعْرِضُونَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 46:3:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A3%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46#Teks ayat|Adh-Dhariyat 51:46]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وقوم نوح من - 53-52#Teks ayat|An-Najm 53:52]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,14 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 54:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 50:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A4%29)
 
 ## Pertanyaan terbuka
 

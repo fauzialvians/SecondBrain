@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لأصحاب اليمين - 56-38#Teks ayat|Al-Waqi'ah 56:38]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 56:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A91%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]
+  - Bentuk ayat: `الْيَمِينِ`
+  - Makna pada ayat: sebelah kanan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 50:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A17%3A5%29)
 
 ## Pertanyaan terbuka
 

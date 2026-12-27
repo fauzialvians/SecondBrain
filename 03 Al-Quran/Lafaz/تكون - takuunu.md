@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/وتكون الجبال كالعهن - 101-5#Teks ayat|Al-Qari'ah 101:5]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم تكون السماء - 70-8#Teks ayat|Al-Ma'arij 70:8]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وتكون الجبال كالعهن - 70-9#Teks ayat|Al-Ma'arij 70:9]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 70:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]
+  - Bentuk ayat: `وَلِتَكُونَ`
+  - Makna pada ayat: dan agar menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 48:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A13%29)
 
 ## Pertanyaan terbuka
 

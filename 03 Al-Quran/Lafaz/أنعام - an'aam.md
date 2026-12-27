@@ -7,6 +7,7 @@ meaning: "binatang ternak"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/متاعا لكم ولأنعامكم - 79-33#Teks ayat|An-Nazi'at 79:33]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]"
+  - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 80:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]
+  - Bentuk ayat: `الْأَنْعَامُ`
+  - Makna pada ayat: binatang
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 47:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A12%3A19%29)
 
 ## Pertanyaan terbuka
 

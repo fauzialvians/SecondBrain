@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وذرني والمكذبين أولي - 73-11#Teks ayat|Al-Muzzammil 73:11]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,20 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
   - Sumber: [QAC 65:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 46:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 48:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

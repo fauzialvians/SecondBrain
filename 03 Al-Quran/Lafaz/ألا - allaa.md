@@ -7,6 +7,7 @@ meaning: "agar tidak/supaya jangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وما عليك ألا - 80-7#Teks ayat|'Abasa 80:7]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ألا تطغوا في - 55-8#Teks ayat|Ar-Rahman 55:8]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
   - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
   - Sumber: [QAC 55:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa janganlah
+  - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
+  - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
+  - Sumber: [QAC 46:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "Kami memberi balasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إنا كذلك نجزي - 77-44#Teks ayat|Al-Mursalat 77:44]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/نعمة من عندنا - 54-35#Teks ayat|Al-Qamar 54:35]]"
+  - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 54:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]
+  - Bentuk ayat: `نَجْزِي`
+  - Makna pada ayat: Kami memberi balasan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 46:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A12%29)
 
 ## Pertanyaan terbuka
 

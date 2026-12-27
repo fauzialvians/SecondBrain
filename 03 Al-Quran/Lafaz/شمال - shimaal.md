@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/عن اليمين وعن - 70-37#Teks ayat|Al-Ma'arij 70:37]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 56:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]
+  - Bentuk ayat: `الشِّمَالِ`
+  - Makna pada ayat: kiri
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 50:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A17%3A7%29)
 
 ## Pertanyaan terbuka
 

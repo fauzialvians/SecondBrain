@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا وتمتعوا قليلا - 77-46#Teks ayat|Al-Mursalat 77:46]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأعطى قليلا وأكدى - 53-34#Teks ayat|An-Najm 53:34]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وقليل من الآخرين - 56-14#Teks ayat|Al-Waqi'ah 56:14]]"
+  - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17#Teks ayat|Adh-Dhariyat 51:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 56:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 48:15:31](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A31%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17#Teks ayat|Adh-Dhariyat 51:17]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 51:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A17%3A2%29)
 
 ## Pertanyaan terbuka
 

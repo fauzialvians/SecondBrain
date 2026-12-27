@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُوقِنِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/يقن|يقن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang yakin"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُوقِنِين — muuqiniin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُوقِنِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/يقن|يقن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang yakin
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُوقِنِين  
+**Transliterasi:** muuqiniin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/يقن|يقن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]
+  - Bentuk ayat: `لِّلْمُوقِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang yakin
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 51:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A20%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/يقن|يقن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

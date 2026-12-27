@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/وامرأته حمالة الحطب - 111-4#Teks ayat|Al-Masad 111:4]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 66:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]
+  - Bentuk ayat: `امْرَأَتُهُ`
+  - Makna pada ayat: isterinya
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 51:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A29%3A2%29)
 
 ## Pertanyaan terbuka
 
