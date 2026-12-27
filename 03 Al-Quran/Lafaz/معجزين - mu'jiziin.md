@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما أنتم بمعجزين - 29-22#Teks ayat|Al-Ankabut 29:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 29:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]
+  - Bentuk ayat: `مُعْجِزِينَ`
+  - Makna pada ayat: mereka dapat melemahkan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 24:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A5%29)
 
 ## Pertanyaan terbuka
 

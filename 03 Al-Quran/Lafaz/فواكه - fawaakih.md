@@ -7,6 +7,7 @@ meaning: "buah-buahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وفواكه مما يشتهون - 77-42#Teks ayat|Al-Mursalat 77:42]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فواكه وهم مكرمون - 37-42#Teks ayat|As-Saffat 37:42]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 37:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]
+  - Bentuk ayat: `فَوَاكِهُ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 23:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A10%29)
 
 ## Pertanyaan terbuka
 

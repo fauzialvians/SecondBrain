@@ -76,6 +76,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -681,6 +686,43 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 27:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 23:117:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A117%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 24:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 24:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisinya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:39:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 24:61:66](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A66%29)
 
 ## Pertanyaan terbuka
 

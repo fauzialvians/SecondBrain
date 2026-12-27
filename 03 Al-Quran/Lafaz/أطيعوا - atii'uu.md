@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-150#Teks ayat|Ash-Shu'ara 26:150]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +176,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:179:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A179%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]
+  - Bentuk ayat: `أَطِيعُوا`
+  - Makna pada ayat: taatlah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]
+  - Bentuk ayat: `وَأَطِيعُوا`
+  - Makna pada ayat: dan taatlah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]
+  - Bentuk ayat: `وَأَطِيعُوا`
+  - Makna pada ayat: dan taatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A56%3A5%29)
 
 ## Pertanyaan terbuka
 

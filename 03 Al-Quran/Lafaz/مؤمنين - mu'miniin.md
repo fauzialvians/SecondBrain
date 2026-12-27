@@ -64,6 +64,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واخفض جناحك لمن - 26-215#Teks ayat|Ash-Shu'ara 26:215]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-38#Teks ayat|Al-Mu'minun 23:38]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزاني لا ينكح - 24-3#Teks ayat|An-Nur 24:3]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يعظكم الله أن - 24-17#Teks ayat|An-Nur 24:17]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -558,6 +565,61 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 27:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-38#Teks ayat|Al-Mu'minun 23:38]]
+  - Bentuk ayat: `بِمُؤْمِنِينَ`
+  - Makna pada ayat: dengan orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 23:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 24:2:26](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A26%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزاني لا ينكح - 24-3#Teks ayat|An-Nur 24:3]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mu'min
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 24:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يعظكم الله أن - 24-17#Teks ayat|An-Nur 24:17]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 24:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]
+  - Bentuk ayat: `لِّلْمُؤْمِنِينَ`
+  - Makna pada ayat: kepada orang-orang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 24:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]
+  - Bentuk ayat: `بِالْمُؤْمِنِينَ`
+  - Makna pada ayat: dengan orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 24:47:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A47%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 24:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A4%29)
 
 ## Pertanyaan terbuka
 

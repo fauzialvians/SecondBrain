@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +266,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 27:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 24:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A28%3A12%29)
 
 ## Pertanyaan terbuka
 

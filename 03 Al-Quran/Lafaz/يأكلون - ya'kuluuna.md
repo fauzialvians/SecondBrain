@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وذللناها لهم فمنها - 36-72#Teks ayat|Ya-Sin 36:72]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A72%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]
+  - Bentuk ayat: `لَيَأْكُلُونَ`
+  - Makna pada ayat: sungguh mereka memakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]
+  - Bentuk ayat: `وَيُمِيتُ`
+  - Makna pada ayat: dan yang mematikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 23:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A80%3A4%29)
 
 ## Pertanyaan terbuka
 

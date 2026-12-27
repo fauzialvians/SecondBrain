@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإذا وقع القول - 27-82#Teks ayat|An-Naml 27:82]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun → Beast of the Earth ; اسم منصوب`
   - Sumber: [QAC 27:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: binatang merayap
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

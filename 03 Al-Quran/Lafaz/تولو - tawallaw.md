@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:16:21](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A21%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]
+  - Bentuk ayat: `تَوَلَّوْا`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A54%3A7%29)
 
 ## Pertanyaan terbuka
 

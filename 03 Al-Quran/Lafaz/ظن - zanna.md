@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وظن أنه الفراق - 75-28#Teks ayat|Al-Qiyamah 75:28]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 38:24:24](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A24%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `ظَنَّ`
+  - Makna pada ayat: menyangka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A4%29)
 
 ## Pertanyaan terbuka
 

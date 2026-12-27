@@ -7,6 +7,8 @@ meaning: "hampir"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 43:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `يَكَادُ`
+  - Makna pada ayat: hampir-hampir
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:35:26](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A26%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `يَكَادُ`
+  - Makna pada ayat: hampir-hampir
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:43:34](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A34%29)
 
 ## Pertanyaan terbuka
 

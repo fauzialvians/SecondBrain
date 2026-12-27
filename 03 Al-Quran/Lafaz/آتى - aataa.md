@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `آتَاكُمْ ۚ`
+  - Makna pada ayat: diberikan/dikaruniakan padamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:33:27](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A27%29)
 
 ## Pertanyaan terbuka
 

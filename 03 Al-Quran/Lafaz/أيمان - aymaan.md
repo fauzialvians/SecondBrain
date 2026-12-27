@@ -16,6 +16,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +146,51 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 30:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]
+  - Bentuk ayat: `أَيْمَانُهُمْ`
+  - Makna pada ayat: tangan kanan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `أَيْمَانُهُنَّ`
+  - Makna pada ayat: budak-budak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:31:47](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A47%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `أَيْمَانُكُمْ`
+  - Makna pada ayat: budak-budak kamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A16%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]
+  - Bentuk ayat: `أَيْمَانِهِمْ`
+  - Makna pada ayat: sumpah mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `أَيْمَانُكُمْ`
+  - Makna pada ayat: tangan kananmu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A7%29)
 
 ## Pertanyaan terbuka
 

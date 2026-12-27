@@ -7,6 +7,7 @@ meaning: "orang-orang terdahulu"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/والسابقون السابقون - 56-10#Teks ayat|Al-Waqi'ah 56:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 29:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]
+  - Bentuk ayat: `سَابِقُونَ`
+  - Makna pada ayat: mereka berlomba
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A61%3A7%29)
 
 ## Pertanyaan terbuka
 

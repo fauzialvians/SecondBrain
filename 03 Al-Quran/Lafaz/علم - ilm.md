@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -450,6 +451,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 27:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]
+  - Bentuk ayat: `عِلْمٌ`
+  - Makna pada ayat: pengetahuan (ketahui)
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

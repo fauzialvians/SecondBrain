@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن الذين لا - 27-4#Teks ayat|An-Naml 27:4]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +252,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]
+  - Bentuk ayat: `أَعْمَالٌ`
+  - Makna pada ayat: perbuatan-perbuatan
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 23:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `أَعْمَالُهُمْ`
+  - Makna pada ayat: amal-amal mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

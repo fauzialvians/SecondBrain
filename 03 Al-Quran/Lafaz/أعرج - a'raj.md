@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang pincang"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 48:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `الْأَعْرَجِ`
+  - Makna pada ayat: orang pincang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 24:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A7%29)
 
 ## Pertanyaan terbuka
 

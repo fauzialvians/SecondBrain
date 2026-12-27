@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suatu surat"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 47:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]
+  - Bentuk ayat: `سُورَةٌ`
+  - Makna pada ayat: suatu surat
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

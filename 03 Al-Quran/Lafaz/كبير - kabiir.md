@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +197,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 25:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A15%29)
 
 ## Pertanyaan terbuka
 

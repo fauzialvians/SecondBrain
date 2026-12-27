@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ringan"
 occurrences:
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 101:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `خَفَّتْ`
+  - Makna pada ayat: ringan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 23:103:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A2%29)
 
 ## Pertanyaan terbuka
 

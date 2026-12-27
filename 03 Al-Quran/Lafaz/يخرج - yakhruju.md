@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 30:48:16](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A16%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `يَخْرُجُ`
+  - Makna pada ayat: keluar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A15%29)
 
 ## Pertanyaan terbuka
 

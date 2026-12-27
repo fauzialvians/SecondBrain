@@ -7,6 +7,7 @@ meaning: "dusta"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 25:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]
+  - Bentuk ayat: `وَزُورًا`
+  - Makna pada ayat: dan dusta
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:4:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A16%29)
 
 ## Pertanyaan terbuka
 

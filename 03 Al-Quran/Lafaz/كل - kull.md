@@ -146,6 +146,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -1275,6 +1287,102 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 27:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `كُلٍّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala/tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:91:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 24:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 24:35:46](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A46%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: semua
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 24:45:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A29%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 24:64:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A64%3A20%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala/tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:2:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A16%29)
 
 ## Pertanyaan terbuka
 

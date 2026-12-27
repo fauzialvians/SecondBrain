@@ -35,6 +35,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا إنما أنت - 26-185#Teks ayat|Ash-Shu'ara 26:185]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -279,6 +283,37 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 26:186:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 23:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 23:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 23:109:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A109%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 23:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A118%3A5%29)
 
 ## Pertanyaan terbuka
 

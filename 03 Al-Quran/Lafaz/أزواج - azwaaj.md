@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -335,6 +337,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:166:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]
+  - Bentuk ayat: `أَزْوَاجِهِمْ`
+  - Makna pada ayat: isteri-isteri mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]
+  - Bentuk ayat: `أَزْوَاجَهُمْ`
+  - Makna pada ayat: isteri-isteri mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A6%3A3%29)
 
 ## Pertanyaan terbuka
 

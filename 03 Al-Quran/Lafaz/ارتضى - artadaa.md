@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia meridhai"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا من ارتضى - 72-27#Teks ayat|Al-Jinn 72:27]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 72:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]
+  - Bentuk ayat: `ارْتَضَىٰ`
+  - Makna pada ayat: Dia rida
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:55:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A20%29)
 
 ## Pertanyaan terbuka
 

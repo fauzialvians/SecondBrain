@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +177,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 27:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 24:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 24:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 24:31:51](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A51%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]
+  - Bentuk ayat: `لِّأُولِي`
+  - Makna pada ayat: bagi orang-orang yang mempunyai
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 24:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

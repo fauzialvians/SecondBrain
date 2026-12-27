@@ -95,6 +95,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل أتيناهم بالحق - 23-90#Teks ayat|Al-Mu'minun 23:90]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -857,6 +865,86 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 25:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A68%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan sebenar-benarnya (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]
+  - Bentuk ayat: `بِالْحَقِّ ۚ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `لِلْحَقِّ`
+  - Makna pada ayat: kepada kebenaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: kebenaran
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل أتيناهم بالحق - 23-90#Teks ayat|Al-Mu'minun 23:90]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]
+  - Bentuk ayat: `الْحَقُّ ۖ`
+  - Makna pada ayat: sebenarnya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:116:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]
+  - Bentuk ayat: `الْحَقَّ`
+  - Makna pada ayat: sebenarnya/semestinya
+  - Fungsi gramatikal: ADJ – accusative masculine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
+  - Sumber: [QAC 24:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: yang benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 24:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 24:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A49%3A4%29)
 
 ## Pertanyaan terbuka
 

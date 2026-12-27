@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولله ملك السماوات - 24-42#Teks ayat|An-Nur 24:42]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +152,31 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 31:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولله ملك السماوات - 24-42#Teks ayat|An-Nur 24:42]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 24:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 24:57:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `وَمَصِيرًا`
+  - Makna pada ayat: dan tempat kembali
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A13%29)
 
 ## Pertanyaan terbuka
 

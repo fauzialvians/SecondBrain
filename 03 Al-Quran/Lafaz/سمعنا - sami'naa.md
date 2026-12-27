@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `سَمِعْنَا`
+  - Makna pada ayat: kami dengar
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:24:22](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A22%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `سَمِعْنَا`
+  - Makna pada ayat: kami mendengar
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:51:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebodohan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/الذين هم في - 51-11#Teks ayat|Adh-Dhariyat 51:11]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فذرهم في غمرتهم - 23-54#Teks ayat|Al-Mu'minun 23:54]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 51:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فذرهم في غمرتهم - 23-54#Teks ayat|Al-Mu'minun 23:54]]
+  - Bentuk ayat: `غَمْرَتِهِمْ`
+  - Makna pada ayat: kesesatan mereka
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]
+  - Bentuk ayat: `غَمْرَةٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A4%29)
 
 ## Pertanyaan terbuka
 

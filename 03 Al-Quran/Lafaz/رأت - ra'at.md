@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]
+  - Bentuk ayat: `رَأَتْهُم`
+  - Makna pada ayat: (neraka) melihat mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

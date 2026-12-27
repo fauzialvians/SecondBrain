@@ -7,6 +7,7 @@ meaning: "kamu menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]
+  - Bentuk ayat: `فَاتَّخَذْتُمُوهُمْ`
+  - Makna pada ayat: maka kamu menjadikan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `تُمُو` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A110%3A1%29)
 
 ## Pertanyaan terbuka
 

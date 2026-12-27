@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "korma"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور`
   - Sumber: [QAC 36:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]
+  - Bentuk ayat: `نَّخِيلٍ`
+  - Makna pada ayat: korma
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور`
+  - Sumber: [QAC 23:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A6%29)
 
 ## Pertanyaan terbuka
 

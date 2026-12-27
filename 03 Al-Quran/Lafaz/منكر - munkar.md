@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 29:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]
+  - Bentuk ayat: `وَالْمُنكَرِ ۚ`
+  - Makna pada ayat: dan mungkar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 24:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إلا الذين تابوا - 24-5#Teks ayat|An-Nur 24:5]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -321,6 +326,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 27:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إلا الذين تابوا - 24-5#Teks ayat|An-Nur 24:5]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:22:25](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A25%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:33:47](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A47%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:62:38](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A38%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]
+  - Bentuk ayat: `غَفُورًا`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A6%3A11%29)
 
 ## Pertanyaan terbuka
 

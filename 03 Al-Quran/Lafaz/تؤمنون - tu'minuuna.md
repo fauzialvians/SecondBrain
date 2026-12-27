@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما هو بقول - 69-41#Teks ayat|Al-Haqqah 69:41]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 57:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `تُؤْمِنُونَ`
+  - Makna pada ayat: kamu beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:2:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A18%29)
 
 ## Pertanyaan terbuka
 

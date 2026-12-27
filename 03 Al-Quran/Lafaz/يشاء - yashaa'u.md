@@ -44,6 +44,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -393,6 +399,55 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 29:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]
+  - Bentuk ayat: `يَشَاءُ ۗ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:21:31](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A31%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:35:40](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A40%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:43:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A29%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `يَشَاءُ ۖ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:43:33](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A33%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: yang Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:45:25](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A25%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A8%29)
 
 ## Pertanyaan terbuka
 

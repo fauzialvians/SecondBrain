@@ -72,6 +72,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال سننظر أصدقت - 27-27#Teks ayat|An-Naml 27:27]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم لم يعرفوا - 23-69#Teks ayat|Al-Mu'minun 23:69]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم تسألهم خرجا - 23-72#Teks ayat|Al-Mu'minun 23:72]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -603,6 +610,55 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 27:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 23:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم لم يعرفوا - 23-69#Teks ayat|Al-Mu'minun 23:69]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 23:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 23:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم تسألهم خرجا - 23-72#Teks ayat|Al-Mu'minun 23:72]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 23:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 24:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 41:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `وَلْيَشْهَدْ`
+  - Makna pada ayat: dan hendaklah menyaksikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 24:2:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A22%29)
 
 ## Pertanyaan terbuka
 

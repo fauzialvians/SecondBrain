@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mengembangbiakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي ذرأكم - 23-79#Teks ayat|Al-Mu'minun 23:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 67:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي ذرأكم - 23-79#Teks ayat|Al-Mu'minun 23:79]]
+  - Bentuk ayat: `ذَرَأَكُمْ`
+  - Makna pada ayat: mengembangbiakkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:79:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A79%3A3%29)
 
 ## Pertanyaan terbuka
 

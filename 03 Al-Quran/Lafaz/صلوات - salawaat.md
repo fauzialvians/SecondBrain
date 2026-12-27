@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "صَلَوَات"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "salat-salat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَلَوَات — salawaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَلَوَات
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** salat-salat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَلَوَات  
+**Transliterasi:** salawaat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]
+  - Bentuk ayat: `صَلَوَاتِهِمْ`
+  - Makna pada ayat: sholat mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A9%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

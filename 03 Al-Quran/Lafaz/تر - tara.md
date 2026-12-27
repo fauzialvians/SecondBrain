@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +139,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 26:225:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A225%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 24:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 24:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A2%29)
 
 ## Pertanyaan terbuka
 

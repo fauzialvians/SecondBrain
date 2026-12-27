@@ -36,6 +36,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هي إلا - 23-37#Teks ayat|Al-Mu'minun 23:37]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -289,6 +292,28 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 26:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هي إلا - 23-37#Teks ayat|Al-Mu'minun 23:37]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 23:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 23:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A96%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]
+  - Bentuk ayat: `فَهِيَ`
+  - Makna pada ayat: maka ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person feminine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person feminine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A5%3A5%29)
 
 ## Pertanyaan terbuka
 

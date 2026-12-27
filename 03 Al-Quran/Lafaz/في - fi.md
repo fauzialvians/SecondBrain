@@ -556,6 +556,58 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فذرهم في غمرتهم - 23-54#Teks ayat|Al-Mu'minun 23:54]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي ذرأكم - 23-79#Teks ayat|Al-Mu'minun 23:79]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل لمن الأرض - 23-84#Teks ayat|Al-Mu'minun 23:84]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال اخسئوا فيها - 23-108#Teks ayat|Al-Mu'minun 23:108]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -5565,6 +5617,476 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 27:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya/padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:24:24](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A24%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya (perahu ini)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:27:28](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A28%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]
+  - Bentuk ayat: `فِيهِمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A33%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فذرهم في غمرتهم - 23-54#Teks ayat|Al-Mu'minun 23:54]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]
+  - Bentuk ayat: `فِيهِنَّ ۚ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي ذرأكم - 23-79#Teks ayat|Al-Mu'minun 23:79]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:79:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A79%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل لمن الأرض - 23-84#Teks ayat|Al-Mu'minun 23:84]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/diantara
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]
+  - Bentuk ayat: `فِيمَا`
+  - Makna pada ayat: dalam apa/dalam hal
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 23:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:103:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:104:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A104%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال اخسئوا فيها - 23-108#Teks ayat|Al-Mu'minun 23:108]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A108%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 23:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A112%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:2:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam/karena
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: padanya/tentang itu
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A14%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:22:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `فِيهِمْ`
+  - Makna pada ayat: pada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:33:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A20%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: padanya/hari itu
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 24:43:23](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A23%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `أَفِي`
+  - Makna pada ayat: apakah dalam
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; P – preposition ; الهمزة همزة استفهام ; حرف جر
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; P – preposition ; الهمزة همزة استفهام ; حرف جر`
+  - Sumber: [QAC 24:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:55:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 24:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:2:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A11%29)
 
 ## Pertanyaan terbuka
 

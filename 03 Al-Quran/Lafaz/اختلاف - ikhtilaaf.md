@@ -7,6 +7,7 @@ meaning: "pergantian"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 30:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]
+  - Bentuk ayat: `اخْتِلَافُ`
+  - Makna pada ayat: perselisihan/pertukaran
+  - Fungsi gramatikal: N – nominative masculine (form VIII) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form VIII) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 23:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A80%3A6%29)
 
 ## Pertanyaan terbuka
 

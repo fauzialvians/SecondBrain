@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن هذه أمتكم - 23-52#Teks ayat|Al-Mu'minun 23:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -304,6 +305,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:184:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A184%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن هذه أمتكم - 23-52#Teks ayat|Al-Mu'minun 23:52]]
+  - Bentuk ayat: `فَاتَّقُونِ`
+  - Makna pada ayat: maka bertakwalah kepada-Ku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

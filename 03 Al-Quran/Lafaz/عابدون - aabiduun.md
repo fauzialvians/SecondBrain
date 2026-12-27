@@ -7,6 +7,7 @@ meaning: "para penyembah"
 occurrences:
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 109:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]
+  - Bentuk ayat: `عَابِدُونَ`
+  - Makna pada ayat: mereka mengabdikan diri
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A47%3A7%29)
 
 ## Pertanyaan terbuka
 

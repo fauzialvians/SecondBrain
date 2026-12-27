@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 29:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `الْآخِرِ ۖ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 24:2:21](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "penuh keberkahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع`
   - Sumber: [QAC 38:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]
+  - Bentuk ayat: `مُّبَارَكًا`
+  - Makna pada ayat: yang diberkati
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
+  - Sumber: [QAC 23:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A29%3A5%29)
 
 ## Pertanyaan terbuka
 

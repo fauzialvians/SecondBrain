@@ -7,6 +7,7 @@ meaning: "orang-orang yang melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمن ابتغى وراء - 70-31#Teks ayat|Al-Ma'arij 70:31]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 26:166:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]
+  - Bentuk ayat: `الْعَادُونَ`
+  - Makna pada ayat: melampaui batas
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A7%3A7%29)
 
 ## Pertanyaan terbuka
 

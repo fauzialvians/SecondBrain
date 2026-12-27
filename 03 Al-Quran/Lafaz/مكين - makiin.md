@@ -7,6 +7,7 @@ meaning: "kedudukan tinggi"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فجعلناه في قرار - 77-21#Teks ayat|Al-Mursalat 77:21]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 77:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]
+  - Bentuk ayat: `مَّكِينٍ`
+  - Makna pada ayat: kuat/kokoh
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 23:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

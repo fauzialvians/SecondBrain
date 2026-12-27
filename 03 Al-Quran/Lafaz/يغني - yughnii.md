@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم لا يغني - 44-41#Teks ayat|Ad-Dukhan 44:41]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 45:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]
+  - Bentuk ayat: `يُغْنِهِمُ`
+  - Makna pada ayat: memberi kekayaan/kemampuan pada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `يُغْنِيَهُمُ`
+  - Makna pada ayat: memberi kekayaan/kemampuan kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A7%29)
 
 ## Pertanyaan terbuka
 

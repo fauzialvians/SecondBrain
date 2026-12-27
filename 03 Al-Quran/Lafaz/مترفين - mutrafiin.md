@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنهم كانوا قبل - 56-45#Teks ayat|Al-Waqi'ah 56:45]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]
+  - Bentuk ayat: `مُتْرَفِيهِم`
+  - Makna pada ayat: hidup mewah diantara mereka
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A64%3A4%29)
 
 ## Pertanyaan terbuka
 

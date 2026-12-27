@@ -7,6 +7,10 @@ meaning: "Kami menciptakan/menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنا أنشأناهن إنشاء - 56-35#Teks ayat|Al-Waqi'ah 56:35]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولكنا أنشأنا قرونا - 28-45#Teks ayat|Al-Qasas 28:45]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +55,39 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]
+  - Bentuk ayat: `أَنشَأْنَاهُ`
+  - Makna pada ayat: Kami tumbuhkan/jadikan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]
+  - Bentuk ayat: `فَأَنشَأْنَا`
+  - Makna pada ayat: maka Kami tumbuhkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]
+  - Bentuk ayat: `أَنشَأْنَا`
+  - Makna pada ayat: Kami tumbuhkan/ciptakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]
+  - Bentuk ayat: `أَنشَأْنَا`
+  - Makna pada ayat: Kami tumbuhkan/jadikan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

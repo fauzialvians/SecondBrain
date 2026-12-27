@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]
+  - Bentuk ayat: `بِلِقَاءِ`
+  - Makna pada ayat: dengan menemui
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 23:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

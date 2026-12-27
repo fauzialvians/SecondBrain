@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 26:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: dia menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 23:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -66,6 +66,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك هم الوارثون - 23-10#Teks ayat|Al-Mu'minun 23:10]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -572,6 +586,112 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 27:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 23:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك هم الوارثون - 23-10#Teks ayat|Al-Mu'minun 23:10]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 23:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 23:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 23:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 23:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 24:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 24:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 24:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 24:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A47%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 24:50:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 24:51:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A16%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 24:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 24:55:36](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A36%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 24:62:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A20%29)
 
 ## Pertanyaan terbuka
 

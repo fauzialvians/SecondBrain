@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +393,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 27:44:28](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A28%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]
+  - Bentuk ayat: `لِلْعَالَمِينَ`
+  - Makna pada ayat: bagi seluruh alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 25:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A1%3A8%29)
 
 ## Pertanyaan terbuka
 

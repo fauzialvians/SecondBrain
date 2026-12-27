@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 29:46:22](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A22%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `وَاحِدٍ`
+  - Makna pada ayat: satu/seorang
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 24:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]
+  - Bentuk ayat: `وَاحِدًا`
+  - Makna pada ayat: satu/sekali
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 25:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A14%3A5%29)
 
 ## Pertanyaan terbuka
 

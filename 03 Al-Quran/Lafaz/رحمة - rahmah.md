@@ -44,6 +44,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-20#Teks ayat|An-Nur 24:20]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -416,6 +420,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:19:21](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A21%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]
+  - Bentuk ayat: `وَرَحْمَتُهُ`
+  - Makna pada ayat: dan rahmat-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]
+  - Bentuk ayat: `وَرَحْمَتُهُ`
+  - Makna pada ayat: dan rahmat-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-20#Teks ayat|An-Nur 24:20]]
+  - Bentuk ayat: `وَرَحْمَتُهُ`
+  - Makna pada ayat: dan rahmat-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]
+  - Bentuk ayat: `وَرَحْمَتُهُ`
+  - Makna pada ayat: dan rahmat-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:21:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang bangga"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 28:76:29](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A29%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]
+  - Bentuk ayat: `فَرِحُونَ`
+  - Makna pada ayat: mereka gembira/bangga
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 23:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A53%3A9%29)
 
 ## Pertanyaan terbuka
 

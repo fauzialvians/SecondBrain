@@ -53,6 +53,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -529,6 +530,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: Dia menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kering"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/فجعله غثاء أحوى - 87-5#Teks ayat|Al-A'la 87:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 87:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]
+  - Bentuk ayat: `غُثَاءً ۚ`
+  - Makna pada ayat: sampah/daun kering
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A5%29)
 
 ## Pertanyaan terbuka
 

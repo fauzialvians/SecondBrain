@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 29:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A18%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]
+  - Bentuk ayat: `نَصْرًا ۚ`
+  - Makna pada ayat: menolong
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -71,6 +71,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءتهم آياتنا - 27-13#Teks ayat|An-Naml 27:13]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -626,6 +630,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 27:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 23:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 24:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: yang menjelaskan
+  - Fungsi gramatikal: ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 24:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: nyata/terang
+  - Fungsi gramatikal: N – nominative masculine (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 24:54:23](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A54%3A23%29)
 
 ## Pertanyaan terbuka
 

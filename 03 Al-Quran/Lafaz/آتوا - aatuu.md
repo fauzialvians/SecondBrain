@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/وإن فاتكم شيء - 60-11#Teks ayat|Al-Mumtahanah 60:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,23 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `وَآتُوهُم`
+  - Makna pada ayat: dan berikanlah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:33:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A22%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]
+  - Bentuk ayat: `وَآتُوا`
+  - Makna pada ayat: dan tunaikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A56%3A3%29)
 
 ## Pertanyaan terbuka
 

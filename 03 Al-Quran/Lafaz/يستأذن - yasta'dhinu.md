@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "meminta izin"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 33:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `لِيَسْتَأْذِنكُمُ`
+  - Makna pada ayat: hendaklah meminta izin kepadamu
+  - Fungsi gramatikal: IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام الامر ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC IMPV), `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام الامر ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +302,30 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 26:209:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A209%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 23:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 23:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 23:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A94%3A6%29)
 
 ## Pertanyaan terbuka
 

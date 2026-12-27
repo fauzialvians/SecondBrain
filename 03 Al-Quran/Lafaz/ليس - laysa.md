@@ -32,6 +32,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -271,6 +276,49 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو زائدة ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 29:10:25](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A25%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: yang tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]
+  - Bentuk ayat: `لَّيْسَ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak/bukan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:58:31](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A31%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]
+  - Bentuk ayat: `فَلَيْسَ`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A60%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `لَّيْسَ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 24:61:50](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A50%29)
 
 ## Pertanyaan terbuka
 

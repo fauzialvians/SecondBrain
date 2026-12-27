@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -421,6 +422,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:223:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A223%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `وَأَكْثَرُهُمْ`
+  - Makna pada ayat: dan kebanyakan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A8%29)
 
 ## Pertanyaan terbuka
 

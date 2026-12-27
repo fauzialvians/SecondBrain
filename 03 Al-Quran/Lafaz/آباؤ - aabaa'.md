@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أنتم وآباؤكم الأقدمون - 26-76#Teks ayat|Ash-Shu'ara 26:76]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]
+  - Bentuk ayat: `وَآبَاؤُنَا`
+  - Makna pada ayat: dan bapak-bapak kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A83%3A4%29)
 
 ## Pertanyaan terbuka
 

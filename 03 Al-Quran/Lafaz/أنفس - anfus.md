@@ -40,6 +40,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -388,6 +393,60 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `أَنفُسَهُمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]
+  - Bentuk ayat: `أَنفُسُهُمْ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `بِأَنفُسِهِمْ`
+  - Makna pada ayat: terhadap diri mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:61:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:61:63](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A63%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]
+  - Bentuk ayat: `لِأَنفُسِهِمْ`
+  - Makna pada ayat: bagi diri mereka sendiri
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A3%3A12%29)
 
 ## Pertanyaan terbuka
 

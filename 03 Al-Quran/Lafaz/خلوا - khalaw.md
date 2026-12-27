@@ -7,6 +7,7 @@ meaning: "(mereka) berlalu"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 33:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]
+  - Bentuk ayat: `خَلَوْا`
+  - Makna pada ayat: (mereka) terdahulu
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A34%3A9%29)
 
 ## Pertanyaan terbuka
 

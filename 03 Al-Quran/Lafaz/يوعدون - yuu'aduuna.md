@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل رب إما - 23-93#Teks ayat|Al-Mu'minun 23:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 26:206:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A206%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل رب إما - 23-93#Teks ayat|Al-Mu'minun 23:93]]
+  - Bentuk ayat: `يُوعَدُونَ`
+  - Makna pada ayat: mereka diancam
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 23:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A93%3A6%29)
 
 ## Pertanyaan terbuka
 

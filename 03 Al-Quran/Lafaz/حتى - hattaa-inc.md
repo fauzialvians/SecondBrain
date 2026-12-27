@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا جاء - 23-99#Teks ayat|Al-Mu'minun 23:99]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +149,34 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 27:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 23:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 23:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا جاء - 23-99#Teks ayat|Al-Mu'minun 23:99]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 23:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 24:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A9%29)
 
 ## Pertanyaan terbuka
 

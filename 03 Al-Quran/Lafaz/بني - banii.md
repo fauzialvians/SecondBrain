@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
   - Sumber: [QAC 26:197:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A197%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 24:31:37](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A37%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 24:31:40](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A40%29)
 
 ## Pertanyaan terbuka
 

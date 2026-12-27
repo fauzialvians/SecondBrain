@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يأتوك بكل سحار - 26-37#Teks ayat|Ash-Shu'ara 26:37]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +73,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]
+  - Bentuk ayat: `يَأْتُوا`
+  - Makna pada ayat: datang/membawa
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `يَأْتُوا`
+  - Makna pada ayat: mereka mendatangkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]
+  - Bentuk ayat: `يَأْتُوا`
+  - Makna pada ayat: mereka datang
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

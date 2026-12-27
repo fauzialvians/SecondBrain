@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/أولئك على هدى - 31-5#Teks ayat|Luqman 31:5]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 28:67:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A67%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]
+  - Bentuk ayat: `الْمُفْلِحُونَ`
+  - Makna pada ayat: orang-orang yang beruntung
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `الْمُفْلِحُونَ`
+  - Makna pada ayat: orang-orang yang beruntung
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 24:51:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A18%29)
 
 ## Pertanyaan terbuka
 

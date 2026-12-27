@@ -7,6 +7,7 @@ meaning: "Engkau jadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 60:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]
+  - Bentuk ayat: `تَجْعَلْنِي`
+  - Makna pada ayat: Engkau jadikan aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:94:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A94%3A3%29)
 
 ## Pertanyaan terbuka
 

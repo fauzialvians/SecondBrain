@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا الإنسان - 23-12#Teks ayat|Al-Mu'minun 23:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Clay ; اسم مجرور`
   - Sumber: [QAC 28:38:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا الإنسان - 23-12#Teks ayat|Al-Mu'minun 23:12]]
+  - Bentuk ayat: `طِينٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 23:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A12%3A7%29)
 
 ## Pertanyaan terbuka
 

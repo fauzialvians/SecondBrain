@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 52:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]
+  - Bentuk ayat: `امْرِئٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A16%29)
 
 ## Pertanyaan terbuka
 

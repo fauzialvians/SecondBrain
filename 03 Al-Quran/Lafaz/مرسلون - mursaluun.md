@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
   - Sumber: [QAC 27:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: Rasul-rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 25:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A5%29)
 
 ## Pertanyaan terbuka
 

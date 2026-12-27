@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 53:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `زَوْجَيْنِ`
+  - Makna pada ayat: sepasang/sejodoh
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 23:27:17](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A17%29)
 
 ## Pertanyaan terbuka
 

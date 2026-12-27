@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kita ambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]
+  - Bentuk ayat: `نَّتَّخِذَ`
+  - Makna pada ayat: kami mengambil/menjadikan
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 25:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A8%29)
 
 ## Pertanyaan terbuka
 

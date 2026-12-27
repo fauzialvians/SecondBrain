@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dimintai pertanggungjawaban"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 33:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]
+  - Bentuk ayat: `مَّسْئُولًا`
+  - Makna pada ayat: ditanya/dimohonkan
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A16%3A10%29)
 
 ## Pertanyaan terbuka
 

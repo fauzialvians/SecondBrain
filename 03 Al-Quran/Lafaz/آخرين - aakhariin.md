@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفنا ثم الآخرين - 26-64#Teks ayat|Ash-Shu'ara 26:64]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +106,27 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 26:172:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A172%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 23:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 23:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]
+  - Bentuk ayat: `آخَرُونَ ۖ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 25:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A12%29)
 
 ## Pertanyaan terbuka
 

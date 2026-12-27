@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia berjalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,35 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 67:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `يَمْشِي`
+  - Makna pada ayat: ia berjalan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `يَمْشِي`
+  - Makna pada ayat: ia berjalan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `يَمْشِي`
+  - Makna pada ayat: ia berjalan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:45:19](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A19%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `وَيَمْشِي`
+  - Makna pada ayat: dan berjalan/berkeliaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 25:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A7%29)
 
 ## Pertanyaan terbuka
 

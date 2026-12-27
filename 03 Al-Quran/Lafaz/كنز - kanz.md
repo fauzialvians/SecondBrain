@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "كَنز"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كنز|كنز]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perbendaharaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَنز — kanz
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَنز
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كنز|كنز]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perbendaharaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَنز  
+**Transliterasi:** kanz  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كنز|كنز]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]
+  - Bentuk ayat: `كَنزٌ`
+  - Makna pada ayat: perbendaharaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A8%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كنز|كنز]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

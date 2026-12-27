@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن الذين لا - 23-74#Teks ayat|Al-Mu'minun 23:74]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +167,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 36:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن الذين لا - 23-74#Teks ayat|Al-Mu'minun 23:74]]
+  - Bentuk ayat: `الصِّرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A10%29)
 
 ## Pertanyaan terbuka
 

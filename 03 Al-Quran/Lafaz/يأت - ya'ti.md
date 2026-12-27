@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 33:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]
+  - Bentuk ayat: `يَأْتِ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 23:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A68%3A8%29)
 
 ## Pertanyaan terbuka
 

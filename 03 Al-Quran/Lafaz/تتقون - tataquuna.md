@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-142#Teks ayat|Ash-Shu'ara 26:142]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-161#Teks ayat|Ash-Shu'ara 26:161]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-177#Teks ayat|Ash-Shu'ara 26:177]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-87#Teks ayat|Al-Mu'minun 23:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:177:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A177%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-87#Teks ayat|Al-Mu'minun 23:87]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A87%3A5%29)
 
 ## Pertanyaan terbuka
 

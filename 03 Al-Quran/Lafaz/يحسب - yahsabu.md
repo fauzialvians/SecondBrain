@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/يحسب أن ماله - 104-3#Teks ayat|Al-Humazah 104:3]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان ألن - 75-3#Teks ayat|Al-Qiyamah 75:3]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان أن - 75-36#Teks ayat|Al-Qiyamah 75:36]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,15 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
   - Sumber: [QAC 75:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `يَحْسَبُهُ`
+  - Makna pada ayat: mengiranya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 26:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]
+  - Bentuk ayat: `هَارُونَ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Harun ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Harun ; اسم علم منصوب`
+  - Sumber: [QAC 23:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

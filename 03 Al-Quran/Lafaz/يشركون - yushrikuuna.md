@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم بربهم - 23-59#Teks ayat|Al-Mu'minun 23:59]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +125,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:68:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم بربهم - 23-59#Teks ayat|Al-Mu'minun 23:59]]
+  - Bentuk ayat: `يُشْرِكُونَ`
+  - Makna pada ayat: mereka mempersekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]
+  - Bentuk ayat: `يُشْرِكُونَ`
+  - Makna pada ayat: mereka persekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]
+  - Bentuk ayat: `يُشْرِكُونَ`
+  - Makna pada ayat: mereka mempersekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:55:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A29%29)
 
 ## Pertanyaan terbuka
 

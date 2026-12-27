@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang ditenggelamkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/واترك البحر رهوا - 44-24#Teks ayat|Ad-Dukhan 44:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
   - Sumber: [QAC 44:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `مُّغْرَقُونَ`
+  - Makna pada ayat: mereka ditenggelamkan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 23:27:32](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A32%29)
 
 ## Pertanyaan terbuka
 

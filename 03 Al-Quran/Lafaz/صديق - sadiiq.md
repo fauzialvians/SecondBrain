@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sahabat"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا صديق حميم - 26-101#Teks ayat|Ash-Shu'ara 26:101]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 26:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A101%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `صَدِيقِكُمْ ۚ`
+  - Makna pada ayat: teman-teman kamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:61:49](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A49%29)
 
 ## Pertanyaan terbuka
 

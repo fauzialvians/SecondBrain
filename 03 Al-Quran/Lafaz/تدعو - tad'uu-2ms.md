@@ -7,6 +7,7 @@ meaning: "kamu seru"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]
+  - Bentuk ayat: `لَتَدْعُوهُمْ`
+  - Makna pada ayat: benar-benar kamu menyeru mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A73%3A2%29)
 
 ## Pertanyaan terbuka
 

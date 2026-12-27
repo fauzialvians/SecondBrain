@@ -7,6 +7,7 @@ meaning: "batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/بينهما برزخ لا - 55-20#Teks ayat|Ar-Rahman 55:20]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]
+  - Bentuk ayat: `بَرْزَخٌ`
+  - Makna pada ayat: dinding
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 23:100:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A13%29)
 
 ## Pertanyaan terbuka
 

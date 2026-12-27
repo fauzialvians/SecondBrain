@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 18
+
+- [[03 Al-Quran/Surah/023 Al-Mu'minun|23 Al-Mu'minun]] · [[03 Al-Quran/Surah/024 An-Nur|24 An-Nur]] · [[03 Al-Quran/Surah/025 Al-Furqan|25 Al-Furqan]] (ayat 1–20)
+
 ### Juz 19
 
 - [[03 Al-Quran/Surah/025 Al-Furqan|25 Al-Furqan]] (ayat 21–77) · [[03 Al-Quran/Surah/026 Ash-Shu'ara|26 Ash-Shu'ara]] · [[03 Al-Quran/Surah/027 An-Naml|27 An-Naml]] (ayat 1–55)

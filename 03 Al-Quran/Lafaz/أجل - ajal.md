@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما تسبق من - 23-43#Teks ayat|Al-Mu'minun 23:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +208,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 29:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما تسبق من - 23-43#Teks ayat|Al-Mu'minun 23:43]]
+  - Bentuk ayat: `أَجَلَهَا`
+  - Makna pada ayat: ajalnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A43%3A5%29)
 
 ## Pertanyaan terbuka
 

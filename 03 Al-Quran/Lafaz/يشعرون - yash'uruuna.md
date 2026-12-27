@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka sadar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A56%3A7%29)
 
 ## Pertanyaan terbuka
 

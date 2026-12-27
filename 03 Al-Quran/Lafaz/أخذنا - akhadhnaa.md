@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أخذناهم بالعذاب - 23-76#Teks ayat|Al-Mu'minun 23:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +120,23 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami ambil/timpakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أخذناهم بالعذاب - 23-76#Teks ayat|Al-Mu'minun 23:76]]
+  - Bentuk ayat: `أَخَذْنَاهُم`
+  - Makna pada ayat: Kami telah menimpakan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A76%3A2%29)
 
 ## Pertanyaan terbuka
 

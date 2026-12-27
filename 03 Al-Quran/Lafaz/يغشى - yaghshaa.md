@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 33:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]
+  - Bentuk ayat: `يَغْشَاهُ`
+  - Makna pada ayat: meliputinya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A6%29)
 
 ## Pertanyaan terbuka
 

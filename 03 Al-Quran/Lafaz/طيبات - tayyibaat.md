@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 40:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]
+  - Bentuk ayat: `الطَّيِّبَاتِ`
+  - Makna pada ayat: yang baik-baik
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 23:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]
+  - Bentuk ayat: `وَالطَّيِّبَاتُ`
+  - Makna pada ayat: dan wanita-wanita yang baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 24:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]
+  - Bentuk ayat: `لِلطَّيِّبَاتِ ۚ`
+  - Makna pada ayat: untuk wanita-wanita yang baik
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 24:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A8%29)
 
 ## Pertanyaan terbuka
 

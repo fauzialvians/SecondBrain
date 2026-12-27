@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -280,6 +282,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:35:36](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A36%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A6%29)
 
 ## Pertanyaan terbuka
 

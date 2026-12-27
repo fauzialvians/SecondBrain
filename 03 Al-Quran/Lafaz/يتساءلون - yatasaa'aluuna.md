@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فعميت عليهم الأنباء - 28-66#Teks ayat|Al-Qasas 28:66]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]
+  - Bentuk ayat: `يَتَسَاءَلُونَ`
+  - Makna pada ayat: mereka bertanya-tanya
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:101:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A101%3A10%29)
 
 ## Pertanyaan terbuka
 

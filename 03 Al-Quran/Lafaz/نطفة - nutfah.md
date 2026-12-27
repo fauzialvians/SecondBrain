@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]
+  - Bentuk ayat: `نُطْفَةً`
+  - Makna pada ayat: air mani
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]
+  - Bentuk ayat: `النُّطْفَةَ`
+  - Makna pada ayat: air mani
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 23:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A3%29)
 
 ## Pertanyaan terbuka
 

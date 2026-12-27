@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا فاذهبا - 26-15#Teks ayat|Ash-Shu'ara 26:15]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -272,6 +273,13 @@ cssclasses:
   - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
   - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
   - Sumber: [QAC 26:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]
+  - Bentuk ayat: `كَلَّا ۚ`
+  - Makna pada ayat: sekali-kali tidak
+  - Fungsi gramatikal: AVR – aversion particle ; حرف ردع
+  - Morfologi QAC: `AVR – aversion particle ; حرف ردع`
+  - Sumber: [QAC 23:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A6%29)
 
 ## Pertanyaan terbuka
 

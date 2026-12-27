@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 39:69:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A69%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]
+  - Bentuk ayat: `يُظْلَمُونَ`
+  - Makna pada ayat: mereka dianiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 23:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +221,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»`
   - Sumber: [QAC 27:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `كَأَنَّهَا`
+  - Makna pada ayat: seakan-akan
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 24:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A14%29)
 
 ## Pertanyaan terbuka
 

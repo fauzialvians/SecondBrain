@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "menyombongkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/مستكبرين به سامرا - 23-67#Teks ayat|Al-Mu'minun 23:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form X) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form X) active participle ; اسم مرفوع`
   - Sumber: [QAC 63:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/مستكبرين به سامرا - 23-67#Teks ayat|Al-Mu'minun 23:67]]
+  - Bentuk ayat: `مُسْتَكْبِرِينَ`
+  - Makna pada ayat: orang-orang sombong
+  - Fungsi gramatikal: N – accusative masculine plural (form X) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 23:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A67%3A1%29)
 
 ## Pertanyaan terbuka
 

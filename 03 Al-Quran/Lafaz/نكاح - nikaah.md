@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "نِكَاح"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نكح|نكح]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "nikah/kawin"
+occurrences:
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
+cssclasses:
+  - arabic-note
+---
+
+# نِكَاح — nikaah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نِكَاح
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نكح|نكح]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** nikah/kawin
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نِكَاح  
+**Transliterasi:** nikaah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نكح|نكح]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `نِكَاحًا`
+  - Makna pada ayat: nikah/kawin
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]
+  - Bentuk ayat: `نِكَاحًا`
+  - Makna pada ayat: kawin
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A60%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نكح|نكح]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

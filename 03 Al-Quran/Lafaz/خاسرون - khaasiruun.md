@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 29:52:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A19%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]
+  - Bentuk ayat: `لَّخَاسِرُونَ`
+  - Makna pada ayat: sungguh orang-orang yang merugi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 23:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A34%3A7%29)
 
 ## Pertanyaan terbuka
 

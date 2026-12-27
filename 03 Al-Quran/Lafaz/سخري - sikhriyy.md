@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ejekan/olok-olokan"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أتخذناهم سخريا أم - 38-63#Teks ayat|Sad 38:63]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 38:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]
+  - Bentuk ayat: `سِخْرِيًّا`
+  - Makna pada ayat: buah ejekan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:110:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A110%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "amanat"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 70:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]
+  - Bentuk ayat: `لِأَمَانَاتِهِمْ`
+  - Makna pada ayat: pada amanat mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A8%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/114 An-Nas/ملك الناس - 114-2#Teks ayat|An-Nas 114:2]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective → King ; صفة مجرورة`
   - Sumber: [QAC 62:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: Raja
+  - Fungsi gramatikal: N – nominative masculine singular noun → King ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
+  - Sumber: [QAC 23:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A3%29)
 
 ## Pertanyaan terbuka
 

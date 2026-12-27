@@ -7,6 +7,7 @@ meaning: "mengancamkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 35:40:28](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A28%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]
+  - Bentuk ayat: `أَيَعِدُكُمْ`
+  - Makna pada ayat: apakah ia menjanjikan kepadamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A35%3A1%29)
 
 ## Pertanyaan terbuka
 

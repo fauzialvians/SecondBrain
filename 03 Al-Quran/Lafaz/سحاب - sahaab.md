@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Cloud ; اسم مجرور`
   - Sumber: [QAC 27:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]
+  - Bentuk ayat: `سَحَابٌ ۚ`
+  - Makna pada ayat: awan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun → Cloud ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun → Cloud ; اسم مرفوع`
+  - Sumber: [QAC 24:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `سَحَابًا`
+  - Makna pada ayat: awan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Cloud ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Cloud ; اسم منصوب`
+  - Sumber: [QAC 24:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A6%29)
 
 ## Pertanyaan terbuka
 

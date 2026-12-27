@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bermacam-macam"
 occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 99:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `أَشْتَاتًا ۚ`
+  - Makna pada ayat: sendirian
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:61:57](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A57%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "partikel penegas (QAC POS CERT)"
 meaning: "sesungguhnya"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق`
   - Sumber: [QAC 68:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 23:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A30%3A5%29)
 
 ## Pertanyaan terbuka
 

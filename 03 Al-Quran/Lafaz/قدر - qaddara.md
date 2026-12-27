@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقتل كيف قدر - 74-19#Teks ayat|Al-Muddaththir 74:19]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 41:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]
+  - Bentuk ayat: `فَقَدَّرَهُ`
+  - Makna pada ayat: maka Dia menentukannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:2:18](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A18%29)
 
 ## Pertanyaan terbuka
 

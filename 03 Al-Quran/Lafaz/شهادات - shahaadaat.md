@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesaksian"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم بشهاداتهم - 70-33#Teks ayat|Al-Ma'arij 70:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ويدرأ عنها العذاب - 24-8#Teks ayat|An-Nur 24:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 70:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]
+  - Bentuk ayat: `شَهَادَاتٍ`
+  - Makna pada ayat: saksi/sumpah
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ويدرأ عنها العذاب - 24-8#Teks ayat|An-Nur 24:8]]
+  - Bentuk ayat: `شَهَادَاتٍ`
+  - Makna pada ayat: saksi/sumpah
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

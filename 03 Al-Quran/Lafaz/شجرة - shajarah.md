@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأنبتنا عليه شجرة - 37-146#Teks ayat|As-Saffat 37:146]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +105,23 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
   - Sumber: [QAC 28:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]
+  - Bentuk ayat: `وَشَجَرَةً`
+  - Makna pada ayat: dan pohon
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun → Tree ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun → Tree ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 23:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `شَجَرَةٍ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Tree ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 24:35:19](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A19%29)
 
 ## Pertanyaan terbuka
 

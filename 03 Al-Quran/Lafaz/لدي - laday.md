@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +172,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A18%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]
+  - Bentuk ayat: `لَدَيْهِمْ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]
+  - Bentuk ayat: `وَلَدَيْنَا`
+  - Makna pada ayat: dan di sisi Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A6%29)
 
 ## Pertanyaan terbuka
 

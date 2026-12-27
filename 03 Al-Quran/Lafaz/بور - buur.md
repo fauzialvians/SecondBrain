@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "binasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 48:12:20](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A20%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]
+  - Bentuk ayat: `بُورًا`
+  - Makna pada ayat: binasa
+  - Fungsi gramatikal: ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 25:18:21](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A21%29)
 
 ## Pertanyaan terbuka
 

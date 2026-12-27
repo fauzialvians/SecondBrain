@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "percakapan/buah mulut"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 34:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]
+  - Bentuk ayat: `أَحَادِيثَ ۚ`
+  - Makna pada ayat: buah tutur/ceritera
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 23:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A44%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما آتيتم من - 30-39#Teks ayat|Ar-Rum 30:39]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/الذين يقيمون الصلاة - 27-3#Teks ayat|An-Naml 27:3]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم للزكاة - 23-4#Teks ayat|Al-Mu'minun 23:4]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 27:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم للزكاة - 23-4#Teks ayat|Al-Mu'minun 23:4]]
+  - Bentuk ayat: `لِلزَّكَاةِ`
+  - Makna pada ayat: pada zakat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 23:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]
+  - Bentuk ayat: `الزَّكَاةِ ۙ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 24:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]
+  - Bentuk ayat: `الزَّكَاةَ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 24:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A56%3A4%29)
 
 ## Pertanyaan terbuka
 

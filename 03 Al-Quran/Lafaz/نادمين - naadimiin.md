@@ -7,6 +7,7 @@ meaning: "orang-orang yang menyesal"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-6#Teks ayat|Al-Hujurat 49:6]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فعقروها فأصبحوا نادمين - 26-157#Teks ayat|Ash-Shu'ara 26:157]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 26:157:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A157%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]
+  - Bentuk ayat: `نَادِمِينَ`
+  - Makna pada ayat: orang-orang yang menyesal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 23:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A40%3A5%29)
 
 ## Pertanyaan terbuka
 

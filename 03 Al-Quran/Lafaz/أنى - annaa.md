@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-61#Teks ayat|Al-Ankabut 29:61]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-89#Teks ayat|Al-Mu'minun 23:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +138,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
   - Sumber: [QAC 29:61:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A61%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-89#Teks ayat|Al-Mu'minun 23:89]]
+  - Bentuk ayat: `فَأَنَّىٰ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 23:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A89%3A4%29)
 
 ## Pertanyaan terbuka
 

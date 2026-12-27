@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور`
   - Sumber: [QAC 26:133:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A133%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]
+  - Bentuk ayat: `الْأَنْعَامِ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 23:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A4%29)
 
 ## Pertanyaan terbuka
 

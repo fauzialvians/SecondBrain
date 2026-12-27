@@ -1,6 +1,6 @@
 ---
 type: quran-lexeme
-lemma: "كَذَبَ"
+lemma: "كَذَّبَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]"
 part_of_speech: "fiil madhi bentuk II orang ketiga tunggal maskulin"
 meaning: "dia mendustakan"
@@ -11,7 +11,6 @@ occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/الذي كذب وتولى - 92-16#Teks ayat|Al-Layl 92:16]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولكن كذب وتولى - 75-32#Teks ayat|Al-Qiyamah 75:32]]"
-  - "[[03 Al-Quran/Ayat/053 An-Najm/ما كذب الفؤاد - 53-11#Teks ayat|An-Najm 53:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]"
@@ -21,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,26 +93,12 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 75:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A32%3A2%29)
 
-- [[03 Al-Quran/Ayat/053 An-Najm/ما كذب الفؤاد - 53-11#Teks ayat|An-Najm 53:11]]
-  - Bentuk ayat: `كَذَبَ`
-  - Makna pada ayat: mendustakan
-  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
-  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
-  - Sumber: [QAC 53:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A11%3A2%29)
-
 - [[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]
   - Bentuk ayat: `كَذَّبَ`
   - Makna pada ayat: telah mendustakan
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 50:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A14%3A6%29)
-
-- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
-  - Bentuk ayat: `كَذَبَ`
-  - Makna pada ayat: membuat kedustaan
-  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
-  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
-  - Sumber: [QAC 39:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A4%29)
 
 - [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
   - Bentuk ayat: `وَكَذَّبَ`
@@ -171,6 +157,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 26:176:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A176%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: ia mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 43:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A74%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:103:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A10%29)
 
 ## Pertanyaan terbuka
 

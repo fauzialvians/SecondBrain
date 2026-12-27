@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وتحبون المال حبا - 89-20#Teks ayat|Al-Fajr 89:20]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا بل تحبون - 75-20#Teks ayat|Al-Qiyamah 75:20]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 61:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `تُحِبُّونَ`
+  - Makna pada ayat: kamu menyukai
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:22:19](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A19%29)
 
 ## Pertanyaan terbuka
 

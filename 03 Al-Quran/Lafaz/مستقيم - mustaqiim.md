@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزنوا بالقسطاس المستقيم - 26-182#Teks ayat|Ash-Shu'ara 26:182]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form X) active participle ; اسم مجرور`
   - Sumber: [QAC 26:182:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A182%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 23:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 24:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A11%29)
 
 ## Pertanyaan terbuka
 

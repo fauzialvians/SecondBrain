@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/واذكر اسم ربك - 76-25#Teks ayat|Al-Insan 76:25]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وسبحوه بكرة وأصيلا - 33-42#Teks ayat|Al-Ahzab 33:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
   - Sumber: [QAC 33:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]
+  - Bentuk ayat: `وَأَصِيلًا`
+  - Makna pada ayat: dan petang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 25:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A5%3A9%29)
 
 ## Pertanyaan terbuka
 

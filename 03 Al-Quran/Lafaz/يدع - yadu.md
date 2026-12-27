@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/فليدع ناديه - 96-17#Teks ayat|Al-‘Alaq 96:17]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 40:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]
+  - Bentuk ayat: `يَدْعُ`
+  - Makna pada ayat: berseru/menyembah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 23:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A117%3A2%29)
 
 ## Pertanyaan terbuka
 

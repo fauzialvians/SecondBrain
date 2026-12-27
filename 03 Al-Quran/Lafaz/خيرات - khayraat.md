@@ -7,6 +7,8 @@ meaning: "baik-baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن خيرات حسان - 55-70#Teks ayat|Ar-Rahman 55:70]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 35:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]
+  - Bentuk ayat: `الْخَيْرَاتِ ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 23:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]
+  - Bentuk ayat: `الْخَيْرَاتِ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 23:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

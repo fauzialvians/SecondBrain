@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن أنا إلا - 26-115#Teks ayat|Ash-Shu'ara 26:115]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -315,6 +317,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 26:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A115%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]
+  - Bentuk ayat: `نَذِيرًا`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `نَذِيرًا`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A16%29)
 
 ## Pertanyaan terbuka
 

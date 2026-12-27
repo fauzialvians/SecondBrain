@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kekuasaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 36:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]
+  - Bentuk ayat: `مَلَكُوتُ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A88%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu di bawa/ di angkut"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وعليها وعلى الفلك - 23-22#Teks ayat|Al-Mu'minun 23:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 40:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A80%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وعليها وعلى الفلك - 23-22#Teks ayat|Al-Mu'minun 23:22]]
+  - Bentuk ayat: `تُحْمَلُونَ`
+  - Makna pada ayat: kamu dibawa/diangkut
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 23:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

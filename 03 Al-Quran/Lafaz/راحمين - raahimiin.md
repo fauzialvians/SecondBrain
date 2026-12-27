@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "رَاحِمِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "para pemberi rahmat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَاحِمِين — raahimiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَاحِمِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** para pemberi rahmat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَاحِمِين  
+**Transliterasi:** raahimiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]
+  - Bentuk ayat: `الرَّاحِمِينَ`
+  - Makna pada ayat: Pemberi rahmat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 23:109:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A109%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]
+  - Bentuk ayat: `الرَّاحِمِينَ`
+  - Makna pada ayat: Pemberi Rahmat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 23:118:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A118%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]
