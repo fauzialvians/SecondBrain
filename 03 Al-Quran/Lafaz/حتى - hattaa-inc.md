@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +93,34 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 43:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 39:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 39:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 40:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 41:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

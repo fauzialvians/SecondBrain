@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dibukakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وفتحت السماء فكانت - 78-19#Teks ayat|An-Naba 78:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 78:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `فُتِحَتْ`
+  - Makna pada ayat: dibukakan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `وَفُتِحَتْ`
+  - Makna pada ayat: dan dibuka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

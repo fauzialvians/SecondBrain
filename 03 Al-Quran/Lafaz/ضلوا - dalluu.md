@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "lenyap"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `ضَلُّوا`
+  - Makna pada ayat: mereka telah sesat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A5%29)
 
 ## Pertanyaan terbuka
 

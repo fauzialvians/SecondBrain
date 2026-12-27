@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن عليه النشأة - 53-47#Teks ayat|An-Najm 53:47]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وأخرى لم تقدروا - 48-21#Teks ayat|Al-Fath 48:21]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +103,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 49:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `الْأُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:42:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A17%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain (sekali lagi)
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:68:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A18%29)
 
 ## Pertanyaan terbuka
 

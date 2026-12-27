@@ -68,6 +68,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -573,6 +577,41 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 45:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A5%3A20%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:21:25](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A25%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:78:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka persekutukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]
+  - Bentuk ayat: `يُشْرِكُونَ`
+  - Makna pada ayat: mereka persekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:67:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A17%29)
 
 ## Pertanyaan terbuka
 

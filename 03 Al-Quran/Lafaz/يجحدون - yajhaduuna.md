@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mengingkari"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:26:24](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A24%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]
+  - Bentuk ayat: `يَجْحَدُونَ`
+  - Makna pada ayat: mereka mengingkari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `يَجْحَدُونَ`
+  - Makna pada ayat: mereka mengingkari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:15:25](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A25%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `يَجْحَدُونَ`
+  - Makna pada ayat: mereka ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A14%29)
 
 ## Pertanyaan terbuka
 

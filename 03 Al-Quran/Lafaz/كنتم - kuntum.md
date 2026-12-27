@@ -41,6 +41,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -364,6 +369,54 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 45:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 40:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 40:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 40:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 41:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 41:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A18%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `كُنتُمْ`
+  - Makna pada ayat: kalian adalah
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 41:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A17%29)
 
 ## Pertanyaan terbuka
 

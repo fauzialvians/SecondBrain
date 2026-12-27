@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +159,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
   - Sumber: [QAC 45:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: shaleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 40:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 41:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A8%3A5%29)
 
 ## Pertanyaan terbuka
 

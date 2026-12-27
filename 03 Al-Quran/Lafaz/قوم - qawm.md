@@ -61,6 +61,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم إني أخاف - 40-32#Teks ayat|Ghafir 40:32]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -616,6 +628,110 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 45:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 39:42:25](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A25%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 39:52:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]
+  - Bentuk ayat: `قَوْمُ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `قَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويا قوم إني أخاف - 40-32#Teks ayat|Ghafir 40:32]]
+  - Bentuk ayat: `وَيَا قَوْمِ`
+  - Makna pada ayat: hai kaumku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]
+  - Bentuk ayat: `۞ وَيَا قَوْمِ`
+  - Makna pada ayat: hai kaumku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 41:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A3%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku membimbing"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/وأهديك إلى ربك - 79-19#Teks ayat|An-Nazi'at 79:19]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 79:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `أَهْدِيكُمْ`
+  - Makna pada ayat: aku beri petunjuk kamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:29:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A23%29)
 
 ## Pertanyaan terbuka
 

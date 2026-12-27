@@ -8,6 +8,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +67,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]
+  - Bentuk ayat: `يَأْتِيهِ`
+  - Makna pada ayat: akan datang padanya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]
+  - Bentuk ayat: `يَأْتِيَكُمُ`
+  - Makna pada ayat: akan datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]
+  - Bentuk ayat: `يَأْتِيَكُمُ`
+  - Makna pada ayat: akan datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `يَأْتِي`
+  - Makna pada ayat: ia datang
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 41:40:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A16%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]
+  - Bentuk ayat: `يَأْتِيهِ`
+  - Makna pada ayat: datang kepadanya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

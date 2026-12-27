@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -389,6 +390,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
   - Sumber: [QAC 65:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa/orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 40:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A3%29)
 
 ## Pertanyaan terbuka
 

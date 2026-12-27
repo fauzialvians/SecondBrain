@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 45:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]
+  - Bentuk ayat: `فَالْحُكْمُ`
+  - Makna pada ayat: maka hukum/keputusan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 40:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A12%29)
 
 ## Pertanyaan terbuka
 

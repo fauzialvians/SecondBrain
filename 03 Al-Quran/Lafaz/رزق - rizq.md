@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +148,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 45:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `الرِّزْقَ`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 39:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]
+  - Bentuk ayat: `رِزْقًا ۚ`
+  - Makna pada ayat: rezeki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A9%29)
 
 ## Pertanyaan terbuka
 

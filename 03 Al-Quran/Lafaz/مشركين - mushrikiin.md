@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 42:13:26](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A26%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]
+  - Bentuk ayat: `مُشْرِكِينَ`
+  - Makna pada ayat: orang-orang yang mempersekutukan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 40:84:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A84%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `لِّلْمُشْرِكِينَ`
+  - Makna pada ayat: bagi orang-orang yang mempersekutukan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 41:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A16%29)
 
 ## Pertanyaan terbuka
 

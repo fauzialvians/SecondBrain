@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
   - Sumber: [QAC 43:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

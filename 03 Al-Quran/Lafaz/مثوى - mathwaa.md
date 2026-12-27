@@ -7,6 +7,11 @@ meaning: "tempat tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +55,44 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 47:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A19%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
+  - Bentuk ayat: `مَثْوًى`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]
+  - Bentuk ayat: `مَثْوًى`
+  - Makna pada ayat: tempat di dalam
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]
+  - Bentuk ayat: `مَثْوَى`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 39:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A72%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]
+  - Bentuk ayat: `مَثْوَى`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:76:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A76%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]
+  - Bentuk ayat: `مَثْوًى`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 41:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

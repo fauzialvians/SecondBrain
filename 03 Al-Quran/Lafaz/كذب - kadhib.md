@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 42:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `كَذِبُهُ ۖ`
+  - Makna pada ayat: dustanya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:28:24](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A24%29)
 
 ## Pertanyaan terbuka
 

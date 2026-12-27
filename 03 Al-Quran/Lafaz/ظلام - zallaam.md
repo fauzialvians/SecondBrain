@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang berbuat aniaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 50:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]
+  - Bentuk ayat: `بِظَلَّامٍ`
+  - Makna pada ayat: berbuat aniaya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 41:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A46%3A10%29)
 
 ## Pertanyaan terbuka
 

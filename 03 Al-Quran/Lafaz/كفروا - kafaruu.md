@@ -48,6 +48,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا هدى والذين - 45-11#Teks ayat|Al-Jathiyah 45:11]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -427,6 +437,86 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `فَكَفَرُوا`
+  - Makna pada ayat: lalu mereka kafir
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A3%29)
 
 ## Pertanyaan terbuka
 

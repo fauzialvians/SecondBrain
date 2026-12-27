@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kezaliman/penganiayaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 42:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `ظُلْمَ`
+  - Makna pada ayat: dirugikan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `ظُلْمًا`
+  - Makna pada ayat: berbuat zalim
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 43:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]
+  - Bentuk ayat: `وَنَذِيرًا`
+  - Makna pada ayat: dan peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 41:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A4%3A2%29)
 
 ## Pertanyaan terbuka
 

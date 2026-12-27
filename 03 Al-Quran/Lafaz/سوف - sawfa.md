@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن سعيه سوف - 53-40#Teks ayat|An-Najm 53:40]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 43:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 39:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 40:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A70%3A8%29)
 
 ## Pertanyaan terbuka
 

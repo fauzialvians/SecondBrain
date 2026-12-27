@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,20 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 60:12:33](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A33%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 39:38:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A21%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 39:38:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A28%29)
 
 ## Pertanyaan terbuka
 

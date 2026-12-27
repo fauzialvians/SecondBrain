@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Maha Pengampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فقلت استغفروا ربكم - 71-10#Teks ayat|Nuh 71:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 71:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `الْغَفَّارِ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 40:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A15%29)
 
 ## Pertanyaan terbuka
 

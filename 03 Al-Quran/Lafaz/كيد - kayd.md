@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فإن كان لكم - 77-39#Teks ayat|Al-Mursalat 77:39]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يريدون كيدا - 52-42#Teks ayat|At-Tur 52:42]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 52:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]
+  - Bentuk ayat: `كَيْدُ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A25%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `كَيْدُ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A19%29)
 
 ## Pertanyaan terbuka
 

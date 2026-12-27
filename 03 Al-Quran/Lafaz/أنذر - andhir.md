@@ -7,6 +7,7 @@ meaning: "berilah peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/قم فأنذر - 74-2#Teks ayat|Al-Muddaththir 74:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء عاطفة ; فعل أمر`
   - Sumber: [QAC 74:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `وَأَنذِرْهُمْ`
+  - Makna pada ayat: dan berilah mereka peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,10 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menyombongkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +45,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 71:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]
+  - Bentuk ayat: `اسْتَكْبَرُوا`
+  - Makna pada ayat: menyombongkan diri
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]
+  - Bentuk ayat: `اسْتَكْبَرُوا`
+  - Makna pada ayat: menyombongkan diri
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `فَاسْتَكْبَرُوا`
+  - Makna pada ayat: maka mereka menyombongkan diri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]
+  - Bentuk ayat: `اسْتَكْبَرُوا`
+  - Makna pada ayat: mereka menyombongkan diri
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A38%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يوم هم على - 51-13#Teks ayat|Adh-Dhariyat 51:13]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -317,6 +328,102 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 45:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A22%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:47:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 41:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]
+  - Bentuk ayat: `فَالنَّارُ`
+  - Makna pada ayat: maka neraka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM), `ال` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 41:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `النَّارُ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 41:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 41:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

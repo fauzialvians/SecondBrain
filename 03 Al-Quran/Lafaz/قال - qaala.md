@@ -48,6 +48,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادوا يا مالك ليقض - 43-77#Teks ayat|Az-Zukhruf 43:77]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قد قالها الذين - 39-50#Teks ayat|Az-Zumar 39:50]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -402,6 +420,148 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 43:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 39:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قد قالها الذين - 39-50#Teks ayat|Az-Zumar 39:50]]
+  - Bentuk ayat: `قَالَهَا`
+  - Makna pada ayat: telah mengucapkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 39:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 39:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:29:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: lalu Dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A10%29)
 
 ## Pertanyaan terbuka
 

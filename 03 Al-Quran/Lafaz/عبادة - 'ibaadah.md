@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemujaan/penyembahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا حشر الناس - 46-6#Teks ayat|Al-Ahqaf 46:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]
+  - Bentuk ayat: `عِبَادَتِي`
+  - Makna pada ayat: menyembah-Ku
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A60%3A10%29)
 
 ## Pertanyaan terbuka
 

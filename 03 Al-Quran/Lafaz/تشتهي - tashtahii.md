@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menginginkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]
+  - Bentuk ayat: `تَشْتَهِي`
+  - Makna pada ayat: kamu inginkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 41:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

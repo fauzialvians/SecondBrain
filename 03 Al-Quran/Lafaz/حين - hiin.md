@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 52:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 39:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 39:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A3%29)
 
 ## Pertanyaan terbuka
 

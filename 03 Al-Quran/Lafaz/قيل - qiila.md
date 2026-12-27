@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +127,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 45:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]
+  - Bentuk ayat: `وَقِيلَ`
+  - Makna pada ayat: dan dikatakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A75%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 40:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A73%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 41:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A7%29)
 
 ## Pertanyaan terbuka
 

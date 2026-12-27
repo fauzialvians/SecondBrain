@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 66:8:39](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A39%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `فَاغْفِرْ`
+  - Makna pada ayat: maka ampunilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 40:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A20%29)
 
 ## Pertanyaan terbuka
 

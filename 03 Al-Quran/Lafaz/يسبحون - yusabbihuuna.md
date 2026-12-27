@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bertasbih"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]
+  - Bentuk ayat: `يُسَبِّحُونَ`
+  - Makna pada ayat: mereka bertasbih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A75%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `يُسَبِّحُونَ`
+  - Makna pada ayat: mereka bertasbih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]
+  - Bentuk ayat: `يُسَبِّحُونَ`
+  - Makna pada ayat: mereka bertasbih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A38%3A6%29)
 
 ## Pertanyaan terbuka
 

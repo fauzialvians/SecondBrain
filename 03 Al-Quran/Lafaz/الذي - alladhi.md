@@ -82,6 +82,27 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -647,6 +668,162 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 45:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan yang/orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 39:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 39:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 39:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 39:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:28:30](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A30%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: orang yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 40:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]
+  - Bentuk ayat: `بِالَّذِي`
+  - Makna pada ayat: dengan yang
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 41:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: orang yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:34:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 41:39:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A14%29)
 
 ## Pertanyaan terbuka
 

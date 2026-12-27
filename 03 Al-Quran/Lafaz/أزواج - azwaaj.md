@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]
+  - Bentuk ayat: `وَأَزْوَاجِهِمْ`
+  - Makna pada ayat: dan isteri-isteri mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A11%29)
 
 ## Pertanyaan terbuka
 

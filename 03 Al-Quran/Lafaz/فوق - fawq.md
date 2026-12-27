@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 44:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]
+  - Bentuk ayat: `فَوْقِهَا`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

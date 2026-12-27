@@ -7,6 +7,8 @@ meaning: "kebenaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/في مقعد صدق - 54-55#Teks ayat|Al-Qamar 54:55]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 46:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
+  - Bentuk ayat: `بِالصِّدْقِ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 39:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]
+  - Bentuk ayat: `بِالصِّدْقِ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 39:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A33%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami menyeru; kami menyembah/berdoa (kepada)"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/إنا كنا من - 52-28#Teks ayat|At-Tur 52:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 52:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `نَّدْعُو`
+  - Makna pada ayat: kami menyembah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A10%29)
 
 ## Pertanyaan terbuka
 

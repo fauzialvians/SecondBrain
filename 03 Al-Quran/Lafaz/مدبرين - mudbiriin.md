@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "مُدْبِرِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "ke belakang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُدْبِرِين — mudbiriin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُدْبِرِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** ke belakang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُدْبِرِين  
+**Transliterasi:** mudbiriin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]
+  - Bentuk ayat: `مُدْبِرِينَ`
+  - Makna pada ayat: ke belakang
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 40:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

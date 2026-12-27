@@ -26,6 +26,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +236,51 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 43:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 40:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: setelah
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 40:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 40:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 40:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 40:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 41:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 49:11:17](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]
+  - Bentuk ayat: `نِسَاءَهُمْ ۚ`
+  - Makna pada ayat: perempuan-perempuan mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A25%3A13%29)
 
 ## Pertanyaan terbuka
 

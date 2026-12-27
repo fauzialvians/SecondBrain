@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hina"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 46:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]
+  - Bentuk ayat: `الْهُونِ`
+  - Makna pada ayat: yang menghinakan
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الله - 47-11#Teks ayat|Muhammad 47:11]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومن لم يؤمن - 48-13#Teks ayat|Al-Fath 48:13]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +154,54 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 48:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
+  - Bentuk ayat: `لِّلْكَافِرِينَ`
+  - Makna pada ayat: bagi orang-orang yang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 39:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 39:59:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A59%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 39:71:34](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A34%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 40:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 40:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 40:74:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A17%29)
 
 ## Pertanyaan terbuka
 

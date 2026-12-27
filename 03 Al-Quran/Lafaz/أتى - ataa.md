@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +110,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 51:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `أَتَاهُمْ ۖ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `أَتَاهُمْ ۙ`
+  - Makna pada ayat: ia datang pada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A9%29)
 
 ## Pertanyaan terbuka
 

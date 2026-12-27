@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "نَبِيِّين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "para nabi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَبِيِّين — nabiyyiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَبِيِّين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** para nabi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَبِيِّين  
+**Transliterasi:** nabiyyiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]
+  - Bentuk ayat: `بِالنَّبِيِّينَ`
+  - Makna pada ayat: para Nabi
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 39:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A69%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

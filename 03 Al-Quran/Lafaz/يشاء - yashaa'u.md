@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/لله ملك السماوات - 42-49#Teks ayat|Ash-Shuraa 42:49]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +214,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:51:19](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A19%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:15:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A11%29)
 
 ## Pertanyaan terbuka
 

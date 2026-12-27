@@ -7,6 +7,11 @@ meaning: "kejahatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفمن كان على - 47-14#Teks ayat|Muhammad 47:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +54,42 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 47:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]
+  - Bentuk ayat: `سُوءِ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]
+  - Bentuk ayat: `السُّوءُ`
+  - Makna pada ayat: keburukan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 39:61:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A61%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `سُوءُ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]
+  - Bentuk ayat: `سُوءُ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]
+  - Bentuk ayat: `سُوءُ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

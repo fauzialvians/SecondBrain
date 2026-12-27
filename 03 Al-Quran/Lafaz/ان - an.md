@@ -88,6 +88,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -742,6 +750,76 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 45:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 39:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A54%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 39:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 39:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:66:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 40:78:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A18%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 41:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -92,6 +92,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -769,6 +783,111 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 45:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:42:23](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A23%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وكذلك حقت كلمت - 40-6#Teks ayat|Ghafir 40:6]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 40:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]
+  - Bentuk ayat: `وَذَٰلِكَ`
+  - Makna pada ayat: dan demikian itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 40:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 40:34:24](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A24%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 40:35:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 40:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 40:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikian
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 40:74:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 41:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 41:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 41:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

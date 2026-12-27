@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "تَأْمُرُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu menyuruh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَأْمُرُونَ — ta'muruuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَأْمُرُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu menyuruh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَأْمُرُونَ  
+**Transliterasi:** ta'muruuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pada `تَأْمُرُونِّي` nun jamak menyatu dengan nun pronomina objek `نِي`; bentuk catatan memakai fiil mudhari 2MP inti.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]
+  - Bentuk ayat: `تَأْمُرُونِّي`
+  - Makna pada ayat: kamu menyuruh aku
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِّي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A64%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

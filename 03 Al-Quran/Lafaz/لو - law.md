@@ -30,6 +30,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولو نشاء لجعلنا - 43-60#Teks ayat|Az-Zukhruf 43:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +252,59 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 43:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `أَوَلَوْ`
+  - Makna pada ayat: apakah meskipun
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف شرط
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف شرط`
+  - Sumber: [QAC 39:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 39:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 39:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 39:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: meskipun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 40:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 41:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 41:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "tinggalkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `ذَرُونِي`
+  - Makna pada ayat: biarkan aku
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 42:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]
+  - Bentuk ayat: `الرُّوحَ`
+  - Makna pada ayat: roh/jibril
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

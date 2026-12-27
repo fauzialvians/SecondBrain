@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
   - Sumber: [QAC 43:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 41:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A6%29)
 
 ## Pertanyaan terbuka
 

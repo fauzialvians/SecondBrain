@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah/ujian
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 39:49:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A18%29)
 
 ## Pertanyaan terbuka
 

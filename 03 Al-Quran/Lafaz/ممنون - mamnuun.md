@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إلا الذين آمنوا - 84-25#Teks ayat|Al-Inshiqaq 84:25]]"
   - "[[03 Al-Quran/Ayat/095 At-Tin/إلا الذين آمنوا - 95-6#Teks ayat|At-Tin 95:6]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن لك لأجرا - 68-3#Teks ayat|Al-Qalam 68:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 68:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]
+  - Bentuk ayat: `مَمْنُونٍ`
+  - Makna pada ayat: terputus-putus
+  - Fungsi gramatikal: N – genitive masculine indefinite passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
+  - Sumber: [QAC 41:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A8%3A9%29)
 
 ## Pertanyaan terbuka
 

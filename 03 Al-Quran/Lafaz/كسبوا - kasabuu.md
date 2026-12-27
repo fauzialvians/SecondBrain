@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يوبقهن بما - 42-34#Teks ayat|Ash-Shuraa 42:34]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وبدا لهم سيئات - 39-48#Teks ayat|Az-Zumar 39:48]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وبدا لهم سيئات - 39-48#Teks ayat|Az-Zumar 39:48]]
+  - Bentuk ayat: `كَسَبُوا`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]
+  - Bentuk ayat: `كَسَبُوا ۚ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]
+  - Bentuk ayat: `كَسَبُوا`
+  - Makna pada ayat: yang mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A12%29)
 
 ## Pertanyaan terbuka
 

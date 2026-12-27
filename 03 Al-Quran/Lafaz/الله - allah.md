@@ -303,6 +303,77 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فلله الحمد رب - 45-36#Teks ayat|Al-Jathiyah 45:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويريكم آياته فأي - 40-81#Teks ayat|Ghafir 40:81]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -3522,6 +3593,669 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 45:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:38:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A18%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:38:33](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A33%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]
+  - Bentuk ayat: `لِّلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 39:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:47:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A21%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 39:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:53:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A53%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 39:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A53%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 39:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 39:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 39:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 39:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 39:68:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 39:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 39:75:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A75%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:21:22](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A22%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:21:28](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A28%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:28:33](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A33%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:34:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A20%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:34:26](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A26%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:35:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A18%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `بِاللَّهِ ۖ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:56:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 40:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:64:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:64:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:65:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A65%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:74:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:78:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A23%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:78:27](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A27%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 40:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويريكم آياته فأي - 40-81#Teks ayat|Ghafir 40:81]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:81:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A81%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 40:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A84%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 40:85:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]
+  - Bentuk ayat: `اللَّهَ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 41:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 41:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 41:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 41:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 41:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 41:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 41:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 41:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]
+  - Bentuk ayat: `بِاللَّهِ ۖ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 41:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 41:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A13%29)
 
 ## Pertanyaan terbuka
 

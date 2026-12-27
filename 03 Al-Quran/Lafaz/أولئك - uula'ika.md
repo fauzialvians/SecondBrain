@@ -40,6 +40,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -334,6 +338,35 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 45:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A63%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 40:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 41:44:26](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A26%29)
 
 ## Pertanyaan terbuka
 

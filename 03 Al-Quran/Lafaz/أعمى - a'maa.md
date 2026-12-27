@@ -7,6 +7,7 @@ meaning: "seorang buta"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/أن جاءه الأعمى - 80-2#Teks ayat|'Abasa 80:2]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 48:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]
+  - Bentuk ayat: `الْأَعْمَىٰ`
+  - Makna pada ayat: orang yang buta
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A3%29)
 
 ## Pertanyaan terbuka
 

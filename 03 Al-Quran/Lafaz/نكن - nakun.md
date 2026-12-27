@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah kami"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 57:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `نَكُن`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 40:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A9%29)
 
 ## Pertanyaan terbuka
 

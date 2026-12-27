@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وقوم نوح من - 53-52#Teks ayat|An-Najm 53:52]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 50:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 40:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 40:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

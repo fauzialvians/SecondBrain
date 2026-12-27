@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bintang-bintang"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Lamp ; جار ومجرور`
   - Sumber: [QAC 67:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `بِمَصَابِيحَ`
+  - Makna pada ayat: dengan bintang-bintang
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun → Lamp ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Lamp ; جار ومجرور`
+  - Sumber: [QAC 41:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A14%29)
 
 ## Pertanyaan terbuka
 

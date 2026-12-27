@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 65:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `سَبْعَ`
+  - Makna pada ayat: tujuh
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 41:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

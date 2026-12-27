@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 45:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]
+  - Bentuk ayat: `الْمُتَّقُونَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 39:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 39:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A9%29)
 
 ## Pertanyaan terbuka
 

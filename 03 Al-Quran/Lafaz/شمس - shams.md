@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الشمس والقمر بحسبان - 55-5#Teks ayat|Ar-Rahman 55:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
   - Sumber: [QAC 50:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `وَالشَّمْسُ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 41:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `لِلشَّمْسِ`
+  - Makna pada ayat: kepada matahari
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور`
+  - Sumber: [QAC 41:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A9%29)
 
 ## Pertanyaan terbuka
 

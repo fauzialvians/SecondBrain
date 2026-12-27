@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +259,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 45:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -30,6 +30,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +263,45 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 43:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `سَبِيلَكَ`
+  - Makna pada ayat: jalan-Mu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A24%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]
+  - Bentuk ayat: `سَبِيلٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `سَبِيلَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:29:25](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A25%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `السَّبِيلِ ۚ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]
+  - Bentuk ayat: `سَبِيلَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A7%29)
 
 ## Pertanyaan terbuka
 

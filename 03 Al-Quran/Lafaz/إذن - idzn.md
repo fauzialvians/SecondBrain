@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 42:51:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `بِإِذْنِ`
+  - Makna pada ayat: dengan seizin
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:78:22](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A22%29)
 
 ## Pertanyaan terbuka
 

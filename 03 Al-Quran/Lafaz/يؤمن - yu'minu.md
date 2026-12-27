@@ -7,6 +7,7 @@ meaning: "beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 65:2:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A21%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]
+  - Bentuk ayat: `يُؤْمِنُ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A27%3A11%29)
 
 ## Pertanyaan terbuka
 

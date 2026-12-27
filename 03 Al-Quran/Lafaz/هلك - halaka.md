@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "telah binasa/lenyap"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/هلك عني سلطانيه - 69-29#Teks ayat|Al-Haqqah 69:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 69:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `هَلَكَ`
+  - Makna pada ayat: dia binasa/meninggal
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +210,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 45:32:21](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A21%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 41:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

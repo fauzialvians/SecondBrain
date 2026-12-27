@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku berlindung"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وإني عذت بربي - 44-20#Teks ayat|Ad-Dukhan 44:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 44:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]
+  - Bentuk ayat: `عُذْتُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A27%3A4%29)
 
 ## Pertanyaan terbuka
 

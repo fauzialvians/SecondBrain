@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "شَاكِرِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شكر|شكر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang bersyukur"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَاكِرِين — shaakiriin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَاكِرِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شكر|شكر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang bersyukur
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَاكِرِين  
+**Transliterasi:** shaakiriin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شكر|شكر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]
+  - Bentuk ayat: `الشَّاكِرِينَ`
+  - Makna pada ayat: orang-orang yang bersyukur
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 39:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A66%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شكر|شكر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

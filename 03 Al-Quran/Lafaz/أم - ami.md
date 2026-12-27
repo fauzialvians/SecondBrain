@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 43:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `أَمِ`
+  - Makna pada ayat: atau/bahkan
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 39:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A1%29)
 
 ## Pertanyaan terbuka
 

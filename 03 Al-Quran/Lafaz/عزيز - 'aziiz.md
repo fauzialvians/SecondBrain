@@ -30,6 +30,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +263,55 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 45:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]
+  - Bentuk ayat: `بِعَزِيزٍ`
+  - Makna pada ayat: dengan Maha Perkasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 39:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 40:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 40:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 41:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A18%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 41:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A9%29)
 
 ## Pertanyaan terbuka
 

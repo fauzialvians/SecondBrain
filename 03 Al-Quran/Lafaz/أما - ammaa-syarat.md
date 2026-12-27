@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 56:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 41:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 41:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

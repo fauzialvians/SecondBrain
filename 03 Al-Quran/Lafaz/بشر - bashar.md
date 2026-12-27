@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 42:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: seorang manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 41:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

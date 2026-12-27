@@ -67,6 +67,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من عمل صالحا - 45-15#Teks ayat|Al-Jathiyah 45:15]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ثم جعلناك على - 45-18#Teks ayat|Al-Jathiyah 45:18]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -543,6 +552,97 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 45:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 39:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 39:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 39:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 39:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:67:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:67:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:67:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A18%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ثم قيل لهم - 40-73#Teks ayat|Ghafir 40:73]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 40:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 41:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 41:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A6%29)
 
 ## Pertanyaan terbuka
 

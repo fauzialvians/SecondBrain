@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berbagai manfaat"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 57:25:17](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]
+  - Bentuk ayat: `مَنَافِعُ`
+  - Makna pada ayat: beberapa manfaat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 40:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A80%3A3%29)
 
 ## Pertanyaan terbuka
 

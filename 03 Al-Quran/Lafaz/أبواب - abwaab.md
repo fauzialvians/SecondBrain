@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وفتحت السماء فكانت - 78-19#Teks ayat|An-Naba 78:19]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ففتحنا أبواب السماء - 54-11#Teks ayat|Al-Qamar 54:11]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولبيوتهم أبوابا وسررا - 43-34#Teks ayat|Az-Zukhruf 43:34]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +62,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 43:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `أَبْوَابُهَا`
+  - Makna pada ayat: pintu-pintunya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]
+  - Bentuk ayat: `أَبْوَابَ`
+  - Makna pada ayat: pintu-pintu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 39:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `أَبْوَابُهَا`
+  - Makna pada ayat: pintu-pintunya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]
+  - Bentuk ayat: `أَبْوَابَ`
+  - Makna pada ayat: pintu-pintu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 40:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A76%3A2%29)
 
 ## Pertanyaan terbuka
 

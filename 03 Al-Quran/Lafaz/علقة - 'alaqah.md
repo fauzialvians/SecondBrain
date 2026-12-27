@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "segumpal darah"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun → Alaq ; اسم منصوب`
   - Sumber: [QAC 75:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `عَلَقَةٍ`
+  - Makna pada ayat: segumpal darah
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Alaq ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Alaq ; اسم مجرور`
+  - Sumber: [QAC 40:67:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A11%29)
 
 ## Pertanyaan terbuka
 

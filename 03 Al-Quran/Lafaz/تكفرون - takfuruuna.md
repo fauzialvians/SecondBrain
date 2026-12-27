@@ -7,6 +7,8 @@ meaning: "kalian kafir"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,23 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:34:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A34%3A18%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]
+  - Bentuk ayat: `فَتَكْفُرُونَ`
+  - Makna pada ayat: lalu kamu ingkar
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]
+  - Bentuk ayat: `لَتَكْفُرُونَ`
+  - Makna pada ayat: sungguh kamu kafir
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A3%29)
 
 ## Pertanyaan terbuka
 

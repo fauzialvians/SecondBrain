@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +109,32 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 42:24:22](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A22%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]
+  - Bentuk ayat: `الصُّدُورُ`
+  - Makna pada ayat: dada(hati)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 40:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `صُدُورِهِمْ`
+  - Makna pada ayat: dada mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولكم فيها منافع - 40-80#Teks ayat|Ghafir 40:80]]
+  - Bentuk ayat: `صُدُورِكُمْ`
+  - Makna pada ayat: dada kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A80%3A8%29)
 
 ## Pertanyaan terbuka
 

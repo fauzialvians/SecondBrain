@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/إنه فكر وقدر - 74-18#Teks ayat|Al-Muddaththir 74:18]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقتل كيف قدر - 74-19#Teks ayat|Al-Muddaththir 74:19]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 74:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]
+  - Bentuk ayat: `وَقَدَّرَ`
+  - Makna pada ayat: dan Dia menentukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

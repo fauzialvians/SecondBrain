@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pikiran/akal"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 65:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: pikiran
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A54%3A4%29)
 
 ## Pertanyaan terbuka
 

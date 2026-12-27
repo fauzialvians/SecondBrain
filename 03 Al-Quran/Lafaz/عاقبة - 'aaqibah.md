@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فذاقت وبال أمرها - 65-9#Teks ayat|At-Talaq 65:9]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 43:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A8%29)
 
 ## Pertanyaan terbuka
 

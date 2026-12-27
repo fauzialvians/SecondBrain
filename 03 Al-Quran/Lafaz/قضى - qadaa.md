@@ -1,0 +1,67 @@
+---
+type: quran-lexeme
+lemma: "قَضَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menetapkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَضَىٰ — qadaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَضَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menetapkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَضَىٰ  
+**Transliterasi:** qadaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pada 41:12:1 pronomina objek (`فَقَضَاهُنَّ`) dilepas; alif akhir ditulis alif maqsurah pada bentuk mandiri.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `قَضَىٰ`
+  - Makna pada ayat: Dia telah tetapkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 39:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]
+  - Bentuk ayat: `قَضَىٰ`
+  - Makna pada ayat: Dia menetapkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:68:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `فَقَضَاهُنَّ`
+  - Makna pada ayat: maka Dia menjadikannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

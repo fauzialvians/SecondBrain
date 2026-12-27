@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Yang Menciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine active participle ; صفة مرفوعة`
   - Sumber: [QAC 59:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]
+  - Bentuk ayat: `خَالِقُ`
+  - Makna pada ayat: pencipta
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 39:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `خَالِقُ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 40:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A4%29)
 
 ## Pertanyaan terbuka
 

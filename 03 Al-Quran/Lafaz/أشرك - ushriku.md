@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku persekutukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 72:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `وَأُشْرِكَ`
+  - Makna pada ayat: dan aku mempersekutukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 40:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

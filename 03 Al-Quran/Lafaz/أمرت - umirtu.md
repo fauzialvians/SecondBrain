@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku diperintah"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 42:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `وَأُمِرْتُ`
+  - Makna pada ayat: dan aku di perintah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 40:66:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
   - Sumber: [QAC 49:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: depannya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A6%29)
 
 ## Pertanyaan terbuka
 

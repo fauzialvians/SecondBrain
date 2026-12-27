@@ -7,6 +7,9 @@ meaning: "mengatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +52,27 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 50:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]
+  - Bentuk ayat: `تَقُولَ`
+  - Makna pada ayat: mengatakan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 39:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]
+  - Bentuk ayat: `تَقُولَ`
+  - Makna pada ayat: mengatakan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 39:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]
+  - Bentuk ayat: `تَقُولَ`
+  - Makna pada ayat: mengatakan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 39:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A2%29)
 
 ## Pertanyaan terbuka
 

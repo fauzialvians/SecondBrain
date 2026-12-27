@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفعيينا بالخلق الأول - 50-15#Teks ayat|Qaf 50:15]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 43:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 41:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فجعلناه في قرار - 77-21#Teks ayat|Al-Mursalat 77:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 77:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]
+  - Bentuk ayat: `الْقَرَارِ`
+  - Makna pada ayat: kekal
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `قَرَارًا`
+  - Makna pada ayat: tempat menetap
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A6%29)
 
 ## Pertanyaan terbuka
 

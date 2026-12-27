@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/جزاء بما كانوا - 56-24#Teks ayat|Al-Waqi'ah 56:24]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,28 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 42:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]
+  - Bentuk ayat: `جَزَاءُ`
+  - Makna pada ayat: balasan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 39:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `جَزَاءُ`
+  - Makna pada ayat: balasan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 41:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `جَزَاءً`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 41:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A10%29)
 
 ## Pertanyaan terbuka
 

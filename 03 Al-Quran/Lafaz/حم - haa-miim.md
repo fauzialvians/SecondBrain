@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حم - 43-1#Teks ayat|Az-Zukhruf 43:1]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/حم - 44-1#Teks ayat|Ad-Dukhan 44:1]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/حم - 45-1#Teks ayat|Al-Jathiyah 45:1]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/حم - 40-1#Teks ayat|Ghafir 40:1]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/حم - 41-1#Teks ayat|Fussilat 41:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,20 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 45:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/حم - 40-1#Teks ayat|Ghafir 40:1]]
+  - Bentuk ayat: `حم`
+  - Makna pada ayat: Haa Miim
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 40:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/حم - 41-1#Teks ayat|Fussilat 41:1]]
+  - Bentuk ayat: `حم`
+  - Makna pada ayat: Haa Miim
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 41:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

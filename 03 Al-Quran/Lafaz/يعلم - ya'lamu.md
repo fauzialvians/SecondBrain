@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي يقبل - 42-25#Teks ayat|Ash-Shuraa 42:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +163,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 42:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 41:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mengunggulkan/memenangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `يُظْهِرَ`
+  - Makna pada ayat: dia akan menimbulkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 40:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A15%29)
 
 ## Pertanyaan terbuka
 

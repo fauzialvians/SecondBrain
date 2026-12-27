@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/هل ثوب الكفار - 83-36#Teks ayat|Al-Mutaffifin 83:36]]"
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وهم على ما - 85-7#Teks ayat|Al-Buruj 85:7]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 66:6:20](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A20%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]
+  - Bentuk ayat: `يَفْعَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

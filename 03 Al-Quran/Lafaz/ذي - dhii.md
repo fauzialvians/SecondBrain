@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 55:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A11%29)
 
 ## Pertanyaan terbuka
 

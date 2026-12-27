@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +278,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 49:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]
+  - Bentuk ayat: `قُلُوبُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; اسم مرفوع`
+  - Sumber: [QAC 39:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `الْقُلُوبُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; اسم مرفوع`
+  - Sumber: [QAC 40:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]
+  - Bentuk ayat: `قُلُوبُنَا`
+  - Makna pada ayat: hati kami
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A2%29)
 
 ## Pertanyaan terbuka
 

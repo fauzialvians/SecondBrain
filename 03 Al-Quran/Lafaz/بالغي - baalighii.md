@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "بَالِغِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بلغ|بلغ]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang mencapai"
+occurrences:
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَالِغِي — baalighii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَالِغِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بلغ|بلغ]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang mencapai
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَالِغِي  
+**Transliterasi:** baalighii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بلغ|بلغ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Bentuk tanpa nun jamak karena menjadi head idafa, seperti tertulis pada ayat.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `بِبَالِغِيهِ ۚ`
+  - Makna pada ayat: mencapainya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:56:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بلغ|بلغ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

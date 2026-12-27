@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dipalingkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يؤفك عنه من - 51-9#Teks ayat|Adh-Dhariyat 51:9]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 51:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]
+  - Bentuk ayat: `يُؤْفَكُ`
+  - Makna pada ayat: dipalingkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 40:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A63%3A2%29)
 
 ## Pertanyaan terbuka
 

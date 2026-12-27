@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "belenggu-belenggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا أعتدنا للكافرين - 76-4#Teks ayat|Al-Insan 76:4]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 76:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]
+  - Bentuk ayat: `الْأَغْلَالُ`
+  - Makna pada ayat: belenggu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 40:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A71%3A2%29)
 
 ## Pertanyaan terbuka
 

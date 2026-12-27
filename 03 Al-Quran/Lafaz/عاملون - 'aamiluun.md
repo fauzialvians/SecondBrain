@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "عَامِلُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang bekerja"
+occurrences:
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَامِلُون — 'aamiluun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَامِلُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang bekerja
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَامِلُون  
+**Transliterasi:** 'aamiluun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]
+  - Bentuk ayat: `عَامِلُونَ`
+  - Makna pada ayat: orang-orang yang bekerja
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 41:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

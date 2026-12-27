@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pencipta"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 42:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]
+  - Bentuk ayat: `فَاطِرَ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 39:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

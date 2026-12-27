@@ -20,6 +20,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +173,52 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 43:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فمن أظلم ممن - 39-32#Teks ayat|Az-Zumar 39:32]]
+  - Bentuk ayat: `أَلَيْسَ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 39:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]
+  - Bentuk ayat: `أَلَيْسَ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 39:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]
+  - Bentuk ayat: `أَلَيْسَ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 39:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]
+  - Bentuk ayat: `أَلَيْسَ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 39:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 40:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 40:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A6%29)
 
 ## Pertanyaan terbuka
 

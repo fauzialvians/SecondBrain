@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/تنزيل من الرحمن - 41-2#Teks ayat|Fussilat 41:2]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +197,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 44:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 39:53:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A53%3A20%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/تنزيل من الرحمن - 41-2#Teks ayat|Fussilat 41:2]]
+  - Bentuk ayat: `الرَّحِيمِ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]
+  - Bentuk ayat: `رَّحِيمٍ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

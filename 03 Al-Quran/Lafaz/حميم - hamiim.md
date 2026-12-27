@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كغلي الحميم - 44-46#Teks ayat|Ad-Dukhan 44:46]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +134,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 44:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `حَمِيمٍ`
+  - Makna pada ayat: kawan dekat
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/في الحميم ثم - 40-72#Teks ayat|Ghafir 40:72]]
+  - Bentuk ayat: `الْحَمِيمِ`
+  - Makna pada ayat: air yang panas
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 40:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]
+  - Bentuk ayat: `حَمِيمٌ`
+  - Makna pada ayat: teman
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 41:34:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A17%29)
 
 ## Pertanyaan terbuka
 

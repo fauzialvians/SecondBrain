@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فكانت هباء منبثا - 56-6#Teks ayat|Al-Waqi'ah 56:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 56:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `كَانَت`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

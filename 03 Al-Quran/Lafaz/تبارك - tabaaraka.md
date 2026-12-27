@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VI) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 43:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `فَتَبَارَكَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VI) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VI) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 40:64:18](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "اعْمَلُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "bekerjalah/berbuatlah kamu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+cssclasses:
+  - arabic-note
+---
+
+# اعْمَلُوا — i'maluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اعْمَلُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** bekerjalah/berbuatlah kamu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اعْمَلُوا  
+**Transliterasi:** i'maluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]
+  - Bentuk ayat: `اعْمَلُوا`
+  - Makna pada ayat: bekerjalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `اعْمَلُوا`
+  - Makna pada ayat: berbuatlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:40:20](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A20%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

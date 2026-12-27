@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَحِلُّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حلل|حلل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menimpa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَحِلُّ — yahillu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَحِلُّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حلل|حلل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menimpa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَحِلُّ  
+**Transliterasi:** yahillu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حلل|حلل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]
+  - Bentuk ayat: `وَيَحِلُّ`
+  - Makna pada ayat: dan menimpa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 39:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A40%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حلل|حلل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

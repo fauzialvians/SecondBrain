@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيعذبه الله العذاب - 88-24#Teks ayat|Al-Ghashiyah 88:24]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 43:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]
+  - Bentuk ayat: `أَكْبَرُ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]
+  - Bentuk ayat: `أَكْبَرُ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A57%3A4%29)
 
 ## Pertanyaan terbuka
 

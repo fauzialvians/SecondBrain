@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وجمع الشمس والقمر - 75-9#Teks ayat|Al-Qiyamah 75:9]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/اقتربت الساعة وانشق - 54-1#Teks ayat|Al-Qamar 54:1]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الشمس والقمر بحسبان - 55-5#Teks ayat|Ar-Rahman 55:5]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 55:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `وَالْقَمَرُ ۚ`
+  - Makna pada ayat: dan bulan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 41:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `لِلْقَمَرِ`
+  - Makna pada ayat: pada bulan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun → Moon ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun → Moon ; جار ومجرور`
+  - Sumber: [QAC 41:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A11%29)
 
 ## Pertanyaan terbuka
 

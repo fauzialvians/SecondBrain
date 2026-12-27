@@ -1,0 +1,55 @@
+---
+type: quran-lexeme
+lemma: "هُنَالِكَ"
+root: null
+part_of_speech: "zharf waktu (QAC POS T)"
+meaning: "di waktu itu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+cssclasses:
+  - arabic-note
+---
+
+# هُنَالِكَ — hunaalika
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** هُنَالِكَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">zharf waktu (QAC POS T)</span>
+> **Arti ringkas:** di waktu itu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** هُنَالِكَ  
+**Transliterasi:** hunaalika  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: di waktu itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 40:78:31](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A31%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: di waktu itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 40:85:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]
