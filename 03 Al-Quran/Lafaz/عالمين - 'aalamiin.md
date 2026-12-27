@@ -16,6 +16,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد اخترناهم على - 44-32#Teks ayat|Ad-Dukhan 44:32]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فلله الحمد رب - 45-36#Teks ayat|Al-Jathiyah 45:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +136,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 45:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:75:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A75%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:64:21](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A21%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A65%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:66:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A20%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 41:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A14%29)
 
 ## Pertanyaan terbuka
 

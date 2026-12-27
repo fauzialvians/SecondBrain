@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia lapangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `يَبْسُطُ`
+  - Makna pada ayat: Dia melapangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "Dia mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن يسألكموها فيحفكم - 47-37#Teks ayat|Muhammad 47:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 47:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `يُخْرِجُكُمْ`
+  - Makna pada ayat: Dia mengeluarkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:67:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A13%29)
 
 ## Pertanyaan terbuka
 

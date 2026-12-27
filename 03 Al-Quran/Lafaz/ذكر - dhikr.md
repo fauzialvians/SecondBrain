@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +211,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite verbal noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 43:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]
+  - Bentuk ayat: `بِالذِّكْرِ`
+  - Makna pada ayat: dengan peringatan/Al Qur'an
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 41:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A4%29)
 
 ## Pertanyaan terbuka
 

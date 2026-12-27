@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menyembah"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]
+  - Bentuk ayat: `تَعْبُدُوا`
+  - Makna pada ayat: kamu menyembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

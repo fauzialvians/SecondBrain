@@ -7,6 +7,7 @@ meaning: "kamu diseru/diajak"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT), `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 48:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين كفروا - 40-10#Teks ayat|Ghafir 40:10]]
+  - Bentuk ayat: `تُدْعَوْنَ`
+  - Makna pada ayat: kamu di seru
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 40:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A10%3A12%29)
 
 ## Pertanyaan terbuka
 

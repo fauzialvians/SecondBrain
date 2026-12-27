@@ -7,6 +7,7 @@ meaning: "Kami menghiasi"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 50:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `وَزَيَّنَّا`
+  - Makna pada ayat: dan Kami hiasi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A11%29)
 
 ## Pertanyaan terbuka
 

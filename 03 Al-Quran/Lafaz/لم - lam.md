@@ -76,6 +76,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -667,6 +679,98 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
   - Sumber: [QAC 45:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak/belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 39:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 39:47:23](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A23%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 39:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 39:71:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `۞ أَوَلَمْ`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 40:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 40:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 40:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 40:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 40:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `أَفَلَمْ`
+  - Makna pada ayat: apakah maka tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 40:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `فَلَمْ`
+  - Makna pada ayat: maka tidak ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 40:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 41:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A13%29)
 
 ## Pertanyaan terbuka
 

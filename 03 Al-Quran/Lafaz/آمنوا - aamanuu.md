@@ -68,6 +68,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ونجينا الذين آمنوا - 41-18#Teks ayat|Fussilat 41:18]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -630,6 +638,70 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `آمَنُوا ۚ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ونجينا الذين آمنوا - 41-18#Teks ayat|Fussilat 41:18]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:44:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A14%29)
 
 ## Pertanyaan terbuka
 

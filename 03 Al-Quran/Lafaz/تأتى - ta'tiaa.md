@@ -7,6 +7,8 @@ meaning: "datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب يوم تأتي - 44-10#Teks ayat|Ad-Dukhan 44:10]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 44:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `تَّأْتِيهِمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `تَأْتِيكُمْ`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A4%29)
 
 ## Pertanyaan terbuka
 

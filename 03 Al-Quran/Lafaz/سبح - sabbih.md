@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 50:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]
+  - Bentuk ayat: `وَسَبِّحْ`
+  - Makna pada ayat: dan bertasbihlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 40:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A55%3A8%29)
 
 ## Pertanyaan terbuka
 

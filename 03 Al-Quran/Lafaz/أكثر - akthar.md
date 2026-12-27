@@ -11,6 +11,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لقد جئناكم بالحق - 43-78#Teks ayat|Az-Zukhruf 43:78]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الساعة لآتية - 40-59#Teks ayat|Ghafir 40:59]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +94,52 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 45:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `أَكْثَرَهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:49:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A20%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 40:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الساعة لآتية - 40-59#Teks ayat|Ghafir 40:59]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 40:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 40:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: lebih banyak
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 40:82:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]
+  - Bentuk ayat: `أَكْثَرُهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A4%3A4%29)
 
 ## Pertanyaan terbuka
 

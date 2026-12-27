@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +101,22 @@ cssclasses:
   - Imbuhan: `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]
+  - Bentuk ayat: `رَأَوْا`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `رَأَوْا`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إني ظننت أني - 69-20#Teks ayat|Al-Haqqah 69:20]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولم أدر ما - 69-26#Teks ayat|Al-Haqqah 69:26]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +101,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
   - Sumber: [QAC 65:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 40:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 40:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 40:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A23%29)
 
 ## Pertanyaan terbuka
 

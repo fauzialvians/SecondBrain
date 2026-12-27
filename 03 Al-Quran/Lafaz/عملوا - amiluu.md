@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وبدا لهم سيئات - 45-33#Teks ayat|Al-Jathiyah 45:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +224,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `عَمِلُوا`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan berbuat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

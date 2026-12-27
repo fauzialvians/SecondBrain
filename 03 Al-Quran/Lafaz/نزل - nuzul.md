@@ -7,6 +7,7 @@ meaning: "hidangan atau jamuan yang disediakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative indefinite noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 56:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A93%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/نزلا من غفور - 41-32#Teks ayat|Fussilat 41:32]]
+  - Bentuk ayat: `نُزُلًا`
+  - Makna pada ayat: pemberian
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 41:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A32%3A1%29)
 
 ## Pertanyaan terbuka
 

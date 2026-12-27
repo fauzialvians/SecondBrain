@@ -7,6 +7,9 @@ meaning: "masuklah"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,31 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `فَادْخُلُوهَا`
+  - Makna pada ayat: maka masukilah ia/sorga itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:73:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 40:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A76%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت سكرة الموت - 50-19#Teks ayat|Qaf 50:19]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت كل نفس - 50-21#Teks ayat|Qaf 50:21]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +87,33 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 50:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]
+  - Bentuk ayat: `جَاءَتْكَ`
+  - Makna pada ayat: telah datang kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]
+  - Bentuk ayat: `جَاءَتْهُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]
+  - Bentuk ayat: `جَاءَتْهُمُ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A2%29)
 
 ## Pertanyaan terbuka
 

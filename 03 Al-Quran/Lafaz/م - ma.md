@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-2#Teks ayat|As-Saf 61:2]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي لم - 66-1#Teks ayat|At-Tahrim 66:1]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 66:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 41:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A3%29)
 
 ## Pertanyaan terbuka
 

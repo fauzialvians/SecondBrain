@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يا عباد لا خوف - 43-68#Teks ayat|Az-Zukhruf 43:68]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +221,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 43:71:13](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 39:55:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A55%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A14%29)
 
 ## Pertanyaan terbuka
 

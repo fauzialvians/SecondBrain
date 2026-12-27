@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menghinakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 66:8:23](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A23%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]
+  - Bentuk ayat: `يُخْزِيهِ`
+  - Makna pada ayat: menghinakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

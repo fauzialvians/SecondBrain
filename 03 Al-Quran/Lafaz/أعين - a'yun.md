@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine plural noun → Eye ; اسم مرفوع`
   - Sumber: [QAC 43:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]
+  - Bentuk ayat: `الْأَعْيُنِ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A19%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia menahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 67:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `فَيُمْسِكُ`
+  - Makna pada ayat: maka Dia menahan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 39:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A11%29)
 
 ## Pertanyaan terbuka
 

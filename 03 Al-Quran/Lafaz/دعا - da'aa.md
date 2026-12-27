@@ -7,6 +7,8 @@ meaning: "dia mengadu"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فدعا ربه أني - 54-10#Teks ayat|Al-Qamar 54:10]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 44:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `دَعَانَا`
+  - Makna pada ayat: dia menyeru Kami
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `دَعَا`
+  - Makna pada ayat: dia menyeru
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 41:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

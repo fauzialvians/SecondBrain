@@ -44,6 +44,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا موسى - 40-23#Teks ayat|Ghafir 40:23]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويريكم آياته فأي - 40-81#Teks ayat|Ghafir 40:81]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -410,6 +430,181 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 45:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 39:42:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A24%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 39:52:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]
+  - Bentuk ayat: `آيَاتِي`
+  - Makna pada ayat: keterangan-keterangan-Ku
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: terhadap ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 39:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 39:71:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A21%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: tanda-tanda-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا موسى - 40-23#Teks ayat|Ghafir 40:23]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذلك يؤفك الذين - 40-63#Teks ayat|Ghafir 40:63]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: dengan ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 40:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويريكم آياته فأي - 40-81#Teks ayat|Ghafir 40:81]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: tanda-tanda-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويريكم آياته فأي - 40-81#Teks ayat|Ghafir 40:81]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]
+  - Bentuk ayat: `آيَاتُهُ`
+  - Makna pada ayat: ayat-ayatnya
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: terhadap tanda-tanda Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:15:24](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A24%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: terhadap ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: tanda-tanda-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: tanda-tanda-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `آيَاتِنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `آيَاتُهُ ۖ`
+  - Makna pada ayat: ayat-ayatnya
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A8%29)
 
 ## Pertanyaan terbuka
 

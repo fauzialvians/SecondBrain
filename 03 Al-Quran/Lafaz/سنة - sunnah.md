@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ketetapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سنة الله التي - 48-23#Teks ayat|Al-Fath 48:23]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 48:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]
+  - Bentuk ayat: `سُنَّتَ`
+  - Makna pada ayat: sunnah/ketetapan
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 40:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A8%29)
 
 ## Pertanyaan terbuka
 

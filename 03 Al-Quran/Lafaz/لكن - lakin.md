@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
   - Sumber: [QAC 43:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `وَلَٰكِنْ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 39:71:29](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A29%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 41:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A12%29)
 
 ## Pertanyaan terbuka
 

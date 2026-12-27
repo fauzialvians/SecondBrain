@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `اتَّخَذُوا`
+  - Makna pada ayat: mereka mengambil
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A2%29)
 
 ## Pertanyaan terbuka
 

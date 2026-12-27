@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-87#Teks ayat|Az-Zukhruf 43:87]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +271,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 44:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `لَيَقُولُنَّ`
+  - Makna pada ayat: niscaya mereka akan mengatakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 39:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A7%29)
 
 ## Pertanyaan terbuka
 

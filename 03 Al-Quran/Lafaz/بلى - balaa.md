@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-34#Teks ayat|Al-Ahqaf 46:34]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +100,27 @@ cssclasses:
   - Fungsi gramatikal: ANS – answer particle ; حرف جواب
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 43:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 39:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 39:71:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A28%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `بَلَىٰ ۚ`
+  - Makna pada ayat: ya benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 40:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A8%29)
 
 ## Pertanyaan terbuka
 

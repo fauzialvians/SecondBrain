@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +165,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 45:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]
+  - Bentuk ayat: `الْحَيَاةُ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 41:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 41:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

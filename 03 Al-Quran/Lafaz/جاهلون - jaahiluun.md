@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "جَاهِلُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جهل|جهل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang bodoh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَاهِلُون — jaahiluun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَاهِلُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جهل|جهل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang bodoh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَاهِلُون  
+**Transliterasi:** jaahiluun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جهل|جهل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]
+  - Bentuk ayat: `الْجَاهِلُونَ`
+  - Makna pada ayat: orang-orang yang bodoh
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 39:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A64%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جهل|جهل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

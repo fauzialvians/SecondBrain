@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والذي قدر فهدى - 87-3#Teks ayat|Al-A'la 87:3]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ووجدك ضالا فهدى - 93-7#Teks ayat|Ad-Duhaa 93:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 49:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]
+  - Bentuk ayat: `هَدَانِي`
+  - Makna pada ayat: memberi petunjuk kepadaku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A57%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +186,83 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `رُسُلٌ`
+  - Makna pada ayat: Rasul-rasul
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 39:71:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]
+  - Bentuk ayat: `رُسُلُهُم`
+  - Makna pada ayat: rasul-rasul mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `رُسُلُكُم`
+  - Makna pada ayat: rasul-rasul kamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `رُسُلَنَا`
+  - Makna pada ayat: rasul-rasul Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]
+  - Bentuk ayat: `رُسُلَنَا ۖ`
+  - Makna pada ayat: rasul-rasul Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `رُسُلًا`
+  - Makna pada ayat: beberapa rasul
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]
+  - Bentuk ayat: `رُسُلُهُم`
+  - Makna pada ayat: rasul-rasul mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]
+  - Bentuk ayat: `الرُّسُلُ`
+  - Makna pada ayat: rasul-rasul
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 41:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]
+  - Bentuk ayat: `لِلرُّسُلِ`
+  - Makna pada ayat: kepada rasul-rasul
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 41:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A8%29)
 
 ## Pertanyaan terbuka
 

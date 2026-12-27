@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia menyentuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يمسه إلا - 56-79#Teks ayat|Al-Waqi'ah 56:79]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 56:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وينجي الله الذين - 39-61#Teks ayat|Az-Zumar 39:61]]
+  - Bentuk ayat: `يَمَسُّهُمُ`
+  - Makna pada ayat: menyentuh/menimpa mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A61%3A7%29)
 
 ## Pertanyaan terbuka
 

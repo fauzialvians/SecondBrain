@@ -7,6 +7,7 @@ meaning: "mohonlah ampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فقلت استغفروا ربكم - 71-10#Teks ayat|Nuh 71:10]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 73:20:73](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A73%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `وَاسْتَغْفِرُوهُ ۗ`
+  - Makna pada ayat: dan mohonlah ampunan kepada-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A14%29)
 
 ## Pertanyaan terbuka
 

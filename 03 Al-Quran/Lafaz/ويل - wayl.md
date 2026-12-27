@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 45:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `وَوَيْلٌ`
+  - Makna pada ayat: dan kecelakaanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 41:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A15%29)
 
 ## Pertanyaan terbuka
 

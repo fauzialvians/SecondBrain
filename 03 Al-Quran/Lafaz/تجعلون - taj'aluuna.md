@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu sekalian menjadikan/membuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وتجعلون رزقكم أنكم - 56-82#Teks ayat|Al-Waqi'ah 56:82]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 56:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]
+  - Bentuk ayat: `وَتَجْعَلُونَ`
+  - Makna pada ayat: dan kamu menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

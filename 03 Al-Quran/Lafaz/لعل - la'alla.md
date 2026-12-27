@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فإنما يسرناه بلسانك - 44-58#Teks ayat|Ad-Dukhan 44:58]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +181,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
   - Sumber: [QAC 45:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]
+  - Bentuk ayat: `لَّعَلِّي`
+  - Makna pada ayat: supaya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 40:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `وَلَعَلَّكُمْ`
+  - Makna pada ayat: dan supaya kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 40:67:29](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A29%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 41:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A26%3A10%29)
 
 ## Pertanyaan terbuka
 

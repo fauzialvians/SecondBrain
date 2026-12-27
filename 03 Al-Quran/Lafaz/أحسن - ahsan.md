@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/لقد خلقنا الإنسان - 95-4#Teks ayat|At-Tin 95:4]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +60,35 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 46:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `بِأَحْسَنِ`
+  - Makna pada ayat: dengan yang lebih baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 39:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]
+  - Bentuk ayat: `أَحْسَنَ`
+  - Makna pada ayat: sebaik-baiknya
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 39:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A9%29)
 
 ## Pertanyaan terbuka
 

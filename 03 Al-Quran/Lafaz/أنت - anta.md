@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +151,27 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 44:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 39:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 39:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A14%29)
 
 ## Pertanyaan terbuka
 

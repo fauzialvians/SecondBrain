@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ألم يك نطفة - 75-37#Teks ayat|Al-Qiyamah 75:37]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا خلقنا الإنسان - 76-2#Teks ayat|Al-Insan 76:2]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/من نطفة إذا - 53-46#Teks ayat|An-Najm 53:46]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 53:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `نُّطْفَةٍ`
+  - Makna pada ayat: setetes mani
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:67:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A8%29)
 
 ## Pertanyaan terbuka
 

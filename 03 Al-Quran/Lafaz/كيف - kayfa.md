@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فكيف إذا توفتهم - 47-27#Teks ayat|Muhammad 47:27]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +209,28 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 43:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 40:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 40:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 40:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

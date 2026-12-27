@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +224,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 45:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A17%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]
+  - Bentuk ayat: `عِلْمٍ ۚ`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:49:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A49%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `وَعِلْمًا`
+  - Makna pada ayat: dan ilmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 40:7:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A19%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `عِلْمٌ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 40:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]
+  - Bentuk ayat: `الْعِلْمِ`
+  - Makna pada ayat: ilmu pengetahuan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A83%3A9%29)
 
 ## Pertanyaan terbuka
 

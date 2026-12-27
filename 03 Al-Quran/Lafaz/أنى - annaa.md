@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-87#Teks ayat|Az-Zukhruf 43:87]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أنى لهم الذكرى - 44-13#Teks ayat|Ad-Dukhan 44:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,21 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 44:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `فَأَنَّىٰ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 40:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 40:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A69%3A9%29)
 
 ## Pertanyaan terbuka
 

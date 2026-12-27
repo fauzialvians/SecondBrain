@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/خذوه فاعتلوه إلى - 44-47#Teks ayat|Ad-Dukhan 44:47]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 44:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka yang menyala-nyala
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 40:7:27](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A27%29)
 
 ## Pertanyaan terbuka
 

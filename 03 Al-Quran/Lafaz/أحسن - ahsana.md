@@ -7,6 +7,7 @@ meaning: "membaguskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 65:11:31](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A31%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `فَأَحْسَنَ`
+  - Makna pada ayat: lalu Dia membaguskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 40:64:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A10%29)
 
 ## Pertanyaan terbuka
 

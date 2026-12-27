@@ -64,6 +64,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أنى لهم الذكرى - 44-13#Teks ayat|Ad-Dukhan 44:13]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -631,6 +634,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 44:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]
+  - Bentuk ayat: `بِرَسُولِهِمْ`
+  - Makna pada ayat: dengan rasul
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `رَسُولًا ۚ`
+  - Makna pada ayat: seorang rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:34:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A23%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `لِرَسُولٍ`
+  - Makna pada ayat: bagi seorang rasul
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 40:78:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A17%29)
 
 ## Pertanyaan terbuka
 

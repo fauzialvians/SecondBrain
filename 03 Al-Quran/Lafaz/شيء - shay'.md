@@ -63,6 +63,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -562,6 +571,87 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 45:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 39:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]
+  - Bentuk ayat: `شَيْءٍ ۖ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `شَيْءٌ ۚ`
+  - Makna pada ayat: sesuatu pun
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 40:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `بِشَيْءٍ ۗ`
+  - Makna pada ayat: dengan sesuatu apapun
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 40:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]
+  - Bentuk ayat: `شَيْئًا ۚ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:74:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:39:21](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A21%29)
 
 ## Pertanyaan terbuka
 

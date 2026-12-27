@@ -7,6 +7,7 @@ meaning: "kembali/penolakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 42:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]
+  - Bentuk ayat: `مَرَدَّنَا`
+  - Makna pada ayat: tempat kembali kita
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 40:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A15%29)
 
 ## Pertanyaan terbuka
 

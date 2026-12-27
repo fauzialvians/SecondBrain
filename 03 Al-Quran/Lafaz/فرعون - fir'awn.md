@@ -19,6 +19,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إلى فرعون وهامان - 40-24#Teks ayat|Ghafir 40:24]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +162,70 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 44:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إلى فرعون وهامان - 40-24#Teks ayat|Ghafir 40:24]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 40:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 40:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 40:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 40:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A16%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 40:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `لِفِرْعَوْنَ`
+  - Makna pada ayat: bagi Fir'aun
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Pharaoh ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Pharaoh ; جار ومجرور`
+  - Sumber: [QAC 40:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 40:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A20%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 40:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 40:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A11%29)
 
 ## Pertanyaan terbuka
 

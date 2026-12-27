@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +158,14 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 43:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 41:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

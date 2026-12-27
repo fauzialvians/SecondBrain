@@ -6,6 +6,8 @@ part_of_speech: "partikel pemerinci (QAC POS EXL)"
 meaning: "jika"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,9 +44,27 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل`
   - Sumber: [QAC 43:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A41%3A1%29)
 
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: jika (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 40:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 41:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A1%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `فَإِمَّا` pada 43:41 sebagai partikel pemerinci (EXL), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “jika”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `فَإِمَّا` pada 40:77 sebagai partikel pemerinci (EXL), sedangkan terjemahan Kemenag memaknainya “jika”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `وَإِمَّا` pada 41:36 sebagai partikel pemerinci (EXL), sedangkan terjemahan Kemenag memaknainya “jika”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/جزاء بما كانوا - 56-24#Teks ayat|Al-Waqi'ah 56:24]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك أصحاب الجنة - 46-14#Teks ayat|Al-Ahqaf 46:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ليكفر الله عنهم - 39-35#Teks ayat|Az-Zumar 39:35]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A27%3A10%29)
 
 ## Pertanyaan terbuka
 

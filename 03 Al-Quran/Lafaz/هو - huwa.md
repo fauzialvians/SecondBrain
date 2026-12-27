@@ -109,6 +109,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -1039,6 +1058,158 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 45:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 39:53:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A53%3A18%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 39:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 39:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]
+  - Bentuk ayat: `هُوَ ۖ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A3%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:28:37](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A37%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:34:28](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A28%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 40:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:56:21](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A21%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `هُوَ ۖ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 40:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 41:15:19](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A19%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 41:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 41:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/Al Qur'an
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 41:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan ia/Al Qur'an
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 41:44:23](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "disebutkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 47:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]
+  - Bentuk ayat: `ذُكِرَ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]
+  - Bentuk ayat: `ذُكِرَ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

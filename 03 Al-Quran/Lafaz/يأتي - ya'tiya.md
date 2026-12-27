@@ -7,6 +7,7 @@ meaning: "datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 42:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `يَأْتِيَ`
+  - Makna pada ayat: dia mendatangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 40:78:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A19%29)
 
 ## Pertanyaan terbuka
 

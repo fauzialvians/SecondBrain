@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +260,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 44:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]
+  - Bentuk ayat: `الْعَلِيمِ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 40:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `الْعَلِيمِ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A19%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 41:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A11%29)
 
 ## Pertanyaan terbuka
 

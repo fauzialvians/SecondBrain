@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +102,42 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 45:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]
+  - Bentuk ayat: `ذَٰلِكُم`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:64:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]
+  - Bentuk ayat: `ذَٰلِكُم`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 40:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]
+  - Bentuk ayat: `وَذَٰلِكُمْ`
+  - Makna pada ayat: dan yang demikian itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – 2nd person masculine plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – 2nd person masculine plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 41:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A23%3A1%29)
 
 ## Pertanyaan terbuka
 

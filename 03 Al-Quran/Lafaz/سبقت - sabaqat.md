@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "telah lewat/lalu"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 42:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]
+  - Bentuk ayat: `سَبَقَتْ`
+  - Makna pada ayat: telah lewat/terdahulu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 41:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

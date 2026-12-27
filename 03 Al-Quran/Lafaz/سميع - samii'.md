@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 44:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:56:22](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A22%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

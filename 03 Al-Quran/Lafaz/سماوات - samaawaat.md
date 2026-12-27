@@ -56,6 +56,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فلله الحمد رب - 45-36#Teks ayat|Al-Jathiyah 45:36]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -491,6 +500,78 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 45:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/له مقاليد السماوات - 39-63#Teks ayat|Az-Zumar 39:63]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]
+  - Bentuk ayat: `وَالسَّمَاوَاتُ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 39:67:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 40:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `سَمَاوَاتٍ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A3%29)
 
 ## Pertanyaan terbuka
 

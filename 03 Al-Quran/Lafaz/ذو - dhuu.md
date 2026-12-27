@@ -20,6 +20,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -163,6 +168,53 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine singular noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 41:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]
+  - Bentuk ayat: `لَذُو`
+  - Makna pada ayat: benar-benar mempunyai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 40:61:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A12%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: (orang yang) mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]
+  - Bentuk ayat: `لَذُو`
+  - Makna pada ayat: benar-benar mempunyai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 41:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]
+  - Bentuk ayat: `وَذُو`
+  - Makna pada ayat: dan mempunyai
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 41:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A15%29)
 
 ## Pertanyaan terbuka
 

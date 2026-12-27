@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أمرا من عندنا - 44-5#Teks ayat|Ad-Dukhan 44:5]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -184,6 +186,22 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 45:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 40:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 40:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A84%3A10%29)
 
 ## Pertanyaan terbuka
 

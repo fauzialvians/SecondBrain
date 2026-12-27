@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما تنفعهم شفاعة - 74-48#Teks ayat|Al-Muddaththir 74:48]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 43:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A86%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]
+  - Bentuk ayat: `الشَّفَاعَةُ`
+  - Makna pada ayat: syafa'at/pertolongan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 39:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A44%3A3%29)
 
 ## Pertanyaan terbuka
 

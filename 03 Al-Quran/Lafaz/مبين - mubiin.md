@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وآتيناهم من الآيات - 44-33#Teks ayat|Ad-Dukhan 44:33]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا موسى - 40-23#Teks ayat|Ghafir 40:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +276,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 45:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا موسى - 40-23#Teks ayat|Ghafir 40:23]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 40:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A23%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن أضل ممن - 46-5#Teks ayat|Al-Ahqaf 46:5]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]
+  - Bentuk ayat: `دُعَاءُ`
+  - Makna pada ayat: do'a
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 40:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A12%29)
 
 ## Pertanyaan terbuka
 

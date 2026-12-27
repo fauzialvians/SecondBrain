@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ما أغنى عني - 69-28#Teks ayat|Al-Haqqah 69:28]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه هو أغنى - 53-48#Teks ayat|An-Najm 53:48]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قد قالها الذين - 39-50#Teks ayat|Az-Zumar 39:50]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +76,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 46:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قد قالها الذين - 39-50#Teks ayat|Az-Zumar 39:50]]
+  - Bentuk ayat: `أَغْنَىٰ`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 39:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]
+  - Bentuk ayat: `أَغْنَىٰ`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:82:21](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ألكم الذكر وله - 53-21#Teks ayat|An-Najm 53:21]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 49:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `ذَكَرٍ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

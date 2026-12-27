@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتلك الجنة التي - 43-72#Teks ayat|Az-Zukhruf 43:72]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +224,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع`
   - Sumber: [QAC 43:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 39:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 39:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 40:40:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A19%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]
+  - Bentuk ayat: `بِالْجَنَّةِ`
+  - Makna pada ayat: dengan surga
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive feminine proper noun → Paradise ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive feminine proper noun → Paradise ; جار ومجرور`
+  - Sumber: [QAC 41:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +236,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
   - Sumber: [QAC 43:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: bacaan
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 41:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 41:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: bacaan
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 41:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A3%29)
 
 ## Pertanyaan terbuka
 

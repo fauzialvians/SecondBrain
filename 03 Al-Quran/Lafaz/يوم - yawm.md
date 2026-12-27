@@ -109,6 +109,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم إني أخاف - 40-32#Teks ayat|Ghafir 40:32]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -962,6 +981,165 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `الْ` (artikel penentu isim)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – accusative masculine time adverb ; الفاء استئنافية ; ظرف زمان منصوب`
   - Sumber: [QAC 45:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 39:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A16%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 39:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 39:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `يَوْمِكُمْ`
+  - Makna pada ayat: harimu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:71:25](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A25%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `الْيَوْمَ ۖ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `الْيَوْمَ ۚ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال موسى إني - 40-27#Teks ayat|Ghafir 40:27]]
+  - Bentuk ayat: `بِيَوْمِ`
+  - Makna pada ayat: kepada hari
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ويا قوم إني أخاف - 40-32#Teks ayat|Ghafir 40:32]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 40:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]
+  - Bentuk ayat: `يَوْمًا`
+  - Makna pada ayat: sehari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 40:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 40:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 41:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 41:40:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A18%29)
 
 ## Pertanyaan terbuka
 

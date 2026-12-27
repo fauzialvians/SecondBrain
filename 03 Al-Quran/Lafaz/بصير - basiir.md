@@ -16,6 +16,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الله يعلم - 49-18#Teks ayat|Al-Hujurat 49:18]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +136,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 42:27:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A27%3A17%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]
+  - Bentuk ayat: `الْبَصِيرُ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A15%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]
+  - Bentuk ayat: `بَصِيرٌ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A44%3A11%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `الْبَصِيرُ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 40:56:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A23%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]
+  - Bentuk ayat: `وَالْبَصِيرُ`
+  - Makna pada ayat: dan orang yang melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 40:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]
+  - Bentuk ayat: `بَصِيرٌ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 41:40:26](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A26%29)
 
 ## Pertanyaan terbuka
 

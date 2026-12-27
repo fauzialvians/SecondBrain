@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 44:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A8%29)
 
 ## Pertanyaan terbuka
 

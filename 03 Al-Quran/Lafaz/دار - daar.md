@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "rumah/kampung (kota)"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,28 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine singular noun → Medinah ; اسم منصوب`
   - Sumber: [QAC 59:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]
+  - Bentuk ayat: `دَارُ`
+  - Makna pada ayat: tempat/negri
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 40:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 40:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]
+  - Bentuk ayat: `دَارُ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A8%29)
 
 ## Pertanyaan terbuka
 

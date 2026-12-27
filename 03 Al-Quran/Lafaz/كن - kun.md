@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "كُنْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كون|كون]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "jadilah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+cssclasses:
+  - arabic-note
+---
+
+# كُنْ — kun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كُنْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** jadilah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كُنْ  
+**Transliterasi:** kun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]
+  - Bentuk ayat: `وَكُن`
+  - Makna pada ayat: dan jadilah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 39:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]
+  - Bentuk ayat: `كُن`
+  - Makna pada ayat: jadilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 40:68:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tersembunyi"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/إلا ما شاء - 87-7#Teks ayat|Al-A'la 87:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 87:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `يَخْفَىٰ`
+  - Makna pada ayat: tersembunyi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 40:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A5%29)
 
 ## Pertanyaan terbuka
 

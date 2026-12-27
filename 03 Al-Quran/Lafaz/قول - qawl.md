@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8#Teks ayat|Adh-Dhariyat 51:8]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -215,6 +217,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite verbal noun ; اسم مجرور`
   - Sumber: [QAC 51:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]
+  - Bentuk ayat: `الْقَوْلُ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 41:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 41:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A3%29)
 
 ## Pertanyaan terbuka
 

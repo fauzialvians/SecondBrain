@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 52:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]
+  - Bentuk ayat: `يَأْتِكُمْ`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 39:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A16%29)
 
 ## Pertanyaan terbuka
 

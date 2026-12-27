@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dengan ukuran"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/قوارير من فضة - 76-16#Teks ayat|Al-Insan 76:16]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 76:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `تَقْدِيرُ`
+  - Makna pada ayat: ketentuan
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 41:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A17%29)
 
 ## Pertanyaan terbuka
 

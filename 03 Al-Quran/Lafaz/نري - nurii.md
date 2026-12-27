@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أو نرينك الذي - 43-42#Teks ayat|Az-Zukhruf 43:42]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]
+  - Bentuk ayat: `نُرِيَنَّكَ`
+  - Makna pada ayat: Kami perlihatkan kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A7%29)
 
 ## Pertanyaan terbuka
 

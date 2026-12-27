@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من عمل صالحا - 45-15#Teks ayat|Al-Jathiyah 45:15]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +42,35 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 45:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `عَمِلَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `عَمِلَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]
+  - Bentuk ayat: `وَعَمِلَ`
+  - Makna pada ayat: dan berbuat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]
+  - Bentuk ayat: `عَمِلَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 41:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A46%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 24
+
+- [[03 Al-Quran/Surah/039 Az-Zumar|39 Az-Zumar]] (ayat 32–75) · [[03 Al-Quran/Surah/040 Ghafir|40 Ghafir]] · [[03 Al-Quran/Surah/041 Fussilat|41 Fussilat]] (ayat 1–46)
+
 ### Juz 25
 
 - [[03 Al-Quran/Surah/041 Fussilat|41 Fussilat]] (ayat 47–54) · [[03 Al-Quran/Surah/042 Ash-Shuraa|42 Ash-Shuraa]] · [[03 Al-Quran/Surah/043 Az-Zukhruf|43 Az-Zukhruf]] · [[03 Al-Quran/Surah/044 Ad-Dukhan|44 Ad-Dukhan]] · [[03 Al-Quran/Surah/045 Al-Jathiyah|45 Al-Jathiyah]]

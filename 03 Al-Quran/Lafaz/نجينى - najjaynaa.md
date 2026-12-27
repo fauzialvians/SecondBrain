@@ -7,6 +7,7 @@ meaning: "Kami menyelamatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ونجينا الذين آمنوا - 41-18#Teks ayat|Fussilat 41:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 44:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ونجينا الذين آمنوا - 41-18#Teks ayat|Fussilat 41:18]]
+  - Bentuk ayat: `وَنَجَّيْنَا`
+  - Makna pada ayat: dan Kami selamatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A18%3A1%29)
 
 ## Pertanyaan terbuka
 

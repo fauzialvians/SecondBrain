@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 42:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `مُّسَمًّى ۚ`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 39:42:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A20%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: telah ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 40:67:28](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A28%29)
 
 ## Pertanyaan terbuka
 

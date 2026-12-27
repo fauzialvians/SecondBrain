@@ -7,6 +7,7 @@ meaning: "keluar/kebangkitan"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 50:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]
+  - Bentuk ayat: `خُرُوجٍ`
+  - Makna pada ayat: keluar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 40:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A11%3A11%29)
 
 ## Pertanyaan terbuka
 

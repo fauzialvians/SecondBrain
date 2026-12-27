@@ -7,6 +7,9 @@ meaning: "atas"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +51,28 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 54:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 40:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]
+  - Bentuk ayat: `بِآلِ`
+  - Makna pada ayat: dengan keluarga/kaum
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga/kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 40:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A10%29)
 
 ## Pertanyaan terbuka
 

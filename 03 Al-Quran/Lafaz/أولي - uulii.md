@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 48:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هدى وذكرى لأولي - 40-54#Teks ayat|Ghafir 40:54]]
+  - Bentuk ayat: `لِأُولِي`
+  - Makna pada ayat: bagi orang-orang yang mempunyai
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 40:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A54%3A3%29)
 
 ## Pertanyaan terbuka
 

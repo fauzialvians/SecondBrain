@@ -7,6 +7,7 @@ meaning: "kaki-kaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يعرف المجرمون بسيماهم - 55-41#Teks ayat|Ar-Rahman 55:41]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-7#Teks ayat|Muhammad 47:7]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 47:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]
+  - Bentuk ayat: `أَقْدَامِنَا`
+  - Makna pada ayat: telapak kaki kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

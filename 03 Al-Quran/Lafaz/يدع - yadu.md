@@ -7,6 +7,7 @@ meaning: "dia memanggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/فليدع ناديه - 96-17#Teks ayat|Al-‘Alaq 96:17]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 54:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون ذروني - 40-26#Teks ayat|Ghafir 40:26]]
+  - Bentuk ayat: `وَلْيَدْعُ`
+  - Makna pada ayat: dan hendaklah dia berdo'a
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 40:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A26%3A6%29)
 
 ## Pertanyaan terbuka
 

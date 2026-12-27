@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 43:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]
+  - Bentuk ayat: `سُبْحَانَهُ`
+  - Makna pada ayat: Maha Suci Dia
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:67:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A14%29)
 
 ## Pertanyaan terbuka
 

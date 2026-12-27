@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "satu/sendiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]
+  - Bentuk ayat: `الْوَاحِدِ`
+  - Makna pada ayat: satu/Esa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 40:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `وَاحِدٌ`
+  - Makna pada ayat: Maha Esa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 41:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A11%29)
 
 ## Pertanyaan terbuka
 

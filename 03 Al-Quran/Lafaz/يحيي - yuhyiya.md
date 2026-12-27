@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A3%29)
 
 ## Pertanyaan terbuka
 

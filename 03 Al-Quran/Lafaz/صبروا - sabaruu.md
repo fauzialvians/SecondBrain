@@ -7,6 +7,7 @@ meaning: "mereka sabar"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/وجزاهم بما صبروا - 76-12#Teks ayat|Al-Insan 76:12]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 49:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]
+  - Bentuk ayat: `صَبَرُوا`
+  - Makna pada ayat: sabar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

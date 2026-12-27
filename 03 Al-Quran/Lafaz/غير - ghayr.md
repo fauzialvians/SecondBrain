@@ -22,6 +22,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أومن ينشأ في - 43-18#Teks ayat|Az-Zukhruf 43:18]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +180,61 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 43:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]
+  - Bentuk ayat: `أَفَغَيْرَ`
+  - Makna pada ayat: apakah maka selain
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب`
+  - Sumber: [QAC 39:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:40:22](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A22%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 40:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A75%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]
+  - Bentuk ayat: `غَيْرُ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 41:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 41:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

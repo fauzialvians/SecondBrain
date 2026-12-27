@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 50:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mereka mendengarkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A4%3A7%29)
 
 ## Pertanyaan terbuka
 

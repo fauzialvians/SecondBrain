@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
   - Sumber: [QAC 43:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]
+  - Bentuk ayat: `عَرَبِيًّا`
+  - Makna pada ayat: bahasa Arab
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
+  - Sumber: [QAC 41:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]
+  - Bentuk ayat: `وَعَرَبِيٌّ ۗ`
+  - Makna pada ayat: dan orang Arab/bahasa Arab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 41:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A10%29)
 
 ## Pertanyaan terbuka
 

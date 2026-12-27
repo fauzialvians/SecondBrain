@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "وُضِعَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وضع|وضع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "diletakkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]"
+cssclasses:
+  - arabic-note
+---
+
+# وُضِعَ — wudi'a
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وُضِعَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وضع|وضع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** diletakkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وُضِعَ  
+**Transliterasi:** wudi'a  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وضع|وضع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]
+  - Bentuk ayat: `وَوُضِعَ`
+  - Makna pada ayat: dan diletakkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 39:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A69%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وضع|وضع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

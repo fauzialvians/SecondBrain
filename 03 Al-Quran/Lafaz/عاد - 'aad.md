@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +97,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 50:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `وَعَادٍ`
+  - Makna pada ayat: dan 'Ad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 40:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]
+  - Bentuk ayat: `عَادٍ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Aad ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Aad ; اسم علم مجرور`
+  - Sumber: [QAC 41:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]
+  - Bentuk ayat: `عَادٌ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – nominative proper noun → Aad ; اسم علم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – nominative proper noun → Aad ; اسم علم مرفوع`
+  - Sumber: [QAC 41:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A2%29)
 
 ## Pertanyaan terbuka
 

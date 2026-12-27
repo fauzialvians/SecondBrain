@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/هو الذي خلقكم - 64-2#Teks ayat|At-Taghabun 64:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 64:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]
+  - Bentuk ayat: `مُّؤْمِنٌ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 40:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `مُؤْمِنٌ`
+  - Makna pada ayat: mukmin
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 40:40:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A16%29)
 
 ## Pertanyaan terbuka
 

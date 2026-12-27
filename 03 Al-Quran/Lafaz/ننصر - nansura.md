@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami akan membantu"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:11:24](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A24%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `لَنَنصُرُ`
+  - Makna pada ayat: benar-benar kami menolong
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; اللام لام التوكيد ; فعل مضارع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; اللام لام التوكيد ; فعل مضارع`
+  - Sumber: [QAC 40:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A2%29)
 
 ## Pertanyaan terbuka
 

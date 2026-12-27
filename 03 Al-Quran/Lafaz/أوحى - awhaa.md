@@ -7,6 +7,7 @@ meaning: "talah mewahyukan/memerintahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/بأن ربك أوحى - 99-5#Teks ayat|Az-Zalzalah 99:5]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 53:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]
+  - Bentuk ayat: `وَأَوْحَىٰ`
+  - Makna pada ayat: dan Dia mewahyukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

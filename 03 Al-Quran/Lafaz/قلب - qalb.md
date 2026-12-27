@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 45:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `قَلْبِ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – genitive feminine singular noun → Heart ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun → Heart ; اسم مجرور`
+  - Sumber: [QAC 40:35:21](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A21%29)
 
 ## Pertanyaan terbuka
 

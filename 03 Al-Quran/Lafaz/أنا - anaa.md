@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
   - Sumber: [QAC 43:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan/padahal aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 40:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 41:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A3%29)
 
 ## Pertanyaan terbuka
 

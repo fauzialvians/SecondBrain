@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وإنه لقسم لو - 56-76#Teks ayat|Al-Waqi'ah 56:76]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 56:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A39%3A9%29)
 
 ## Pertanyaan terbuka
 

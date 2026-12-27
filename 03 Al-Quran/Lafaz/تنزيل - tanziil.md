@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/تنزيل من رب - 56-80#Teks ayat|Al-Waqi'ah 56:80]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/تنزيل من الرحمن - 41-2#Teks ayat|Fussilat 41:2]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +78,29 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 45:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/تنزيل الكتاب من - 40-2#Teks ayat|Ghafir 40:2]]
+  - Bentuk ayat: `تَنزِيلُ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 40:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/تنزيل من الرحمن - 41-2#Teks ayat|Fussilat 41:2]]
+  - Bentuk ayat: `تَنزِيلٌ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form II) verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 41:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]
+  - Bentuk ayat: `تَنزِيلٌ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form II) verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 41:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A10%29)
 
 ## Pertanyaan terbuka
 

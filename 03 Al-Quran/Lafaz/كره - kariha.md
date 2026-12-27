@@ -7,6 +7,7 @@ meaning: "benci"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 61:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فادعوا الله مخلصين - 40-14#Teks ayat|Ghafir 40:14]]
+  - Bentuk ayat: `كَرِهَ`
+  - Makna pada ayat: benci/tidak menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 40:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A14%3A7%29)
 
 ## Pertanyaan terbuka
 

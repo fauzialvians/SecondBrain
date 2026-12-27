@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 64:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]
+  - Bentuk ayat: `عَالِمَ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 39:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A46%3A6%29)
 
 ## Pertanyaan terbuka
 

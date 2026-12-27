@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membangkitkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنهم ظنوا كما - 72-7#Teks ayat|Al-Jinn 72:7]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 72:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]
+  - Bentuk ayat: `يَبْعَثَ`
+  - Makna pada ayat: mengutus
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 40:34:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A34%3A19%29)
 
 ## Pertanyaan terbuka
 

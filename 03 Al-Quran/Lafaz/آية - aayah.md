@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد تركناها آية - 54-15#Teks ayat|Al-Qamar 54:15]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 43:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]
+  - Bentuk ayat: `بِآيَةٍ`
+  - Makna pada ayat: dengan suatu ayat/mu'jizat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 40:78:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A20%29)
 
 ## Pertanyaan terbuka
 

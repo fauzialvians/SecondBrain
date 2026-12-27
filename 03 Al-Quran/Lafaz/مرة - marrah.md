@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مَرَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/مرر|مرر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kali"
+occurrences:
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَرَّة — marrah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَرَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مرر|مرر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kali
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَرَّة  
+**Transliterasi:** marrah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/مرر|مرر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]
+  - Bentuk ayat: `مَرَّةٍ`
+  - Makna pada ayat: kali
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/مرر|مرر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

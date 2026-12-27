@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A10%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `لَدَى`
+  - Makna pada ayat: sampai pada
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 40:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A6%29)
 
 ## Pertanyaan terbuka
 

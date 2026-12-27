@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ما - 77-29#Teks ayat|Al-Mursalat 77:29]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 42:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذي جاء بالصدق - 39-33#Teks ayat|Az-Zumar 39:33]]
+  - Bentuk ayat: `بِهِ ۙ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 39:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

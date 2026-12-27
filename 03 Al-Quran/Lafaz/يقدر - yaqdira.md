@@ -7,6 +7,7 @@ meaning: "berkuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 42:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]
+  - Bentuk ayat: `وَيَقْدِرُ ۚ`
+  - Makna pada ayat: dan Dia menentukan/menyempitkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 39:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

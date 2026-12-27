@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 65:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]
+  - Bentuk ayat: `يَتَوَكَّلُ`
+  - Makna pada ayat: bertawakkal/berserah diri
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:38:35](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A35%29)
 
 ## Pertanyaan terbuka
 

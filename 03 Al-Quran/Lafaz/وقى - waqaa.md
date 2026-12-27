@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]
+  - Bentuk ayat: `فَوَقَاهُ`
+  - Makna pada ayat: maka melindungi/memeliharanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 40:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

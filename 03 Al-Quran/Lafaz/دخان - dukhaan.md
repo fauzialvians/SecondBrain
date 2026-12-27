@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "asap/kabut"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب يوم تأتي - 44-10#Teks ayat|Ad-Dukhan 44:10]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 44:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]
+  - Bentuk ayat: `دُخَانٌ`
+  - Makna pada ayat: asap
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 41:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

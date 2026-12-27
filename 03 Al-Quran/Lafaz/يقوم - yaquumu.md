@@ -7,6 +7,7 @@ meaning: "berdiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/يوم يقوم الناس - 83-6#Teks ayat|Al-Mutaffifin 83:6]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 83:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/إنا لننصر رسلنا - 40-51#Teks ayat|Ghafir 40:51]]
+  - Bentuk ayat: `يَقُومُ`
+  - Makna pada ayat: dihadirkannya (para saksi) (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A51%3A10%29)
 
 ## Pertanyaan terbuka
 

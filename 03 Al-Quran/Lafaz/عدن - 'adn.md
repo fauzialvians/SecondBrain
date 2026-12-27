@@ -7,6 +7,7 @@ meaning: "'Adn"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
   - Sumber: [QAC 61:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]
+  - Bentuk ayat: `عَدْنٍ`
+  - Makna pada ayat: 'Adn
+  - Fungsi gramatikal: PN – genitive proper noun ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
+  - Sumber: [QAC 40:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

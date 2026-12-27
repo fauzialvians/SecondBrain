@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kiamat"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/أزفت الآزفة - 53-57#Teks ayat|An-Najm 53:57]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine active participle ; اسم مرفوع`
   - Sumber: [QAC 53:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]
+  - Bentuk ayat: `الْآزِفَةِ`
+  - Makna pada ayat: yang dekat
+  - Fungsi gramatikal: N – genitive feminine active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine active participle ; اسم مجرور`
+  - Sumber: [QAC 40:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "patut dibalas"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/وما لأحد عنده - 92-19#Teks ayat|Al-Layl 92:19]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 45:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]
+  - Bentuk ayat: `تُجْزَىٰ`
+  - Makna pada ayat: diberi balasan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 40:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A2%29)
 
 ## Pertanyaan terbuka
 

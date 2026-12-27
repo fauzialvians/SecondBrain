@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "شُفَعَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شفع|شفع]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "para penolong/pemberi syafaat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# شُفَعَاء — shufa'aa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شُفَعَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شفع|شفع]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** para penolong/pemberi syafaat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شُفَعَاء  
+**Transliterasi:** shufa'aa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شفع|شفع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]
+  - Bentuk ayat: `شُفَعَاءَ ۚ`
+  - Makna pada ayat: syafa'at/penolong
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 39:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A43%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شفع|شفع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

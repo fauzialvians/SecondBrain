@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berdiri/bangun"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45#Teks ayat|Adh-Dhariyat 51:45]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 51:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]
+  - Bentuk ayat: `قِيَامٌ`
+  - Makna pada ayat: berdiri
+  - Fungsi gramatikal: N – nominative masculine plural indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 39:68:21](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "sebaik-baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فقدرنا فنعم القادرون - 77-23#Teks ayat|Al-Mursalat 77:23]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والأرض فرشناها فنعم - 51-48#Teks ayat|Adh-Dhariyat 51:48]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 51:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]
+  - Bentuk ayat: `فَنِعْمَ`
+  - Makna pada ayat: maka sebaik-baik
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 39:74:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A14%29)
 
 ## Pertanyaan terbuka
 

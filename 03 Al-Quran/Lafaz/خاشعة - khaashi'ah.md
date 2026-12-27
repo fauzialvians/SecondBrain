@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ خاشعة - 88-2#Teks ayat|Al-Ghashiyah 88:2]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine singular indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 70:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]
+  - Bentuk ayat: `خَاشِعَةً`
+  - Makna pada ayat: tandus
+  - Fungsi gramatikal: N – accusative feminine singular indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 41:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "sangat dingin"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما عاد فأهلكوا - 69-6#Teks ayat|Al-Haqqah 69:6]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-19#Teks ayat|Al-Qamar 54:19]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 54:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]
+  - Bentuk ayat: `صَرْصَرًا`
+  - Makna pada ayat: gemuruh/sangat ribut
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 41:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

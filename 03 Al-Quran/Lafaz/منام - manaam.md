@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "مَنَام"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نوم|نوم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tidur"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَنَام — manaam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَنَام
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نوم|نوم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tidur
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَنَام  
+**Transliterasi:** manaam  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نوم|نوم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
+  - Bentuk ayat: `مَنَامِهَا ۖ`
+  - Makna pada ayat: tidurnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نوم|نوم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

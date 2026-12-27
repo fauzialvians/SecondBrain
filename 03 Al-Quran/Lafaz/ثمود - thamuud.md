@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وثمود فما أبقى - 53-51#Teks ayat|An-Najm 53:51]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت ثمود بالنذر - 54-23#Teks ayat|Al-Qamar 54:23]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +112,29 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 50:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]
+  - Bentuk ayat: `وَثَمُودَ`
+  - Makna pada ayat: dan Tsamud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 40:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]
+  - Bentuk ayat: `وَثَمُودَ`
+  - Makna pada ayat: dan kaum Tsamud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 41:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]
+  - Bentuk ayat: `ثَمُودُ`
+  - Makna pada ayat: Tsamud
+  - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
+  - Sumber: [QAC 41:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A2%29)
 
 ## Pertanyaan terbuka
 

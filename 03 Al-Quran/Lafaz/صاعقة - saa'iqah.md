@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "petir"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,28 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine singular noun → Lightning ; اسم مرفوع`
   - Sumber: [QAC 51:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]
+  - Bentuk ayat: `صَاعِقَةً`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun → Lightning ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun → Lightning ; اسم منصوب`
+  - Sumber: [QAC 41:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]
+  - Bentuk ayat: `صَاعِقَةِ`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – genitive feminine singular noun → Lightning ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun → Lightning ; اسم مجرور`
+  - Sumber: [QAC 41:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]
+  - Bentuk ayat: `صَاعِقَةُ`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – nominative feminine singular noun → Lightning ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun → Lightning ; اسم مرفوع`
+  - Sumber: [QAC 41:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

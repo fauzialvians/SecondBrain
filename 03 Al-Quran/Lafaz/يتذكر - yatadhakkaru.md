@@ -7,6 +7,7 @@ meaning: "teringat"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يوم يتذكر الإنسان - 79-35#Teks ayat|An-Nazi'at 79:35]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 89:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]
+  - Bentuk ayat: `يَتَذَكَّرُ`
+  - Makna pada ayat: mendapat pelajaran
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 40:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A11%29)
 
 ## Pertanyaan terbuka
 

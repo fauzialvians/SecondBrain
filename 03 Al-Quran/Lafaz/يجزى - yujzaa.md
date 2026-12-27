@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia diberi balasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ثم يجزاه الجزاء - 53-41#Teks ayat|An-Najm 53:41]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مبني للمجهول منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 53:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]
+  - Bentuk ayat: `يُجْزَىٰ`
+  - Makna pada ayat: ia di beri balasan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 40:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A5%29)
 
 ## Pertanyaan terbuka
 
