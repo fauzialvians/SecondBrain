@@ -7,6 +7,7 @@ meaning: "pemaksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
+  - Bentuk ayat: `جَبَّارٍ`
+  - Makna pada ayat: sewenang-wenang
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 40:35:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A23%29)
 
 ## Pertanyaan terbuka
 

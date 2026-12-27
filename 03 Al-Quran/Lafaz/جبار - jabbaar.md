@@ -6,7 +6,6 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Maha Kuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
-  - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -43,17 +42,7 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 59:23:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A14%29)
 
-- [[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]
-  - Bentuk ayat: `جَبَّارٍ`
-  - Makna pada ayat: sewenang-wenang
-  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
-  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
-  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
-  - Sumber: [QAC 40:35:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A23%29)
-
 ## Pertanyaan terbuka
-
-
 
 ## Tautan
 

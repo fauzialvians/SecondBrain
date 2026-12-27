@@ -469,7 +469,7 @@ cssclasses:
 
 - [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
   - Bentuk ayat: `وَكُلًّا`
-  - Makna pada ayat: dan makanlah
+  - Makna pada ayat: dan masing-masing (Kemenag; gloss Quran.com pada token ini tidak sesuai)
   - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]

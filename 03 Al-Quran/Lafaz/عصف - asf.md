@@ -6,7 +6,6 @@ part_of_speech: "isim"
 meaning: "jerami"
 occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/فجعلهم كعصف مأكول - 105-5#Teks ayat|Al-Fil 105:5]]"
-  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فالعاصفات عصفا - 77-2#Teks ayat|Al-Mursalat 77:2]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]"
 cssclasses:
   - arabic-note
@@ -42,14 +41,6 @@ cssclasses:
   - Fungsi gramatikal: P – prefixed preposition ka; N – genitive masculine indefinite noun; جار ومجرور
   - Morfologi QAC: `P – prefixed preposition ka; N – genitive masculine indefinite noun; جار ومجرور`
   - Sumber: [QAC 105:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A5%3A2%29)
-
-- [[03 Al-Quran/Ayat/077 Al-Mursalat/فالعاصفات عصفا - 77-2#Teks ayat|Al-Mursalat 77:2]]
-  - Bentuk ayat: `عَصْفًا`
-  - Makna pada ayat: keras/kencang
-  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
-  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
-  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
-  - Sumber: [QAC 77:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A2%3A2%29)
 
 - [[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]
   - Bentuk ayat: `الْعَصْفِ`

@@ -709,7 +709,7 @@ cssclasses:
 
 - [[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]
   - Bentuk ayat: `لِّقَوْمٍ`
-  - Makna pada ayat: bagi kamu
+  - Makna pada ayat: bagi kaum (Kemenag; gloss Quran.com pada token ini tidak sesuai)
   - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
   - Imbuhan: `لِّ` (huruf jar prefiks)
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]

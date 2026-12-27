@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "دُون"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دون|دون]]"
 part_of_speech: "zharf tempat (QAC POS LOC)"
-meaning: "tidak"
+meaning: "selain"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/مما خطيئاتهم أغرقوا - 71-25#Teks ayat|Nuh 71:25]]"
@@ -75,7 +75,7 @@ cssclasses:
 > **Lafaz:** دُون
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دون|دون]]
 > **Kedudukan:** <span class="pos-isim">zharf tempat (QAC POS LOC)</span>
-> **Arti ringkas:** tidak
+> **Arti ringkas:** selain
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz

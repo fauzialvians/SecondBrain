@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "آلَاء"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ألو|ألو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "atas"
+meaning: "nikmat (jamak)"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فبأي آلاء ربك - 53-55#Teks ayat|An-Najm 53:55]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-13#Teks ayat|Ar-Rahman 55:13]]"
@@ -47,7 +47,7 @@ cssclasses:
 > **Lafaz:** آلَاء
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ألو|ألو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** atas
+> **Arti ringkas:** nikmat (jamak)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -67,7 +67,7 @@ cssclasses:
 
 - [[03 Al-Quran/Ayat/053 An-Najm/فبأي آلاء ربك - 53-55#Teks ayat|An-Najm 53:55]]
   - Bentuk ayat: `آلَاءِ`
-  - Makna pada ayat: atas
+  - Makna pada ayat: nikmat (Kemenag; gloss Quran.com pada token ini tidak sesuai)
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 53:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A55%3A2%29)

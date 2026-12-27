@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "خَاسِرُون"
 root: "[[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "lemah"
+meaning: "orang-orang yang merugi"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
@@ -26,7 +26,7 @@ cssclasses:
 > **Lafaz:** خَاسِرُون
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** lemah
+> **Arti ringkas:** orang-orang yang merugi
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -46,7 +46,7 @@ cssclasses:
 
 - [[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]
   - Bentuk ayat: `الْخَاسِرُونَ`
-  - Makna pada ayat: lemah
+  - Makna pada ayat: orang-orang yang rugi (Kemenag; gloss Quran.com pada token ini tidak sesuai)
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
