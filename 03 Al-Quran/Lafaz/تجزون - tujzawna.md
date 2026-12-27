@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وما تجزون إلا - 37-39#Teks ayat|As-Saffat 37:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 45:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]
+  - Bentuk ayat: `تُجْزَوْنَ`
+  - Makna pada ayat: kamu diberi balasan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 36:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وما تجزون إلا - 37-39#Teks ayat|As-Saffat 37:39]]
+  - Bentuk ayat: `تُجْزَوْنَ`
+  - Makna pada ayat: kamu diberi balasan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 37:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A39%3A2%29)
 
 ## Pertanyaan terbuka
 

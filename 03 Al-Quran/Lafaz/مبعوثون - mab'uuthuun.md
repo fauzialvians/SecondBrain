@@ -7,6 +7,7 @@ meaning: "orang-orang yang dibangkitkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ألا يظن أولئك - 83-4#Teks ayat|Al-Mutaffifin 83:4]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 56:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]
+  - Bentuk ayat: `لَمَبْعُوثُونَ`
+  - Makna pada ayat: benar-benar akan dibangkitkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 37:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

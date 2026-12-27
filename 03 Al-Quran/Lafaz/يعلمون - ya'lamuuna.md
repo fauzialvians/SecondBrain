@@ -26,6 +26,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فكفروا به فسوف - 37-170#Teks ayat|As-Saffat 37:170]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +226,54 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka ketahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فكفروا به فسوف - 37-170#Teks ayat|As-Saffat 37:170]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka akan mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:170:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A170%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `يَعْلَمُونَ ۗ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:9:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A20%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:29:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A19%29)
 
 ## Pertanyaan terbuka
 

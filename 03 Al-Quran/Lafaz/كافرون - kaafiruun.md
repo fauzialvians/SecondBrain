@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/الذين لا يؤتون - 41-7#Teks ayat|Fussilat 41:7]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 41:14:23](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A23%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 38:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A4%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أفما نحن بميتين - 37-58#Teks ayat|As-Saffat 37:58]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن الصافون - 37-165#Teks ayat|As-Saffat 37:165]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن المسبحون - 37-166#Teks ayat|As-Saffat 37:166]]"
 cssclasses:
   - arabic-note
 ---
@@ -217,6 +221,38 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 41:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أفما نحن بميتين - 37-58#Teks ayat|As-Saffat 37:58]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami/kita
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 37:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami/kita
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 37:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن الصافون - 37-165#Teks ayat|As-Saffat 37:165]]
+  - Bentuk ayat: `لَنَحْنُ`
+  - Makna pada ayat: benar-benar kami
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 37:165:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A165%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن المسبحون - 37-166#Teks ayat|As-Saffat 37:166]]
+  - Bentuk ayat: `لَنَحْنُ`
+  - Makna pada ayat: benar-benar kami
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 37:166:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A166%3A2%29)
 
 ## Pertanyaan terbuka
 

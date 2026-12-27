@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia menyombongkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم أدبر واستكبر - 74-23#Teks ayat|Al-Muddaththir 74:23]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 74:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]
+  - Bentuk ayat: `اسْتَكْبَرَ`
+  - Makna pada ayat: ia menyombongkan diri
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A74%3A3%29)
 
 ## Pertanyaan terbuka
 

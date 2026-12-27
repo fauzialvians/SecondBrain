@@ -62,6 +62,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا إن هذا - 37-15#Teks ayat|As-Saffat 37:15]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا يا ويلنا هذا - 37-20#Teks ayat|As-Saffat 37:20]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -570,6 +581,94 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقالوا إن هذا - 37-15#Teks ayat|As-Saffat 37:15]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقالوا يا ويلنا هذا - 37-20#Teks ayat|As-Saffat 37:20]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata/menjawab
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:97:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A97%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A62%3A1%29)
 
 ## Pertanyaan terbuka
 

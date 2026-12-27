@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 39:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]
+  - Bentuk ayat: `جَمِيعٌ`
+  - Makna pada ayat: kesemuanya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]
+  - Bentuk ayat: `جَمِيعٌ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A8%29)
 
 ## Pertanyaan terbuka
 

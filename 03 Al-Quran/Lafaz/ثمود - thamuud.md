@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/مثل دأب قوم - 40-31#Teks ayat|Ghafir 40:31]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,14 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
   - Sumber: [QAC 41:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]
+  - Bentuk ayat: `وَثَمُودُ`
+  - Makna pada ayat: dan Samud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 38:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

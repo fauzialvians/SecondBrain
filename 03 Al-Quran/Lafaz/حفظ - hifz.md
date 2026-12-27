@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penjagaan/pemeliharaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 41:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]
+  - Bentuk ayat: `وَحِفْظًا`
+  - Makna pada ayat: dan penjagaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 37:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

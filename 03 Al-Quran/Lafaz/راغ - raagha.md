@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia pergi diam-diam"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat|Adh-Dhariyat 51:26]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 51:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]
+  - Bentuk ayat: `فَرَاغَ`
+  - Makna pada ayat: maka dia pergi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 37:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]
+  - Bentuk ayat: `فَرَاغَ`
+  - Makna pada ayat: maka dia pergi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 37:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A93%3A1%29)
 
 ## Pertanyaan terbuka
 

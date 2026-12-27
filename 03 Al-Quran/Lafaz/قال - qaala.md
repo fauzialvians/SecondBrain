@@ -66,6 +66,31 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال تالله إن - 37-56#Teks ayat|As-Saffat 37:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فقال إني سقيم - 37-89#Teks ayat|As-Saffat 37:89]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال أتعبدون ما - 37-95#Teks ayat|As-Saffat 37:95]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقال إني ذاهب - 37-99#Teks ayat|As-Saffat 37:99]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -562,6 +587,194 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 41:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال هل أنتم - 37-54#Teks ayat|As-Saffat 37:54]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال تالله إن - 37-56#Teks ayat|As-Saffat 37:56]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فقال إني سقيم - 37-89#Teks ayat|As-Saffat 37:89]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: lalu dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: lalu dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A91%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال أتعبدون ما - 37-95#Teks ayat|As-Saffat 37:95]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقال إني ذاهب - 37-99#Teks ayat|As-Saffat 37:99]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan (Ibrahim) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (anak) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:102:16](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A16%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:124:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A124%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 38:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka dia berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 38:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Daud) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 38:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A84%3A1%29)
 
 ## Pertanyaan terbuka
 

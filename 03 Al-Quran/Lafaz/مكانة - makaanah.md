@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "keadaan/kemampuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا قوم اعملوا - 39-39#Teks ayat|Az-Zumar 39:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]
+  - Bentuk ayat: `مَكَانَتِهِمْ`
+  - Makna pada ayat: tempat mereka berada
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A67%3A5%29)
 
 ## Pertanyaan terbuka
 

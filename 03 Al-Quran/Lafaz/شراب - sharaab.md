@@ -7,6 +7,8 @@ meaning: "minuman"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 76:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]
+  - Bentuk ayat: `وَشَرَابٌ`
+  - Makna pada ayat: dan minum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 38:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]
+  - Bentuk ayat: `وَشَرَابٍ`
+  - Makna pada ayat: dan minuman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 38:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A51%3A7%29)
 
 ## Pertanyaan terbuka
 

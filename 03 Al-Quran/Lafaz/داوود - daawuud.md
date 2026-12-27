@@ -1,0 +1,81 @@
+---
+type: quran-lexeme
+lemma: "دَاوُود"
+root: null
+part_of_speech: "nama khusus (QAC POS PN)"
+meaning: "Daud"
+occurrences:
+  - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
+cssclasses:
+  - arabic-note
+---
+
+# دَاوُود — daawuud
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دَاوُود
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">nama khusus (QAC POS PN)</span>
+> **Arti ringkas:** Daud
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دَاوُود  
+**Transliterasi:** daawuud  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – accusative proper noun → David ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → David ; اسم علم منصوب`
+  - Sumber: [QAC 38:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 38:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `دَاوُودُ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – nominative proper noun → David ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → David ; اسم علم مرفوع`
+  - Sumber: [QAC 38:24:25](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A25%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `يَا دَاوُودُ`
+  - Makna pada ayat: hai Daud
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → David ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → David ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 38:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]
+  - Bentuk ayat: `لِدَاوُودَ`
+  - Makna pada ayat: kepada Daud
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → David ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → David ; جار ومجرور`
+  - Sumber: [QAC 38:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A30%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

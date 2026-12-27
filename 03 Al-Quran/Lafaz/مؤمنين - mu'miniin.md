@@ -24,6 +24,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إن في السماوات - 45-3#Teks ayat|Al-Jathiyah 45:3]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +207,45 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 45:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]
+  - Bentuk ayat: `مُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 37:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 37:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A111%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 37:122:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A122%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 37:132:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A132%3A4%29)
 
 ## Pertanyaan terbuka
 

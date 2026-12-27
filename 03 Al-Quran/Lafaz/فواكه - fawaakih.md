@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "buah-buahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وفواكه مما يشتهون - 77-42#Teks ayat|Al-Mursalat 77:42]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فواكه وهم مكرمون - 37-42#Teks ayat|As-Saffat 37:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 77:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فواكه وهم مكرمون - 37-42#Teks ayat|As-Saffat 37:42]]
+  - Bentuk ayat: `فَوَاكِهُ ۖ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 37:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A42%3A1%29)
 
 ## Pertanyaan terbuka
 

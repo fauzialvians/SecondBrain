@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأتوا بآبائنا إن - 44-36#Teks ayat|Ad-Dukhan 44:36]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 45:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 36:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 37:157:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A157%3A5%29)
 
 ## Pertanyaan terbuka
 

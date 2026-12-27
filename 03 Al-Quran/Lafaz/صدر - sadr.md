@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dada"
 occurrences:
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/ألم نشرح لك - 94-1#Teks ayat|Ash-Sharh 94:1]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 94:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `صَدْرَهُ`
+  - Makna pada ayat: dadanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

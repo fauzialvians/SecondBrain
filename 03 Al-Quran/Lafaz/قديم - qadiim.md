@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "lama"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 46:11:19](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A11%3A19%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]
+  - Bentuk ayat: `الْقَدِيمِ`
+  - Makna pada ayat: yang tua
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 36:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A39%3A7%29)
 
 ## Pertanyaan terbuka
 

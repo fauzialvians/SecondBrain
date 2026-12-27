@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +178,24 @@ cssclasses:
   - Fungsi gramatikal: N – accusative noun ; اسم منصوب
   - Morfologi QAC: `N – accusative noun ; اسم منصوب`
   - Sumber: [QAC 41:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]
+  - Bentuk ayat: `تَحْتِهِمْ`
+  - Makna pada ayat: bawah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]
+  - Bentuk ayat: `تَحْتِهَا`
+  - Makna pada ayat: bawahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A13%29)
 
 ## Pertanyaan terbuka
 

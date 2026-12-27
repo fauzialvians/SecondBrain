@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tanah"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33#Teks ayat|Adh-Dhariyat 51:33]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
   - Sumber: [QAC 51:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]
+  - Bentuk ayat: `طِينٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 37:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]
+  - Bentuk ayat: `طِينٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 38:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]
+  - Bentuk ayat: `طِينٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 38:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A76%3A10%29)
 
 ## Pertanyaan terbuka
 

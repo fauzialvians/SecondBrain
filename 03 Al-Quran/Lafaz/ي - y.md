@@ -17,6 +17,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/رب هب لي - 37-100#Teks ayat|As-Saffat 37:100]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +153,54 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 40:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku (mempunyai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/رب هب لي - 37-100#Teks ayat|As-Saffat 37:100]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: kepadaku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 37:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]
+  - Bentuk ayat: `وَلِيَ`
+  - Makna pada ayat: dan bagiku
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; الواو حالية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC CIRC), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; الواو حالية ; جار ومجرور`
+  - Sumber: [QAC 38:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 38:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 38:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]
+  - Bentuk ayat: `لِيَ`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 38:69:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A69%3A3%29)
 
 ## Pertanyaan terbuka
 

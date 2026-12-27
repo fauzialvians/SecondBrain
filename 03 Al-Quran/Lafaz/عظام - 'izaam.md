@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/أإذا كنا عظاما - 79-11#Teks ayat|An-Nazi'at 79:11]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان ألن - 75-3#Teks ayat|Al-Qiyamah 75:3]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +64,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 56:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]
+  - Bentuk ayat: `الْعِظَامَ`
+  - Makna pada ayat: tulang-tulang
+  - Fungsi gramatikal: N – accusative masculine plural noun → Bone ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun → Bone ; اسم منصوب`
+  - Sumber: [QAC 36:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]
+  - Bentuk ayat: `وَعِظَامًا`
+  - Makna pada ayat: dan tulang-belulang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 37:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]
+  - Bentuk ayat: `وَعِظَامًا`
+  - Makna pada ayat: dan tulang belulang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 37:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A53%3A5%29)
 
 ## Pertanyaan terbuka
 

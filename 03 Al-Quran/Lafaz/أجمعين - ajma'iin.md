@@ -7,6 +7,10 @@ meaning: "semua"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ نجيناه وأهله - 37-134#Teks ayat|As-Saffat 37:134]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +51,34 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 44:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ نجيناه وأهله - 37-134#Teks ayat|As-Saffat 37:134]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semua
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:134:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A134%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]
+  - Bentuk ayat: `أَجْمَعُونَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 38:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A82%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 38:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A85%3A7%29)
 
 ## Pertanyaan terbuka
 

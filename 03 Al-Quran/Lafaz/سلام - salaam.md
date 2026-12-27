@@ -13,6 +13,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على نوح - 37-79#Teks ayat|As-Saffat 37:79]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على إبراهيم - 37-109#Teks ayat|As-Saffat 37:109]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على إل ياسين - 37-130#Teks ayat|As-Saffat 37:130]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +126,55 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:73:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A16%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سلام قولا من - 36-58#Teks ayat|Ya-Sin 36:58]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: penghormatan/sejahtera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 36:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سلام على نوح - 37-79#Teks ayat|As-Saffat 37:79]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: kesejahteraan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سلام على إبراهيم - 37-109#Teks ayat|As-Saffat 37:109]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: kesejahteraan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:109:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A109%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: keselamatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:120:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A120%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سلام على إل ياسين - 37-130#Teks ayat|As-Saffat 37:130]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: kesejahteraan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:130:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A130%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]
+  - Bentuk ayat: `وَسَلَامٌ`
+  - Makna pada ayat: dan kesejahteraan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 37:181:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A181%3A1%29)
 
 ## Pertanyaan terbuka
 

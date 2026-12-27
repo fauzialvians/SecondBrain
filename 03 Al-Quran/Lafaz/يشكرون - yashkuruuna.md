@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولهم فيها منافع - 36-73#Teks ayat|Ya-Sin 36:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:61:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A61%3A20%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]
+  - Bentuk ayat: `يَشْكُرُونَ`
+  - Makna pada ayat: mereka bersyukur
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولهم فيها منافع - 36-73#Teks ayat|Ya-Sin 36:73]]
+  - Bentuk ayat: `يَشْكُرُونَ`
+  - Makna pada ayat: mereka bersyukur
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A73%3A6%29)
 
 ## Pertanyaan terbuka
 

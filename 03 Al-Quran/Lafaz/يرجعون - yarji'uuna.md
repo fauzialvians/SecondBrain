@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلها كلمة باقية - 43-28#Teks ayat|Az-Zukhruf 43:28]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +61,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: kembali (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A67%3A10%29)
 
 ## Pertanyaan terbuka
 

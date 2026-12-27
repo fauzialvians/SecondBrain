@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 40:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]
+  - Bentuk ayat: `الْأَحْزَابِ`
+  - Makna pada ayat: golongan yang berserikat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]
+  - Bentuk ayat: `الْأَحْزَابُ`
+  - Makna pada ayat: golongan yang bersekutu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

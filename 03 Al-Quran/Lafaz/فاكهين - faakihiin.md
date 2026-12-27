@@ -7,6 +7,7 @@ meaning: "mereka bersuka ria"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ونعمة كانوا فيها - 44-27#Teks ayat|Ad-Dukhan 44:27]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 44:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]
+  - Bentuk ayat: `فَاكِهُونَ`
+  - Makna pada ayat: bersenang-senang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A55%3A7%29)
 
 ## Pertanyaan terbuka
 

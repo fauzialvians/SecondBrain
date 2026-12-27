@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ما ينظرون إلا - 36-49#Teks ayat|Ya-Sin 36:49]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:68:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A22%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ما ينظرون إلا - 36-49#Teks ayat|Ya-Sin 36:49]]
+  - Bentuk ayat: `يَنظُرُونَ`
+  - Makna pada ayat: mereka menunggu
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]
+  - Bentuk ayat: `يَنظُرُونَ`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A7%29)
 
 ## Pertanyaan terbuka
 

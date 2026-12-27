@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/الذين كفروا وصدوا - 47-1#Teks ayat|Muhammad 47:1]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]
+  - Bentuk ayat: `أَضَلَّ`
+  - Makna pada ayat: ia telah menyesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A62%3A2%29)
 
 ## Pertanyaan terbuka
 

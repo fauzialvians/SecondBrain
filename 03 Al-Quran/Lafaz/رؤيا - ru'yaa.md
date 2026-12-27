@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mimpi"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 48:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]
+  - Bentuk ayat: `الرُّؤْيَا ۚ`
+  - Makna pada ayat: mimpi
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 37:105:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A105%3A3%29)
 
 ## Pertanyaan terbuka
 

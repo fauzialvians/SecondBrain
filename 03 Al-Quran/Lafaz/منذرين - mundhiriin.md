@@ -7,6 +7,7 @@ meaning: "orang-orang yang memberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 44:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]
+  - Bentuk ayat: `مُّنذِرِينَ`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A72%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "berita"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-6#Teks ayat|Al-Hujurat 49:6]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قل هو نبأ - 38-67#Teks ayat|Sad 38:67]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 49:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]
+  - Bentuk ayat: `نَبَأُ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 38:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قل هو نبأ - 38-67#Teks ayat|Sad 38:67]]
+  - Bentuk ayat: `نَبَأٌ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]
+  - Bentuk ayat: `نَبَأَهُ`
+  - Makna pada ayat: beritanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A88%3A2%29)
 
 ## Pertanyaan terbuka
 

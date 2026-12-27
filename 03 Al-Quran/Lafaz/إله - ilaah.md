@@ -22,6 +22,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم الله ربكم - 40-62#Teks ayat|Ghafir 40:62]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن إلهكم لواحد - 37-4#Teks ayat|As-Saffat 37:4]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +196,45 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 41:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن إلهكم لواحد - 37-4#Teks ayat|As-Saffat 37:4]]
+  - Bentuk ayat: `إِلَٰهَكُمْ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم كانوا إذا - 37-35#Teks ayat|As-Saffat 37:35]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 37:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 38:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 38:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 39:6:32](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A32%29)
 
 ## Pertanyaan terbuka
 

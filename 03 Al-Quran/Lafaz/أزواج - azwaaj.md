@@ -17,6 +17,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/احشروا الذين ظلموا - 37-22#Teks ayat|As-Saffat 37:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وآخر من شكله - 38-58#Teks ayat|Sad 38:58]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +169,48 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]
+  - Bentuk ayat: `الْأَزْوَاجَ`
+  - Makna pada ayat: pasangan-pasangan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 36:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]
+  - Bentuk ayat: `وَأَزْوَاجُهُمْ`
+  - Makna pada ayat: dan isteri-isteri mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/احشروا الذين ظلموا - 37-22#Teks ayat|As-Saffat 37:22]]
+  - Bentuk ayat: `وَأَزْوَاجَهُمْ`
+  - Makna pada ayat: dan isteri-isteri mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وآخر من شكله - 38-58#Teks ayat|Sad 38:58]]
+  - Bentuk ayat: `أَزْوَاجٌ`
+  - Makna pada ayat: berpasangan/bermacam-macam
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `أَزْوَاجٍ ۚ`
+  - Makna pada ayat: pasangan/macam
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 39:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A14%29)
 
 ## Pertanyaan terbuka
 

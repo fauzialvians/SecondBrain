@@ -7,6 +7,7 @@ meaning: "Aku ciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ذرني ومن خلقت - 74-11#Teks ayat|Al-Muddaththir 74:11]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وما خلقت الجن - 51-56#Teks ayat|Adh-Dhariyat 51:56]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]
+  - Bentuk ayat: `خَلَقْتُ`
+  - Makna pada ayat: Kuciptakan
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A8%29)
 
 ## Pertanyaan terbuka
 

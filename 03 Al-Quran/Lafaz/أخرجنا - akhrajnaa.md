@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35#Teks ayat|Adh-Dhariyat 51:35]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]
+  - Bentuk ayat: `وَأَخْرَجْنَا`
+  - Makna pada ayat: dan (Kami) mengeluarkan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

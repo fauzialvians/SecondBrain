@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: Kami telah binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: Kami telah binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

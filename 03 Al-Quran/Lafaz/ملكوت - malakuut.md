@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "مَلَكُوت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kekuasaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَلَكُوت — malakuut
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَلَكُوت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kekuasaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَلَكُوت  
+**Transliterasi:** malakuut  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]
+  - Bentuk ayat: `مَلَكُوتُ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 36:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

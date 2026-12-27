@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فإذا نفخ في - 69-13#Teks ayat|Al-Haqqah 69:13]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونفخ في الصور - 50-20#Teks ayat|Qaf 50:20]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 39:68:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A68%3A16%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]
+  - Bentuk ayat: `وَنُفِخَ`
+  - Makna pada ayat: dan ditiuplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 36:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A51%3A1%29)
 
 ## Pertanyaan terbuka
 

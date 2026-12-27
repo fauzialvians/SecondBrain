@@ -20,6 +20,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وما خلقنا السماوات - 44-38#Teks ayat|Ad-Dukhan 44:38]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وخلقنا لهم من - 36-42#Teks ayat|Ya-Sin 36:42]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +180,64 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وخلقنا لهم من - 36-42#Teks ayat|Ya-Sin 36:42]]
+  - Bentuk ayat: `وَخَلَقْنَا`
+  - Makna pada ayat: dan Kami ciptakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]
+  - Bentuk ayat: `خَلَقْنَاهُ`
+  - Makna pada ayat: Kami menciptakannya
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]
+  - Bentuk ayat: `خَلَقْنَا ۚ`
+  - Makna pada ayat: telah Kami ciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]
+  - Bentuk ayat: `خَلَقْنَاهُم`
+  - Makna pada ayat: Kami menciptakan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:150:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A150%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A2%29)
 
 ## Pertanyaan terbuka
 

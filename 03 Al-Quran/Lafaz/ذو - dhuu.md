@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -215,6 +216,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 41:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 38:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A7%29)
 
 ## Pertanyaan terbuka
 

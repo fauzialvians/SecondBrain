@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Maha Mengalahkan/Maha Perkasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 40:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]
+  - Bentuk ayat: `الْقَهَّارُ`
+  - Makna pada ayat: Maha Mengalahkan/Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 38:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]
+  - Bentuk ayat: `الْقَهَّارُ`
+  - Makna pada ayat: Maha Perkasa/Mengalahkan
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 39:4:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A16%29)
 
 ## Pertanyaan terbuka
 

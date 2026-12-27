@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ke belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فتولوا عنه مدبرين - 37-90#Teks ayat|As-Saffat 37:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 40:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فتولوا عنه مدبرين - 37-90#Teks ayat|As-Saffat 37:90]]
+  - Bentuk ayat: `مُدْبِرِينَ`
+  - Makna pada ayat: membelakang
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A90%3A3%29)
 
 ## Pertanyaan terbuka
 

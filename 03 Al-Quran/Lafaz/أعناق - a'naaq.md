@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "leher-leher"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ردوها علي فطفق - 38-33#Teks ayat|Sad 38:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ردوها علي فطفق - 38-33#Teks ayat|Sad 38:33]]
+  - Bentuk ayat: `وَالْأَعْنَاقِ`
+  - Makna pada ayat: dan leher
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 38:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

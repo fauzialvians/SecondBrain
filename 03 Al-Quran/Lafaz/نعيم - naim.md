@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/إن المتقين في - 52-17#Teks ayat|At-Tur 52:17]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في جنات النعيم - 56-12#Teks ayat|Al-Waqi'ah 56:12]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فروح وريحان وجنت - 56-89#Teks ayat|Al-Waqi'ah 56:89]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 56:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]
+  - Bentuk ayat: `النَّعِيمِ`
+  - Makna pada ayat: penuh nikmat
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
   - Sumber: [QAC 41:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]
+  - Bentuk ayat: `لَٰكِنِ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
+  - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
+  - Sumber: [QAC 39:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

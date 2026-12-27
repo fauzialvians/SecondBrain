@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلنا ذريته هم - 37-77#Teks ayat|As-Saffat 37:77]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +74,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:15:39](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A39%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]
+  - Bentuk ayat: `ذُرِّيَّتَهُمْ`
+  - Makna pada ayat: keturunan mereka
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وجعلنا ذريته هم - 37-77#Teks ayat|As-Saffat 37:77]]
+  - Bentuk ayat: `ذُرِّيَّتَهُ`
+  - Makna pada ayat: keturunannya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]
+  - Bentuk ayat: `ذُرِّيَّتِهِمَا`
+  - Makna pada ayat: keturunan keduanya
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A113%3A6%29)
 
 ## Pertanyaan terbuka
 

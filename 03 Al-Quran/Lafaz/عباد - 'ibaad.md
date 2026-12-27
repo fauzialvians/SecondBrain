@@ -28,6 +28,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فستذكرون ما أقول - 40-44#Teks ayat|Ghafir 40:44]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قال الذين استكبروا - 40-48#Teks ayat|Ghafir 40:48]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-40#Teks ayat|As-Saffat 37:40]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-74#Teks ayat|As-Saffat 37:74]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-128#Teks ayat|As-Saffat 37:128]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-160#Teks ayat|As-Saffat 37:160]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لكنا عباد الله - 37-169#Teks ayat|As-Saffat 37:169]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إلا عبادك منهم - 38-83#Teks ayat|Sad 38:83]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -260,6 +277,157 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]
+  - Bentuk ayat: `الْعِبَادِ ۚ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-40#Teks ayat|As-Saffat 37:40]]
+  - Bentuk ayat: `عِبَادَ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-74#Teks ayat|As-Saffat 37:74]]
+  - Bentuk ayat: `عِبَادَ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-81#Teks ayat|As-Saffat 37:81]]
+  - Bentuk ayat: `عِبَادِنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-111#Teks ayat|As-Saffat 37:111]]
+  - Bentuk ayat: `عِبَادِنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A111%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهما من عبادنا - 37-122#Teks ayat|As-Saffat 37:122]]
+  - Bentuk ayat: `عِبَادِنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A122%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-128#Teks ayat|As-Saffat 37:128]]
+  - Bentuk ayat: `عِبَادَ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:128:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A128%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنه من عبادنا - 37-132#Teks ayat|As-Saffat 37:132]]
+  - Bentuk ayat: `عِبَادِنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:132:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A132%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا عباد الله - 37-160#Teks ayat|As-Saffat 37:160]]
+  - Bentuk ayat: `عِبَادَ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:160:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A160%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لكنا عباد الله - 37-169#Teks ayat|As-Saffat 37:169]]
+  - Bentuk ayat: `عِبَادَ`
+  - Makna pada ayat: hamba-hamba
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:169:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A169%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]
+  - Bentuk ayat: `لِعِبَادِنَا`
+  - Makna pada ayat: bagi hamba-hamba Kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:171:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A171%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]
+  - Bentuk ayat: `عِبَادَنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إلا عبادك منهم - 38-83#Teks ayat|Sad 38:83]]
+  - Bentuk ayat: `عِبَادَكَ`
+  - Makna pada ayat: hamba-hamba-Mu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `لِعِبَادِهِ`
+  - Makna pada ayat: kepada hamba-hamba-Nya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]
+  - Bentuk ayat: `يَا عِبَادِ`
+  - Makna pada ayat: hai hamba-Ku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]
+  - Bentuk ayat: `عِبَادَهُ ۚ`
+  - Makna pada ayat: hamba-hamba-Nya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]
+  - Bentuk ayat: `يَا عِبَادِ`
+  - Makna pada ayat: hai hamba-Ku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]
+  - Bentuk ayat: `عِبَادِ`
+  - Makna pada ayat: hamba-hamba-Ku
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A17%3A12%29)
 
 ## Pertanyaan terbuka
 

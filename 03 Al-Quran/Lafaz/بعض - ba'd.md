@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -268,6 +272,74 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 40:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]
+  - Bentuk ayat: `بَعْضُهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]
+  - Bentuk ayat: `بَعْضُهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `بَعْضُنَا`
+  - Makna pada ayat: sebagian kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 38:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A14%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `بَعْضُهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:24:13](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A13%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 38:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A15%29)
 
 ## Pertanyaan terbuka
 

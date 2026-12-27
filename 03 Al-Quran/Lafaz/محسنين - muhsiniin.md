@@ -10,6 +10,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/كذلك نجزي المحسنين - 37-110#Teks ayat|As-Saffat 37:110]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +81,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 39:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-80#Teks ayat|As-Saffat 37:80]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/كذلك نجزي المحسنين - 37-110#Teks ayat|As-Saffat 37:110]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:121:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A121%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 37:131:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A131%3A4%29)
 
 ## Pertanyaan terbuka
 

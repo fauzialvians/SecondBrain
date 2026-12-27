@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إلى فرعون وهامان - 40-24#Teks ayat|Ghafir 40:24]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 40:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وعجبوا أن جاءهم - 38-4#Teks ayat|Sad 38:4]]
+  - Bentuk ayat: `سَاحِرٌ`
+  - Makna pada ayat: seorang ahli sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 38:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

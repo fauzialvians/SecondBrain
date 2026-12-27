@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد آتينا موسى - 40-53#Teks ayat|Ghafir 40:53]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
   - Sumber: [QAC 40:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine plural noun → Children of Adam ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine plural noun → Children of Adam ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 36:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A4%29)
 
 ## Pertanyaan terbuka
 

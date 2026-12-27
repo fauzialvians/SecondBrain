@@ -32,6 +32,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناه وأهله من - 37-76#Teks ayat|As-Saffat 37:76]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وفديناه بذبح عظيم - 37-107#Teks ayat|As-Saffat 37:107]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناهما وقومهما من - 37-115#Teks ayat|As-Saffat 37:115]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قل هو نبأ - 38-67#Teks ayat|Sad 38:67]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +281,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 41:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-60#Teks ayat|As-Saffat 37:60]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 37:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ونجيناه وأهله من - 37-76#Teks ayat|As-Saffat 37:76]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وفديناه بذبح عظيم - 37-107#Teks ayat|As-Saffat 37:107]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ونجيناهما وقومهما من - 37-115#Teks ayat|As-Saffat 37:115]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:115:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A115%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قل هو نبأ - 38-67#Teks ayat|Sad 38:67]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 38:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 39:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وآتيناهم من الآيات - 44-33#Teks ayat|Ad-Dukhan 44:33]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا موسى - 40-23#Teks ayat|Ghafir 40:23]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا إن هذا - 37-15#Teks ayat|As-Saffat 37:15]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-106#Teks ayat|As-Saffat 37:106]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أم لكم سلطان - 37-156#Teks ayat|As-Saffat 37:156]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن يوحى إلي - 38-70#Teks ayat|Sad 38:70]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +295,94 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 40:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 36:47:24](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A47%3A24%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:69:12](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A69%3A12%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 36:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقالوا إن هذا - 37-15#Teks ayat|As-Saffat 37:15]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إن هذا لهو - 37-106#Teks ayat|As-Saffat 37:106]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – nominative masculine (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]
+  - Bentuk ayat: `مُبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 37:113:10](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A113%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أم لكم سلطان - 37-156#Teks ayat|As-Saffat 37:156]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:156:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A156%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن يوحى إلي - 38-70#Teks ayat|Sad 38:70]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 38:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 39:15:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A19%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 39:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A20%29)
 
 ## Pertanyaan terbuka
 

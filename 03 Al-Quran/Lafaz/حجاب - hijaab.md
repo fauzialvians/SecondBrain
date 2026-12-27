@@ -7,6 +7,7 @@ meaning: "tabir"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 41:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `بِالْحِجَابِ`
+  - Makna pada ayat: dengan tabir/dinding
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A11%29)
 
 ## Pertanyaan terbuka
 

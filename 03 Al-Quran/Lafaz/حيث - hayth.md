@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 39:74:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A12%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: kemana saja
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 38:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: tempat/arah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 39:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A25%3A8%29)
 
 ## Pertanyaan terbuka
 

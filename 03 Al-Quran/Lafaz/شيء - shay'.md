@@ -72,6 +72,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -652,6 +657,48 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:39:21](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A21%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فاليوم لا تظلم - 36-54#Teks ayat|Ya-Sin 36:54]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu/sedikitpun
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A82%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أجعل الآلهة إلها - 38-5#Teks ayat|Sad 38:5]]
+  - Bentuk ayat: `لَشَيْءٌ`
+  - Makna pada ayat: benar-benar sesuatu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 38:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]
+  - Bentuk ayat: `لَشَيْءٌ`
+  - Makna pada ayat: benar-benar sesuatu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 38:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A6%3A11%29)
 
 ## Pertanyaan terbuka
 

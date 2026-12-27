@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وقالوا يا ويلنا هذا - 37-20#Teks ayat|As-Saffat 37:20]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +236,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 41:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وقالوا يا ويلنا هذا - 37-20#Teks ayat|As-Saffat 37:20]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka celakalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 38:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka kecelakaanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 39:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A11%29)
 
 ## Pertanyaan terbuka
 

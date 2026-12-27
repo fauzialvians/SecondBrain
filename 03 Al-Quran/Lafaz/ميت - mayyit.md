@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مَيِّت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/موت|موت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang akan mati"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَيِّت — mayyit
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَيِّت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang akan mati
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَيِّت  
+**Transliterasi:** mayyit  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC; gloss yang tidak sesuai diganti dengan terjemahan Kemenag ayat terkait.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]
+  - Bentuk ayat: `مَيِّتٌ`
+  - Makna pada ayat: (akan) mati (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 39:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A30%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

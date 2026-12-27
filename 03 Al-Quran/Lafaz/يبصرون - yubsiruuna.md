@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka akan melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فستبصر ويبصرون - 68-5#Teks ayat|Al-Qalam 68:5]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]
+  - Bentuk ayat: `يُبْصِرُونَ`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A66%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]
+  - Bentuk ayat: `يُبْصِرُونَ`
+  - Makna pada ayat: mereka akan melihat/mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A175%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]
+  - Bentuk ayat: `يُبْصِرُونَ`
+  - Makna pada ayat: mereka akan melihat/mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:179:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A179%3A3%29)
 
 ## Pertanyaan terbuka
 

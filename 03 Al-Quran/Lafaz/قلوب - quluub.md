@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +304,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `قُلُوبُهُم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:22:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `وَقُلُوبُهُمْ`
+  - Makna pada ayat: dan hati mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A17%29)
 
 ## Pertanyaan terbuka
 

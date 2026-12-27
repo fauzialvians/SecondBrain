@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]
+  - Bentuk ayat: `سَمِعْنَا`
+  - Makna pada ayat: kami mendengar
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

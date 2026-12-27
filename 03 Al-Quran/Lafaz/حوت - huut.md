@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فالتقمه الحوت وهو - 37-142#Teks ayat|As-Saffat 37:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Fish ; اسم مجرور`
   - Sumber: [QAC 68:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فالتقمه الحوت وهو - 37-142#Teks ayat|As-Saffat 37:142]]
+  - Bentuk ayat: `الْحُوتُ`
+  - Makna pada ayat: ikan besar
+  - Fungsi gramatikal: N – nominative masculine noun → Fish ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Fish ; اسم مرفوع`
+  - Sumber: [QAC 37:142:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A142%3A2%29)
 
 ## Pertanyaan terbuka
 

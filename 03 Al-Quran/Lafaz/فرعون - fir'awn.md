@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -226,6 +227,14 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
   - Sumber: [QAC 40:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]
+  - Bentuk ayat: `وَفِرْعَوْنُ`
+  - Makna pada ayat: dan Fir'aun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative masculine proper noun → Pharaoh ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative masculine proper noun → Pharaoh ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 38:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

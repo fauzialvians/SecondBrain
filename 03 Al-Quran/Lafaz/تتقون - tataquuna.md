@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu bertakwa/memelihara diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فكيف تتقون إن - 73-17#Teks ayat|Al-Muzzammil 73:17]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 73:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:124:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A124%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -266,6 +267,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 39:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A1%3A6%29)
 
 ## Pertanyaan terbuka
 

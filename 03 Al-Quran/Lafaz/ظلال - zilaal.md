@@ -7,6 +7,7 @@ meaning: "naungan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ودانية عليهم ظلالها - 76-14#Teks ayat|Al-Insan 76:14]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إن المتقين في - 77-41#Teks ayat|Al-Mursalat 77:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 77:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]
+  - Bentuk ayat: `ظِلَالٍ`
+  - Makna pada ayat: tempat yang teduh
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A56%3A4%29)
 
 ## Pertanyaan terbuka
 

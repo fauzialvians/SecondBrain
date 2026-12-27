@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia kerjakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 39:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]
+  - Bentuk ayat: `عَمِلَتْهُ`
+  - Makna pada ayat: yang diusahakannya
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 36:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]
+  - Bentuk ayat: `عَمِلَتْ`
+  - Makna pada ayat: mengerjakan/menciptakan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A71%3A7%29)
 
 ## Pertanyaan terbuka
 

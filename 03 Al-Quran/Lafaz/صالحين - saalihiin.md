@@ -7,6 +7,8 @@ meaning: "orang-orang yang saleh"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاجتباه ربه فجعله - 68-50#Teks ayat|Al-Qalam 68:50]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/رب هب لي - 37-100#Teks ayat|As-Saffat 37:100]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وبشرناه بإسحاق نبيا - 37-112#Teks ayat|As-Saffat 37:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 63:10:21](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A21%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/رب هب لي - 37-100#Teks ayat|As-Saffat 37:100]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 37:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A100%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وبشرناه بإسحاق نبيا - 37-112#Teks ayat|As-Saffat 37:112]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 37:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A112%3A5%29)
 
 ## Pertanyaan terbuka
 

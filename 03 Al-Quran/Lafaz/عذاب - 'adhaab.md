@@ -92,6 +92,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/دحورا ولهم عذاب - 37-9#Teks ayat|As-Saffat 37:9]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنكم لذائقو العذاب - 37-38#Teks ayat|As-Saffat 37:38]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أفبعذابنا يستعجلون - 37-176#Teks ayat|As-Saffat 37:176]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن حق عليه - 39-19#Teks ayat|Az-Zumar 39:19]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -841,6 +854,113 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 41:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/دحورا ولهم عذاب - 37-9#Teks ayat|As-Saffat 37:9]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنكم لذائقو العذاب - 37-38#Teks ayat|As-Saffat 37:38]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أفبعذابنا يستعجلون - 37-176#Teks ayat|As-Saffat 37:176]]
+  - Bentuk ayat: `أَفَبِعَذَابِنَا`
+  - Makna pada ayat: Apakah dengan azab Kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:176:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A176%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]
+  - Bentuk ayat: `عَذَابِ`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 38:26:25](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A25%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]
+  - Bentuk ayat: `وَعَذَابٍ`
+  - Makna pada ayat: dan siksaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 38:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 38:61:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A61%3A8%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 39:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن حق عليه - 39-19#Teks ayat|Az-Zumar 39:19]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 39:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 39:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]
+  - Bentuk ayat: `وَلَعَذَابُ`
+  - Makna pada ayat: dan sungguh azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 39:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A26%3A7%29)
 
 ## Pertanyaan terbuka
 

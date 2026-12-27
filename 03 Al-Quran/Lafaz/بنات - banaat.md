@@ -7,6 +7,8 @@ meaning: "anak-anak perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 43:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]
+  - Bentuk ayat: `الْبَنَاتُ`
+  - Makna pada ayat: anak-anak perempuan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 37:149:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A149%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]
+  - Bentuk ayat: `الْبَنَاتِ`
+  - Makna pada ayat: anak-anak perempuan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:153:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A153%3A2%29)
 
 ## Pertanyaan terbuka
 

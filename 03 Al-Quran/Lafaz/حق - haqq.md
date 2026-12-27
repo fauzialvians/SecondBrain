@@ -57,6 +57,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأما عاد فاستكبروا - 41-15#Teks ayat|Fussilat 41:15]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -505,6 +512,71 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 41:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 37:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن ذلك لحق - 38-64#Teks ayat|Sad 38:64]]
+  - Bentuk ayat: `لَحَقٌّ`
+  - Makna pada ayat: pasti benar/terjadi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 38:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]
+  - Bentuk ayat: `فَالْحَقُّ`
+  - Makna pada ayat: maka yang benar
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 38:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]
+  - Bentuk ayat: `وَالْحَقَّ`
+  - Makna pada ayat: dan yang benar/kebenaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 39:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]
+  - Bentuk ayat: `بِالْحَقِّ ۖ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 39:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A4%29)
 
 ## Pertanyaan terbuka
 

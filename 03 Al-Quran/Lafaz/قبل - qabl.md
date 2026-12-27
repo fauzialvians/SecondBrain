@@ -61,6 +61,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -546,6 +553,65 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]
+  - Bentuk ayat: `قَبْلَهُم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]
+  - Bentuk ayat: `قَبْلَهُمْ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]
+  - Bentuk ayat: `قَبْلِهِم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]
+  - Bentuk ayat: `قَبْلَهُمْ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف زمان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وقالوا ربنا عجل - 38-16#Teks ayat|Sad 38:16]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 38:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 39:8:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A20%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]
+  - Bentuk ayat: `قَبْلِهِمْ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A25%3A4%29)
 
 ## Pertanyaan terbuka
 

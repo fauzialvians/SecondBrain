@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemberian"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/جزاء من ربك - 78-36#Teks ayat|An-Naba 78:36]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 78:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]
+  - Bentuk ayat: `عَطَاؤُنَا`
+  - Makna pada ayat: anugerah Kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A39%3A2%29)
 
 ## Pertanyaan terbuka
 

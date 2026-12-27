@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "قَاسِيَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قسو|قسو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang keras/membatu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَاسِيَة — qaasiyah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَاسِيَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قسو|قسو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang keras/membatu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَاسِيَة  
+**Transliterasi:** qaasiyah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قسو|قسو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `لِّلْقَاسِيَةِ`
+  - Makna pada ayat: bagi yang keras/membatu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine active participle ; جار ومجرور`
+  - Sumber: [QAC 39:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قسو|قسو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

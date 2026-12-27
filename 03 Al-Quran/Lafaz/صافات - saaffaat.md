@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mengembangkan sayap"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/والصافات صفا - 37-1#Teks ayat|As-Saffat 37:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 67:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/والصافات صفا - 37-1#Teks ayat|As-Saffat 37:1]]
+  - Bentuk ayat: `وَالصَّافَّاتِ`
+  - Makna pada ayat: demi yang berbaris
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive feminine plural active participle ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive feminine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 37:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

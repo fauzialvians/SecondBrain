@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فهم على آثارهم - 37-70#Teks ayat|As-Saffat 37:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 40:82:17](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A17%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فهم على آثارهم - 37-70#Teks ayat|As-Saffat 37:70]]
+  - Bentuk ayat: `آثَارِهِمْ`
+  - Makna pada ayat: jejak mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A70%3A3%29)
 
 ## Pertanyaan terbuka
 

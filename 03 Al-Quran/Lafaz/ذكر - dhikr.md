@@ -26,6 +26,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين كفروا - 41-41#Teks ayat|Fussilat 41:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فالتاليات ذكرا - 37-3#Teks ayat|As-Saffat 37:3]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +229,92 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
   - Sumber: [QAC 41:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: peringatan/pelajaran
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 36:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A69%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فالتاليات ذكرا - 37-3#Teks ayat|As-Saffat 37:3]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: peringatan/pengajaran
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 37:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: pengajaran
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 37:168:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A168%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]
+  - Bentuk ayat: `الذِّكْرِ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]
+  - Bentuk ayat: `الذِّكْرُ`
+  - Makna pada ayat: pengajaran/Al Quran
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 38:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]
+  - Bentuk ayat: `ذِكْرِي ۖ`
+  - Makna pada ayat: peringatan-Ku
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: ingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 38:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]
+  - Bentuk ayat: `ذِكْرٌ ۚ`
+  - Makna pada ayat: peringatan/pelajaran
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 38:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: peringatan/pengajaran
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 38:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 39:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 39:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A19%29)
 
 ## Pertanyaan terbuka
 

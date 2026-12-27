@@ -7,6 +7,8 @@ meaning: "berpalinglah (engkau)"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتول عنهم فما - 51-54#Teks ayat|Adh-Dhariyat 51:54]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 54:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]
+  - Bentuk ayat: `فَتَوَلَّ`
+  - Makna pada ayat: maka berpalinglah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 37:174:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A174%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]
+  - Bentuk ayat: `وَتَوَلَّ`
+  - Makna pada ayat: dan berpalinglah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 37:178:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A178%3A1%29)
 
 ## Pertanyaan terbuka
 

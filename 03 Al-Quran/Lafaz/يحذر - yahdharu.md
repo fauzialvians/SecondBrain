@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "يَحْذَرُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حذر|حذر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia takut"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَحْذَرُ — yahdharu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَحْذَرُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حذر|حذر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia takut
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَحْذَرُ  
+**Transliterasi:** yahdharu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حذر|حذر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `يَحْذَرُ`
+  - Makna pada ayat: ia takut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حذر|حذر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

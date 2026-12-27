@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,20 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 44:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]
+  - Bentuk ayat: `كَمْ`
+  - Makna pada ayat: berapa banyak
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 36:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]
+  - Bentuk ayat: `كَمْ`
+  - Makna pada ayat: berapa banyak
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 38:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A3%3A1%29)
 
 ## Pertanyaan terbuka
 

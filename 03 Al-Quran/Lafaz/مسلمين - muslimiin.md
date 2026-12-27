@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذين آمنوا بآياتنا - 43-69#Teks ayat|Az-Zukhruf 43:69]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
   - Sumber: [QAC 41:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 39:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

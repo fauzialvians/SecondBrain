@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seorang perempuan tua"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عجوزا في - 37-135#Teks ayat|As-Saffat 37:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 51:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا عجوزا في - 37-135#Teks ayat|As-Saffat 37:135]]
+  - Bentuk ayat: `عَجُوزًا`
+  - Makna pada ayat: perempuan tua
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A135%3A2%29)
 
 ## Pertanyaan terbuka
 

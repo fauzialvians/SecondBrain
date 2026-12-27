@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +257,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive feminine proper noun → Paradise ; جار ومجرور`
   - Sumber: [QAC 41:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 36:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A55%3A3%29)
 
 ## Pertanyaan terbuka
 

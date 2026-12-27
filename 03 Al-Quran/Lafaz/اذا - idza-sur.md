@@ -7,6 +7,7 @@ meaning: "tiba-tiba"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فإذا هم بالساهرة - 79-14#Teks ayat|An-Nazi'at 79:14]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
   - Sumber: [QAC 67:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 36:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

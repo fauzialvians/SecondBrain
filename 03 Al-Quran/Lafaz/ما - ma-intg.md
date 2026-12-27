@@ -38,6 +38,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-25#Teks ayat|As-Saffat 37:25]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-92#Teks ayat|As-Saffat 37:92]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -409,6 +413,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
   - Sumber: [QAC 57:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-25#Teks ayat|As-Saffat 37:25]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 37:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 37:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-92#Teks ayat|As-Saffat 37:92]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: kenapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 37:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 37:154:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A154%3A1%29)
 
 ## Pertanyaan terbuka
 

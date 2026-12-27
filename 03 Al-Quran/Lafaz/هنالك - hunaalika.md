@@ -7,6 +7,7 @@ meaning: "di waktu itu"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 40:85:16](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A16%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: ada disana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 38:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A11%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أولئك الذين لعنهم - 47-23#Teks ayat|Muhammad 47:23]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أتخذناهم سخريا أم - 38-63#Teks ayat|Sad 38:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]
+  - Bentuk ayat: `وَالْأَبْصَارِ`
+  - Makna pada ayat: dan pandangan/ilmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 38:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أتخذناهم سخريا أم - 38-63#Teks ayat|Sad 38:63]]
+  - Bentuk ayat: `الْأَبْصَارُ`
+  - Makna pada ayat: penglihatan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 38:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A63%3A6%29)
 
 ## Pertanyaan terbuka
 

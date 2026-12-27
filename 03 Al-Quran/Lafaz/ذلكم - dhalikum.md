@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بما كنتم - 40-75#Teks ayat|Ghafir 40:75]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – 2nd person masculine plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
   - Sumber: [QAC 41:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 39:6:26](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A26%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: mereka meminta
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 38:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A51%3A3%29)
 
 ## Pertanyaan terbuka
 

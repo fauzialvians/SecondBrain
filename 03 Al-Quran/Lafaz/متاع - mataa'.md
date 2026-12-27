@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 40:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]
+  - Bentuk ayat: `وَمَتَاعًا`
+  - Makna pada ayat: dan kesenangan hidup
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 36:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A44%3A4%29)
 
 ## Pertanyaan terbuka
 

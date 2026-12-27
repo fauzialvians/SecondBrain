@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فكانت هباء منبثا - 56-6#Teks ayat|Al-Waqi'ah 56:6]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +111,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 40:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A2%29)
 
 ## Pertanyaan terbuka
 

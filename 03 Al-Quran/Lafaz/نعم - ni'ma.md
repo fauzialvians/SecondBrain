@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فقدرنا فنعم القادرون - 77-23#Teks ayat|Al-Mursalat 77:23]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والأرض فرشناها فنعم - 51-48#Teks ayat|Adh-Dhariyat 51:48]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,29 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 39:74:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A74%3A14%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]
+  - Bentuk ayat: `فَلَنِعْمَ`
+  - Makna pada ayat: maka sebaik-baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 37:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]
+  - Bentuk ayat: `نِعْمَ`
+  - Makna pada ayat: sebaik-baiknya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]
+  - Bentuk ayat: `نِّعْمَ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A11%29)
 
 ## Pertanyaan terbuka
 

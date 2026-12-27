@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "بُنَيّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بني|بني]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "anakku (panggilan sayang)"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+cssclasses:
+  - arabic-note
+---
+
+# بُنَيّ — bunayy
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بُنَيّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** anakku (panggilan sayang)
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بُنَيّ  
+**Transliterasi:** bunayy  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC; gloss yang tidak sesuai diganti dengan terjemahan Kemenag ayat terkait.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Bentuk tasghir; partikel panggilan `يَا` dan pronomina 1S dilepas.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]
+  - Bentuk ayat: `يَا بُنَيَّ`
+  - Makna pada ayat: wahai anakku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

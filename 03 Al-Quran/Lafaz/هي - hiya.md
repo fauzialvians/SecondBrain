@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +189,29 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 41:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]
+  - Bentuk ayat: `وَهِيَ`
+  - Makna pada ayat: padahal ia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 36:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A78%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/kebangkitan
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 37:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A2%29)
 
 ## Pertanyaan terbuka
 

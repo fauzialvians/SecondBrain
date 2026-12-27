@@ -48,6 +48,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +393,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 40:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

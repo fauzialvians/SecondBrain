@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berbeda-beda"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8#Teks ayat|Adh-Dhariyat 51:8]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 51:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]
+  - Bentuk ayat: `مُّخْتَلِفًا`
+  - Makna pada ayat: bermacam-macam
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 39:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A17%29)
 
 ## Pertanyaan terbuka
 

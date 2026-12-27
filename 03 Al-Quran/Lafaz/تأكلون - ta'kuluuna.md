@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فقربه إليهم قال - 51-27#Teks ayat|Adh-Dhariyat 51:27]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لكم فيها فاكهة - 43-73#Teks ayat|Az-Zukhruf 43:73]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فراغ إلى آلهتهم - 37-91#Teks ayat|As-Saffat 37:91]]
+  - Bentuk ayat: `تَأْكُلُونَ`
+  - Makna pada ayat: kamu makan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A91%3A6%29)
 
 ## Pertanyaan terbuka
 

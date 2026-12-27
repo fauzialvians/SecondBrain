@@ -1,0 +1,65 @@
+---
+type: quran-lexeme
+lemma: "إِسْحَاق"
+root: null
+part_of_speech: "nama khusus (QAC POS PN)"
+meaning: "Ishaq"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وبشرناه بإسحاق نبيا - 37-112#Teks ayat|As-Saffat 37:112]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِسْحَاق — ishaaq
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِسْحَاق
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">nama khusus (QAC POS PN)</span>
+> **Arti ringkas:** Ishaq
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِسْحَاق  
+**Transliterasi:** ishaaq  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وبشرناه بإسحاق نبيا - 37-112#Teks ayat|As-Saffat 37:112]]
+  - Bentuk ayat: `بِإِسْحَاقَ`
+  - Makna pada ayat: dengan Ishaq
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Isaac ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Isaac ; جار ومجرور`
+  - Sumber: [QAC 37:112:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A112%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]
+  - Bentuk ayat: `إِسْحَاقَ ۚ`
+  - Makna pada ayat: Ishaq
+  - Fungsi gramatikal: PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 37:113:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A113%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]
+  - Bentuk ayat: `وَإِسْحَاقَ`
+  - Makna pada ayat: dan Ishaq
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 38:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A45%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

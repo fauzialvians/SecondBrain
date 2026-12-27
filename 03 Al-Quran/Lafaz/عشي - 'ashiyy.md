@@ -7,6 +7,8 @@ meaning: "petang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/النار يعرضون عليها - 40-46#Teks ayat|Ghafir 40:46]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 40:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]
+  - Bentuk ayat: `بِالْعَشِيِّ`
+  - Makna pada ayat: diwaktu petang
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]
+  - Bentuk ayat: `بِالْعَشِيِّ`
+  - Makna pada ayat: pada waktu sore
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 38:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

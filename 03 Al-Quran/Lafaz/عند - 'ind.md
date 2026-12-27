@@ -47,6 +47,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وعندهم قاصرات الطرف - 37-48#Teks ayat|As-Saffat 37:48]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وإنهم عندنا لمن - 38-47#Teks ayat|Sad 38:47]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وعندهم قاصرات الطرف - 38-52#Teks ayat|Sad 38:52]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -410,6 +418,76 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 41:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وعندهم قاصرات الطرف - 37-48#Teks ayat|As-Saffat 37:48]]
+  - Bentuk ayat: `وَعِندَهُمْ`
+  - Makna pada ayat: dan di sisi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]
+  - Bentuk ayat: `عِندَنَا`
+  - Makna pada ayat: di sisi kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:168:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A168%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]
+  - Bentuk ayat: `عِندَهُمْ`
+  - Makna pada ayat: disisi mereka/mereka mempunyai
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]
+  - Bentuk ayat: `عِندَنَا`
+  - Makna pada ayat: disisi Kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]
+  - Bentuk ayat: `عِندَنَا`
+  - Makna pada ayat: disisi Kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وإنهم عندنا لمن - 38-47#Teks ayat|Sad 38:47]]
+  - Bentuk ayat: `عِندَنَا`
+  - Makna pada ayat: pada sisi Kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وعندهم قاصرات الطرف - 38-52#Teks ayat|Sad 38:52]]
+  - Bentuk ayat: `۞ وَعِندَهُمْ`
+  - Makna pada ayat: dan disisi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 38:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi/dihadapan
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 39:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A31%3A5%29)
 
 ## Pertanyaan terbuka
 

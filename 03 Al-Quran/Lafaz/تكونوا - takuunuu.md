@@ -7,6 +7,8 @@ meaning: "kalian menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولا تكونوا كالذين - 59-19#Teks ayat|Al-Hashr 59:19]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 40:67:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A19%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 36:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 37:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A29%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت قوم لوط - 54-33#Teks ayat|Al-Qamar 54:33]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +67,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
   - Sumber: [QAC 50:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]
+  - Bentuk ayat: `لُوطًا`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – accusative proper noun → Lut ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Lut ; اسم علم منصوب`
+  - Sumber: [QAC 37:133:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A133%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Lut
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 38:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A13%3A3%29)
 
 ## Pertanyaan terbuka
 

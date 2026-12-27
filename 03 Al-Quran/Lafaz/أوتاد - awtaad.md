@@ -7,6 +7,7 @@ meaning: "pancang/pasak"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/والجبال أوتادا - 78-7#Teks ayat|An-Naba 78:7]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وفرعون ذي الأوتاد - 89-10#Teks ayat|Al-Fajr 89:10]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 89:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]
+  - Bentuk ayat: `الْأَوْتَادِ`
+  - Makna pada ayat: bala tentara
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 38:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -39,6 +39,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ جاء ربه - 37-84#Teks ayat|As-Saffat 37:84]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ نجيناه وأهله - 37-134#Teks ayat|As-Saffat 37:134]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -321,6 +332,83 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 41:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ جاء ربه - 37-84#Teks ayat|As-Saffat 37:84]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لقومه - 37-124#Teks ayat|As-Saffat 37:124]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:124:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A124%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ نجيناه وأهله - 37-134#Teks ayat|As-Saffat 37:134]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:134:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A134%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 37:140:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A140%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وهل أتاك نبأ - 38-21#Teks ayat|Sad 38:21]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 38:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A1%29)
 
 ## Pertanyaan terbuka
 

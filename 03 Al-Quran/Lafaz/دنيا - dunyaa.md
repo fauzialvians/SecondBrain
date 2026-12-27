@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/نحن أولياؤكم في - 41-31#Teks ayat|Fussilat 41:31]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +223,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 41:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 37:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 39:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 39:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A26%3A6%29)
 
 ## Pertanyaan terbuka
 

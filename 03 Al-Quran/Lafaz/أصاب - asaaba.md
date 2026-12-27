@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين إذا أصابهم - 42-39#Teks ayat|Ash-Shuraa 42:39]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]
+  - Bentuk ayat: `أَصَابَ`
+  - Makna pada ayat: ia tuju/kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A36%3A8%29)
 
 ## Pertanyaan terbuka
 

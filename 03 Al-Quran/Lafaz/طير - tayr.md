@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/وأرسل عليهم طيرا - 105-3#Teks ayat|Al-Fil 105:3]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولحم طير مما - 56-21#Teks ayat|Al-Waqi'ah 56:21]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/والطير محشورة كل - 38-19#Teks ayat|Sad 38:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 56:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/والطير محشورة كل - 38-19#Teks ayat|Sad 38:19]]
+  - Bentuk ayat: `وَالطَّيْرَ`
+  - Makna pada ayat: dan burung-burung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Bird ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Bird ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A19%3A1%29)
 
 ## Pertanyaan terbuka
 

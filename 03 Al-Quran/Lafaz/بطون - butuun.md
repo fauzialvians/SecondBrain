@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فمالئون منها البطون - 56-53#Teks ayat|Al-Waqi'ah 56:53]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 44:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]
+  - Bentuk ayat: `الْبُطُونَ`
+  - Makna pada ayat: perut-perut
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]
+  - Bentuk ayat: `بُطُونِ`
+  - Makna pada ayat: perut
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 39:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -72,6 +72,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فانظر كيف كان - 37-73#Teks ayat|As-Saffat 37:73]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فساهم فكان من - 37-141#Teks ayat|As-Saffat 37:141]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فلولا أنه كان - 37-143#Teks ayat|As-Saffat 37:143]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -612,6 +621,71 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 40:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 36:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A70%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قال قائل منهم - 37-51#Teks ayat|As-Saffat 37:51]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فانظر كيف كان - 37-73#Teks ayat|As-Saffat 37:73]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فساهم فكان من - 37-141#Teks ayat|As-Saffat 37:141]]
+  - Bentuk ayat: `فَكَانَ`
+  - Makna pada ayat: lalu adalah dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 37:141:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A141%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فلولا أنه كان - 37-143#Teks ayat|As-Saffat 37:143]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 37:143:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A143%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 38:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 38:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 39:8:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A16%29)
 
 ## Pertanyaan terbuka
 

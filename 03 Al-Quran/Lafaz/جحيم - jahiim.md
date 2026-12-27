@@ -19,6 +19,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/خذوه فاعتلوه إلى - 44-47#Teks ayat|Ad-Dukhan 44:47]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا من هو - 37-163#Teks ayat|As-Saffat 37:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +167,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 40:7:27](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A7%3A27%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: jahim/neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka yang menyala-nyala
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka yang menyala
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: api yang menyala
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا من هو - 37-163#Teks ayat|As-Saffat 37:163]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka yang menyala
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 37:163:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A163%3A5%29)
 
 ## Pertanyaan terbuka
 

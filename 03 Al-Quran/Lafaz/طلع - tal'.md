@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mayang"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/والنخل باسقات لها - 50-10#Teks ayat|Qaf 50:10]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 50:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]
+  - Bentuk ayat: `طَلْعُهَا`
+  - Makna pada ayat: dahannya/buahnya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A65%3A1%29)
 
 ## Pertanyaan terbuka
 

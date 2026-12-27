@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bertakwa"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ونجينا الذين آمنوا - 41-18#Teks ayat|Fussilat 41:18]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]
+  - Bentuk ayat: `يَتَّقُونَ`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

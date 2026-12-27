@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suluh api yang menyala"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا من خطف - 37-10#Teks ayat|As-Saffat 37:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 72:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا من خطف - 37-10#Teks ayat|As-Saffat 37:10]]
+  - Bentuk ayat: `شِهَابٌ`
+  - Makna pada ayat: nyala api
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 37:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

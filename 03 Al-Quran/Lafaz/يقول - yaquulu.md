@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/يقول أإنك لمن - 37-52#Teks ayat|As-Saffat 37:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 40:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/يقول أإنك لمن - 37-52#Teks ayat|As-Saffat 37:52]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: (teman itu) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 37:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A52%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]"
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]"
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 99:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]
+  - Bentuk ayat: `يَرَ`
+  - Makna pada ayat: memperhatikan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 36:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A77%3A2%29)
 
 ## Pertanyaan terbuka
 

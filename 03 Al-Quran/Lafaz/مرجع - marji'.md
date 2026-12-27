@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "مَرْجِع"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tempat kembali"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَرْجِع — marji'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَرْجِع
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tempat kembali
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَرْجِع  
+**Transliterasi:** marji'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ثم إن مرجعهم - 37-68#Teks ayat|As-Saffat 37:68]]
+  - Bentuk ayat: `مَرْجِعَهُمْ`
+  - Makna pada ayat: kembali mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 37:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `مَّرْجِعُكُمْ`
+  - Makna pada ayat: tempat kembalimu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 39:7:23](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A23%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رجع|رجع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

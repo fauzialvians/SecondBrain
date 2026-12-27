@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang paling rendah/hina"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأرادوا به كيدا - 37-98#Teks ayat|As-Saffat 37:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 41:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A16%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأرادوا به كيدا - 37-98#Teks ayat|As-Saffat 37:98]]
+  - Bentuk ayat: `الْأَسْفَلِينَ`
+  - Makna pada ayat: orang-orang yang hina
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 37:98:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A98%3A5%29)
 
 ## Pertanyaan terbuka
 

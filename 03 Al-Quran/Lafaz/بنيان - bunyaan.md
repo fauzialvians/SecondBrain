@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bangunan"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 61:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]
+  - Bentuk ayat: `بُنْيَانًا`
+  - Makna pada ayat: suatu bangunan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 37:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A97%3A4%29)
 
 ## Pertanyaan terbuka
 

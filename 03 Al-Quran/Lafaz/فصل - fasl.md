@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم الفصل - 77-38#Teks ayat|Al-Mursalat 77:38]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/هذا يوم الفصل - 37-21#Teks ayat|As-Saffat 37:21]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 44:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/هذا يوم الفصل - 37-21#Teks ayat|As-Saffat 37:21]]
+  - Bentuk ayat: `الْفَصْلِ`
+  - Makna pada ayat: pemisah/keputusan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 37:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]
+  - Bentuk ayat: `وَفَصْلَ`
+  - Makna pada ayat: dan memutus
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A20%3A5%29)
 
 ## Pertanyaan terbuka
 

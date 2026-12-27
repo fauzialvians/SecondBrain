@@ -30,6 +30,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-26#Teks ayat|Fussilat 41:26]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -260,6 +264,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 41:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]
+  - Bentuk ayat: `وَقُرْآنٌ`
+  - Makna pada ayat: dan bacaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 36:69:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A69%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]
+  - Bentuk ayat: `وَالْقُرْآنِ`
+  - Makna pada ayat: demi Al Quran
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; PN – genitive masculine proper noun → Quran ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
+  - Sumber: [QAC 38:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 39:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 39:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bintang-bintang"
 occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا الكواكب انتثرت - 82-2#Teks ayat|Al-Infitar 82:2]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun → Star ; اسم مرفوع`
   - Sumber: [QAC 82:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]
+  - Bentuk ayat: `الْكَوَاكِبِ`
+  - Makna pada ayat: bintang-bintang
+  - Fungsi gramatikal: N – genitive masculine plural noun → Star ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Star ; اسم مجرور`
+  - Sumber: [QAC 37:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A6%3A6%29)
 
 ## Pertanyaan terbuka
 

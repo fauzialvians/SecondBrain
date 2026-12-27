@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الشمس والقمر بحسبان - 55-5#Teks ayat|Ar-Rahman 55:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +115,30 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور`
   - Sumber: [QAC 41:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]
+  - Bentuk ayat: `وَالشَّمْسُ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]
+  - Bentuk ayat: `الشَّمْسُ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – nominative feminine noun → Sun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Sun ; اسم مرفوع`
+  - Sumber: [QAC 36:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]
+  - Bentuk ayat: `الشَّمْسَ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – accusative feminine noun → Sun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
+  - Sumber: [QAC 39:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A5%3A14%29)
 
 ## Pertanyaan terbuka
 

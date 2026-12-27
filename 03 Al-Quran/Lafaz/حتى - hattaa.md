@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +163,34 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 43:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 37:174:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A174%3A3%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 37:178:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A178%3A3%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 38:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

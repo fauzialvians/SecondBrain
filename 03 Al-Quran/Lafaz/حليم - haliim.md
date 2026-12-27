@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Maha Penyantun"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إن تقرضوا الله - 64-17#Teks ayat|At-Taghabun 64:17]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فبشرناه بغلام حليم - 37-101#Teks ayat|As-Saffat 37:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 64:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فبشرناه بغلام حليم - 37-101#Teks ayat|As-Saffat 37:101]]
+  - Bentuk ayat: `حَلِيمٍ`
+  - Makna pada ayat: penyantun/berbudi
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 37:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A101%3A3%29)
 
 ## Pertanyaan terbuka
 

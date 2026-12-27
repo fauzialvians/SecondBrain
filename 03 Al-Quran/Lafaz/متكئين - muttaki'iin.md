@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على فرش - 55-54#Teks ayat|Ar-Rahman 55:54]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على رفرف - 55-76#Teks ayat|Ar-Rahman 55:76]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/متكئين عليها متقابلين - 56-16#Teks ayat|Al-Waqi'ah 56:16]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
   - Sumber: [QAC 56:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]
+  - Bentuk ayat: `مُتَّكِئُونَ`
+  - Makna pada ayat: mereka bersandar
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 36:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]
+  - Bentuk ayat: `مُتَّكِئِينَ`
+  - Makna pada ayat: mereka bersandar
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 38:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A51%3A1%29)
 
 ## Pertanyaan terbuka
 

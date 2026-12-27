@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami memandang"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/ونراه قريبا - 70-7#Teks ayat|Al-Ma'arij 70:7]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 70:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]
+  - Bentuk ayat: `نَرَىٰ`
+  - Makna pada ayat: kami melihat
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 38:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A62%3A5%29)
 
 ## Pertanyaan terbuka
 

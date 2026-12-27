@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka sifatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان الله عما - 37-159#Teks ayat|As-Saffat 37:159]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A82%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سبحان الله عما - 37-159#Teks ayat|As-Saffat 37:159]]
+  - Bentuk ayat: `يَصِفُونَ`
+  - Makna pada ayat: mereka sifatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:159:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A159%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]
+  - Bentuk ayat: `يَصِفُونَ`
+  - Makna pada ayat: mereka sifatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:180:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A180%3A6%29)
 
 ## Pertanyaan terbuka
 

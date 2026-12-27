@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +75,21 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 57:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 38:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]
+  - Bentuk ayat: `وَذَا`
+  - Makna pada ayat: dan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun → Dhul Kifl ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun → Dhul Kifl ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 38:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A48%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءتهم رسلهم - 40-83#Teks ayat|Ghafir 40:83]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +264,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 41:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إن كل إلا - 38-14#Teks ayat|Sad 38:14]]
+  - Bentuk ayat: `الرُّسُلَ`
+  - Makna pada ayat: Rasul-rasul
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 38:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A14%3A5%29)
 
 ## Pertanyaan terbuka
 

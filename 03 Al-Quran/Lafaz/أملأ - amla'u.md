@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "أَمْلَأُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ملأ|ملأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Aku penuhi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمْلَأُ — amla'u
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمْلَأُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملأ|ملأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Aku penuhi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمْلَأُ  
+**Transliterasi:** amla'u  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملأ|ملأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Lam dan nun taukid dilepas, mengikuti pola catatan [[03 Al-Quran/Lafaz/ترون - tarawna]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]
+  - Bentuk ayat: `لَأَمْلَأَنَّ`
+  - Makna pada ayat: sungguh akan Aku penuhi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 38:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A85%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ملأ|ملأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

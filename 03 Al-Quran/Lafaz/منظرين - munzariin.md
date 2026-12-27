@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang diberi tangguh"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فما بكت عليهم - 44-29#Teks ayat|Ad-Dukhan 44:29]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 44:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]
+  - Bentuk ayat: `الْمُنظَرِينَ`
+  - Makna pada ayat: orang-orang yang diberi tangguh
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 38:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A80%3A4%29)
 
 ## Pertanyaan terbuka
 

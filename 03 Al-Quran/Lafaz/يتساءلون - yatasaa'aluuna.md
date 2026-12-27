@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/عم يتساءلون - 78-1#Teks ayat|An-Naba 78:1]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/في جنات يتساءلون - 74-40#Teks ayat|Al-Muddaththir 74:40]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وأقبل بعضهم على - 52-25#Teks ayat|At-Tur 52:25]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وأقبل بعضهم على - 37-27#Teks ayat|As-Saffat 37:27]]
+  - Bentuk ayat: `يَتَسَاءَلُونَ`
+  - Makna pada ayat: mereka bertanya-tanya
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فأقبل بعضهم على - 37-50#Teks ayat|As-Saffat 37:50]]
+  - Bentuk ayat: `يَتَسَاءَلُونَ`
+  - Makna pada ayat: mereka bertanya-tanya
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 37:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A50%3A5%29)
 
 ## Pertanyaan terbuka
 

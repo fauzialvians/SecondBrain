@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين كذبوا بالكتاب - 40-70#Teks ayat|Ghafir 40:70]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فكذبوه فإنهم لمحضرون - 37-127#Teks ayat|As-Saffat 37:127]]
+  - Bentuk ayat: `فَكَذَّبُوهُ`
+  - Makna pada ayat: maka mereka mendustakannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 37:127:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A127%3A1%29)
 
 ## Pertanyaan terbuka
 

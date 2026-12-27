@@ -7,6 +7,7 @@ meaning: "melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/أتواصوا به بل - 51-53#Teks ayat|Adh-Dhariyat 51:53]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم تأمرهم أحلامهم - 52-32#Teks ayat|At-Tur 52:32]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine plural active participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine plural active participle ; صفة مرفوعة`
   - Sumber: [QAC 52:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]
+  - Bentuk ayat: `طَاغِينَ`
+  - Makna pada ayat: durhaka
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 37:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A30%3A10%29)
 
 ## Pertanyaan terbuka
 

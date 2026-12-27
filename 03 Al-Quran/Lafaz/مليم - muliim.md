@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seorang tercela"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40#Teks ayat|Adh-Dhariyat 51:40]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فالتقمه الحوت وهو - 37-142#Teks ayat|As-Saffat 37:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 51:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فالتقمه الحوت وهو - 37-142#Teks ayat|As-Saffat 37:142]]
+  - Bentuk ayat: `مُلِيمٌ`
+  - Makna pada ayat: tercela
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 37:142:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A142%3A4%29)
 
 ## Pertanyaan terbuka
 

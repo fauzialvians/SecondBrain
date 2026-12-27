@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 40:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]
+  - Bentuk ayat: `تُرَابًا`
+  - Makna pada ayat: debu/tanah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 37:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-53#Teks ayat|As-Saffat 37:53]]
+  - Bentuk ayat: `تُرَابًا`
+  - Makna pada ayat: debu/tanah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 37:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A53%3A4%29)
 
 ## Pertanyaan terbuka
 

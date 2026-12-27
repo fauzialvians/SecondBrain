@@ -7,6 +7,7 @@ meaning: "pohon"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والنجم والشجر يسجدان - 55-6#Teks ayat|Ar-Rahman 55:6]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لآكلون من شجر - 56-52#Teks ayat|Al-Waqi'ah 56:52]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Tree ; اسم مجرور`
   - Sumber: [QAC 56:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]
+  - Bentuk ayat: `الشَّجَرِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive masculine noun → Tree ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 36:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A80%3A5%29)
 
 ## Pertanyaan terbuka
 

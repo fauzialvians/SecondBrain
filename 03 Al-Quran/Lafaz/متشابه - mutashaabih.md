@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُتَشَابِه"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شبه|شبه]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "serupa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُتَشَابِه — mutashaabih
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُتَشَابِه
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شبه|شبه]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** serupa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُتَشَابِه  
+**Transliterasi:** mutashaabih  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شبه|شبه]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]
+  - Bentuk ayat: `مُّتَشَابِهًا`
+  - Makna pada ayat: serupa
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VI) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VI) active participle ; اسم منصوب`
+  - Sumber: [QAC 39:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شبه|شبه]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

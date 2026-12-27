@@ -41,6 +41,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بل عجبت ويسخرون - 37-12#Teks ayat|As-Saffat 37:12]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بل هم اليوم - 37-26#Teks ayat|As-Saffat 37:26]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -328,6 +337,76 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 40:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بل عجبت ويسخرون - 37-12#Teks ayat|As-Saffat 37:12]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 37:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بل هم اليوم - 37-26#Teks ayat|As-Saffat 37:26]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 37:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/قالوا بل لم - 37-29#Teks ayat|As-Saffat 37:29]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 37:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 37:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 37:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 38:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 38:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 38:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 38:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 39:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A16%29)
 
 ## Pertanyaan terbuka
 

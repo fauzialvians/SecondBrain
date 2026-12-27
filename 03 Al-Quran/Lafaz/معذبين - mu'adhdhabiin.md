@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مُعَذَّبِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang disiksa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُعَذَّبِين — mu'adhdhabiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُعَذَّبِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang disiksa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُعَذَّبِين  
+**Transliterasi:** mu'adhdhabiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]
+  - Bentuk ayat: `بِمُعَذَّبِينَ`
+  - Makna pada ayat: dengan orang yang disiksa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form II) passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form II) passive participle ; جار ومجرور`
+  - Sumber: [QAC 37:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A59%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

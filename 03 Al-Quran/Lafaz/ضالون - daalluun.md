@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا رأوهم قالوا - 83-32#Teks ayat|Al-Mutaffifin 83:32]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فلما رأوها قالوا - 68-26#Teks ayat|Al-Qalam 68:26]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثم إنكم أيها - 56-51#Teks ayat|Al-Waqi'ah 56:51]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 56:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]
+  - Bentuk ayat: `ضَالِّينَ`
+  - Makna pada ayat: sesat
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 37:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A69%3A4%29)
 
 ## Pertanyaan terbuka
 

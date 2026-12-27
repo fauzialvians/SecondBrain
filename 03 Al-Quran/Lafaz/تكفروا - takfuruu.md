@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَكْفُرُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu ingkar/kafir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَكْفُرُوا — takfuruu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَكْفُرُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu ingkar/kafir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَكْفُرُوا  
+**Transliterasi:** takfuruu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `تَكْفُرُوا`
+  - Makna pada ayat: kamu ingkar/kafir
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 39:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

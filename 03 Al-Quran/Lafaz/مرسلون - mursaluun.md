@@ -6,6 +6,13 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para utusan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31#Teks ayat|Adh-Dhariyat 51:31]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن إلياس لمن - 37-123#Teks ayat|As-Saffat 37:123]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن يونس لمن - 37-139#Teks ayat|As-Saffat 37:139]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +48,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
   - Sumber: [QAC 51:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]
+  - Bentuk ayat: `الْمُرْسَلُونَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 36:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/بل جاء بالحق - 37-37#Teks ayat|As-Saffat 37:37]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 37:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن إلياس لمن - 37-123#Teks ayat|As-Saffat 37:123]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 37:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A123%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن لوطا لمن - 37-133#Teks ayat|As-Saffat 37:133]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 37:133:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A133%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وإن يونس لمن - 37-139#Teks ayat|As-Saffat 37:139]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 37:139:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A139%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) passive participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 37:171:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A171%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وسلام على المرسلين - 37-181#Teks ayat|As-Saffat 37:181]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 37:181:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A181%3A3%29)
 
 ## Pertanyaan terbuka
 

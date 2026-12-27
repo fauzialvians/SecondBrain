@@ -10,6 +10,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فآمنوا فمتعناهم إلى - 37-148#Teks ayat|As-Saffat 37:148]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +80,53 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 39:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إلا رحمة منا - 36-44#Teks ayat|Ya-Sin 36:44]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: suatu waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فآمنوا فمتعناهم إلى - 37-148#Teks ayat|As-Saffat 37:148]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: waktu yang tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:148:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A148%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: waktu tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:174:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A174%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: waktu tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:178:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A178%3A4%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 38:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 38:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A88%3A4%29)
 
 ## Pertanyaan terbuka
 

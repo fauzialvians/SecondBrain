@@ -7,6 +7,7 @@ meaning: "kubur"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم يخرجون من - 70-43#Teks ayat|Al-Ma'arij 70:43]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 54:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/ونفخ في الصور - 36-51#Teks ayat|Ya-Sin 36:51]]
+  - Bentuk ayat: `الْأَجْدَاثِ`
+  - Makna pada ayat: kubur
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 36:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A51%3A7%29)
 
 ## Pertanyaan terbuka
 

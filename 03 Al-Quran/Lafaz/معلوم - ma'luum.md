@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين في أموالهم - 70-24#Teks ayat|Al-Ma'arij 70:24]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إلى قدر معلوم - 77-22#Teks ayat|Al-Mursalat 77:22]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وما منا إلا - 37-164#Teks ayat|As-Saffat 37:164]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/إلى يوم الوقت - 38-81#Teks ayat|Sad 38:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 56:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]
+  - Bentuk ayat: `مَّعْلُومٌ`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 37:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وما منا إلا - 37-164#Teks ayat|As-Saffat 37:164]]
+  - Bentuk ayat: `مَّعْلُومٌ`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 37:164:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A164%3A6%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/إلى يوم الوقت - 38-81#Teks ayat|Sad 38:81]]
+  - Bentuk ayat: `الْمَعْلُومِ`
+  - Makna pada ayat: tertentu/ditentukan
+  - Fungsi gramatikal: N – genitive masculine passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
+  - Sumber: [QAC 38:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A81%3A4%29)
 
 ## Pertanyaan terbuka
 

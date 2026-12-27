@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يوم يتذكر الإنسان - 79-35#Teks ayat|An-Nazi'at 79:35]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +57,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 40:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A13%3A11%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]
+  - Bentuk ayat: `وَلِيَتَذَكَّرَ`
+  - Makna pada ayat: dan supaya mendapat pelajaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 38:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]
+  - Bentuk ayat: `يَتَذَكَّرُ`
+  - Makna pada ayat: mengambil pelajaran
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 39:9:22](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A22%29)
 
 ## Pertanyaan terbuka
 

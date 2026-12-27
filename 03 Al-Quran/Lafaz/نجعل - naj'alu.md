@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]"
+  - "[[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,20 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع`
   - Sumber: [QAC 68:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]
+  - Bentuk ayat: `نَجْعَلُ`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 38:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]
+  - Bentuk ayat: `نَجْعَلُ`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 38:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فإذا النجوم طمست - 77-8#Teks ayat|Al-Mursalat 77:8]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/ومن الليل فسبحه - 52-49#Teks ayat|At-Tur 52:49]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/۞ فلا أقسم بمواقع - 56-75#Teks ayat|Al-Waqi'ah 56:75]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Star ; اسم مجرور`
   - Sumber: [QAC 56:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]
+  - Bentuk ayat: `النُّجُومِ`
+  - Makna pada ayat: bintang-bintang
+  - Fungsi gramatikal: N – genitive masculine plural noun → Star ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Star ; اسم مجرور`
+  - Sumber: [QAC 37:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A88%3A4%29)
 
 ## Pertanyaan terbuka
 

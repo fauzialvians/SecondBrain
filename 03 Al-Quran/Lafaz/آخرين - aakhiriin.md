@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وثلة من الآخرين - 56-40#Teks ayat|Al-Waqi'ah 56:40]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فجعلناهم سلفا ومثلا - 43-56#Teks ayat|Az-Zukhruf 43:56]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-78#Teks ayat|As-Saffat 37:78]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-108#Teks ayat|As-Saffat 37:108]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليهما في - 37-119#Teks ayat|As-Saffat 37:119]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-129#Teks ayat|As-Saffat 37:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +81,38 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 43:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-78#Teks ayat|As-Saffat 37:78]]
+  - Bentuk ayat: `الْآخِرِينَ`
+  - Makna pada ayat: orang-orang yang kemudian
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-108#Teks ayat|As-Saffat 37:108]]
+  - Bentuk ayat: `الْآخِرِينَ`
+  - Makna pada ayat: orang-orang yang kemudian
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A108%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليهما في - 37-119#Teks ayat|As-Saffat 37:119]]
+  - Bentuk ayat: `الْآخِرِينَ`
+  - Makna pada ayat: orang-orang kemudian
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A119%3A4%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-129#Teks ayat|As-Saffat 37:129]]
+  - Bentuk ayat: `الْآخِرِينَ`
+  - Makna pada ayat: orang-orang yang kemudian
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 37:129:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A129%3A4%29)
 
 ## Pertanyaan terbuka
 

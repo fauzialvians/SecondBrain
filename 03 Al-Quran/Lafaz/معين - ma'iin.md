@@ -7,6 +7,7 @@ meaning: "mata air/mengalir"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بأكواب وأباريق وكأس - 56-18#Teks ayat|Al-Waqi'ah 56:18]]"
+  - "[[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 56:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]
+  - Bentuk ayat: `مَّعِينٍ`
+  - Makna pada ayat: mata air
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 37:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

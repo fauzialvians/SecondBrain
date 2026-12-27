@@ -7,6 +7,7 @@ meaning: "ridha"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/ولسوف يرضى - 92-21#Teks ayat|Al-Layl 92:21]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 53:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A18%29)
+
+- [[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]
+  - Bentuk ayat: `يَرْضَىٰ`
+  - Makna pada ayat: ridha/menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 39:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

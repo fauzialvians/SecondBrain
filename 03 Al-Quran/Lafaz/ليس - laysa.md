@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ويوم القيامة ترى - 39-60#Teks ayat|Az-Zumar 39:60]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 40:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]
+  - Bentuk ayat: `أَوَلَيْسَ`
+  - Makna pada ayat: ataukah bukan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو زائدة ; فعل ماض من اخوات «كان»
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو زائدة ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 36:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A81%3A1%29)
 
 ## Pertanyaan terbuka
 
