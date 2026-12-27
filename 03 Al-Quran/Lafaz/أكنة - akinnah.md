@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tutupan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا قلوبنا في - 41-5#Teks ayat|Fussilat 41:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]
+  - Bentuk ayat: `أَكِنَّةً`
+  - Makna pada ayat: tutup
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]
+  - Bentuk ayat: `أَكِنَّةً`
+  - Makna pada ayat: tutup
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A17%29)
 
 ## Pertanyaan terbuka
 

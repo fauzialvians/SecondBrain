@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "alangkah tajam pendengaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 19:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `وَأَسْمِعْ ۚ`
+  - Makna pada ayat: dan alangkah tajam pendengaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 18:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A12%29)
 
 ## Pertanyaan terbuka
 

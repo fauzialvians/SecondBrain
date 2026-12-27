@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `ثِيَابًا`
+  - Makna pada ayat: pakaian
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A16%29)
 
 ## Pertanyaan terbuka
 

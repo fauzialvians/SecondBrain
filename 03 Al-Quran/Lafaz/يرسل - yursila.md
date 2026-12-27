@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +84,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 27:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]
+  - Bentuk ayat: `يُرْسِلَ`
+  - Makna pada ayat: Dia mengirimkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]
+  - Bentuk ayat: `فَيُرْسِلَ`
+  - Makna pada ayat: maka/lalu Dia mengirimkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]
+  - Bentuk ayat: `وَيُرْسِلَ`
+  - Makna pada ayat: dan Dia akan mengirimkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A40%3A8%29)
 
 ## Pertanyaan terbuka
 

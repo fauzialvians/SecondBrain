@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia sampai"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 48:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `يَبْلُغَنَّ`
+  - Makna pada ayat: telah sampai
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 17:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]
+  - Bentuk ayat: `يَبْلُغَ`
+  - Makna pada ayat: ia sampai
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A34%3A10%29)
 
 ## Pertanyaan terbuka
 

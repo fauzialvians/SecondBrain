@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسبقونه بالقول - 21-27#Teks ayat|Al-Anbiya 21:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +214,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: (mereka) mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: (mereka) mengerjakan/beramal
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A2%3A10%29)
 
 ## Pertanyaan terbuka
 

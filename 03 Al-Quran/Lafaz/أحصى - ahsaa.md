@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لقد أحصاهم وعدهم - 19-94#Teks ayat|Maryam 19:94]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 19:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `أَحْصَاهَا ۚ`
+  - Makna pada ayat: menghitungnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:49:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A19%29)
 
 ## Pertanyaan terbuka
 

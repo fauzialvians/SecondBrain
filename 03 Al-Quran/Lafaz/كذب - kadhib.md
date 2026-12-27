@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-38#Teks ayat|Al-Mu'minun 23:38]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]
+  - Bentuk ayat: `كَذِبًا`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `كَذِبًا`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A18%29)
 
 ## Pertanyaan terbuka
 

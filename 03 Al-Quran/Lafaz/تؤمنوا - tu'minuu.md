@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `تُؤْمِنُوا ۚ`
+  - Makna pada ayat: kamu beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A6%29)
 
 ## Pertanyaan terbuka
 

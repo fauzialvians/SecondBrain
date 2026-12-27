@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأذن في الناس - 22-27#Teks ayat|Al-Hajj 22:27]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `يَأْتُوا`
+  - Makna pada ayat: mendatangkan/membuat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A8%29)
 
 ## Pertanyaan terbuka
 

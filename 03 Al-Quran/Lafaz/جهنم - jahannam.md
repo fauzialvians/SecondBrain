@@ -46,6 +46,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ونسوق المجرمين إلى - 19-86#Teks ayat|Maryam 19:86]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/عسى ربكم أن - 17-8#Teks ayat|Al-Isra 17:8]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -364,6 +369,41 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Hell ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → Hell ; اسم علم منصوب`
   - Sumber: [QAC 20:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/عسى ربكم أن - 17-8#Teks ayat|Al-Isra 17:8]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `جَهَنَّمُ ۖ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 17:97:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A23%29)
 
 ## Pertanyaan terbuka
 

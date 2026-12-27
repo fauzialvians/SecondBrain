@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +123,36 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 21:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]
+  - Bentuk ayat: `كَفَىٰ`
+  - Makna pada ayat: cukuplah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]
+  - Bentuk ayat: `وَكَفَىٰ`
+  - Makna pada ayat: dan cukuplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]
+  - Bentuk ayat: `وَكَفَىٰ`
+  - Makna pada ayat: dan cukuplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `كَفَىٰ`
+  - Makna pada ayat: cukuplah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A2%29)
 
 ## Pertanyaan terbuka
 

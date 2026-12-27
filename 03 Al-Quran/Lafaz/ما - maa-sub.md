@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا بلغ الأطفال - 24-59#Teks ayat|An-Nur 24:59]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +214,38 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 21:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 17:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A7%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 17:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 17:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 18:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

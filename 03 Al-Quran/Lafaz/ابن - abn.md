@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +137,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]
+  - Bentuk ayat: `وَابْنَ`
+  - Makna pada ayat: dan orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A26%3A6%29)
 
 ## Pertanyaan terbuka
 

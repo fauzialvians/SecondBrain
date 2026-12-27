@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 39:23:29](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A29%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `يُضْلِلْ`
+  - Makna pada ayat: Dia menyesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 17:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `يُضْلِلْ`
+  - Makna pada ayat: Dia sesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:17:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A29%29)
 
 ## Pertanyaan terbuka
 

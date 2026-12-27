@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `أَسَاوِرَ`
+  - Makna pada ayat: gelang-gelang
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 18:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A12%29)
 
 ## Pertanyaan terbuka
 

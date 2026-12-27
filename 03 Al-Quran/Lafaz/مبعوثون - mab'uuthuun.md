@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هي إلا - 23-37#Teks ayat|Al-Mu'minun 23:37]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 23:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A82%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]
+  - Bentuk ayat: `لَمَبْعُوثُونَ`
+  - Makna pada ayat: pasti akan dibangkitkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 17:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]
+  - Bentuk ayat: `لَمَبْعُوثُونَ`
+  - Makna pada ayat: pasti dibangkitkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 17:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A12%29)
 
 ## Pertanyaan terbuka
 

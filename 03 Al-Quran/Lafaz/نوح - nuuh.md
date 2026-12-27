@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +199,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 19:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]
+  - Bentuk ayat: `نُوحٍ ۚ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 17:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]
+  - Bentuk ayat: `نُوحٍ ۗ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 17:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A7%29)
 
 ## Pertanyaan terbuka
 

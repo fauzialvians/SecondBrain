@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penat/lelah"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 35:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]
+  - Bentuk ayat: `نَصَبًا`
+  - Makna pada ayat: keletihan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A62%3A12%29)
 
 ## Pertanyaan terbuka
 

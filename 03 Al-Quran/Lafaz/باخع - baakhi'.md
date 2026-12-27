@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 26:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]
+  - Bentuk ayat: `بَاخِعٌ`
+  - Makna pada ayat: merusak/membunuh diri
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 18:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A6%3A2%29)
 
 ## Pertanyaan terbuka
 

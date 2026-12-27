@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/فقال لهم رسول - 91-13#Teks ayat|Ash-Shams 91:13]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun → Camel ; اسم مرفوع`
   - Sumber: [QAC 26:155:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A155%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `النَّاقَةَ`
+  - Makna pada ayat: unta betina
+  - Fungsi gramatikal: N – accusative feminine noun → Camel ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Camel ; اسم منصوب`
+  - Sumber: [QAC 17:59:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A13%29)
 
 ## Pertanyaan terbuka
 

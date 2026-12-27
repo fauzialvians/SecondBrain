@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sebenar-benar binasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 25:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]
+  - Bentuk ayat: `تَتْبِيرًا`
+  - Makna pada ayat: penguasaan sepenuhnya
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 17:7:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A7%3A23%29)
 
 ## Pertanyaan terbuka
 

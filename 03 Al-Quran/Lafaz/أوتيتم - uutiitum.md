@@ -7,6 +7,7 @@ meaning: "diberikan kepadamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 28:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `أُوتِيتُم`
+  - Makna pada ayat: kamu diberi
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 17:85:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A10%29)
 
 ## Pertanyaan terbuka
 

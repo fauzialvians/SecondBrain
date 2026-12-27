@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 18:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A109%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]
+  - Bentuk ayat: `لِكَلِمَاتِهِ`
+  - Makna pada ayat: bagi kalimat-kalimatNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A27%3A10%29)
 
 ## Pertanyaan terbuka
 

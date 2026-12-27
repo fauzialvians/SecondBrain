@@ -7,6 +7,7 @@ meaning: "jalan yang benar"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا إبراهيم - 21-51#Teks ayat|Al-Anbiya 21:51]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]
+  - Bentuk ayat: `رُشْدًا`
+  - Makna pada ayat: petunjuk/kebenaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A11%29)
 
 ## Pertanyaan terbuka
 

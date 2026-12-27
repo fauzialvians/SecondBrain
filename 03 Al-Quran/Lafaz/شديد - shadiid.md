@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -281,6 +284,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:2:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A22%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `شَدِيدٍ`
+  - Makna pada ayat: sangat/besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 17:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `شَدِيدًا ۚ`
+  - Makna pada ayat: sangat keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]
+  - Bentuk ayat: `شَدِيدًا`
+  - Makna pada ayat: sangat keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 18:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A2%3A4%29)
 
 ## Pertanyaan terbuka
 

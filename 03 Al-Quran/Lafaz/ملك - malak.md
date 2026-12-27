@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 25:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]
+  - Bentuk ayat: `مَلَكًا`
+  - Makna pada ayat: Malaikat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:95:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A95%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka menjawab"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]
+  - Bentuk ayat: `يَسْتَجِيبُوا`
+  - Makna pada ayat: (sekutu-sekutu) menjawab
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menggembirakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `وَيُبَشِّرُ`
+  - Makna pada ayat: dan memberi kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 17:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]
+  - Bentuk ayat: `وَيُبَشِّرَ`
+  - Makna pada ayat: dan ia memberi kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A2%3A7%29)
 
 ## Pertanyaan terbuka
 

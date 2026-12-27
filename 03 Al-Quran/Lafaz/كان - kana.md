@@ -199,6 +199,44 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن منكم إلا - 19-71#Teks ayat|Maryam 19:71]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويدع الإنسان بالشر - 17-11#Teks ayat|Al-Isra 17:11]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم الذي يزجي - 17-66#Teks ayat|Al-Isra 17:66]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -1783,6 +1821,281 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 20:129:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A129%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويدع الإنسان بالشر - 17-11#Teks ayat|Al-Isra 17:11]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A34%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:44:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A19%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A53%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم الذي يزجي - 17-66#Teks ayat|Al-Isra 17:66]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:66:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A66%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:67:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:83:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A83%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:88:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A95%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:100:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:28:28](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A28%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:45:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A10%29)
 
 ## Pertanyaan terbuka
 

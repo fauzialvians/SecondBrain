@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:81:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `وَرَزَقْنَاهُم`
+  - Makna pada ayat: dan Kami beri rezeki mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

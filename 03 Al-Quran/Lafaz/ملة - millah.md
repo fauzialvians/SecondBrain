@@ -7,6 +7,7 @@ meaning: "agama"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 22:78:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]
+  - Bentuk ayat: `مِلَّتِهِمْ`
+  - Makna pada ayat: agama mereka
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A20%3A9%29)
 
 ## Pertanyaan terbuka
 

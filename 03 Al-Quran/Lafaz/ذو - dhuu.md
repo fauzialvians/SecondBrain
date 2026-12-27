@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك لذو - 27-73#Teks ayat|An-Naml 27:73]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -251,6 +253,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine singular noun → Dhul Qarnayn ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine singular noun → Dhul Qarnayn ; اسم مجرور`
   - Sumber: [QAC 18:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang mempunyai
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 17:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 18:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A3%29)
 
 ## Pertanyaan terbuka
 

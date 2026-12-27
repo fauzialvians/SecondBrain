@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -342,6 +344,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 20:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `السَّاعَةَ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 18:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]
+  - Bentuk ayat: `السَّاعَةَ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 18:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A36%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "kamu mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 34:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]
+  - Bentuk ayat: `زَعَمْتُم`
+  - Makna pada ayat: kamu sangka/anggap
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `زَعَمْتُمْ`
+  - Makna pada ayat: kamu menyangka
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]
+  - Bentuk ayat: `زَعَمْتُمْ`
+  - Makna pada ayat: kamu sangka/katakan
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A52%3A6%29)
 
 ## Pertanyaan terbuka
 

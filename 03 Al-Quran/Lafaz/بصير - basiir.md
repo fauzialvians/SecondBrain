@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنك كنت بنا - 20-35#Teks ayat|Taha 20:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +279,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:125:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]
+  - Bentuk ayat: `الْبَصِيرُ`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 17:1:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A1%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]
+  - Bentuk ayat: `بَصِيرًا`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]
+  - Bentuk ayat: `بَصِيرًا`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `بَصِيرًا`
+  - Makna pada ayat: Maha Melihat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A11%29)
 
 ## Pertanyaan terbuka
 

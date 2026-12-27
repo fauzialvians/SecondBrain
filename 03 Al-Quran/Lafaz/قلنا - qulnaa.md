@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قلنا لا تخف - 20-68#Teks ayat|Taha 20:68]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +109,46 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:117:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A117%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]
+  - Bentuk ayat: `وَقُلْنَا`
+  - Makna pada ayat: dan Kami berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:104:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: kami telah mengatakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A14%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A2%29)
 
 ## Pertanyaan terbuka
 

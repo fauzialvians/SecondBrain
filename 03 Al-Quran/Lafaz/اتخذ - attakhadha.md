@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +142,37 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 19:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A88%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]
+  - Bentuk ayat: `وَاتَّخَذَ`
+  - Makna pada ayat: dan/sedang Dia mengambil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]
+  - Bentuk ayat: `اتَّخَذَ`
+  - Makna pada ayat: mengambil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]
+  - Bentuk ayat: `فَاتَّخَذَ`
+  - Makna pada ayat: lalu ia (ikan) mengambil
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]
+  - Bentuk ayat: `وَاتَّخَذَ`
+  - Makna pada ayat: dan (ikan itu) mengambil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:63:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A16%29)
 
 ## Pertanyaan terbuka
 

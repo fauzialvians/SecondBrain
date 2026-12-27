@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +276,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 20:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `بَيِّنَاتٍ ۖ`
+  - Makna pada ayat: yang jelas
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 17:101:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A6%29)
 
 ## Pertanyaan terbuka
 

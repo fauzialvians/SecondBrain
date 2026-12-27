@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang disaksikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وشاهد ومشهود - 85-3#Teks ayat|Al-Buruj 85:3]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite passive participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 85:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `مَشْهُودًا`
+  - Makna pada ayat: disaksikan
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A14%29)
 
 ## Pertanyaan terbuka
 

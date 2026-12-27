@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -314,6 +316,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 22:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `يَهْدِيَنِ`
+  - Makna pada ayat: memberi petunjuk kepadaku
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A12%29)
 
 ## Pertanyaan terbuka
 

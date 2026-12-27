@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 19:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `۞ وَقَضَىٰ`
+  - Makna pada ayat: dan menetapkan/memerintahkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A1%29)
 
 ## Pertanyaan terbuka
 

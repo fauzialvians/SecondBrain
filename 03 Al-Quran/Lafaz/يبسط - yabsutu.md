@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]
+  - Bentuk ayat: `يَبْسُطُ`
+  - Makna pada ayat: mengulurkan/melapangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

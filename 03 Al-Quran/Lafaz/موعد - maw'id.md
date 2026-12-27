@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا ما أخلفنا - 20-87#Teks ayat|Taha 20:87]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +93,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:97:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `مَّوْعِدًا`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:48:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `مَّوْعِدٌ`
+  - Makna pada ayat: perjanjian/waktu tertentu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 18:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]
+  - Bentuk ayat: `مَّوْعِدًا`
+  - Makna pada ayat: perjanjian/waktu tertentu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A59%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]
+  - Bentuk ayat: `كَفَرْتُمْ ۙ`
+  - Makna pada ayat: kekafiranmu
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:69:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A69%3A15%29)
 
 ## Pertanyaan terbuka
 

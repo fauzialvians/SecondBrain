@@ -95,6 +95,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -795,6 +797,20 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 20:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 18:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 18:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A12%29)
 
 ## Pertanyaan terbuka
 

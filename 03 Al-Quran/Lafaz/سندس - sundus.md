@@ -7,6 +7,7 @@ meaning: "sutera halus"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Silk ; اسم مجرور`
   - Sumber: [QAC 44:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `سُندُسٍ`
+  - Makna pada ayat: sutra halus
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Silk ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Silk ; اسم مجرور`
+  - Sumber: [QAC 18:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A19%29)
 
 ## Pertanyaan terbuka
 

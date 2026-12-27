@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أم حسب الذين - 29-4#Teks ayat|Al-Ankabut 29:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]"
   - "[[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 20:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]
+  - Bentuk ayat: `وَسَاءَ`
+  - Makna pada ayat: dan sangat buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 17:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A32%3A7%29)
 
 ## Pertanyaan terbuka
 

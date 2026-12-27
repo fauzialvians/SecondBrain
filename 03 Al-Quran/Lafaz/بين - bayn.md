@@ -125,6 +125,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -1372,6 +1381,102 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 20:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]
+  - Bentuk ayat: `بَيْنَكَ`
+  - Makna pada ayat: antara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]
+  - Bentuk ayat: `وَبَيْنَ`
+  - Makna pada ayat: dan antara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب`
+  - Sumber: [QAC 17:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]
+  - Bentuk ayat: `بَيْنَهُمْ ۚ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A53%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `بَيْنِي`
+  - Makna pada ayat: antara aku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `وَبَيْنَكُمْ ۚ`
+  - Makna pada ayat: dan antara kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 17:110:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A20%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `بَيْنَهُمْ ۚ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `بَيْنَهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]
+  - Bentuk ayat: `بَيْنَهُم`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]
+  - Bentuk ayat: `بَيْنِهِمَا`
+  - Makna pada ayat: antara keduanya (kedua lautan)
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 21:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]
+  - Bentuk ayat: `الضُّرِّ`
+  - Makna pada ayat: bahaya
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]
+  - Bentuk ayat: `الضُّرُّ`
+  - Makna pada ayat: bahaya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A3%29)
 
 ## Pertanyaan terbuka
 

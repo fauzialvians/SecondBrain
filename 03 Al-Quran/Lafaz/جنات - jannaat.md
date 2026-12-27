@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -406,6 +407,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
   - Sumber: [QAC 20:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
+  - Sumber: [QAC 18:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A3%29)
 
 ## Pertanyaan terbuka
 

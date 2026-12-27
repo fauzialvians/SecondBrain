@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih sedikit"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 72:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `أَقَلَّ`
+  - Makna pada ayat: lebih sedikit
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 18:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A16%29)
 
 ## Pertanyaan terbuka
 

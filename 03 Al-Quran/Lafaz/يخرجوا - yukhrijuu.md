@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mengusir/mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 60:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]
+  - Bentuk ayat: `لِيُخْرِجُوكَ`
+  - Makna pada ayat: untuk mengeluarkan/mengusir kamu
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A76%3A6%29)
 
 ## Pertanyaan terbuka
 

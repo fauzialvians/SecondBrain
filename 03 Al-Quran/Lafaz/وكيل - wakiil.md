@@ -13,6 +13,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بكم - 17-54#Teks ayat|Al-Isra 17:54]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +111,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: penolong/pelindung
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A2%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بكم - 17-54#Teks ayat|Al-Isra 17:54]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: penjaga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A54%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: pelindung/penjaga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A68%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:86:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A86%3A13%29)
 
 ## Pertanyaan terbuka
 

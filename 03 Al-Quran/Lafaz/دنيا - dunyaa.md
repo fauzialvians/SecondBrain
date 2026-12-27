@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين ضل سعيهم - 18-104#Teks ayat|Al-Kahf 18:104]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -481,6 +484,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 20:131:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 18:28:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 18:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 18:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A5%29)
 
 ## Pertanyaan terbuka
 

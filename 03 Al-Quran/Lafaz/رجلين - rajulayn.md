@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua orang laki-laki"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 28:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `رَّجُلَيْنِ`
+  - Makna pada ayat: dua orang laki-laki
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 18:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

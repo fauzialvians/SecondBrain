@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم ألربك البنات - 37-149#Teks ayat|As-Saffat 37:149]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يوم لا ينفع - 26-88#Teks ayat|Ash-Shu'ara 26:88]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 26:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]
+  - Bentuk ayat: `وَالْبَنُونَ`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 18:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A2%29)
 
 ## Pertanyaan terbuka
 

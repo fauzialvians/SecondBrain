@@ -44,6 +44,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضنا جهنم يومئذ - 18-100#Teks ayat|Al-Kahf 18:100]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/عسى ربكم أن - 17-8#Teks ayat|Al-Isra 17:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -388,6 +389,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 19:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/عسى ربكم أن - 17-8#Teks ayat|Al-Isra 17:8]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: bagi orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 17:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A8%3A10%29)
 
 ## Pertanyaan terbuka
 

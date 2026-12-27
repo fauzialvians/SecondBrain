@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +119,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 20:123:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `وَاتَّبَعَ`
+  - Makna pada ayat: dan dia mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:28:26](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A26%29)
 
 ## Pertanyaan terbuka
 

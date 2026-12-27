@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: (mereka) seru
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: (mereka) menyeru
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +242,20 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 19:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 18:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 18:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A2%29)
 
 ## Pertanyaan terbuka
 

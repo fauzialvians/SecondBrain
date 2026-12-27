@@ -46,6 +46,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أو يصبح ماؤها - 18-41#Teks ayat|Al-Kahf 18:41]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إنك لن - 18-67#Teks ayat|Al-Kahf 18:67]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -397,6 +410,112 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 20:97:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: kamu tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 17:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan kamu tidak akan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 17:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 17:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan kami tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 17:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak akan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 17:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak akan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 18:17:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A30%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 18:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 18:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أو يصبح ماؤها - 18-41#Teks ayat|Al-Kahf 18:41]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 18:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 18:57:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A27%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إنك لن - 18-67#Teks ayat|Al-Kahf 18:67]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A72%3A5%29)
 
 ## Pertanyaan terbuka
 

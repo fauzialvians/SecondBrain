@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا أخذنا - 23-64#Teks ayat|Al-Mu'minun 23:64]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A64%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]
+  - Bentuk ayat: `مُتْرَفِيهَا`
+  - Makna pada ayat: orang-orang yang hidup mewah
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

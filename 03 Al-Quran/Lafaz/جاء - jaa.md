@@ -87,6 +87,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -817,6 +824,61 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: telah datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]
+  - Bentuk ayat: `جَاءَهُمُ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:94:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A94%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `جَاءَهُمْ`
+  - Makna pada ayat: dia datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:104:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]
+  - Bentuk ayat: `جَاءَهُمُ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A7%29)
 
 ## Pertanyaan terbuka
 

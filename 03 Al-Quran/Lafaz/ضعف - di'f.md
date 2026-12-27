@@ -7,6 +7,7 @@ meaning: "berlipat ganda"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,21 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 34:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]
+  - Bentuk ayat: `ضِعْفَ`
+  - Makna pada ayat: lipat ganda
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 17:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]
+  - Bentuk ayat: `وَضِعْفَ`
+  - Makna pada ayat: dan berlipat ganda
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A5%29)
 
 ## Pertanyaan terbuka
 

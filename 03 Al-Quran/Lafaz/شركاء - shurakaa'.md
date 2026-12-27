@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقيل ادعوا شركاءكم - 28-64#Teks ayat|Al-Qasas 28:64]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +161,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]
+  - Bentuk ayat: `شُرَكَائِيَ`
+  - Makna pada ayat: sekutu-sekutu-Ku
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A52%3A4%29)
 
 ## Pertanyaan terbuka
 

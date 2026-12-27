@@ -7,6 +7,7 @@ meaning: "lebih suci/bersih"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 24:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `أَزْكَىٰ`
+  - Makna pada ayat: lebih suci/bersih
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 18:19:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بكم - 17-54#Teks ayat|Al-Isra 17:54]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -463,6 +466,32 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بكم - 17-54#Teks ayat|Al-Isra 17:54]]
+  - Bentuk ayat: `أَرْسَلْنَاكَ`
+  - Makna pada ayat: Kami utus kamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A54%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: telah Kami utus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]
+  - Bentuk ayat: `أَرْسَلْنَاكَ`
+  - Makna pada ayat: Kami mengutus kamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:105:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A105%3A6%29)
 
 ## Pertanyaan terbuka
 

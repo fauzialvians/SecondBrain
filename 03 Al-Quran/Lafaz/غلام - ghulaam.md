@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 19:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]
+  - Bentuk ayat: `غُلَامًا`
+  - Makna pada ayat: anak muda
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A5%29)
 
 ## Pertanyaan terbuka
 

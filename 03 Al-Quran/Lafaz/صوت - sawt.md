@@ -7,6 +7,7 @@ meaning: "suara"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/واقصد في مشيك - 31-19#Teks ayat|Luqman 31:19]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 31:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]
+  - Bentuk ayat: `بِصَوْتِكَ`
+  - Makna pada ayat: dengan suaramu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A64%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih mantap"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 73:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `أَقْوَمُ`
+  - Makna pada ayat: lebih lurus
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A7%29)
 
 ## Pertanyaan terbuka
 

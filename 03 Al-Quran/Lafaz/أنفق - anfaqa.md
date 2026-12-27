@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membelanjakan/menafkahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 57:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]
+  - Bentuk ayat: `أَنفَقَ`
+  - Makna pada ayat: dia belanjakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

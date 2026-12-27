@@ -67,6 +67,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
   - "[[03 Al-Quran/Ayat/020 Taha/تنزيلا ممن خلق - 20-4#Teks ayat|Taha 20:4]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -579,6 +581,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 20:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: telah menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 17:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]
+  - Bentuk ayat: `خَلَقَكَ`
+  - Makna pada ayat: telah menciptakan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A37%3A8%29)
 
 ## Pertanyaan terbuka
 

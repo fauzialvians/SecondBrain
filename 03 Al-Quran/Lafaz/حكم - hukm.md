@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -187,6 +188,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 19:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `حُكْمِهِ`
+  - Makna pada ayat: hukum-Nya/keputusan-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:26:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A22%29)
 
 ## Pertanyaan terbuka
 

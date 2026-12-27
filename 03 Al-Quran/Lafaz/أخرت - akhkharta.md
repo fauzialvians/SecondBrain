@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "engkau menunda"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form II) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 63:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]
+  - Bentuk ayat: `أَخَّرْتَنِ`
+  - Makna pada ayat: Engkau memberi tangguh padaku
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A62%3A8%29)
 
 ## Pertanyaan terbuka
 

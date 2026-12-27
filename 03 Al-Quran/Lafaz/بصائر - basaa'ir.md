@@ -7,6 +7,7 @@ meaning: "pedoman"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 28:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]
+  - Bentuk ayat: `بَصَائِرَ`
+  - Makna pada ayat: terang/nyata
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 17:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A102%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "timbanglah"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزنوا بالقسطاس المستقيم - 26-182#Teks ayat|Ash-Shu'ara 26:182]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:182:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A182%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]
+  - Bentuk ayat: `وَزِنُوا`
+  - Makna pada ayat: dan timbanglah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "timbangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزنوا بالقسطاس المستقيم - 26-182#Teks ayat|Ash-Shu'ara 26:182]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 26:182:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A182%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]
+  - Bentuk ayat: `بِالْقِسْطَاسِ`
+  - Makna pada ayat: dengan adil/neraca
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 17:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A6%29)
 
 ## Pertanyaan terbuka
 

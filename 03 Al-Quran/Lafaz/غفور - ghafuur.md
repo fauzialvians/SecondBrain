@@ -43,6 +43,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -375,6 +378,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A60%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]
+  - Bentuk ayat: `غَفُورًا`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `غَفُورًا`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:44:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A21%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `الْغَفُورُ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 18:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A2%29)
 
 ## Pertanyaan terbuka
 

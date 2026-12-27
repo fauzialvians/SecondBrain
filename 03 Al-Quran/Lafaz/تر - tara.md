@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,15 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 19:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `تَرَنِ`
+  - Makna pada ayat: kamu menganggap aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:39:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A14%29)
 
 ## Pertanyaan terbuka
 

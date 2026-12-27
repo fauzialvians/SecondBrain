@@ -65,6 +65,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -554,6 +555,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 21:108:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A108%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A3%29)
 
 ## Pertanyaan terbuka
 

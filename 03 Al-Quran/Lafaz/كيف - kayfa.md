@@ -48,6 +48,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأشارت إليه قالوا - 19-29#Teks ayat|Maryam 19:29]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -386,6 +389,28 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 19:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 17:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 17:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]
+  - Bentuk ayat: `وَكَيْفَ`
+  - Makna pada ayat: dan bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 18:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A68%3A1%29)
 
 ## Pertanyaan terbuka
 

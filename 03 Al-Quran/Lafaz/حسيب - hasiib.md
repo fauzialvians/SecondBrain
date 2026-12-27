@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "pembuat perhitungan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 33:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]
+  - Bentuk ayat: `حَسِيبًا`
+  - Makna pada ayat: sebagai penghitung (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A14%3A7%29)
 
 ## Pertanyaan terbuka
 

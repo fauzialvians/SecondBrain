@@ -50,6 +50,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-61#Teks ayat|Al-Hajj 22:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن الليل فتهجد - 17-79#Teks ayat|Al-Isra 17:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -495,6 +499,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 20:130:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]
+  - Bentuk ayat: `لَيْلًا`
+  - Makna pada ayat: pada suatu malam
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن الليل فتهجد - 17-79#Teks ayat|Al-Isra 17:79]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A79%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -436,6 +437,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 20:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `يَعْلَمُهُمْ`
+  - Makna pada ayat: mengetahui mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A20%29)
 
 ## Pertanyaan terbuka
 

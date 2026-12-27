@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami utus"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `بَعَثْنَا`
+  - Makna pada ayat: Kami utus
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]
+  - Bentuk ayat: `بَعَثْنَاهُمْ`
+  - Makna pada ayat: Kami bangunkan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `بَعَثْنَاهُمْ`
+  - Makna pada ayat: Kami bangunkan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A2%29)
 
 ## Pertanyaan terbuka
 

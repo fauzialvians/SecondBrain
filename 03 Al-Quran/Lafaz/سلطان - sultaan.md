@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +197,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 22:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `سُلْطَانًا`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]
+  - Bentuk ayat: `سُلْطَانٌ ۚ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 17:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]
+  - Bentuk ayat: `سُلْطَانًا`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:80:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan alasan/kekuasaan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 18:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

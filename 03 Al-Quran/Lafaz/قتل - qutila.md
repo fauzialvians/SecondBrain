@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقتل كيف قدر - 74-19#Teks ayat|Al-Muddaththir 74:19]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قتل الخراصون - 51-10#Teks ayat|Adh-Dhariyat 51:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 51:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `قُتِلَ`
+  - Makna pada ayat: dibunuh
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 17:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A10%29)
 
 ## Pertanyaan terbuka
 

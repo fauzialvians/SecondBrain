@@ -62,6 +62,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -521,6 +523,20 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 20:120:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 17:93:22](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A22%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 18:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A4%29)
 
 ## Pertanyaan terbuka
 

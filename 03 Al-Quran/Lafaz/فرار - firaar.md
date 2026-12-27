@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 33:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]
+  - Bentuk ayat: `فِرَارًا`
+  - Makna pada ayat: melarikan diri
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "masa yang panjang"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 57:16:23](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A23%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]
+  - Bentuk ayat: `أَمَدًا`
+  - Makna pada ayat: panjang/lama
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

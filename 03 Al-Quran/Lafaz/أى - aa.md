@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 1st person plural object pronoun ; اسم استفهام مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:71:23](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A23%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `أَيُّهُمْ`
+  - Makna pada ayat: siapa di antara mereka
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:57:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]
+  - Bentuk ayat: `أَيُّهُمْ`
+  - Makna pada ayat: siapa diantara mereka
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `أَيُّهَا`
+  - Makna pada ayat: manakah
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 18:19:28](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A28%29)
 
 ## Pertanyaan terbuka
 

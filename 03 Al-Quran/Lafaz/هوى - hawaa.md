@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `هَوَاهُ`
+  - Makna pada ayat: hawa nafsunya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:28:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A27%29)
 
 ## Pertanyaan terbuka
 

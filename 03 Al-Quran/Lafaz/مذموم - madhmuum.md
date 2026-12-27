@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tercela"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
   - Sumber: [QAC 68:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A49%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]
+  - Bentuk ayat: `مَذْمُومًا`
+  - Makna pada ayat: tercela
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]
+  - Bentuk ayat: `مَذْمُومًا`
+  - Makna pada ayat: tercela
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

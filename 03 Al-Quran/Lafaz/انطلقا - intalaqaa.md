@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya berjalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine dual (form VII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]
+  - Bentuk ayat: `فَانطَلَقَا`
+  - Makna pada ayat: maka keduanya pergi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine dual (form VII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine dual (form VII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]
+  - Bentuk ayat: `فَانطَلَقَا`
+  - Makna pada ayat: maka keduanya pergi/berjalan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine dual (form VII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine dual (form VII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A1%29)
 
 ## Pertanyaan terbuka
 

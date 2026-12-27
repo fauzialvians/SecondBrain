@@ -11,6 +11,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويخرون للأذقان يبكون - 17-109#Teks ayat|Al-Isra 17:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +97,40 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 19:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]
+  - Bentuk ayat: `يَزِيدُهُمْ`
+  - Makna pada ayat: menambah mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `يَزِيدُهُمْ`
+  - Makna pada ayat: menambah mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:60:22](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A22%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]
+  - Bentuk ayat: `يَزِيدُ`
+  - Makna pada ayat: menambah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A82%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويخرون للأذقان يبكون - 17-109#Teks ayat|Al-Isra 17:109]]
+  - Bentuk ayat: `وَيَزِيدُهُمْ`
+  - Makna pada ayat: dan menambah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:109:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A109%3A4%29)
 
 ## Pertanyaan terbuka
 

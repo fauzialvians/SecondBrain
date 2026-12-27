@@ -52,6 +52,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
   - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -434,6 +438,34 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 20:132:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A132%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 18:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

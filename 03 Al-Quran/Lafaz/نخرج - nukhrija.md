@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكل إنسان ألزمناه - 17-13#Teks ayat|Al-Isra 17:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكل إنسان ألزمناه - 17-13#Teks ayat|Al-Isra 17:13]]
+  - Bentuk ayat: `وَنُخْرِجُ`
+  - Makna pada ayat: dan akan kami keluarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 17:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

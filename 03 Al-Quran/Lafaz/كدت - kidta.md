@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "hampir-hampir kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قال تالله إن - 37-56#Teks ayat|As-Saffat 37:56]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تَّ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كد»`
   - Sumber: [QAC 37:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]
+  - Bentuk ayat: `كِدتَّ`
+  - Makna pada ayat: kamu hampir
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كد»
+  - Imbuhan: `تَّ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كد»`
+  - Sumber: [QAC 17:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A74%3A5%29)
 
 ## Pertanyaan terbuka
 

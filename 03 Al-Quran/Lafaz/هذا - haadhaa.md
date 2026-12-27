@@ -134,6 +134,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -1168,6 +1178,77 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 20:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A117%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini (orang)
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: dalam ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]
+  - Bentuk ayat: `بِهَٰذَا`
+  - Makna pada ayat: dengan/kepada ini
+  - Fungsi gramatikal: P – prefixed preposition bi ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A62%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]"
   - "[[03 Al-Quran/Ayat/020 Taha/تنزيلا ممن خلق - 20-4#Teks ayat|Taha 20:4]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقرآنا فرقناه لتقرأه - 17-106#Teks ayat|Al-Isra 17:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 20:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقرآنا فرقناه لتقرأه - 17-106#Teks ayat|Al-Isra 17:106]]
+  - Bentuk ayat: `تَنزِيلًا`
+  - Makna pada ayat: turun-menurun/terus-menerus
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 17:106:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A106%3A9%29)
 
 ## Pertanyaan terbuka
 

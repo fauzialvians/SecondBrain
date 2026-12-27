@@ -7,6 +7,7 @@ meaning: "yang hijau"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على رفرف - 55-76#Teks ayat|Ar-Rahman 55:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Green ; اسم مجرور`
   - Sumber: [QAC 55:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `خُضْرًا`
+  - Makna pada ayat: hijau
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Green ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Green ; اسم منصوب`
+  - Sumber: [QAC 18:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-77#Teks ayat|Ar-Rahman 55:77]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive noun ; جار ومجرور`
   - Sumber: [QAC 31:34:21](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `أَيًّا`
+  - Makna pada ayat: mana saja
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A7%29)
 
 ## Pertanyaan terbuka
 

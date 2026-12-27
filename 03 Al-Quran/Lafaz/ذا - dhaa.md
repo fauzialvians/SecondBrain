@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,13 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine singular noun → Dhul Qarnayn ; أداة نداء ; اسم منصوب`
   - Sumber: [QAC 18:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: keluarga
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 17:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A26%3A2%29)
 
 ## Pertanyaan terbuka
 

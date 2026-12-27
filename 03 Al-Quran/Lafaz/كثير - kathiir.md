@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كي نسبحك كثيرا - 20-33#Teks ayat|Taha 20:33]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ونذكرك كثيرا - 20-34#Teks ayat|Taha 20:34]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +271,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 20:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `كَثِيرٍ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:70:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "amat buruk"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 25:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]
+  - Bentuk ayat: `وَسَاءَتْ`
+  - Makna pada ayat: dan paling buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:29:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A29%3A27%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/واتخذوا من دون - 19-81#Teks ayat|Maryam 19:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +179,31 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]
+  - Bentuk ayat: `لَّاتَّخَذُوكَ`
+  - Makna pada ayat: tentu mereka mengambil kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَّ` (penanda taukid), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `اتَّخَذُوا`
+  - Makna pada ayat: mereka mengambil/menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]
+  - Bentuk ayat: `وَاتَّخَذُوا`
+  - Makna pada ayat: dan mereka mengambil/menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:56:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A14%29)
 
 ## Pertanyaan terbuka
 

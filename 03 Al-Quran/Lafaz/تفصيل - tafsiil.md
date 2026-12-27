@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَفْصِيل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فصل|فصل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penjelasan yang terperinci"
+occurrences:
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَفْصِيل — tafsiil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَفْصِيل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فصل|فصل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penjelasan yang terperinci
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَفْصِيل  
+**Transliterasi:** tafsiil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فصل|فصل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `تَفْصِيلًا`
+  - Makna pada ayat: cukup jelas
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 17:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A23%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فصل|فصل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

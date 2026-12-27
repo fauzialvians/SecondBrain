@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 25:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]
+  - Bentuk ayat: `أَبَعَثَ`
+  - Makna pada ayat: adakah mengutus
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض`
+  - Sumber: [QAC 17:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A94%3A12%29)
 
 ## Pertanyaan terbuka
 

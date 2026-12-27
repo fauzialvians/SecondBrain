@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +94,22 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative masculine active participle ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative masculine active participle ; ظرف مكان منصوب`
   - Sumber: [QAC 20:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]
+  - Bentuk ayat: `جَانِبَ`
+  - Makna pada ayat: sisi/sebagian
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 17:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]
+  - Bentuk ayat: `بِجَانِبِهِ ۖ`
+  - Makna pada ayat: disampingnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A83%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/تلك الجنة التي - 19-63#Teks ayat|Maryam 19:63]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +193,14 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 20:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 18:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A59%3A1%29)
 
 ## Pertanyaan terbuka
 

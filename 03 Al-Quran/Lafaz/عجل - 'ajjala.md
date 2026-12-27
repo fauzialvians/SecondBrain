@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menyegerakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 48:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `لَعَجَّلَ`
+  - Makna pada ayat: tentu Dia menyegerakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 18:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang tetap tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادوا يا مالك ليقض - 43-77#Teks ayat|Az-Zukhruf 43:77]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ماكثين فيه أبدا - 18-3#Teks ayat|Al-Kahf 18:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 43:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ماكثين فيه أبدا - 18-3#Teks ayat|Al-Kahf 18:3]]
+  - Bentuk ayat: `مَّاكِثِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 18:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A3%3A1%29)
 
 ## Pertanyaan terbuka
 

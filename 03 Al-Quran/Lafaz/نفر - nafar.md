@@ -7,6 +7,7 @@ meaning: "sekumpulan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 46:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]
+  - Bentuk ayat: `نَفَرًا`
+  - Makna pada ayat: golongan/pengikut
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A13%29)
 
 ## Pertanyaan terbuka
 

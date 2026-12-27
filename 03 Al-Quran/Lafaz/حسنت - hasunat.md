@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "sebaik-baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 25:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `وَحَسُنَتْ`
+  - Makna pada ayat: dan bagus/indah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:31:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A27%29)
 
 ## Pertanyaan terbuka
 

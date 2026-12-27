@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/الذين هم على - 70-23#Teks ayat|Al-Ma'arij 70:23]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم على - 70-34#Teks ayat|Al-Ma'arij 70:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `بِصَلَاتِكَ`
+  - Makna pada ayat: dengan sholatmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:110:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A15%29)
 
 ## Pertanyaan terbuka
 

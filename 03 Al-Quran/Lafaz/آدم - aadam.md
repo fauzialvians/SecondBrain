@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +93,29 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Adam ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Adam ; اسم علم مرفوع`
   - Sumber: [QAC 20:121:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]
+  - Bentuk ayat: `لِآدَمَ`
+  - Makna pada ayat: kepada Adam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور`
+  - Sumber: [QAC 17:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `آدَمَ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Adam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Adam ; اسم علم منصوب`
+  - Sumber: [QAC 17:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `لِآدَمَ`
+  - Makna pada ayat: kepada Adam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور`
+  - Sumber: [QAC 18:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A5%29)
 
 ## Pertanyaan terbuka
 

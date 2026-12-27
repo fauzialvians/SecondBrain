@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami telah membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 77:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]
+  - Bentuk ayat: `نُّهْلِكَ`
+  - Makna pada ayat: Kami membinasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

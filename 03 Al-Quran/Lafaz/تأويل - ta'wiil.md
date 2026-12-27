@@ -7,6 +7,7 @@ meaning: "takwil/maksud kejadian"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 18:82:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A30%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]
+  - Bentuk ayat: `تَأْوِيلًا`
+  - Makna pada ayat: kesudahan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 17:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A11%29)
 
 ## Pertanyaan terbuka
 

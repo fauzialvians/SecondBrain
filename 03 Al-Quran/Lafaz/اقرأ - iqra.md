@@ -7,6 +7,7 @@ meaning: "bacalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ باسم ربك - 96-1#Teks ayat|Al-‘Alaq 96:1]]"
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ وربك الأكرم - 96-3#Teks ayat|Al-‘Alaq 96:3]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb فعل أمر`
   - Sumber: [QAC 96:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/اقرأ كتابك كفى - 17-14#Teks ayat|Al-Isra 17:14]]
+  - Bentuk ayat: `اقْرَأْ`
+  - Makna pada ayat: bacalah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A14%3A1%29)
 
 ## Pertanyaan terbuka
 

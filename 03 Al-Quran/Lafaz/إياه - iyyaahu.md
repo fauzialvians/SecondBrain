@@ -6,6 +6,8 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "kepada-Nya"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته الليل - 41-37#Teks ayat|Fussilat 41:37]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 41:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A37%3A18%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `إِيَّاهُ`
+  - Makna pada ayat: kepada Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]
+  - Bentuk ayat: `إِيَّاهُ ۖ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 17:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A10%29)
 
 ## Pertanyaan terbuka
 

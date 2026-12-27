@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +242,21 @@ cssclasses:
   - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
   - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
   - Sumber: [QAC 20:134:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `لَّوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 18:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan mengapa tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXH – exhortation particle ; الواو عاطفة ; حرف تحضيض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXH – exhortation particle ; الواو عاطفة ; حرف تحضيض`
+  - Sumber: [QAC 18:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

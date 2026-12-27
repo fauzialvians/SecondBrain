@@ -7,6 +7,7 @@ meaning: "kalau/jika demikian"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إني إذا لفي - 36-24#Teks ayat|Ya-Sin 36:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 36:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 18:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A20%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإنا لجاعلون ما - 18-8#Teks ayat|Al-Kahf 18:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A7%3A20%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإنا لجاعلون ما - 18-8#Teks ayat|Al-Kahf 18:8]]
+  - Bentuk ayat: `لَجَاعِلُونَ`
+  - Makna pada ayat: sungguh telah menjadikan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 18:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A8%3A2%29)
 
 ## Pertanyaan terbuka
 

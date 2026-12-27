@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "agungkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وربك فكبر - 74-3#Teks ayat|Al-Muddaththir 74:3]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الفاء عاطفة ; فعل أمر`
   - Sumber: [QAC 74:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `وَكَبِّرْهُ`
+  - Makna pada ayat: dan agungkanlah Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:111:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,15 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 20:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]
+  - Bentuk ayat: `تَقُولَنَّ`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد`
+  - Sumber: [QAC 18:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A23%3A2%29)
 
 ## Pertanyaan terbuka
 

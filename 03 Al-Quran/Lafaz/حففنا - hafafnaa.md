@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "حَفَفْنَا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حفف|حفف]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami kelilingi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَفَفْنَا — hafafnaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَفَفْنَا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حفف|حفف]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami kelilingi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَفَفْنَا  
+**Transliterasi:** hafafnaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حفف|حفف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `وَحَفَفْنَاهُمَا`
+  - Makna pada ayat: dan Kami keliling keduanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حفف|حفف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/متكئين عليها متقابلين - 56-16#Teks ayat|Al-Waqi'ah 56:16]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
   - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
   - Sumber: [QAC 38:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `مُّتَّكِئِينَ`
+  - Makna pada ayat: mereka duduk
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 18:31:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "menjadikan lupa"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولا تكونوا كالذين - 59-19#Teks ayat|Al-Hashr 59:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]
+  - Bentuk ayat: `أَنسَانِيهُ`
+  - Makna pada ayat: aku melupakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular first object pronoun ; PRON – 3rd person masculine singular second object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به اول والهاء ضمير متصل في محل نصب مفعول به ثان
+  - Imbuhan: `نِي` (pronomina terikat), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular first object pronoun ; PRON – 3rd person masculine singular second object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به اول والهاء ضمير متصل في محل نصب مفعول به ثان`
+  - Sumber: [QAC 18:63:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/حدائق وأعنابا - 78-32#Teks ayat|An-Naba 78:32]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 23:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `أَعْنَابٍ`
+  - Makna pada ayat: anggur
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun → Grape ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun → Grape ; اسم مجرور`
+  - Sumber: [QAC 18:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 
