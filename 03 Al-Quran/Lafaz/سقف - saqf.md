@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "atap"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/والسقف المرفوع - 52-5#Teks ayat|At-Tur 52:5]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 52:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]
+  - Bentuk ayat: `سَقْفًا`
+  - Makna pada ayat: atap
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A32%3A3%29)
 
 ## Pertanyaan terbuka
 

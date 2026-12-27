@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أفمن كان مؤمنا - 32-18#Teks ayat|As-Sajdah 32:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 32:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]
+  - Bentuk ayat: `مُؤْمِنٌ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A94%3A6%29)
 
 ## Pertanyaan terbuka
 

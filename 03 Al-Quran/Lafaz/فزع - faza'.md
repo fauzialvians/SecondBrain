@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kejutan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 27:89:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A89%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]
+  - Bentuk ayat: `الْفَزَعُ`
+  - Makna pada ayat: kejutan/kedahsyatan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 21:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A103%3A3%29)
 
 ## Pertanyaan terbuka
 

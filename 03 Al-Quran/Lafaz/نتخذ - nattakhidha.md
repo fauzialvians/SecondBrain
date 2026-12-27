@@ -7,6 +7,7 @@ meaning: "kita ambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 25:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]
+  - Bentuk ayat: `نَّتَّخِذَ`
+  - Makna pada ayat: Kami mengambil/menjadikan
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 21:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A17%3A4%29)
 
 ## Pertanyaan terbuka
 

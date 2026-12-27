@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/ومن الليل فسبحه - 52-49#Teks ayat|At-Tur 52:49]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/۞ فلا أقسم بمواقع - 56-75#Teks ayat|Al-Waqi'ah 56:75]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Star ; اسم مجرور`
   - Sumber: [QAC 37:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَالنُّجُومُ`
+  - Makna pada ayat: dan bintang-bintang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Star ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Star ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A15%29)
 
 ## Pertanyaan terbuka
 

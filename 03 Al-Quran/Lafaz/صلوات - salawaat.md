@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "salat-salat"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `وَصَلَوَاتٌ`
+  - Makna pada ayat: dan tempat-tempat sholat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun → Synagogue ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun → Synagogue ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:40:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A21%29)
 
 ## Pertanyaan terbuka
 

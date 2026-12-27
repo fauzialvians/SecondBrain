@@ -7,6 +7,8 @@ meaning: "Aku mengazab"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,24 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]
+  - Bentuk ayat: `أَخَذْتُهُمْ ۖ`
+  - Makna pada ayat: Aku ambil/azab mereka
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]
+  - Bentuk ayat: `أَخَذْتُهَا`
+  - Makna pada ayat: Aku ambil/azabnya (mereka)
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A9%29)
 
 ## Pertanyaan terbuka
 

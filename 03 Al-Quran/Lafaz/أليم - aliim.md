@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لا يؤمنون به - 26-201#Teks ayat|Ash-Shu'ara 26:201]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -320,6 +321,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 24:63:27](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A27%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 22:25:25](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A25%3A25%29)
 
 ## Pertanyaan terbuka
 

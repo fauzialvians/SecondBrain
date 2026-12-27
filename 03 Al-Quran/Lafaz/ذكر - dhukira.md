@@ -7,6 +7,7 @@ meaning: "disebutkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 39:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]
+  - Bentuk ayat: `ذُكِرَ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 22:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A35%3A3%29)
 
 ## Pertanyaan terbuka
 

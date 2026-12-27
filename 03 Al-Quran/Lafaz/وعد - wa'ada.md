@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 24:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `وَعَدَهَا`
+  - Makna pada ayat: telah mengancamkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:72:24](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A24%29)
 
 ## Pertanyaan terbuka
 

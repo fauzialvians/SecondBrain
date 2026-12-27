@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولله ملك السماوات - 24-42#Teks ayat|An-Nur 24:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -228,6 +229,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 25:2:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A14%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]
+  - Bentuk ayat: `الْمُلْكُ`
+  - Makna pada ayat: kerajaan/kekuasaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A56%3A1%29)
 
 ## Pertanyaan terbuka
 

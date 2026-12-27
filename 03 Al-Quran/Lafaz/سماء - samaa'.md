@@ -72,6 +72,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأسقط علينا كسفا - 26-187#Teks ayat|Ash-Shu'ara 26:187]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال ربي يعلم - 21-4#Teks ayat|Al-Anbiya 21:4]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -651,6 +660,78 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 24:43:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A20%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال ربي يعلم - 21-4#Teks ayat|Al-Anbiya 21:4]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 22:65:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A8%29)
 
 ## Pertanyaan terbuka
 

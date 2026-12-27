@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 35:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `بِإِذْنِهِ ۗ`
+  - Makna pada ayat: dengan izin-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:65:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]
+  - Bentuk ayat: `وَمَسَاكِنِكُمْ`
+  - Makna pada ayat: dan tempat tinggal kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A13%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]
+  - Bentuk ayat: `خَاشِعِينَ`
+  - Makna pada ayat: mereka tunduk/khusyu
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:90:19](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A19%29)
 
 ## Pertanyaan terbuka
 

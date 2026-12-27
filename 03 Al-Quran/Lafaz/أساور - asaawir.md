@@ -7,6 +7,7 @@ meaning: "gelang-gelang"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 35:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]
+  - Bentuk ayat: `أَسَاوِرَ`
+  - Makna pada ayat: gelang-gelang
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 22:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A16%29)
 
 ## Pertanyaan terbuka
 

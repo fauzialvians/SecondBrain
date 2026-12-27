@@ -29,6 +29,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -288,6 +292,38 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 25:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]
+  - Bentuk ayat: `السَّاعَةِ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]
+  - Bentuk ayat: `السَّاعَةِ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]
+  - Bentuk ayat: `السَّاعَةَ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 22:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: waktu/saat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A10%29)
 
 ## Pertanyaan terbuka
 

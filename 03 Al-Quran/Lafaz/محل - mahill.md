@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat (penyembelihan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 48:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]
+  - Bentuk ayat: `مَحِلُّهَا`
+  - Makna pada ayat: tempatnya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

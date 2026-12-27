@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "disebut"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 24:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `يُذْكَرُ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 22:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A23%29)
 
 ## Pertanyaan terbuka
 

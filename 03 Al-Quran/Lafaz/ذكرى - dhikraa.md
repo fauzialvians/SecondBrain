@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 26:209:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A209%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]
+  - Bentuk ayat: `وَذِكْرَىٰ`
+  - Makna pada ayat: dan peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 21:84:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A15%29)
 
 ## Pertanyaan terbuka
 

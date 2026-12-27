@@ -13,6 +13,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +100,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 24:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]
+  - Bentuk ayat: `مُّعْرِضُونَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `مُّعْرِضُونَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:24:22](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A22%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]
+  - Bentuk ayat: `مُعْرِضُونَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `مُّعْرِضُونَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

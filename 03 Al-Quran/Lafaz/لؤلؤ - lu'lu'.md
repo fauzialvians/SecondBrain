@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يخرج منهما اللؤلؤ - 55-22#Teks ayat|Ar-Rahman 55:22]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/كأمثال اللؤلؤ المكنون - 56-23#Teks ayat|Al-Waqi'ah 56:23]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Pearl ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 35:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]
+  - Bentuk ayat: `وَلُؤْلُؤًا ۖ`
+  - Makna pada ayat: dan mutiara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Pearl ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Pearl ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 22:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A19%29)
 
 ## Pertanyaan terbuka
 

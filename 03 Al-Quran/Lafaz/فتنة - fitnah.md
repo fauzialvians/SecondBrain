@@ -16,6 +16,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +135,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A16%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]
+  - Bentuk ayat: `فِتْنَةً ۖ`
+  - Makna pada ayat: cobaan/fitnah
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 21:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A111%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah/bencana
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 22:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A11%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 22:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A5%29)
 
 ## Pertanyaan terbuka
 

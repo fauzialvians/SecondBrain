@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:221:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A221%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `أَفَأُنَبِّئُكُم`
+  - Makna pada ayat: apakah akan kuterangkan padamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:72:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A19%29)
 
 ## Pertanyaan terbuka
 

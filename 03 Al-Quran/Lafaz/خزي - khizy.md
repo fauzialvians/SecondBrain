@@ -7,6 +7,7 @@ meaning: "kehinaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 39:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]
+  - Bentuk ayat: `خِزْيٌ ۖ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 22:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A9%3A10%29)
 
 ## Pertanyaan terbuka
 

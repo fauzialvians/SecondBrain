@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقلنا اذهبا إلى - 25-36#Teks ayat|Al-Furqan 25:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A69%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +164,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 23:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]
+  - Bentuk ayat: `الْأَنْعَامِ ۖ`
+  - Makna pada ayat: ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 22:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A28%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `الْأَنْعَامُ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 22:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]
+  - Bentuk ayat: `الْأَنْعَامِ ۗ`
+  - Makna pada ayat: ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 22:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A13%29)
 
 ## Pertanyaan terbuka
 

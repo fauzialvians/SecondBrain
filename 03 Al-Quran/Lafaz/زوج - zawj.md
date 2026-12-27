@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يروا إلى - 26-7#Teks ayat|Ash-Shu'ara 26:7]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 26:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]
+  - Bentuk ayat: `زَوْجَهُ ۚ`
+  - Makna pada ayat: isterinya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `زَوْجٍ`
+  - Makna pada ayat: jodoh/jenis
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:5:68](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A68%29)
 
 ## Pertanyaan terbuka
 

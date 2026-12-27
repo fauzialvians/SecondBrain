@@ -256,6 +256,31 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-32#Teks ayat|Al-Hajj 22:32]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -2554,10 +2579,235 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 25:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A10%29)
 
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/segala apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan orang (malaikat)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `لِمَنِ`
+  - Makna pada ayat: kepada orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]
+  - Bentuk ayat: `۞ وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapakah
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 21:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barang siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:5:42](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A42%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:5:45](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A45%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]
+  - Bentuk ayat: `لَمَن`
+  - Makna pada ayat: pada sesuatu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; REL – relative pronoun ; اللام لام التوكيد ; اسم موصول
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; REL – relative pronoun ; اللام لام التوكيد ; اسم موصول`
+  - Sumber: [QAC 22:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barangsiapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan orang/apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:18:26](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A26%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:25:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A25%3A17%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-32#Teks ayat|Al-Hajj 22:32]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:40:30](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A30%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A60%3A2%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `لِّمَنِ` (23:84:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
 - QAC menandai `مَن` (23:88:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `مَن` (21:42:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 - Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

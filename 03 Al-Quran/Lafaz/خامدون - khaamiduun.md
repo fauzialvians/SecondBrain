@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang padam/mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-29#Teks ayat|Ya-Sin 36:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 36:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]
+  - Bentuk ayat: `خَامِدِينَ`
+  - Makna pada ayat: padam/tak dapat hidup lagi
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A15%3A8%29)
 
 ## Pertanyaan terbuka
 

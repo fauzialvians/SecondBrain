@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:4:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]
+  - Bentuk ayat: `بِظُلْمٍ`
+  - Makna pada ayat: dengan/secara zalim
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 22:25:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A25%3A21%29)
 
 ## Pertanyaan terbuka
 

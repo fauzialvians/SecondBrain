@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 31:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A20%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 22:5:34](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A34%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: telah ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 22:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

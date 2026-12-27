@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 29:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]
+  - Bentuk ayat: `أَحْيَاكُمْ`
+  - Makna pada ayat: menghidupkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A3%29)
 
 ## Pertanyaan terbuka
 

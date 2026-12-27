@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -352,6 +353,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
   - Sumber: [QAC 27:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: bagi orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 22:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإن عليكم لحافظين - 82-10#Teks ayat|Al-Infitar 82:10]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أرسلوا عليهم - 83-33#Teks ayat|Al-Mutaffifin 83:33]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:35:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A18%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `حَافِظِينَ`
+  - Makna pada ayat: memelihara/menjaga
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A12%29)
 
 ## Pertanyaan terbuka
 

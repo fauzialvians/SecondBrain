@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما تسبق من - 23-43#Teks ayat|Al-Mu'minun 23:43]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن هذه أمتكم - 23-52#Teks ayat|Al-Mu'minun 23:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +168,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 23:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]
+  - Bentuk ayat: `أُمَّتُكُمْ`
+  - Makna pada ayat: umatmu/agamamu
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]
+  - Bentuk ayat: `أُمَّةً`
+  - Makna pada ayat: umat/agama
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A2%29)
 
 ## Pertanyaan terbuka
 

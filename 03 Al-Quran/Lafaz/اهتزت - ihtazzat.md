@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia bergerak"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 41:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `اهْتَزَّتْ`
+  - Makna pada ayat: ia bergerak/hidup
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 22:5:63](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A63%29)
 
 ## Pertanyaan terbuka
 

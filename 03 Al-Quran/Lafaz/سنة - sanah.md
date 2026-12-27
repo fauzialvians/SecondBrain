@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 29:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]
+  - Bentuk ayat: `سَنَةٍ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A47%3A12%29)
 
 ## Pertanyaan terbuka
 

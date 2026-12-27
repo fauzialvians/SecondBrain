@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +271,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 24:21:27](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A27%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 22:2:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A19%29)
 
 ## Pertanyaan terbuka
 

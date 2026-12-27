@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu telah berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]
+  - Bentuk ayat: `فَعَلْتَ`
+  - Makna pada ayat: kamu melakukan
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A62%3A3%29)
 
 ## Pertanyaan terbuka
 

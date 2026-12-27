@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-45#Teks ayat|Ya-Sin 36:45]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `خَلْفَهُمْ`
+  - Makna pada ayat: dibelakang mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]
+  - Bentuk ayat: `خَلْفَهُمْ ۗ`
+  - Makna pada ayat: belakang mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A6%29)
 
 ## Pertanyaan terbuka
 

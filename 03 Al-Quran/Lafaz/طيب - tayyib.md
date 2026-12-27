@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 35:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]
+  - Bentuk ayat: `الطَّيِّبِ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 22:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A24%3A3%29)
 
 ## Pertanyaan terbuka
 

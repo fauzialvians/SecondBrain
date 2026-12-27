@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هو إلا - 53-4#Teks ayat|An-Najm 53:4]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]
+  - Bentuk ayat: `بِالْوَحْيِ ۚ`
+  - Makna pada ayat: dengan wahyu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 21:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

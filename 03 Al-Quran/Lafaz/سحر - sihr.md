@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءتهم آياتنا - 27-13#Teks ayat|An-Naml 27:13]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +143,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 27:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]
+  - Bentuk ayat: `السِّحْرَ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 21:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A3%3A13%29)
 
 ## Pertanyaan terbuka
 

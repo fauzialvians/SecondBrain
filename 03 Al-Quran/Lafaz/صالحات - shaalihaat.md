@@ -34,6 +34,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-9#Teks ayat|Al-Ankabut 29:9]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +297,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
   - Sumber: [QAC 24:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 21:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/amal saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 22:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A14%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 22:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 22:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebaikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 22:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A56%3A9%29)
 
 ## Pertanyaan terbuka
 

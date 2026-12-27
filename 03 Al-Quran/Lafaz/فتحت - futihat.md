@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وفتحت السماء فكانت - 78-19#Teks ayat|An-Naba 78:19]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 39:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]
+  - Bentuk ayat: `فُتِحَتْ`
+  - Makna pada ayat: dibukakan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 21:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A96%3A3%29)
 
 ## Pertanyaan terbuka
 

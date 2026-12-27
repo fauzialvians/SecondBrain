@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 26:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `الْغَالِبُونَ`
+  - Makna pada ayat: orang-orang yang mengalahkan/menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A18%29)
 
 ## Pertanyaan terbuka
 

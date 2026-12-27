@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 39:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]
+  - Bentuk ayat: `شَاكِرُونَ`
+  - Makna pada ayat: orang-orang yang berterima kasih
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A80%3A10%29)
 
 ## Pertanyaan terbuka
 

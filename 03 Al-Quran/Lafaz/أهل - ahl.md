@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-27#Teks ayat|An-Nur 24:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -496,6 +499,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]
+  - Bentuk ayat: `أَهْلَ`
+  - Makna pada ayat: ahli
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 21:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]
+  - Bentuk ayat: `وَأَهْلَهُ`
+  - Makna pada ayat: dan keluarganya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:76:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A76%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]
+  - Bentuk ayat: `أَهْلَهُ`
+  - Makna pada ayat: keluarganya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:84:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A9%29)
 
 ## Pertanyaan terbuka
 

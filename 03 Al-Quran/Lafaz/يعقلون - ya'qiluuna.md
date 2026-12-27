@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]
+  - Bentuk ayat: `يَعْقِلُونَ`
+  - Makna pada ayat: mereka memahami
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A8%29)
 
 ## Pertanyaan terbuka
 

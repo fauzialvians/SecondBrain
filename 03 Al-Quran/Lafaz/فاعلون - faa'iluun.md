@@ -6,6 +6,10 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang mengerjakan/menunaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم للزكاة - 23-4#Teks ayat|Al-Mu'minun 23:4]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +43,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: melakukan/bertindak
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:79:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: berbuat/melaksanakan
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:104:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A16%29)
 
 ## Pertanyaan terbuka
 

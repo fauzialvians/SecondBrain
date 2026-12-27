@@ -51,6 +51,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/من دون الله - 26-93#Teks ayat|Ash-Shu'ara 26:93]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -429,6 +433,36 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 26:221:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A221%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah/bukankah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 21:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]
+  - Bentuk ayat: `فَهَلْ`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
+  - Sumber: [QAC 21:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]
+  - Bentuk ayat: `فَهَلْ`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
+  - Sumber: [QAC 21:108:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A108%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 22:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A18%29)
 
 ## Pertanyaan terbuka
 

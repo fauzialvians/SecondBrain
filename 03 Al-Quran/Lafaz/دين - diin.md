@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -449,6 +450,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:55:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A55%3A18%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 22:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "mereka dapat bicara"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم لا - 77-35#Teks ayat|Al-Mursalat 77:35]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ووقع القول عليهم - 27-85#Teks ayat|An-Naml 27:85]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم نكسوا على - 21-65#Teks ayat|Al-Anbiya 21:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]
+  - Bentuk ayat: `يَنطِقُونَ`
+  - Makna pada ayat: mereka berbicara
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A63%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم نكسوا على - 21-65#Teks ayat|Al-Anbiya 21:65]]
+  - Bentuk ayat: `يَنطِقُونَ`
+  - Makna pada ayat: mereka berbicara
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A65%3A9%29)
 
 ## Pertanyaan terbuka
 

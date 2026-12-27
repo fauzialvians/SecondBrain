@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kerugian"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 39:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A18%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]
+  - Bentuk ayat: `الْخُسْرَانُ`
+  - Makna pada ayat: kerugian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:11:24](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A11%3A24%29)
 
 ## Pertanyaan terbuka
 

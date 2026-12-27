@@ -56,6 +56,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -491,6 +492,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 25:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:65:27](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A27%29)
 
 ## Pertanyaan terbuka
 

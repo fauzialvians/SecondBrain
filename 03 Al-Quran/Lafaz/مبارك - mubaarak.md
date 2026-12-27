@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
   - Sumber: [QAC 23:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]
+  - Bentuk ayat: `مُّبَارَكٌ`
+  - Makna pada ayat: penuh dengan keberkahan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form III) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 21:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A50%3A3%29)
 
 ## Pertanyaan terbuka
 

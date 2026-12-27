@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما أنتم بمعجزين - 29-22#Teks ayat|Al-Ankabut 29:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]
+  - Bentuk ayat: `نَّصِيرٍ`
+  - Makna pada ayat: seorang penolong
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:71:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A18%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `النَّصِيرُ`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 22:78:44](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A44%29)
 
 ## Pertanyaan terbuka
 

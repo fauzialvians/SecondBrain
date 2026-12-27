@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 36:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]
+  - Bentuk ayat: `نَّشَاءُ`
+  - Makna pada ayat: Kami kehendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 21:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `نَشَاءُ`
+  - Makna pada ayat: Kami kehendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 22:5:31](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A31%29)
 
 ## Pertanyaan terbuka
 

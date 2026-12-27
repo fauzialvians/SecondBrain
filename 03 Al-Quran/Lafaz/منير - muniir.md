@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 25:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]
+  - Bentuk ayat: `مُّنِيرٍ`
+  - Makna pada ayat: bercahaya/terang
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 22:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A8%3A13%29)
 
 ## Pertanyaan terbuka
 

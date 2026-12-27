@@ -56,6 +56,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -491,6 +493,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 24:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 21:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A76%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A1%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -71,6 +71,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -654,6 +658,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 24:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]
+  - Bentuk ayat: `النَّارَ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]
+  - Bentuk ayat: `يَا نَارُ`
+  - Makna pada ayat: hai api
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative feminine noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative feminine noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 21:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]
+  - Bentuk ayat: `نَّارٍ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A19%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:72:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A23%29)
 
 ## Pertanyaan terbuka
 

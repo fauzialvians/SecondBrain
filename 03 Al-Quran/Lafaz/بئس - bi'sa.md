@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +150,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 24:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]
+  - Bentuk ayat: `لَبِئْسَ`
+  - Makna pada ayat: sungguh sejahat-jahat
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 22:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]
+  - Bentuk ayat: `وَلَبِئْسَ`
+  - Makna pada ayat: dan sungguh sejahat-jahat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 22:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dengan seburuk-buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 22:72:28](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A28%29)
 
 ## Pertanyaan terbuka
 

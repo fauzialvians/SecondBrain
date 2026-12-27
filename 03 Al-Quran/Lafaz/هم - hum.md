@@ -371,6 +371,40 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسبقونه بالقول - 21-27#Teks ayat|Al-Anbiya 21:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لهم فيها زفير - 21-100#Teks ayat|Al-Anbiya 21:100]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولهم مقامع من - 22-21#Teks ayat|Al-Hajj 22:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -3570,6 +3604,293 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 25:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 21:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 21:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]
+  - Bentuk ayat: `أَفَهُمْ`
+  - Makna pada ayat: apakah maka mereka
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 3rd person masculine plural personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 3rd person masculine plural personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 21:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]
+  - Bentuk ayat: `هُم`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka (tuhan-tuhan)
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/tetapi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `فَهُم`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 21:24:21](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A21%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسبقونه بالقول - 21-27#Teks ayat|Al-Anbiya 21:27]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]
+  - Bentuk ayat: `بِهِمْ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]
+  - Bentuk ayat: `فَهُمُ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 21:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A16%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A39%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `هُم`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `أَفَهُمُ`
+  - Makna pada ayat: apakah maka mereka
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 3rd person masculine plural personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 3rd person masculine plural personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 21:44:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A17%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]
+  - Bentuk ayat: `لَّهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A96%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لهم فيها زفير - 21-100#Teks ayat|Al-Anbiya 21:100]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لهم فيها زفير - 21-100#Teks ayat|Al-Anbiya 21:100]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]
+  - Bentuk ayat: `هُم`
+  - Makna pada ayat: mereka (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 22:2:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A17%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: untuk mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولهم مقامع من - 22-21#Teks ayat|Al-Hajj 22:21]]
+  - Bentuk ayat: `وَلَهُم`
+  - Makna pada ayat: dan untuk mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 22:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka (mempunyai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 22:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A12%29)
 
 ## Pertanyaan terbuka
 

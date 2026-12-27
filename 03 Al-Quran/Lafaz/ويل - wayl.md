@@ -31,6 +31,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا يا ويلنا إنا - 21-14#Teks ayat|Al-Anbiya 21:14]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولئن مستهم نفحة - 21-46#Teks ayat|Al-Anbiya 21:46]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -282,6 +286,41 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا يا ويلنا إنا - 21-14#Teks ayat|Al-Anbiya 21:14]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]
+  - Bentuk ayat: `الْوَيْلُ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 21:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولئن مستهم نفحة - 21-46#Teks ayat|Al-Anbiya 21:46]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:97:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A97%3A10%29)
 
 ## Pertanyaan terbuka
 

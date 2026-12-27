@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -179,6 +180,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 27:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat/kesudahan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A16%29)
 
 ## Pertanyaan terbuka
 

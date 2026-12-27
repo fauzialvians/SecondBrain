@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 37:171:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A171%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]
+  - Bentuk ayat: `سَبَقَتْ`
+  - Makna pada ayat: telah/lebih dahulu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A101%3A3%29)
 
 ## Pertanyaan terbuka
 

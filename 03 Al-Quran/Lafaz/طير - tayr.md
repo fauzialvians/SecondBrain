@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +113,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Bird ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 24:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]
+  - Bentuk ayat: `وَالطَّيْرَ ۚ`
+  - Makna pada ayat: dan burung-burung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Bird ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Bird ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]
+  - Bentuk ayat: `الطَّيْرُ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – nominative masculine noun → Bird ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Bird ; اسم مرفوع`
+  - Sumber: [QAC 22:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A14%29)
 
 ## Pertanyaan terbuka
 

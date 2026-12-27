@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما تسبق من - 23-43#Teks ayat|Al-Mu'minun 23:43]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -217,6 +219,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `أَجَلٍ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:5:33](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A33%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]
+  - Bentuk ayat: `أَجَلٍ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

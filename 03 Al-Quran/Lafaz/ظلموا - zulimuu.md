@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka teraniaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أذن للذين يقاتلون - 22-39#Teks ayat|Al-Hajj 22:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 26:227:13](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أذن للذين يقاتلون - 22-39#Teks ayat|Al-Hajj 22:39]]
+  - Bentuk ayat: `ظُلِمُوا ۚ`
+  - Makna pada ayat: mereka dianiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 22:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A39%3A5%29)
 
 ## Pertanyaan terbuka
 

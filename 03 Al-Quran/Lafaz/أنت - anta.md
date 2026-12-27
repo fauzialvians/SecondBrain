@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أجئتنا بالحق - 21-55#Teks ayat|Al-Anbiya 21:55]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -314,6 +319,44 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 23:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A118%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أجئتنا بالحق - 21-55#Teks ayat|Al-Anbiya 21:55]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]
+  - Bentuk ayat: `أَأَنتَ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 21:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A83%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A18%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 21:89:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A9%29)
 
 ## Pertanyaan terbuka
 

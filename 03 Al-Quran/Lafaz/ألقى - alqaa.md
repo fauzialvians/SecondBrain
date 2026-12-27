@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 26:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `أَلْقَى`
+  - Makna pada ayat: melemparkan/memasukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 22:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 25:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]
+  - Bentuk ayat: `لَهَادِ`
+  - Makna pada ayat: sungguh memimpin
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 22:54:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A54%3A16%29)
 
 ## Pertanyaan terbuka
 

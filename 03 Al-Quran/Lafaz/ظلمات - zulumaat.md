@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا الظلمات ولا - 35-20#Teks ayat|Fatir 35:20]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative feminine plural indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 24:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `الظُّلُمَاتِ`
+  - Makna pada ayat: kegelapan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 21:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A13%29)
 
 ## Pertanyaan terbuka
 

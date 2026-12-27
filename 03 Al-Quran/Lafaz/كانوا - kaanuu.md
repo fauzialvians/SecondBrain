@@ -124,6 +124,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -1143,6 +1150,70 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 25:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A19%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]
+  - Bentuk ayat: `وَكَانُوا`
+  - Makna pada ayat: dan adalah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A73%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:74:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]
+  - Bentuk ayat: `وَكَانُوا`
+  - Makna pada ayat: dan adalah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:90:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A17%29)
 
 ## Pertanyaan terbuka
 

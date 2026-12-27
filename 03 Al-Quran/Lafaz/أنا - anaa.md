@@ -30,6 +30,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن هذه أمتكم - 23-52#Teks ayat|Al-Mu'minun 23:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +240,36 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 23:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 21:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan Aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 21:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 22:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

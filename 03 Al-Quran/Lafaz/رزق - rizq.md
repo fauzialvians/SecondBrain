@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -301,6 +303,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 24:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فالذين آمنوا وعملوا - 22-50#Teks ayat|Al-Hajj 22:50]]
+  - Bentuk ayat: `وَرِزْقٌ`
+  - Makna pada ayat: dan rezeki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]
+  - Bentuk ayat: `رِزْقًا`
+  - Makna pada ayat: rezeki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 22:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A58%3A12%29)
 
 ## Pertanyaan terbuka
 

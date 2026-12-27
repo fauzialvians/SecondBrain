@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "terpelihara"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/في لوح محفوظ - 85-22#Teks ayat|Al-Buruj 85:22]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite passive participle ; صفة مجرورة`
   - Sumber: [QAC 85:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]
+  - Bentuk ayat: `مَّحْفُوظًا ۖ`
+  - Makna pada ayat: terjaga/terpelihara
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 21:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

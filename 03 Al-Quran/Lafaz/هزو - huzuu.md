@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `هُزُوًا`
+  - Makna pada ayat: main-main/olok-olok
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A8%29)
 
 ## Pertanyaan terbuka
 

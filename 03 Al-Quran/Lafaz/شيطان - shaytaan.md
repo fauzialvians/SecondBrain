@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +221,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 24:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]
+  - Bentuk ayat: `شَيْطَانٍ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Satan ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Satan ; اسم مجرور`
+  - Sumber: [QAC 22:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 22:52:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 22:52:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A20%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 22:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A4%29)
 
 ## Pertanyaan terbuka
 

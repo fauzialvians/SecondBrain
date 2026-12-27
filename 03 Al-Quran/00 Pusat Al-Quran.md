@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 17
+
+- [[03 Al-Quran/Surah/021 Al-Anbiya|21 Al-Anbiya]] · [[03 Al-Quran/Surah/022 Al-Hajj|22 Al-Hajj]]
+
 ### Juz 18
 
 - [[03 Al-Quran/Surah/023 Al-Mu'minun|23 Al-Mu'minun]] · [[03 Al-Quran/Surah/024 An-Nur|24 An-Nur]] · [[03 Al-Quran/Surah/025 Al-Furqan|25 Al-Furqan]] (ayat 1–20)

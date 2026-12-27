@@ -226,6 +226,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال ربي يعلم - 21-4#Teks ayat|Al-Anbiya 21:4]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -2090,6 +2109,166 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 25:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال ربي يعلم - 21-4#Teks ayat|Al-Anbiya 21:4]]
+  - Bentuk ayat: `وَالْأَرْضِ ۖ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 21:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan dibumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 21:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 21:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 21:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi/negeri
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 21:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi/negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi/negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 21:105:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A105%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 22:5:57](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A57%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 22:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: muka bumi
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: muka bumi
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]
+  - Bentuk ayat: `الْأَرْضُ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
+  - Sumber: [QAC 22:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]
+  - Bentuk ayat: `الْأَرْضِ ۗ`
+  - Makna pada ayat: dalam bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 22:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 22:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 22:65:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A20%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]
+  - Bentuk ayat: `وَالْأَرْضِ ۗ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 22:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

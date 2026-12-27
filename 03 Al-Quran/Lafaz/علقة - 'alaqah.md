@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun → Alaq ; اسم منصوب`
   - Sumber: [QAC 23:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `عَلَقَةٍ`
+  - Makna pada ayat: segumpal darah
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Alaq ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Alaq ; اسم مجرور`
+  - Sumber: [QAC 22:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A18%29)
 
 ## Pertanyaan terbuka
 

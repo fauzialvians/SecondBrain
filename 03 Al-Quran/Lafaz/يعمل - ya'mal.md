@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 34:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]
+  - Bentuk ayat: `يَعْمَلْ`
+  - Makna pada ayat: mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 21:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A94%3A2%29)
 
 ## Pertanyaan terbuka
 

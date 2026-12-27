@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]
+  - Bentuk ayat: `وَأَنشَأْنَا`
+  - Makna pada ayat: dan Kami tumbuhkan/adakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A11%3A7%29)
 
 ## Pertanyaan terbuka
 

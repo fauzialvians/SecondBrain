@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +153,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 26:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]
+  - Bentuk ayat: `لِحُكْمِهِمْ`
+  - Makna pada ayat: pada keputusan mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A5%29)
 
 ## Pertanyaan terbuka
 

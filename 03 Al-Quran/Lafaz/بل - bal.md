@@ -84,6 +84,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -693,6 +703,90 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 25:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 21:97:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A97%3A17%29)
 
 ## Pertanyaan terbuka
 

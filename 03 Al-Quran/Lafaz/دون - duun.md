@@ -65,6 +65,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -561,6 +572,91 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain-Nya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `دُونِنَا ۚ`
+  - Makna pada ayat: selain kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 21:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 21:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `دُونَ`
+  - Makna pada ayat: bukan
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 21:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 21:98:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A98%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 22:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 22:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 22:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -272,6 +272,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -2323,6 +2337,111 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 25:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:87:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A17%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 21:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 22:30:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A14%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 22:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 22:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 22:65:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A21%29)
 
 ## Pertanyaan terbuka
 

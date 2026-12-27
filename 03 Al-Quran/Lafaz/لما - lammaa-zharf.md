@@ -68,6 +68,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -606,6 +607,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 27:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 21:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

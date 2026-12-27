@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويبين الله لكم - 24-18#Teks ayat|An-Nur 24:18]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا بلغ الأطفال - 24-59#Teks ayat|An-Nur 24:59]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -428,6 +429,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 24:59:19](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A59%3A19%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:52:27](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A27%29)
 
 ## Pertanyaan terbuka
 

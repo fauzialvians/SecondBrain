@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 24:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]
+  - Bentuk ayat: `وَمَتَاعٌ`
+  - Makna pada ayat: dan kesenangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 21:111:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A111%3A6%29)
 
 ## Pertanyaan terbuka
 

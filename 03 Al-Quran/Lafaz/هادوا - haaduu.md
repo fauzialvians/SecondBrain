@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(mereka) beragama Yahudi"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 62:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]
+  - Bentuk ayat: `هَادُوا`
+  - Makna pada ayat: (mereka) Yahudi
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A17%3A5%29)
 
 ## Pertanyaan terbuka
 

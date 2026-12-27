@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +108,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 27:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]
+  - Bentuk ayat: `بَأْسَنَا`
+  - Makna pada ayat: hukuman/azab kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]
+  - Bentuk ayat: `بَأْسِكُمْ ۖ`
+  - Makna pada ayat: peperanganmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A80%3A7%29)
 
 ## Pertanyaan terbuka
 

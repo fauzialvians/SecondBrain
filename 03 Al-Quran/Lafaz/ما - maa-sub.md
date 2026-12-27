@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا بلغ الأطفال - 24-59#Teks ayat|An-Nur 24:59]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +202,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 24:59:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A59%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 21:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A12%29)
 
 ## Pertanyaan terbuka
 

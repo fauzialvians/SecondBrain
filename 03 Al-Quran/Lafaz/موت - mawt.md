@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا جاء - 23-99#Teks ayat|Al-Mu'minun 23:99]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -264,6 +265,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]
+  - Bentuk ayat: `الْمَوْتِ ۗ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 21:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A35%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -93,6 +93,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -908,6 +911,28 @@ cssclasses:
   - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
   - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
   - Sumber: [QAC 25:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 21:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 21:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 22:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A7%29)
 
 ## Pertanyaan terbuka
 

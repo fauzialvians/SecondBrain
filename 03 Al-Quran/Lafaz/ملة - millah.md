@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "agama"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 38:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `مِّلَّةَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 22:78:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A15%29)
 
 ## Pertanyaan terbuka
 

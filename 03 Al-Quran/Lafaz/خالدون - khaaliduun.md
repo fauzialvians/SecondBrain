@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين يرثون الفردوس - 23-11#Teks ayat|Al-Mu'minun 23:11]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,28 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:103:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]
+  - Bentuk ayat: `الْخَالِدُونَ`
+  - Makna pada ayat: orang-orang yang kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:99:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A99%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A102%3A9%29)
 
 ## Pertanyaan terbuka
 

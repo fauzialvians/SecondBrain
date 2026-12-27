@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,21 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → David ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → David ; اسم علم منصوب`
   - Sumber: [QAC 27:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]
+  - Bentuk ayat: `وَدَاوُودَ`
+  - Makna pada ayat: dan Daud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → David ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → David ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 21:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 21:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A9%29)
 
 ## Pertanyaan terbuka
 

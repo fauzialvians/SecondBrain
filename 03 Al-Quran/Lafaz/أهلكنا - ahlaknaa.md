@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +156,41 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:208:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A208%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]
+  - Bentuk ayat: `أَهْلَكْنَاهَا ۖ`
+  - Makna pada ayat: Kami telah membinasakannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]
+  - Bentuk ayat: `وَأَهْلَكْنَا`
+  - Makna pada ayat: dan Kami binasakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]
+  - Bentuk ayat: `أَهْلَكْنَاهَا`
+  - Makna pada ayat: Kami telah binasakannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]
+  - Bentuk ayat: `أَهْلَكْنَاهَا`
+  - Makna pada ayat: telah Kami binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

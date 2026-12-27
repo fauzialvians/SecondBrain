@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأنجينا الذين آمنوا - 27-53#Teks ayat|An-Naml 27:53]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]
+  - Bentuk ayat: `فَأَنجَيْنَاهُمْ`
+  - Makna pada ayat: maka Kami selamatkan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A9%3A4%29)
 
 ## Pertanyaan terbuka
 

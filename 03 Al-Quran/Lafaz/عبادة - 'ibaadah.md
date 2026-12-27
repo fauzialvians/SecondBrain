@@ -7,6 +7,7 @@ meaning: "pemujaan/penyembahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا حشر الناس - 46-6#Teks ayat|Al-Ahqaf 46:6]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وله من في - 21-19#Teks ayat|Al-Anbiya 21:19]]
+  - Bentuk ayat: `عِبَادَتِهِ`
+  - Makna pada ayat: menyembah-Nya
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A19%3A11%29)
 
 ## Pertanyaan terbuka
 

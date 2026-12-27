@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هؤلاء لشرذمة - 26-54#Teks ayat|Ash-Shu'ara 26:54]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم نكسوا على - 21-65#Teks ayat|Al-Anbiya 21:65]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +148,27 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 25:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 21:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم نكسوا على - 21-65#Teks ayat|Al-Anbiya 21:65]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 21:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 21:99:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A99%3A3%29)
 
 ## Pertanyaan terbuka
 

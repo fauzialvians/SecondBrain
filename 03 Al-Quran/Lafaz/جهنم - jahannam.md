@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذين يحشرون على - 25-34#Teks ayat|Al-Furqan 25:34]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -300,6 +302,20 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 23:103:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]
+  - Bentuk ayat: `جَهَنَّمَ ۚ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 21:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 21:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A98%3A8%29)
 
 ## Pertanyaan terbuka
 

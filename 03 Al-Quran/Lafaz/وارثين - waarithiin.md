@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك هم الوارثون - 23-10#Teks ayat|Al-Mu'minun 23:10]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]
+  - Bentuk ayat: `الْوَارِثِينَ`
+  - Makna pada ayat: pusaka/waris
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 21:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-6#Teks ayat|Al-Hajj 22:6]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أذن للذين يقاتلون - 22-39#Teks ayat|Al-Hajj 22:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +223,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 24:45:31](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A31%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-6#Teks ayat|Al-Hajj 22:6]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 22:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أذن للذين يقاتلون - 22-39#Teks ayat|Al-Hajj 22:39]]
+  - Bentuk ayat: `لَقَدِيرٌ`
+  - Makna pada ayat: sungguh Maha Kuasa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 22:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A39%3A10%29)
 
 ## Pertanyaan terbuka
 

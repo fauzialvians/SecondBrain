@@ -7,6 +7,7 @@ meaning: "besi"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولهم مقامع من - 22-21#Teks ayat|Al-Hajj 22:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Iron ; اسم منصوب`
   - Sumber: [QAC 34:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولهم مقامع من - 22-21#Teks ayat|Al-Hajj 22:21]]
+  - Bentuk ayat: `حَدِيدٍ`
+  - Makna pada ayat: besi
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Iron ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Iron ; اسم مجرور`
+  - Sumber: [QAC 22:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A21%3A4%29)
 
 ## Pertanyaan terbuka
 

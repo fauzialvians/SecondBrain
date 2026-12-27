@@ -131,6 +131,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا يا ويلنا إنا - 21-14#Teks ayat|Al-Anbiya 21:14]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أجئتنا بالحق - 21-55#Teks ayat|Al-Anbiya 21:55]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا سمعنا فتى - 21-60#Teks ayat|Al-Anbiya 21:60]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا فأتوا به - 21-61#Teks ayat|Al-Anbiya 21:61]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -1223,6 +1234,94 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا يا ويلنا إنا - 21-14#Teks ayat|Al-Anbiya 21:14]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أجئتنا بالحق - 21-55#Teks ayat|Al-Anbiya 21:55]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا سمعنا فتى - 21-60#Teks ayat|Al-Anbiya 21:60]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا فأتوا به - 21-61#Teks ayat|Al-Anbiya 21:61]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]
+  - Bentuk ayat: `فَقَالُوا`
+  - Makna pada ayat: lalu mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A64%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A68%3A1%29)
 
 ## Pertanyaan terbuka
 

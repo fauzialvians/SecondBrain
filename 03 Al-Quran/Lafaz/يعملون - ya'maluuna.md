@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسبقونه بالقول - 21-27#Teks ayat|Al-Anbiya 21:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +187,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسبقونه بالقول - 21-27#Teks ayat|Al-Anbiya 21:27]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `وَيَعْمَلُونَ`
+  - Makna pada ayat: dan mereka mengerjakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

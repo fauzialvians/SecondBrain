@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفت الجنة للمتقين - 26-90#Teks ayat|Ash-Shu'ara 26:90]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +231,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 25:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]
+  - Bentuk ayat: `لِّلْمُتَّقِينَ`
+  - Makna pada ayat: bagi orang-orang yang bertakwa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
+  - Sumber: [QAC 21:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A48%3A8%29)
 
 ## Pertanyaan terbuka
 

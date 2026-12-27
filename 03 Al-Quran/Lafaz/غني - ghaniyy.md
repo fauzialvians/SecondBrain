@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/لله ما في - 31-26#Teks ayat|Luqman 31:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن جاهد فإنما - 29-6#Teks ayat|Al-Ankabut 29:6]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 27:40:37](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A37%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]
+  - Bentuk ayat: `الْغَنِيُّ`
+  - Makna pada ayat: Maha Kaya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 22:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A64%3A11%29)
 
 ## Pertanyaan terbuka
 

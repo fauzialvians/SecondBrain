@@ -46,6 +46,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -401,6 +404,30 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 25:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]
+  - Bentuk ayat: `لِلْعَالَمِينَ`
+  - Makna pada ayat: bagi alam semesta/sekalian manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 21:71:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A71%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 21:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A91%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 21:107:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A107%3A5%29)
 
 ## Pertanyaan terbuka
 

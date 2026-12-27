@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علينا إلا - 36-17#Teks ayat|Ya-Sin 36:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 24:54:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A54%3A22%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]
+  - Bentuk ayat: `لَبَلَاغًا`
+  - Makna pada ayat: adalah penyampaian/penjelasan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 21:106:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A106%3A4%29)
 
 ## Pertanyaan terbuka
 

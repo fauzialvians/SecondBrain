@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 23:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `فَلْيَأْتِنَا`
+  - Makna pada ayat: maka hendaknya dia mendatangkan kepada kita
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

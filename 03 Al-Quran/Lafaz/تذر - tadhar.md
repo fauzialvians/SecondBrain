@@ -7,6 +7,7 @@ meaning: "Engkau tinggalkan/biarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وقال نوح رب - 71-26#Teks ayat|Nuh 71:26]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,9 +52,18 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A27%3A3%29)
 
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]
+  - Bentuk ayat: `تَذَرْنِي`
+  - Makna pada ayat: Engkau biarkan aku
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:89:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A7%29)
+
 ## Pertanyaan terbuka
 
-
+- QAC menandai `تَذَرْنِي` (21:89:7) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin “Engkau biarkan aku”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

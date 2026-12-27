@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "merasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine active participle ; اسم مرفوع`
   - Sumber: [QAC 29:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]
+  - Bentuk ayat: `ذَائِقَةُ`
+  - Makna pada ayat: merasakan
+  - Fungsi gramatikal: N – nominative feminine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A35%3A3%29)
 
 ## Pertanyaan terbuka
 

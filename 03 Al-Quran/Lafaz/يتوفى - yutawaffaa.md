@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diwafatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي خلقكم - 40-67#Teks ayat|Ghafir 40:67]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form V) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 40:67:23](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A67%3A23%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `يُتَوَفَّىٰ`
+  - Makna pada ayat: diwafatkan ia
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 22:5:43](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A43%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم جعلناه نطفة - 23-13#Teks ayat|Al-Mu'minun 23:13]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 23:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `نُّطْفَةٍ`
+  - Makna pada ayat: setetes mani
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A15%29)
 
 ## Pertanyaan terbuka
 

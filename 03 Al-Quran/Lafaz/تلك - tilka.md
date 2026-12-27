@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
   - Sumber: [QAC 27:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]
+  - Bentuk ayat: `تِّلْكَ`
+  - Makna pada ayat: itulah/demikianlah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 21:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A15%3A3%29)
 
 ## Pertanyaan terbuka
 

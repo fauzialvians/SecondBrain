@@ -45,6 +45,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -447,6 +450,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A3%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]
+  - Bentuk ayat: `أَنفُسُهُمْ`
+  - Makna pada ayat: diri/jiwa mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A102%3A8%29)
 
 ## Pertanyaan terbuka
 

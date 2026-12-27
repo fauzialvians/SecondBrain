@@ -7,6 +7,7 @@ meaning: "sutra"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/وجزاهم بما صبروا - 76-12#Teks ayat|Al-Insan 76:12]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun → Silk ; اسم مرفوع`
   - Sumber: [QAC 35:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]
+  - Bentuk ayat: `حَرِيرٌ`
+  - Makna pada ayat: sutera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun → Silk ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun → Silk ; اسم مرفوع`
+  - Sumber: [QAC 22:23:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A22%29)
 
 ## Pertanyaan terbuka
 

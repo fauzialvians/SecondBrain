@@ -50,6 +50,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا الإنسان - 23-12#Teks ayat|Al-Mu'minun 23:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -440,6 +442,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 23:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]
+  - Bentuk ayat: `الْإِنسَانُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 21:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 22:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 61:14:22](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A22%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]
+  - Bentuk ayat: `آمَنَتْ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A2%29)
 
 ## Pertanyaan terbuka
 

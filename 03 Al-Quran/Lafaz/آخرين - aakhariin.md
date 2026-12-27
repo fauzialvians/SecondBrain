@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
   - Sumber: [QAC 25:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 21:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A11%3A10%29)
 
 ## Pertanyaan terbuka
 

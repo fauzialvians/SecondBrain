@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنود إبليس أجمعون - 26-95#Teks ayat|Ash-Shu'ara 26:95]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 27:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 21:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A77%3A12%29)
 
 ## Pertanyaan terbuka
 

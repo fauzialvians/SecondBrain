@@ -7,6 +7,7 @@ meaning: "supaya jangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
   - Sumber: [QAC 33:50:54](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A54%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `لِكَيْلَا`
+  - Makna pada ayat: supaya/hingga tidak
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
+  - Sumber: [QAC 22:5:50](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A50%29)
 
 ## Pertanyaan terbuka
 

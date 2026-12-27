@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]"
   - "[[03 Al-Quran/Ayat/086 At-Tariq/خلق من ماء - 86-6#Teks ayat|At-Tariq 86:6]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/۞ إن الإنسان خلق - 70-19#Teks ayat|Al-Ma'arij 70:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 70:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]
+  - Bentuk ayat: `خُلِقَ`
+  - Makna pada ayat: telah diciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 21:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A37%3A1%29)
 
 ## Pertanyaan terbuka
 

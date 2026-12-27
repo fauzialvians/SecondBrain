@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang saleh"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا منا الصالحون - 72-11#Teks ayat|Al-Jinn 72:11]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 72:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]
+  - Bentuk ayat: `الصَّالِحُونَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A105%3A12%29)
 
 ## Pertanyaan terbuka
 

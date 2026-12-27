@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -217,6 +218,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 24:39:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A22%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]
+  - Bentuk ayat: `حِسَابُهُمْ`
+  - Makna pada ayat: perhitungan mereka
+  - Fungsi gramatikal: N – nominative masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A1%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "baru"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 26:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]
+  - Bentuk ayat: `مُّحْدَثٍ`
+  - Makna pada ayat: yang baru
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 21:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A2%3A7%29)
 
 ## Pertanyaan terbuka
 

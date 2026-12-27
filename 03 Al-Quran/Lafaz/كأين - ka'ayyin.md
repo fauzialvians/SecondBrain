@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 29:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]
+  - Bentuk ayat: `فَكَأَيِّن`
+  - Makna pada ayat: maka berapa banyak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; N – nominative noun ; الفاء عاطفة ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; N – nominative noun ; الفاء عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]
+  - Bentuk ayat: `وَكَأَيِّن`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A1%29)
 
 ## Pertanyaan terbuka
 

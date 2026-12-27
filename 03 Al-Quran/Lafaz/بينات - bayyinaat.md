@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +241,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 24:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 22:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: nyata/terang
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 22:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A5%29)
 
 ## Pertanyaan terbuka
 

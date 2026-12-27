@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Ismail"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Ishmael ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Ishmael ; اسم علم منصوب`
   - Sumber: [QAC 38:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismai'il
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 21:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A85%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]
+  - Bentuk ayat: `وَجَدْنَا`
+  - Makna pada ayat: kami dapati
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A53%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 23:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `الشَّيَاطِينِ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 21:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A2%29)
 
 ## Pertanyaan terbuka
 

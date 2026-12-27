@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Al Furqan"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 25:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]
+  - Bentuk ayat: `الْفُرْقَانَ`
+  - Makna pada ayat: Al Furqan/pembeda
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 21:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A48%3A5%29)
 
 ## Pertanyaan terbuka
 
