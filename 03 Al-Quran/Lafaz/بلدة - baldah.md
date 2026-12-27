@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
   - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 27:91:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]
+  - Bentuk ayat: `بَلْدَةً`
+  - Makna pada ayat: negeri (tanah)
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A49%3A3%29)
 
 ## Pertanyaan terbuka
 

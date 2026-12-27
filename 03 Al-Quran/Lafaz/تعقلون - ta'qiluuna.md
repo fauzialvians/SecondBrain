@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وبالليل أفلا تعقلون - 37-138#Teks ayat|As-Saffat 37:138]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A15%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

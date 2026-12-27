@@ -143,6 +143,27 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1157,6 +1178,156 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 29:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: Yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:132:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A132%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:184:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A184%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:218:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A218%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang/orang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

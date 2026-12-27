@@ -128,6 +128,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنهم عن السمع - 26-212#Teks ayat|Ash-Shu'ara 26:212]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -1217,6 +1226,77 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 29:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 25:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]
+  - Bentuk ayat: `عَنَّا`
+  - Makna pada ayat: dari kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:207:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A207%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنهم عن السمع - 26-212#Teks ayat|Ash-Shu'ara 26:212]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: daripada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 26:212:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A212%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 27:24:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 27:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A10%29)
 
 ## Pertanyaan terbuka
 

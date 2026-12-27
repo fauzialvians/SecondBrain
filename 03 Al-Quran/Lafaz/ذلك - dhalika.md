@@ -161,6 +161,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/خلق الله السماوات - 29-44#Teks ayat|Al-Ankabut 29:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا أنفقوا - 25-67#Teks ayat|Al-Furqan 25:67]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك سلكناه في - 26-200#Teks ayat|Ash-Shu'ara 26:200]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -1344,6 +1362,138 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 29:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan seperti demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 25:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian (kaum-kaum)
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 25:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا أنفقوا - 25-67#Teks ayat|Al-Furqan 25:67]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 25:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A67%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 25:68:20](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A68%3A20%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikian
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:121:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A121%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:139:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A139%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:158:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A158%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:174:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A174%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:190:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A190%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك سلكناه في - 26-200#Teks ayat|Ash-Shu'ara 26:200]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:200:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A200%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 27:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

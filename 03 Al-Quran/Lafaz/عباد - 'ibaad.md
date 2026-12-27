@@ -56,6 +56,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -538,6 +543,50 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:82:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `عِبَادِهِ`
+  - Makna pada ayat: hamba-hamba-Nya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]
+  - Bentuk ayat: `وَعِبَادُ`
+  - Makna pada ayat: dan hamba-hamba
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 25:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]
+  - Bentuk ayat: `بِعِبَادِي`
+  - Makna pada ayat: dengan hamba-hamba-Ku
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]
+  - Bentuk ayat: `عِبَادِهِ`
+  - Makna pada ayat: hamba-hambanya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]
+  - Bentuk ayat: `عِبَادِكَ`
+  - Makna pada ayat: hamba-hamba-Mu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:19:23](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A23%29)
 
 ## Pertanyaan terbuka
 

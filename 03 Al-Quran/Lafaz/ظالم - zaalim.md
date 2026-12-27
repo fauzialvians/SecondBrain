@@ -7,6 +7,7 @@ meaning: "yang berbuat zalim"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 35:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]
+  - Bentuk ayat: `الظَّالِمُ`
+  - Makna pada ayat: orang yang zalim
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 25:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A3%29)
 
 ## Pertanyaan terbuka
 

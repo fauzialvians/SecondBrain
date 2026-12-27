@@ -7,6 +7,7 @@ meaning: "bangunan yang tinggi/istana"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A18%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `الصَّرْحَ ۖ`
+  - Makna pada ayat: istana
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 27:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `صَرْحٌ`
+  - Makna pada ayat: istana
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 27:44:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A14%29)
 
 ## Pertanyaan terbuka
 

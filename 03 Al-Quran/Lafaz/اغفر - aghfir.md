@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 28:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]
+  - Bentuk ayat: `وَاغْفِرْ`
+  - Makna pada ayat: dan ampunilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 26:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A86%3A1%29)
 
 ## Pertanyaan terbuka
 

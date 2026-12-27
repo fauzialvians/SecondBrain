@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +205,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 28:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]
+  - Bentuk ayat: `سَلَامًا`
+  - Makna pada ayat: keselamatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A63%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]
+  - Bentuk ayat: `وَسَلَامًا`
+  - Makna pada ayat: dan ucapan selamat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A75%3A9%29)
 
 ## Pertanyaan terbuka
 

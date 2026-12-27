@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 38:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]
+  - Bentuk ayat: `يَنبَغِي`
+  - Makna pada ayat: patut
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 26:211:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A211%3A2%29)
 
 ## Pertanyaan terbuka
 

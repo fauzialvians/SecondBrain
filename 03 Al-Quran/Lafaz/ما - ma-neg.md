@@ -240,6 +240,37 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنا بطارد - 26-114#Teks ayat|Ash-Shu'ara 26:114]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما نحن بمعذبين - 26-138#Teks ayat|Ash-Shu'ara 26:138]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقرأه عليهم ما - 26-199#Teks ayat|Ash-Shu'ara 26:199]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -2425,6 +2456,255 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
   - Sumber: [QAC 29:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 25:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 25:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 25:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka/karena itu tidak ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 26:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:103:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A103%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan aku tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:109:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A109%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنا بطارد - 26-114#Teks ayat|Ash-Shu'ara 26:114]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:114:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A114%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:121:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A121%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:127:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A127%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما نحن بمعذبين - 26-138#Teks ayat|Ash-Shu'ara 26:138]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:138:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A138%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan/tetapi tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A139%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan aku tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:145:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A145%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 26:154:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:158:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A158%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan aku tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:164:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A164%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:174:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A174%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan aku tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:180:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A180%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:186:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:190:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A190%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقرأه عليهم ما - 26-199#Teks ayat|Ash-Shu'ara 26:199]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 26:199:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A199%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 26:207:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A207%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan Kami tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:208:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A208%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:209:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A209%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:210:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A210%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:211:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A211%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 26:211:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A211%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 27:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: kita tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 27:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A49%3A9%29)
 
 ## Pertanyaan terbuka
 

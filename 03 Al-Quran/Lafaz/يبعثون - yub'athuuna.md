@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/للبث في بطنه - 37-144#Teks ayat|As-Saffat 37:144]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تخزني يوم - 26-87#Teks ayat|Ash-Shu'ara 26:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 27:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تخزني يوم - 26-87#Teks ayat|Ash-Shu'ara 26:87]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 26:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A87%3A4%29)
 
 ## Pertanyaan terbuka
 

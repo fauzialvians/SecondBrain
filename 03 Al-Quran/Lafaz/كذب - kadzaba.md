@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -163,6 +164,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 29:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:176:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A176%3A1%29)
 
 ## Pertanyaan terbuka
 

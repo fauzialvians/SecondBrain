@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 30:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]
+  - Bentuk ayat: `يُمِيتُنِي`
+  - Makna pada ayat: Dia mematikan aku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A81%3A2%29)
 
 ## Pertanyaan terbuka
 

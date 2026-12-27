@@ -7,6 +7,7 @@ meaning: "mengutus"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 36:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]
+  - Bentuk ayat: `بَعَثَ`
+  - Makna pada ayat: mengutus
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A9%29)
 
 ## Pertanyaan terbuka
 

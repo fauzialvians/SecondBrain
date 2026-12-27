@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 29:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]
+  - Bentuk ayat: `وَآمَنَ`
+  - Makna pada ayat: dan beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 25:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A70%3A4%29)
 
 ## Pertanyaan terbuka
 

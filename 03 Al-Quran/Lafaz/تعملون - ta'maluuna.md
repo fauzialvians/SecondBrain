@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +385,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:8:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A21%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:188:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A188%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:216:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A216%3A7%29)
 
 ## Pertanyaan terbuka
 

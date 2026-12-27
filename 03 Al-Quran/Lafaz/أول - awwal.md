@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 39:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama-tama
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 26:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A10%29)
 
 ## Pertanyaan terbuka
 

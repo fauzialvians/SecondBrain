@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وما منا إلا - 37-164#Teks ayat|As-Saffat 37:164]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إلى يوم الوقت - 38-81#Teks ayat|Sad 38:81]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
   - Sumber: [QAC 38:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]
+  - Bentuk ayat: `مَّعْلُومٍ`
+  - Makna pada ayat: diketahui/tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]
+  - Bentuk ayat: `مَّعْلُومٍ`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:155:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A155%3A9%29)
 
 ## Pertanyaan terbuka
 

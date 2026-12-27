@@ -135,6 +135,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يروا إلى - 26-7#Teks ayat|Ash-Shu'ara 26:7]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يأتوك بكل سحار - 26-37#Teks ayat|Ash-Shu'ara 26:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتبنون بكل ريع - 26-128#Teks ayat|Ash-Shu'ara 26:128]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -1173,6 +1184,97 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine indefinite noun ; الفاء استئنافية ; اسم منصوب`
   - Sumber: [QAC 29:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: bagi tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 25:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]
+  - Bentuk ayat: `وَكُلًّا`
+  - Makna pada ayat: dan masing-masing
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]
+  - Bentuk ayat: `وَكُلًّا`
+  - Makna pada ayat: dan masing-masing (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يروا إلى - 26-7#Teks ayat|Ash-Shu'ara 26:7]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: macam-macam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يأتوك بكل سحار - 26-37#Teks ayat|Ash-Shu'ara 26:37]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan tiap-tiap/semua
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 26:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتبنون بكل ريع - 26-128#Teks ayat|Ash-Shu'ara 26:128]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: pada tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 26:128:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A128%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:222:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A222%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:225:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A225%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A23%3A7%29)
 
 ## Pertanyaan terbuka
 

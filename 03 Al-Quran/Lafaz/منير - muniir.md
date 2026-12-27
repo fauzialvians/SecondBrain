@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 31:20:30](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A20%3A30%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]
+  - Bentuk ayat: `مُّنِيرًا`
+  - Makna pada ayat: bercahaya
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 25:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A11%29)
 
 ## Pertanyaan terbuka
 

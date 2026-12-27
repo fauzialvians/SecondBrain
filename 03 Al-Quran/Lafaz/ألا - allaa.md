@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وما عليك ألا - 80-7#Teks ayat|'Abasa 80:7]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ألا تطغوا في - 55-8#Teks ayat|Ar-Rahman 55:8]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
   - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
   - Sumber: [QAC 46:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
+  - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
+  - Sumber: [QAC 27:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

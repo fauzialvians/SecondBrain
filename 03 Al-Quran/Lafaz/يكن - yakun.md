@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولم يكن لهم - 30-13#Teks ayat|Ar-Rum 30:13]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 30:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]
+  - Bentuk ayat: `يَكُن`
+  - Makna pada ayat: adalah/menjadi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 26:197:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A197%3A2%29)
 
 ## Pertanyaan terbuka
 

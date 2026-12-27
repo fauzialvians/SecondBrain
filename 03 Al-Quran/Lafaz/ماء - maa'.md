@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -295,6 +297,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `الْمَاءِ`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A5%29)
 
 ## Pertanyaan terbuka
 

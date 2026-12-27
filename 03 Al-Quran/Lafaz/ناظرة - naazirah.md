@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربها ناظرة - 75-23#Teks ayat|Al-Qiyamah 75:23]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 75:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]
+  - Bentuk ayat: `فَنَاظِرَةٌ`
+  - Makna pada ayat: maka menunggu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; N – nominative feminine indefinite active participle ; الفاء عاطفة ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; N – nominative feminine indefinite active participle ; الفاء عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 27:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

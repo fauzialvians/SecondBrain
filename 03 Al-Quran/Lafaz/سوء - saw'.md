@@ -7,6 +7,7 @@ meaning: "buruk"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 48:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]
+  - Bentuk ayat: `السَّوْءِ ۚ`
+  - Makna pada ayat: sangat buruk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A40%3A8%29)
 
 ## Pertanyaan terbuka
 

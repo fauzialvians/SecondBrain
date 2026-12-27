@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هل يسمعونكم - 26-72#Teks ayat|Ash-Shu'ara 26:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,23 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 32:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A18%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mereka mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هل يسمعونكم - 26-72#Teks ayat|Ash-Shu'ara 26:72]]
+  - Bentuk ayat: `يَسْمَعُونَكُمْ`
+  - Makna pada ayat: mereka mendengarkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A72%3A3%29)
 
 ## Pertanyaan terbuka
 

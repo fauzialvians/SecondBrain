@@ -74,6 +74,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -654,6 +656,31 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 29:17:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A20%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisinya/mempunyai
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisinya/dihadapannya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:40:18](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A18%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 27:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A8%29)
 
 ## Pertanyaan terbuka
 

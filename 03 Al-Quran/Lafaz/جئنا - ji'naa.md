@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لقد جئناكم بالحق - 43-78#Teks ayat|Az-Zukhruf 43:78]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]
+  - Bentuk ayat: `جِئْنَاكَ`
+  - Makna pada ayat: Kami datang kepadamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

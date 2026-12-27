@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفتمارونه على ما - 53-12#Teks ayat|An-Najm 53:12]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أعنده علم الغيب - 53-35#Teks ayat|An-Najm 53:35]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 34:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]
+  - Bentuk ayat: `يَرَاكَ`
+  - Makna pada ayat: melihat kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:218:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A218%3A2%29)
 
 ## Pertanyaan terbuka
 

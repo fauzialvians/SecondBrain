@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang dikeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 27:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A67%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]
+  - Bentuk ayat: `الْمُخْرَجِينَ`
+  - Makna pada ayat: orang-orang yang diusir
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:167:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A167%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -36,6 +36,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنات وعيون - 26-134#Teks ayat|Ash-Shu'ara 26:134]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/في جنات وعيون - 26-147#Teks ayat|Ash-Shu'ara 26:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -310,6 +313,31 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 32:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: taman-taman
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنات وعيون - 26-134#Teks ayat|Ash-Shu'ara 26:134]]
+  - Bentuk ayat: `وَجَنَّاتٍ`
+  - Makna pada ayat: dan kebun-kebun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:134:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A134%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/في جنات وعيون - 26-147#Teks ayat|Ash-Shu'ara 26:147]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: kebun-kebun
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:147:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A147%3A2%29)
 
 ## Pertanyaan terbuka
 

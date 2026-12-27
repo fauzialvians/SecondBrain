@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `مَسَاكِنَكُمْ`
+  - Makna pada ayat: tempat tinggalmu/sarang-sarangmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A12%29)
 
 ## Pertanyaan terbuka
 

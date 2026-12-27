@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 19
+
+- [[03 Al-Quran/Surah/025 Al-Furqan|25 Al-Furqan]] (ayat 21–77) · [[03 Al-Quran/Surah/026 Ash-Shu'ara|26 Ash-Shu'ara]] · [[03 Al-Quran/Surah/027 An-Naml|27 An-Naml]] (ayat 1–55)
+
 ### Juz 20
 
 - [[03 Al-Quran/Surah/027 An-Naml|27 An-Naml]] (ayat 56–93) · [[03 Al-Quran/Surah/028 Al-Qasas|28 Al-Qasas]] · [[03 Al-Quran/Surah/029 Al-Ankabut|29 Al-Ankabut]] (ayat 1–45)

@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألم يروا أنا - 27-86#Teks ayat|An-Naml 27:86]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +265,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 28:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `النَّهَارَ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]
+  - Bentuk ayat: `وَالنَّهَارَ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A5%29)
 
 ## Pertanyaan terbuka
 

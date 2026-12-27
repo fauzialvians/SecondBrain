@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Jinn ; اسم منصوب`
   - Sumber: [QAC 34:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 27:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 27:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A4%29)
 
 ## Pertanyaan terbuka
 

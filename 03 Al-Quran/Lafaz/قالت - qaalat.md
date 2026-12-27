@@ -15,6 +15,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +122,48 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 28:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: berkatalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: (Ratu) berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: (Ratu) berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A18%29)
 
 ## Pertanyaan terbuka
 

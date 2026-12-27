@@ -7,6 +7,7 @@ meaning: "mereka di bagi-bagi"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم نحشر من - 27-83#Teks ayat|An-Naml 27:83]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 27:83:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A83%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]
+  - Bentuk ayat: `يُوزَعُونَ`
+  - Makna pada ayat: mereka dibagi-bagi
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 27:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

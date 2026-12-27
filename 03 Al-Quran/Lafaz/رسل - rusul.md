@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -349,6 +350,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `الرُّسُلَ`
+  - Makna pada ayat: rasul-rasul
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 25:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A5%29)
 
 ## Pertanyaan terbuka
 

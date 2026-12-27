@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang diikuti/di kejar"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) passive participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) passive participle ; اسم مرفوع`
   - Sumber: [QAC 44:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]
+  - Bentuk ayat: `مُّتَّبَعُونَ`
+  - Makna pada ayat: orang-orang yang diikuti
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 26:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +66,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 27:92:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A92%3A15%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]
+  - Bentuk ayat: `الْمُنذِرِينَ`
+  - Makna pada ayat: orang-orang yang memberi peringatan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 26:194:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A194%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]
+  - Bentuk ayat: `مُنذِرُونَ`
+  - Makna pada ayat: orang-orang yang memberi peringatan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 26:208:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A208%3A7%29)
 
 ## Pertanyaan terbuka
 

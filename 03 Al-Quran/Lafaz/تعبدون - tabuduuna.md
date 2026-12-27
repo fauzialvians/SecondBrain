@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قال أتعبدون ما - 37-95#Teks ayat|As-Saffat 37:95]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنكم وما تعبدون - 37-161#Teks ayat|As-Saffat 37:161]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +114,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: yang kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A92%3A6%29)
 
 ## Pertanyaan terbuka
 

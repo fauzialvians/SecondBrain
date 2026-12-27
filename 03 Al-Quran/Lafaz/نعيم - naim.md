@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فروح وريحان وجنت - 56-89#Teks ayat|Al-Waqi'ah 56:89]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعلني من ورثة - 26-85#Teks ayat|Ash-Shu'ara 26:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 31:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعلني من ورثة - 26-85#Teks ayat|Ash-Shu'ara 26:85]]
+  - Bentuk ayat: `النَّعِيمِ`
+  - Makna pada ayat: penuh kenikmatan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A85%3A5%29)
 
 ## Pertanyaan terbuka
 

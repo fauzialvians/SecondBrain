@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 27:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]
+  - Bentuk ayat: `دُعَاؤُكُمْ ۖ`
+  - Makna pada ayat: seruanmu/ibadatmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لينذر من كان - 36-70#Teks ayat|Ya-Sin 36:70]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 30:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `الْحَيِّ`
+  - Makna pada ayat: Yang Hidup
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 25:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A3%29)
 
 ## Pertanyaan terbuka
 

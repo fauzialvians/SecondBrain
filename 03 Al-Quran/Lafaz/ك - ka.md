@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +247,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 29:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A111%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]
+  - Bentuk ayat: `بِكَ`
+  - Makna pada ayat: disebabkan kamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A3%29)
 
 ## Pertanyaan terbuka
 

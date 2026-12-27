@@ -43,6 +43,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -351,6 +363,92 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 29:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 25:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 26:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 26:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 26:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 27:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 27:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 27:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A12%29)
 
 ## Pertanyaan terbuka
 

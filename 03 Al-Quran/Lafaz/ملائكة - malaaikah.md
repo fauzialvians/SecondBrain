@@ -27,6 +27,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +236,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 35:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 25:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]
+  - Bentuk ayat: `الْمَلَائِكَةَ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 25:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 25:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A25%3A6%29)
 
 ## Pertanyaan terbuka
 

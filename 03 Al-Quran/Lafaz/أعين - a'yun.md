@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]
+  - Bentuk ayat: `أَعْيُنٍ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun → Eye ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 25:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A74%3A10%29)
 
 ## Pertanyaan terbuka
 

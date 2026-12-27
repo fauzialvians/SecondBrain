@@ -7,6 +7,7 @@ meaning: "pakaian"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا الليل لباسا - 78-10#Teks ayat|An-Naba 78:10]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `لِبَاسًا`
+  - Makna pada ayat: pakaian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A6%29)
 
 ## Pertanyaan terbuka
 

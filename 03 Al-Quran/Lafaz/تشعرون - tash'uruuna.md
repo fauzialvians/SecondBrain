@@ -7,6 +7,7 @@ meaning: "menyadari"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:55:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A55%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]
+  - Bentuk ayat: `تَشْعُرُونَ`
+  - Makna pada ayat: menyadari/mengerti
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:113:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A113%3A7%29)
 
 ## Pertanyaan terbuka
 

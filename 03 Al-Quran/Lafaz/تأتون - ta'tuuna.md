@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +82,31 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]
+  - Bentuk ayat: `أَتَأْتُونَ`
+  - Makna pada ayat: mengapa kamu mendatangi
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:165:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A165%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]
+  - Bentuk ayat: `أَتَأْتُونَ`
+  - Makna pada ayat: mengapa kamu mendatangkan / mengapa kamu mengerjakan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]
+  - Bentuk ayat: `لَتَأْتُونَ`
+  - Makna pada ayat: kamu mendatangi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A2%29)
 
 ## Pertanyaan terbuka
 

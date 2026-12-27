@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine singular noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]
+  - Bentuk ayat: `لِأَبِيهِ`
+  - Makna pada ayat: kepada bapaknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A70%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]
+  - Bentuk ayat: `لِأَبِي`
+  - Makna pada ayat: bagi bapakku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 26:86:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A86%3A2%29)
 
 ## Pertanyaan terbuka
 

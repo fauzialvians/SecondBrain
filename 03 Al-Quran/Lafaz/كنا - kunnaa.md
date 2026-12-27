@@ -37,6 +37,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -330,6 +335,46 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 29:10:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A23%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: jika kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 26:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 26:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 26:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 26:209:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A209%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]
+  - Bentuk ayat: `وَكُنَّا`
+  - Makna pada ayat: dan kami adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 27:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

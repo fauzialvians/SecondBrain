@@ -7,6 +7,9 @@ meaning: "aku datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +54,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:29:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A19%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]
+  - Bentuk ayat: `سَآتِيكُم`
+  - Makna pada ayat: aku akan mendatangkan kepadamu
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]
+  - Bentuk ayat: `آتِيكُم`
+  - Makna pada ayat: aku mendatangkan kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `آتِيكَ`
+  - Makna pada ayat: akan mendatangkan kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `آتِيكَ`
+  - Makna pada ayat: mendatangkan kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A8%29)
 
 ## Pertanyaan terbuka
 

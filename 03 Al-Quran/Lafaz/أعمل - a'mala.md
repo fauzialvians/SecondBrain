@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku beramal"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 46:15:33](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A33%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]
+  - Bentuk ayat: `أَعْمَلَ`
+  - Makna pada ayat: aku mengerjakan/beramal
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 27:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A17%29)
 
 ## Pertanyaan terbuka
 

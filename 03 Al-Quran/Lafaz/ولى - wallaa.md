@@ -7,6 +7,7 @@ meaning: "dia berpaling"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 28:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `وَلَّىٰ`
+  - Makna pada ayat: dia lari
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

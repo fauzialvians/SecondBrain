@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فعقروها فأصبحوا نادمين - 26-157#Teks ayat|Ash-Shu'ara 26:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 29:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فعقروها فأصبحوا نادمين - 26-157#Teks ayat|Ash-Shu'ara 26:157]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka jadilah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 26:157:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A157%3A2%29)
 
 ## Pertanyaan terbuka
 

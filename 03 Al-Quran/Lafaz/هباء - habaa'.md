@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "debu"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فكانت هباء منبثا - 56-6#Teks ayat|Al-Waqi'ah 56:6]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
   - Sumber: [QAC 56:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `هَبَاءً`
+  - Makna pada ayat: debu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 25:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

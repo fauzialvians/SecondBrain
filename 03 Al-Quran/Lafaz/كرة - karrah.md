@@ -7,6 +7,7 @@ meaning: "pengembalian"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 39:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]
+  - Bentuk ayat: `كَرَّةً`
+  - Makna pada ayat: sekali lagi
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A102%3A4%29)
 
 ## Pertanyaan terbuka
 

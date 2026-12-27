@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تطيعوا أمر - 26-151#Teks ayat|Ash-Shu'ara 26:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 36:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تطيعوا أمر - 26-151#Teks ayat|Ash-Shu'ara 26:151]]
+  - Bentuk ayat: `الْمُسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang melewati batas
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 26:151:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A151%3A4%29)
 
 ## Pertanyaan terbuka
 

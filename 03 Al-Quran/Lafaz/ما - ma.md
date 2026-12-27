@@ -359,6 +359,34 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -3614,7 +3642,241 @@ cssclasses:
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 29:45:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A20%29)
 
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 25:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan siapakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 25:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]
+  - Bentuk ayat: `لِمَا`
+  - Makna pada ayat: kepada apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: apa/siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa-apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa-apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: yang (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 26:112:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A112%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/tentang apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A112%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:132:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A132%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa (disini)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:146:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A146%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:166:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:188:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A188%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa (azab)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:206:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A206%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:207:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A207%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:226:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A226%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 26:227:12](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 27:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A4%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `وَمَا` (26:112:2) sebagai REL, gloss Quran.com memaknainya “dan tidak ada”, sedangkan terjemahan Kemenag memaknainya pertanyaan “apa”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

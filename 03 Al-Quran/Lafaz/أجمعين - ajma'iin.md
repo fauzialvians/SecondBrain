@@ -12,6 +12,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال فبعزتك لأغوينهم - 38-82#Teks ayat|Sad 38:82]]"
   - "[[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنود إبليس أجمعون - 26-95#Teks ayat|Ash-Shu'ara 26:95]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +92,41 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 32:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:49:21](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A21%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنود إبليس أجمعون - 26-95#Teks ayat|Ash-Shu'ara 26:95]]
+  - Bentuk ayat: `أَجْمَعُونَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 26:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A95%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semua
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:170:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A170%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 27:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A9%29)
 
 ## Pertanyaan terbuka
 

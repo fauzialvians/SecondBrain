@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +76,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 30:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]
+  - Bentuk ayat: `أَضَلَّنِي`
+  - Makna pada ayat: ia telah menyesatkan aku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]
+  - Bentuk ayat: `أَضَلَّنَا`
+  - Makna pada ayat: menyesatkan kita
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A99%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد وصلنا لهم - 28-51#Teks ayat|Al-Qasas 28:51]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتتخذون مصانع لعلكم - 26-129#Teks ayat|Ash-Shu'ara 26:129]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -375,6 +380,51 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
   - Sumber: [QAC 28:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]
+  - Bentuk ayat: `لَعَلَّكَ`
+  - Makna pada ayat: boleh jadi kamu
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 26:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]
+  - Bentuk ayat: `لَعَلَّنَا`
+  - Makna pada ayat: boleh jadi/semoga kita
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 26:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتتخذون مصانع لعلكم - 26-129#Teks ayat|Ash-Shu'ara 26:129]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 26:129:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A129%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]
+  - Bentuk ayat: `لَّعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 27:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 27:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A11%29)
 
 ## Pertanyaan terbuka
 

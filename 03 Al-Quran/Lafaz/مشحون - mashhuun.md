@@ -7,6 +7,7 @@ meaning: "penuh muatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
   - Sumber: [QAC 37:140:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A140%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]
+  - Bentuk ayat: `الْمَشْحُونِ`
+  - Makna pada ayat: penuh muatan
+  - Fungsi gramatikal: N – genitive masculine passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:119:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A119%3A6%29)
 
 ## Pertanyaan terbuka
 

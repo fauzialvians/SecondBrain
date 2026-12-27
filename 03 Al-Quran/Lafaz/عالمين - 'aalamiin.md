@@ -31,6 +31,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا آمنا برب - 26-47#Teks ayat|Ash-Shu'ara 26:47]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإنهم عدو لي - 26-77#Teks ayat|Ash-Shu'ara 26:77]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -266,6 +280,118 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 29:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam itu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا آمنا برب - 26-47#Teks ayat|Ash-Shu'ara 26:47]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإنهم عدو لي - 26-77#Teks ayat|Ash-Shu'ara 26:77]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A98%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:109:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A109%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:127:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A127%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:145:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A145%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:164:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A164%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam (manusia)
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:165:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A165%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:180:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A180%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:192:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A192%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 27:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 27:44:28](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A28%29)
 
 ## Pertanyaan terbuka
 

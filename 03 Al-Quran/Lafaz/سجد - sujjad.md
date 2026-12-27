@@ -7,6 +7,7 @@ meaning: "orang-orang yang sujud"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 32:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]
+  - Bentuk ayat: `سُجَّدًا`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة`
+  - Sumber: [QAC 25:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A64%3A4%29)
 
 ## Pertanyaan terbuka
 

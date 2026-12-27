@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tidur"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا نومكم سباتا - 78-9#Teks ayat|An-Naba 78:9]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 78:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `وَالنَّوْمَ`
+  - Makna pada ayat: dan tidur
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/خلق الله السماوات - 29-44#Teks ayat|Al-Ankabut 29:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن نشأ ننزل - 26-4#Teks ayat|Ash-Shu'ara 26:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتبنون بكل ريع - 26-128#Teks ayat|Ash-Shu'ara 26:128]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +215,128 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
   - Sumber: [QAC 29:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `آيَةً ۖ`
+  - Makna pada ayat: ayat/pelajaran
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن نشأ ننزل - 26-4#Teks ayat|Ash-Shu'ara 26:4]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: mukjizat
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar suatu tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A103%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:121:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A121%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتبنون بكل ريع - 26-128#Teks ayat|Ash-Shu'ara 26:128]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: suatu tanda
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:128:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A128%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:139:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A139%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `بِآيَةٍ`
+  - Makna pada ayat: dengan suatu ayat/mukjizat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 26:154:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar suatu bukti
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:158:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A158%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar bukti
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:174:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A174%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]
+  - Bentuk ayat: `لَآيَةً ۖ`
+  - Makna pada ayat: benar-benar suatu bukti
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:190:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A190%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: ayat/bukti
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:197:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A197%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `لَآيَةً`
+  - Makna pada ayat: benar-benar suatu tanda/pelajaran
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 27:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

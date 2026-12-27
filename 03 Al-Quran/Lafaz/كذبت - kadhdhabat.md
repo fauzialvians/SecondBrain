@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +108,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 38:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A105%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:123:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A123%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:141:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A141%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:160:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A160%3A1%29)
 
 ## Pertanyaan terbuka
 

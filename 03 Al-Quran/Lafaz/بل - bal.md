@@ -68,6 +68,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -565,6 +572,55 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 27:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A66%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 25:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A40%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 25:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 26:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 26:166:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 27:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 27:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 27:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A8%29)
 
 ## Pertanyaan terbuka
 

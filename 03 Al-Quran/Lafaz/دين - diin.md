@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -412,6 +413,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 33:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan/kiamat
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A82%3A8%29)
 
 ## Pertanyaan terbuka
 

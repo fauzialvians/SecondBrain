@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +160,13 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
   - Sumber: [QAC 29:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A69%3A4%29)
 
 ## Pertanyaan terbuka
 

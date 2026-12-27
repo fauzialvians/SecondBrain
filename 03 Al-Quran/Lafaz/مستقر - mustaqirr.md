@@ -7,6 +7,7 @@ meaning: "ada ketetapannya"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
   - Sumber: [QAC 54:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `مُسْتَقِرًّا`
+  - Makna pada ayat: berdiri tegak
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 27:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A17%29)
 
 ## Pertanyaan terbuka
 

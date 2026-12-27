@@ -7,6 +7,9 @@ meaning: "datangkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +55,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:29:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A17%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `ائْتِ`
+  - Makna pada ayat: datangilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 26:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]
+  - Bentuk ayat: `فَأْتِ`
+  - Makna pada ayat: maka datangkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 26:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `فَأْتِ`
+  - Makna pada ayat: maka datangkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 26:154:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A6%29)
 
 ## Pertanyaan terbuka
 

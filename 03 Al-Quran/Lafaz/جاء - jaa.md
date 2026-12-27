@@ -73,6 +73,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -689,6 +694,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]
+  - Bentuk ayat: `جَاءَنِي ۗ`
+  - Makna pada ayat: dia datang kepadaku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]
+  - Bentuk ayat: `جَاءَهُم`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:206:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A206%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]
+  - Bentuk ayat: `جَاءَهَا`
+  - Makna pada ayat: dia tiba kepadanya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: (utusan) sampai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "bertaburan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/۞ ويطوف عليهم ولدان - 76-19#Teks ayat|Al-Insan 76:19]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
   - Sumber: [QAC 76:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `مَّنثُورًا`
+  - Makna pada ayat: beterbangan
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

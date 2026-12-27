@@ -107,6 +107,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]"
 cssclasses:
   - arabic-note
 ---
@@ -869,6 +872,28 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 29:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 25:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 25:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]
+  - Bentuk ayat: `فَقُلْ`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 26:216:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A216%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "فَضَّلَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "melebihkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَضَّلَ — faddala
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَضَّلَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** melebihkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَضَّلَ  
+**Transliterasi:** faddala  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]
+  - Bentuk ayat: `فَضَّلَنَا`
+  - Makna pada ayat: telah melebihkan kami
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

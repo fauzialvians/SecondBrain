@@ -42,6 +42,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]"
 cssclasses:
   - arabic-note
 ---
@@ -386,6 +393,108 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]
+  - Bentuk ayat: `أَجْرٍ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 25:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `لَأَجْرًا`
+  - Makna pada ayat: sungguh ada upah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 26:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]
+  - Bentuk ayat: `أَجْرٍ ۖ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:109:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A109%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:109:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A109%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]
+  - Bentuk ayat: `أَجْرٍ ۖ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:127:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A127%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:127:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A127%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]
+  - Bentuk ayat: `أَجْرٍ ۖ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:145:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A145%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:145:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A145%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]
+  - Bentuk ayat: `أَجْرٍ ۖ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:164:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A164%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:164:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A164%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]
+  - Bentuk ayat: `أَجْرٍ ۖ`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:180:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A180%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]
+  - Bentuk ayat: `أَجْرِيَ`
+  - Makna pada ayat: upahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:180:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A180%3A7%29)
 
 ## Pertanyaan terbuka
 

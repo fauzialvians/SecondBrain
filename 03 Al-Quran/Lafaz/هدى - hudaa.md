@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -278,6 +279,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 28:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A2%3A1%29)
 
 ## Pertanyaan terbuka
 

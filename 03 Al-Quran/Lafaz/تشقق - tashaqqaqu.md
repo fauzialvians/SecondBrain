@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "terbelah-belah"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم تشقق الأرض - 50-44#Teks ayat|Qaf 50:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 50:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]
+  - Bentuk ayat: `تَشَقَّقُ`
+  - Makna pada ayat: pecah belah
+  - Fungsi gramatikal: V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A25%3A2%29)
 
 ## Pertanyaan terbuka
 

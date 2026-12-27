@@ -24,6 +24,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-108#Teks ayat|Ash-Shu'ara 26:108]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-110#Teks ayat|Ash-Shu'ara 26:110]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-126#Teks ayat|Ash-Shu'ara 26:126]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-131#Teks ayat|Ash-Shu'ara 26:131]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-144#Teks ayat|Ash-Shu'ara 26:144]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-150#Teks ayat|Ash-Shu'ara 26:150]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +224,86 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-108#Teks ayat|Ash-Shu'ara 26:108]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:108:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A108%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-110#Teks ayat|Ash-Shu'ara 26:110]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A110%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-126#Teks ayat|Ash-Shu'ara 26:126]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:126:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A126%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-131#Teks ayat|Ash-Shu'ara 26:131]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:131:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A131%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:132:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A132%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-144#Teks ayat|Ash-Shu'ara 26:144]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:144:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A144%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-150#Teks ayat|Ash-Shu'ara 26:150]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:150:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A150%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:163:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A163%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:179:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A179%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:184:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A184%3A1%29)
 
 ## Pertanyaan terbuka
 

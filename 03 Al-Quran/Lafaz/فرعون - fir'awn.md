@@ -36,6 +36,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قوم فرعون ألا - 26-11#Teks ayat|Ash-Shu'ara 26:11]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -308,6 +315,56 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Pharaoh ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 29:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قوم فرعون ألا - 26-11#Teks ayat|Ash-Shu'ara 26:11]]
+  - Bentuk ayat: `فِرْعَوْنَ ۚ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 26:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 26:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 26:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `لِفِرْعَوْنَ`
+  - Makna pada ayat: kepada Fir'aun
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Pharaoh ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Pharaoh ; جار ومجرور`
+  - Sumber: [QAC 26:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 26:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 26:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:202:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A202%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A19%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A50%3A7%29)
 
 ## Pertanyaan terbuka
 

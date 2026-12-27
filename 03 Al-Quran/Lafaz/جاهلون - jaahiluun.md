@@ -7,6 +7,7 @@ meaning: "orang-orang yang bodoh"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 28:55:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A55%3A15%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]
+  - Bentuk ayat: `الْجَاهِلُونَ`
+  - Makna pada ayat: orang-orang jahil/bodoh
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 25:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A63%3A10%29)
 
 ## Pertanyaan terbuka
 

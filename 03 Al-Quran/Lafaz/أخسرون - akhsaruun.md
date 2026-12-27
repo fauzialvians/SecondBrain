@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "أَخْسَرُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang paling rugi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَخْسَرُون — akhsaruun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَخْسَرُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang paling rugi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَخْسَرُون  
+**Transliterasi:** akhsaruun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]
+  - Bentuk ayat: `الْأَخْسَرُونَ`
+  - Makna pada ayat: orang-orang yang paling rugi
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 27:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A5%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خسر|خسر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

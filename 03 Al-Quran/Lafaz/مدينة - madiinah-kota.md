@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 28:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]
+  - Bentuk ayat: `الْمَدِينَةِ`
+  - Makna pada ayat: kota itu
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 27:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A48%3A3%29)
 
 ## Pertanyaan terbuka
 

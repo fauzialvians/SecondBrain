@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفرأيتم الماء الذي - 56-68#Teks ayat|Al-Waqi'ah 56:68]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفرأيتم النار التي - 56-71#Teks ayat|Al-Waqi'ah 56:71]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال أفرأيتم ما - 26-75#Teks ayat|Ash-Shu'ara 26:75]]
+  - Bentuk ayat: `أَفَرَأَيْتُم`
+  - Makna pada ayat: apakah maka kamu telah memperhatikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A75%3A2%29)
 
 ## Pertanyaan terbuka
 

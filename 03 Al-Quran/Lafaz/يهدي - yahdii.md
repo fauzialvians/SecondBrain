@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -260,6 +262,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]
+  - Bentuk ayat: `سَيَهْدِينِ`
+  - Makna pada ayat: Dia akan memberi petunjuk padaku
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]
+  - Bentuk ayat: `يَهْدِينِ`
+  - Makna pada ayat: memberi petunjuk kepadaku
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A78%3A4%29)
 
 ## Pertanyaan terbuka
 

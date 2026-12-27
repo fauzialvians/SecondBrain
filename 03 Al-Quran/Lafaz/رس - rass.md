@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Rass"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 50:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]
+  - Bentuk ayat: `الرَّسِّ`
+  - Makna pada ayat: Rass
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A38%3A4%29)
 
 ## Pertanyaan terbuka
 

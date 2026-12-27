@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 29:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]
+  - Bentuk ayat: `كَانَت`
+  - Makna pada ayat: yang dia adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A9%29)
 
 ## Pertanyaan terbuka
 

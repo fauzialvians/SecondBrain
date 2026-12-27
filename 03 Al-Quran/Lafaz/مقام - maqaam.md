@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وزروع ومقام كريم - 44-26#Teks ayat|Ad-Dukhan 44:26]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وما منا إلا - 37-164#Teks ayat|As-Saffat 37:164]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وكنوز ومقام كريم - 26-58#Teks ayat|Ash-Shu'ara 26:58]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 37:164:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A164%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وكنوز ومقام كريم - 26-58#Teks ayat|Ash-Shu'ara 26:58]]
+  - Bentuk ayat: `وَمَقَامٍ`
+  - Makna pada ayat: dan kedudukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `مَّقَامِكَ ۖ`
+  - Makna pada ayat: tempat dudukmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A12%29)
 
 ## Pertanyaan terbuka
 

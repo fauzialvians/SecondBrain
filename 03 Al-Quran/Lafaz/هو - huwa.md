@@ -196,6 +196,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذا مرضت فهو - 26-80#Teks ayat|Ash-Shu'ara 26:80]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -1839,6 +1859,171 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 29:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `۞ وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 25:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي خلقني فهو - 26-78#Teks ayat|Ash-Shu'ara 26:78]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 26:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذا مرضت فهو - 26-80#Teks ayat|Ash-Shu'ara 26:80]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 26:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A122%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:140:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A140%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:159:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A159%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A175%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar Dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 26:191:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A191%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:220:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A220%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: benar-benar ia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 27:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]
+  - Bentuk ayat: `هُوَ ۚ`
+  - Makna pada ayat: ia (singgasanaku)
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

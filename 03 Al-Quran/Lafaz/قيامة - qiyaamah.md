@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليحملن أثقالهم وأثقالا - 29-13#Teks ayat|Al-Ankabut 29:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +258,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 29:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A15%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 25:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

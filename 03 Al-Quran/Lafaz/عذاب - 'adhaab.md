@@ -136,6 +136,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني أخاف عليكم - 26-135#Teks ayat|Ash-Shu'ara 26:135]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لا يؤمنون به - 26-201#Teks ayat|Ash-Shu'ara 26:201]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفبعذابنا يستعجلون - 26-204#Teks ayat|Ash-Shu'ara 26:204]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -1253,6 +1265,115 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 29:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A18%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A42%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]
+  - Bentuk ayat: `عَذَابَهَا`
+  - Makna pada ayat: azabnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 25:69:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A69%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني أخاف عليكم - 26-135#Teks ayat|Ash-Shu'ara 26:135]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:135:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A135%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:156:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A156%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]
+  - Bentuk ayat: `الْعَذَابُ ۗ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:158:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A158%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:189:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A189%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:189:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A189%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لا يؤمنون به - 26-201#Teks ayat|Ash-Shu'ara 26:201]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:201:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A201%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفبعذابنا يستعجلون - 26-204#Teks ayat|Ash-Shu'ara 26:204]]
+  - Bentuk ayat: `أَفَبِعَذَابِنَا`
+  - Makna pada ayat: apakah maka azab dengan Kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:204:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A204%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 27:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A21%3A2%29)
 
 ## Pertanyaan terbuka
 

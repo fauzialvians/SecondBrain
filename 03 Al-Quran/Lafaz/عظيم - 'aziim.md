@@ -44,6 +44,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني أخاف عليكم - 26-135#Teks ayat|Ash-Shu'ara 26:135]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +389,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 28:79:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A20%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:63:13](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A13%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني أخاف عليكم - 26-135#Teks ayat|Ash-Shu'ara 26:135]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:135:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A135%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:156:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A156%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:189:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A189%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]
+  - Bentuk ayat: `الْعَظِيمِ ۩‏`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A8%29)
 
 ## Pertanyaan terbuka
 

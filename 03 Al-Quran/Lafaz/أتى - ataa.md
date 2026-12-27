@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا من أتى - 26-89#Teks ayat|Ash-Shu'ara 26:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +179,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا من أتى - 26-89#Teks ayat|Ash-Shu'ara 26:89]]
+  - Bentuk ayat: `أَتَى`
+  - Makna pada ayat: datang/menghadap
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A89%3A3%29)
 
 ## Pertanyaan terbuka
 

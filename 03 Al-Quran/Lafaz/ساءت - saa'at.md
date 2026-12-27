@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "amat buruk"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 48:6:20](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A20%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]
+  - Bentuk ayat: `سَاءَتْ`
+  - Makna pada ayat: sejelek-jelek
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A66%3A2%29)
 
 ## Pertanyaan terbuka
 

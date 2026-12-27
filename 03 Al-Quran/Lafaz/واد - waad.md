@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وثمود الذين جابوا - 89-9#Teks ayat|Al-Fajr 89:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]
+  - Bentuk ayat: `وَادٍ`
+  - Makna pada ayat: lembah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:225:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A225%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `وَادِ`
+  - Makna pada ayat: lembah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A5%29)
 
 ## Pertanyaan terbuka
 

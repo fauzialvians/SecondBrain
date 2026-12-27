@@ -7,6 +7,7 @@ meaning: "Kami telah turunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا نحن نزلنا - 76-23#Teks ayat|Al-Insan 76:23]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولو نزلناه على - 26-198#Teks ayat|Ash-Shu'ara 26:198]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 50:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولو نزلناه على - 26-198#Teks ayat|Ash-Shu'ara 26:198]]
+  - Bentuk ayat: `نَزَّلْنَاهُ`
+  - Makna pada ayat: Kami menurunkannya
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:198:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A198%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bacalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 29:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]
+  - Bentuk ayat: `وَاتْلُ`
+  - Makna pada ayat: dan bacakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 26:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A69%3A1%29)
 
 ## Pertanyaan terbuka
 

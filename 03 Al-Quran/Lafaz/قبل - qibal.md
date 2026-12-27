@@ -7,6 +7,7 @@ meaning: "ke arah"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمال الذين كفروا - 70-36#Teks ayat|Al-Ma'arij 70:36]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:13:26](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A13%3A26%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]
+  - Bentuk ayat: `قِبَلَ`
+  - Makna pada ayat: menghadapi/melawan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 27:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A37%3A6%29)
 
 ## Pertanyaan terbuka
 

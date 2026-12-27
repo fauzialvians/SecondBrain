@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 28:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A19%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]
+  - Bentuk ayat: `آمِنِينَ`
+  - Makna pada ayat: orang-orang yang aman
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 26:146:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A146%3A5%29)
 
 ## Pertanyaan terbuka
 

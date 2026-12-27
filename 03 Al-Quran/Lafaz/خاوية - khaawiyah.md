@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "lapuk/tumbang"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine indefinite active participle ; صفة مجرورة`
   - Sumber: [QAC 69:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `خَاوِيَةً`
+  - Makna pada ayat: roboh/runtuh
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 27:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A3%29)
 
 ## Pertanyaan terbuka
 

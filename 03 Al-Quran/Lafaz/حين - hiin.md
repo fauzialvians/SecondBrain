@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فسبحان الله حين - 30-17#Teks ayat|Ar-Rum 30:17]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +162,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:218:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A218%3A3%29)
 
 ## Pertanyaan terbuka
 

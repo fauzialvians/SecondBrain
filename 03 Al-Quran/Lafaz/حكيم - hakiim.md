@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -374,6 +376,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 29:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]
+  - Bentuk ayat: `حَكِيمٍ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A9%3A6%29)
 
 ## Pertanyaan terbuka
 

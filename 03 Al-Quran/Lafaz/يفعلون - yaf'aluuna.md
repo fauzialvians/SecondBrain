@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/وهم على ما - 85-7#Teks ayat|Al-Buruj 85:7]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا بل وجدنا - 26-74#Teks ayat|Ash-Shu'ara 26:74]]
+  - Bentuk ayat: `يَفْعَلُونَ`
+  - Makna pada ayat: mereka kerjakan/berbuat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A74%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]
+  - Bentuk ayat: `يَفْعَلُونَ`
+  - Makna pada ayat: mereka mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:226:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A226%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]
+  - Bentuk ayat: `يَفْعَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A13%29)
 
 ## Pertanyaan terbuka
 

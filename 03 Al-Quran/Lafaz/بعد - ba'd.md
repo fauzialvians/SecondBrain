@@ -59,6 +59,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا يصدنك عن - 28-87#Teks ayat|Al-Qasas 28:87]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -510,6 +514,34 @@ cssclasses:
   - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 28:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لقد أضلني عن - 25-29#Teks ayat|Al-Furqan 25:29]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 25:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]
+  - Bentuk ayat: `بَعْدُ`
+  - Makna pada ayat: sesudah itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 26:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 26:227:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 27:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A7%29)
 
 ## Pertanyaan terbuka
 

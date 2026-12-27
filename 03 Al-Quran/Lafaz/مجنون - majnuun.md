@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم تولوا عنه - 44-14#Teks ayat|Ad-Dukhan 44:14]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 37:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]
+  - Bentuk ayat: `لَمَجْنُونٌ`
+  - Makna pada ayat: benar-benar orang gila
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 26:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A27%3A7%29)
 
 ## Pertanyaan terbuka
 

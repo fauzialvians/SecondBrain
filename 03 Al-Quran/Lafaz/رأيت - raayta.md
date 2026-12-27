@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +173,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]
+  - Bentuk ayat: `أَرَأَيْتَ`
+  - Makna pada ayat: tidakkah kamu perhatikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]
+  - Bentuk ayat: `أَفَرَأَيْتَ`
+  - Makna pada ayat: apakah maka pendapatmu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:205:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A205%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ووقع القول عليهم - 27-85#Teks ayat|An-Naml 27:85]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد وصلنا لهم - 28-51#Teks ayat|Al-Qasas 28:51]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -377,6 +378,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
   - Sumber: [QAC 28:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]
+  - Bentuk ayat: `قَوْلِهَا`
+  - Makna pada ayat: perkataannya (semut itu)
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -83,6 +83,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-107#Teks ayat|Ash-Shu'ara 26:107]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-125#Teks ayat|Ash-Shu'ara 26:125]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-143#Teks ayat|Ash-Shu'ara 26:143]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-162#Teks ayat|Ash-Shu'ara 26:162]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-178#Teks ayat|Ash-Shu'ara 26:178]]"
 cssclasses:
   - arabic-note
 ---
@@ -827,6 +837,86 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 29:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]
+  - Bentuk ayat: `الرَّسُولِ`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]
+  - Bentuk ayat: `الرَّسُولُ`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 25:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]
+  - Bentuk ayat: `رَسُولًا`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]
+  - Bentuk ayat: `رَسُولُ`
+  - Makna pada ayat: utusan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إن رسولكم - 26-27#Teks ayat|Ash-Shu'ara 26:27]]
+  - Bentuk ayat: `رَسُولَكُمُ`
+  - Makna pada ayat: rasulmu (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-107#Teks ayat|Ash-Shu'ara 26:107]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-125#Teks ayat|Ash-Shu'ara 26:125]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A125%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-143#Teks ayat|Ash-Shu'ara 26:143]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:143:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A143%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-162#Teks ayat|Ash-Shu'ara 26:162]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:162:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A162%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-178#Teks ayat|Ash-Shu'ara 26:178]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:178:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A178%3A3%29)
 
 ## Pertanyaan terbuka
 

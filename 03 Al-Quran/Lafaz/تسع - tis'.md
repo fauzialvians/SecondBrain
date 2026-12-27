@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sembilan"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 38:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `تِسْعِ`
+  - Makna pada ayat: sembilan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا عجوزا في - 26-171#Teks ayat|Ash-Shu'ara 26:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 29:33:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A23%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا عجوزا في - 26-171#Teks ayat|Ash-Shu'ara 26:171]]
+  - Bentuk ayat: `الْغَابِرِينَ`
+  - Makna pada ayat: orang-orang yang tinggal
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 26:171:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A171%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -56,6 +56,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -493,6 +503,86 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 29:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:122:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A122%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:140:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A140%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:159:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A159%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:175:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A175%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:191:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A191%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 26:217:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A217%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A9%3A5%29)
 
 ## Pertanyaan terbuka
 

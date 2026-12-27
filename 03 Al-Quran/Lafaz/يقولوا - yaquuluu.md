@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أحسب الناس أن - 29-2#Teks ayat|Al-Ankabut 29:2]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]
+  - Bentuk ayat: `فَيَقُولُوا`
+  - Makna pada ayat: lalu mereka berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء استئنافية ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء استئنافية ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:203:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A203%3A1%29)
 
 ## Pertanyaan terbuka
 

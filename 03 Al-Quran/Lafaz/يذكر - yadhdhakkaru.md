@@ -7,6 +7,7 @@ meaning: "ia mendapatkan pengajaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/أو يذكر فتنفعه - 80-4#Teks ayat|'Abasa 80:4]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/سيذكر من يخشى - 87-10#Teks ayat|Al-A'la 87:10]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form V) imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 87:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]
+  - Bentuk ayat: `يَذَّكَّرَ`
+  - Makna pada ayat: ia mengambil pelajaran
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 25:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A10%29)
 
 ## Pertanyaan terbuka
 

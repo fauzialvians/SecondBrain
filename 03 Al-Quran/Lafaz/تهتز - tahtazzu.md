@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia bergerak-gerak"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `تَهْتَزُّ`
+  - Makna pada ayat: ia bergerak-gerak
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-107#Teks ayat|Ash-Shu'ara 26:107]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-125#Teks ayat|Ash-Shu'ara 26:125]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-143#Teks ayat|Ash-Shu'ara 26:143]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-162#Teks ayat|Ash-Shu'ara 26:162]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-178#Teks ayat|Ash-Shu'ara 26:178]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +83,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 28:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-107#Teks ayat|Ash-Shu'ara 26:107]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: kepercayaan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A107%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-125#Teks ayat|Ash-Shu'ara 26:125]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: kepercayaan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:125:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A125%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-143#Teks ayat|Ash-Shu'ara 26:143]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: kepercayaan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:143:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A143%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-162#Teks ayat|Ash-Shu'ara 26:162]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: kepercayaan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:162:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A162%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-178#Teks ayat|Ash-Shu'ara 26:178]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: kepercayaan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:178:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A178%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]
+  - Bentuk ayat: `الْأَمِينُ`
+  - Makna pada ayat: Amin
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:193:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A193%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: dipercaya
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "tempat menetap/kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +54,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite (form X) passive participle ; جار ومجرور`
   - Sumber: [QAC 36:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]
+  - Bentuk ayat: `مُّسْتَقَرًّا`
+  - Makna pada ayat: tempat menetap/tinggal
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]
+  - Bentuk ayat: `مُسْتَقَرًّا`
+  - Makna pada ayat: tempat menetap
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]
+  - Bentuk ayat: `مُسْتَقَرًّا`
+  - Makna pada ayat: tempat menetap
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A76%3A4%29)
 
 ## Pertanyaan terbuka
 

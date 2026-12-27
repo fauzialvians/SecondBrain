@@ -7,6 +7,8 @@ meaning: "putih"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/بيضاء لذة للشاربين - 37-46#Teks ayat|As-Saffat 37:46]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
   - Sumber: [QAC 28:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]
+  - Bentuk ayat: `بَيْضَاءُ`
+  - Makna pada ayat: putih
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `بَيْضَاءَ`
+  - Makna pada ayat: putih
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 27:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

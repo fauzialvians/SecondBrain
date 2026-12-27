@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ جاء ربه - 37-84#Teks ayat|As-Saffat 37:84]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا من أتى - 26-89#Teks ayat|Ash-Shu'ara 26:89]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +121,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا من أتى - 26-89#Teks ayat|Ash-Shu'ara 26:89]]
+  - Bentuk ayat: `بِقَلْبٍ`
+  - Makna pada ayat: dengan hati
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun → Heart ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun → Heart ; جار ومجرور`
+  - Sumber: [QAC 26:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]
+  - Bentuk ayat: `قَلْبِكَ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:194:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A194%3A2%29)
 
 ## Pertanyaan terbuka
 

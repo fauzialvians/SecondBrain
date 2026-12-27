@@ -23,6 +23,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنا بطارد - 26-114#Teks ayat|Ash-Shu'ara 26:114]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن أنا إلا - 26-115#Teks ayat|Ash-Shu'ara 26:115]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +184,49 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 28:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan saya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 26:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنا بطارد - 26-114#Teks ayat|Ash-Shu'ara 26:114]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن أنا إلا - 26-115#Teks ayat|Ash-Shu'ara 26:115]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:115:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A115%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: saya
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: saya
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A7%29)
 
 ## Pertanyaan terbuka
 

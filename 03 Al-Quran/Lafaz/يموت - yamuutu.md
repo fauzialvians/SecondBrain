@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 87:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `يَمُوتُ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

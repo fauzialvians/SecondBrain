@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولهم علي ذنب - 26-14#Teks ayat|Ash-Shu'ara 26:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولهم علي ذنب - 26-14#Teks ayat|Ash-Shu'ara 26:14]]
+  - Bentuk ayat: `ذَنبٌ`
+  - Makna pada ayat: berdosa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A14%3A3%29)
 
 ## Pertanyaan terbuka
 

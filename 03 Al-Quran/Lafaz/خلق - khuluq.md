@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "budi pekerti"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإنك لعلى خلق - 68-4#Teks ayat|Al-Qalam 68:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 68:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]
+  - Bentuk ayat: `خُلُقُ`
+  - Makna pada ayat: adat kebiasaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:137:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A137%3A4%29)
 
 ## Pertanyaan terbuka
 

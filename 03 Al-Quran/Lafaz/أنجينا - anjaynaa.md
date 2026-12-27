@@ -7,6 +7,9 @@ meaning: "Kami selamatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأنجينا الذين آمنوا - 27-53#Teks ayat|An-Naml 27:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +54,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنجينا موسى ومن - 26-65#Teks ayat|Ash-Shu'ara 26:65]]
+  - Bentuk ayat: `وَأَنجَيْنَا`
+  - Makna pada ayat: dan Kami selamatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]
+  - Bentuk ayat: `فَأَنجَيْنَاهُ`
+  - Makna pada ayat: maka Kami selamatkan dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:119:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A119%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأنجينا الذين آمنوا - 27-53#Teks ayat|An-Naml 27:53]]
+  - Bentuk ayat: `وَأَنجَيْنَا`
+  - Makna pada ayat: dan Kami selamatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A53%3A1%29)
 
 ## Pertanyaan terbuka
 

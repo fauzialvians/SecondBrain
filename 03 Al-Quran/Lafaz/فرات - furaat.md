@@ -7,6 +7,7 @@ meaning: "tawar"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وجعلنا فيها رواسي - 77-27#Teks ayat|Al-Mursalat 77:27]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 35:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `فُرَاتٌ`
+  - Makna pada ayat: segar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 25:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A7%29)
 
 ## Pertanyaan terbuka
 

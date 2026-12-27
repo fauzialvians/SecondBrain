@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فتول عنهم حتى - 37-174#Teks ayat|As-Saffat 37:174]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتول عنهم حتى - 37-178#Teks ayat|As-Saffat 37:178]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الواو استئنافية ; فعل أمر`
   - Sumber: [QAC 37:178:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A178%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `تَوَلَّ`
+  - Makna pada ayat: berpalinglah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular (form V) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form V) imperative verb ; فعل أمر`
+  - Sumber: [QAC 27:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

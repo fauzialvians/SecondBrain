@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]
+  - Bentuk ayat: `بِاللَّغْوِ`
+  - Makna pada ayat: dengan perkara sia-sia
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 25:72:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A72%3A7%29)
 
 ## Pertanyaan terbuka
 

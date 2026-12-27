@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم لا - 37-92#Teks ayat|As-Saffat 37:92]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +452,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
   - Sumber: [QAC 36:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada/mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 27:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

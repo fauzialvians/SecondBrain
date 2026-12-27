@@ -10,6 +10,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-33#Teks ayat|Muhammad 47:33]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-108#Teks ayat|Ash-Shu'ara 26:108]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-110#Teks ayat|Ash-Shu'ara 26:110]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-126#Teks ayat|Ash-Shu'ara 26:126]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-131#Teks ayat|Ash-Shu'ara 26:131]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-144#Teks ayat|Ash-Shu'ara 26:144]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-150#Teks ayat|Ash-Shu'ara 26:150]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +102,78 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:63:17](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A17%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-108#Teks ayat|Ash-Shu'ara 26:108]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A108%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-110#Teks ayat|Ash-Shu'ara 26:110]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-126#Teks ayat|Ash-Shu'ara 26:126]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:126:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A126%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-131#Teks ayat|Ash-Shu'ara 26:131]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:131:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A131%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-144#Teks ayat|Ash-Shu'ara 26:144]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:144:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A144%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-150#Teks ayat|Ash-Shu'ara 26:150]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:150:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A150%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-163#Teks ayat|Ash-Shu'ara 26:163]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:163:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A163%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فاتقوا الله وأطيعون - 26-179#Teks ayat|Ash-Shu'ara 26:179]]
+  - Bentuk ayat: `وَأَطِيعُونِ`
+  - Makna pada ayat: dan taatlah kepadaku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:179:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A179%3A3%29)
 
 ## Pertanyaan terbuka
 

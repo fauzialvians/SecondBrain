@@ -20,6 +20,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +175,70 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 28:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 26:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 26:123:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A123%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 26:141:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A141%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 26:160:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A160%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 26:176:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A176%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `الْمُرْسَلُونَ`
+  - Makna pada ayat: orang-orang yang dijadikan rasul
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 27:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]
+  - Bentuk ayat: `الْمُرْسَلُونَ`
+  - Makna pada ayat: utusan-utusan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 27:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A35%3A8%29)
 
 ## Pertanyaan terbuka
 

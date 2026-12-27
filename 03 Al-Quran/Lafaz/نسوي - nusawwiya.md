@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menyempurnakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 75:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]
+  - Bentuk ayat: `نُسَوِّيكُم`
+  - Makna pada ayat: kita mempersamakan kamu
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A98%3A2%29)
 
 ## Pertanyaan terbuka
 

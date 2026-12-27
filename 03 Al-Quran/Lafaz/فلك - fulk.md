@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
   - Sumber: [QAC 31:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 26:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A119%3A5%29)
 
 ## Pertanyaan terbuka
 

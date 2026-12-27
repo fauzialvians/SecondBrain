@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,21 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 46:15:25](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A25%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]
+  - Bentuk ayat: `أَشْكُرَ`
+  - Makna pada ayat: aku mensyukuri
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 27:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `أَأَشْكُرُ`
+  - Makna pada ayat: apakah aku bersyukur
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 1st person singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 27:40:25](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A25%29)
 
 ## Pertanyaan terbuka
 

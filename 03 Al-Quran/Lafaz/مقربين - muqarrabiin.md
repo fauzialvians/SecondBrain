@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang didekatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 56:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]
+  - Bentuk ayat: `الْمُقَرَّبِينَ`
+  - Makna pada ayat: orang-orang yang dekat
+  - Fungsi gramatikal: N – genitive masculine plural (form II) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 26:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A42%3A6%29)
 
 ## Pertanyaan terbuka
 

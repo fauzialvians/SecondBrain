@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "pergilah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/اذهب إلى فرعون - 79-17#Teks ayat|An-Nazi'at 79:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 79:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `اذْهَب`
+  - Makna pada ayat: pergilah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 27:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

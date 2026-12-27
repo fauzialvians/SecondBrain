@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang tersesat"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأغويناكم إنا كنا - 37-32#Teks ayat|As-Saffat 37:32]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وبرزت الجحيم للغاوين - 26-91#Teks ayat|Ash-Shu'ara 26:91]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكبكبوا فيها هم - 26-94#Teks ayat|Ash-Shu'ara 26:94]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والشعراء يتبعهم الغاوون - 26-224#Teks ayat|Ash-Shu'ara 26:224]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +42,30 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 37:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وبرزت الجحيم للغاوين - 26-91#Teks ayat|Ash-Shu'ara 26:91]]
+  - Bentuk ayat: `لِلْغَاوِينَ`
+  - Makna pada ayat: kepada orang-orang yang sesat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 26:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A91%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكبكبوا فيها هم - 26-94#Teks ayat|Ash-Shu'ara 26:94]]
+  - Bentuk ayat: `وَالْغَاوُونَ`
+  - Makna pada ayat: dan/bersama orang-orang yang sesat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 26:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والشعراء يتبعهم الغاوون - 26-224#Teks ayat|Ash-Shu'ara 26:224]]
+  - Bentuk ayat: `الْغَاوُونَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 26:224:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A224%3A3%29)
 
 ## Pertanyaan terbuka
 

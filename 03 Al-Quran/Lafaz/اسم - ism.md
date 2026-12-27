@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-74#Teks ayat|Al-Waqi'ah 56:74]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,14 @@ cssclasses:
   - Imbuhan: `الِ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 49:11:30](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A30%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]
+  - Bentuk ayat: `بِسْمِ`
+  - Makna pada ayat: dengan nama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 27:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A30%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUR – surprise particle ; الواو عاطفة ; حرف فجاءة`
   - Sumber: [QAC 33:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 26:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: kalau demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 26:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

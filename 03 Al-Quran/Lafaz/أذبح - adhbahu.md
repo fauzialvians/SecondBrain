@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku menyembelih"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]
+  - Bentuk ayat: `لَأَذْبَحَنَّهُ`
+  - Makna pada ayat: sungguh aku akan menyembelihnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 27:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A21%3A5%29)
 
 ## Pertanyaan terbuka
 

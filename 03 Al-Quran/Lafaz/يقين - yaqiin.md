@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحق اليقين - 69-51#Teks ayat|Al-Haqqah 69:51]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/حتى أتانا اليقين - 74-47#Teks ayat|Al-Muddaththir 74:47]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إن هذا لهو - 56-95#Teks ayat|Al-Waqi'ah 56:95]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 56:95:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A95%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]
+  - Bentuk ayat: `يَقِينٍ`
+  - Makna pada ayat: yakin/benar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A14%29)
 
 ## Pertanyaan terbuka
 
