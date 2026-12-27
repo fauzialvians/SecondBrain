@@ -5,10 +5,7 @@ root: "[[03 Al-Quran/Akar Kata/Referensi/عبد]]"
 part_of_speech: "isim"
 meaning: "penyembah"
 occurrences:
-  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]"
-  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
-  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -36,34 +33,12 @@ cssclasses:
 
 ## Kemunculan dalam ayat
 
-- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]
-  - Bentuk ayat: `عَابِدُونَ`
-  - Makna pada ayat: menyembah
-  - Fungsi gramatikal: N – nominative masculine plural active participle; اسم مرفوع
-  - Morfologi QAC: `N – nominative masculine plural active participle; اسم مرفوع`
-  - Sumber: [QAC 109:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A3%3A3%29)
-
 - [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]
   - Bentuk ayat: `عَابِدٌ`
   - Makna pada ayat: menjadi penyembah
   - Fungsi gramatikal: N – nominative masculine indefinite active participle; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite active participle; اسم مرفوع`
   - Sumber: [QAC 109:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A4%3A3%29)
-
-- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]
-  - Bentuk ayat: `عَابِدُونَ`
-  - Makna pada ayat: menyembah
-  - Fungsi gramatikal: N – nominative masculine plural active participle; اسم مرفوع
-  - Morfologi QAC: `N – nominative masculine plural active participle; اسم مرفوع`
-  - Sumber: [QAC 109:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A5%3A3%29)
-
-- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]
-  - Bentuk ayat: `الْعَابِدِينَ`
-  - Makna pada ayat: orang yang menyembah
-  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
-  - Imbuhan: `الْ` (artikel penentu isim)
-  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
-  - Sumber: [QAC 43:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A8%29)
 
 ## Pertanyaan terbuka
 

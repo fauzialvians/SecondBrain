@@ -10,7 +10,6 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
-  - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي يقبل - 42-25#Teks ayat|Ash-Shuraa 42:25]]"
@@ -133,14 +132,6 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 50:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A11%3A2%29)
-
-- [[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]
-  - Bentuk ayat: `لِّلْعَبِيدِ`
-  - Makna pada ayat: terhadap hamba-hamba-ku
-  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
-  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
-  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
-  - Sumber: [QAC 50:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A29%3A8%29)
 
 - [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]
   - Bentuk ayat: `بِعِبَادِهِ`

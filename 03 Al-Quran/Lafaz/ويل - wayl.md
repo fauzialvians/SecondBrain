@@ -31,7 +31,6 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
-  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,14 +282,6 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A5%29)
-
-- [[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]
-  - Bentuk ayat: `يَا وَيْلَتَىٰ`
-  - Makna pada ayat: aduh celakalah aku
-  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
-  - Imbuhan: `يَا` (segmen QAC VOC)
-  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
-  - Sumber: [QAC 25:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

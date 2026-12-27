@@ -6,7 +6,6 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih kekal"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]"
-  - "[[03 Al-Quran/Ayat/053 An-Najm/وثمود فما أبقى - 53-51#Teks ayat|An-Najm 53:51]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
 cssclasses:
@@ -44,13 +43,6 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 87:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A17%3A3%29)
-
-- [[03 Al-Quran/Ayat/053 An-Najm/وثمود فما أبقى - 53-51#Teks ayat|An-Najm 53:51]]
-  - Bentuk ayat: `أَبْقَىٰ`
-  - Makna pada ayat: Dia tertinggal
-  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
-  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
-  - Sumber: [QAC 53:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A51%3A3%29)
 
 - [[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]
   - Bentuk ayat: `وَأَبْقَىٰ`

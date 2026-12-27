@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hamba-hamba"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
+  - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 41:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]
+  - Bentuk ayat: `لِّلْعَبِيدِ`
+  - Makna pada ayat: terhadap hamba-hamba-ku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 50:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A29%3A8%29)
 
 ## Pertanyaan terbuka
 

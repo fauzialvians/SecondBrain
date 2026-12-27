@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فلله الآخرة والأولى - 53-25#Teks ayat|An-Najm 53:25]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه أهلك عادا - 53-50#Teks ayat|An-Najm 53:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +123,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 28:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A10%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 56:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فلله الآخرة والأولى - 53-25#Teks ayat|An-Najm 53:25]]
+  - Bentuk ayat: `وَالْأُولَىٰ`
+  - Makna pada ayat: dan kehidupan dunia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 53:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 53:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأنه أهلك عادا - 53-50#Teks ayat|An-Najm 53:50]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: dahulu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 53:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A50%3A4%29)
 
 ## Pertanyaan terbuka
 
