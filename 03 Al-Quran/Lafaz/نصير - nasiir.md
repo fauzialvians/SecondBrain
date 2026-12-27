@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما أنتم بمعجزين - 29-22#Teks ayat|Al-Ankabut 29:22]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 29:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `وَنَصِيرًا`
+  - Makna pada ayat: dan penolong
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

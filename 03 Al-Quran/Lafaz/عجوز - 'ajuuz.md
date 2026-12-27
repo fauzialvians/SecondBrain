@@ -7,6 +7,7 @@ meaning: "seorang perempuan tua"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا عجوزا في - 37-135#Teks ayat|As-Saffat 37:135]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا عجوزا في - 26-171#Teks ayat|Ash-Shu'ara 26:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 37:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A135%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا عجوزا في - 26-171#Teks ayat|Ash-Shu'ara 26:171]]
+  - Bentuk ayat: `عَجُوزًا`
+  - Makna pada ayat: perempuan tua
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:171:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A171%3A2%29)
 
 ## Pertanyaan terbuka
 

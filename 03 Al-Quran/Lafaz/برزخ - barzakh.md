@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/بينهما برزخ لا - 55-20#Teks ayat|Ar-Rahman 55:20]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 55:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `بَرْزَخًا`
+  - Makna pada ayat: dinding
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A13%29)
 
 ## Pertanyaan terbuka
 

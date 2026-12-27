@@ -86,6 +86,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تلك آيات الكتاب - 26-2#Teks ayat|Ash-Shu'ara 26:2]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -807,6 +812,47 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 29:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تلك آيات الكتاب - 26-2#Teks ayat|Ash-Shu'ara 26:2]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al-Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]
+  - Bentuk ayat: `وَكِتَابٍ`
+  - Makna pada ayat: dan Kitab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 27:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: surat
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 27:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A6%29)
 
 ## Pertanyaan terbuka
 

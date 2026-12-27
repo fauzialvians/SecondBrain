@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلا تدع مع - 26-213#Teks ayat|Ash-Shu'ara 26:213]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -370,6 +375,46 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 28:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]
+  - Bentuk ayat: `إِلَٰهَهُ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:68:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A68%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلا تدع مع - 26-213#Teks ayat|Ash-Shu'ara 26:213]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:213:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A213%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 27:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A3%29)
 
 ## Pertanyaan terbuka
 

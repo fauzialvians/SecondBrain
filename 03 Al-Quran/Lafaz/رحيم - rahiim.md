@@ -38,6 +38,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -329,6 +341,102 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 28:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]
+  - Bentuk ayat: `رَّحِيمًا`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 25:70:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A70%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:104:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A104%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:122:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A122%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:140:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A140%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:159:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A159%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:175:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A175%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:191:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A191%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]
+  - Bentuk ayat: `الرَّحِيمِ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:217:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A217%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]
+  - Bentuk ayat: `الرَّحِيمِ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A30%3A8%29)
 
 ## Pertanyaan terbuka
 

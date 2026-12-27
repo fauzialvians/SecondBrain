@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menyentuh/menggauli"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]
+  - Bentuk ayat: `تَمَسُّوهَا`
+  - Makna pada ayat: kamu menyentuhnya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:156:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A156%3A2%29)
 
 ## Pertanyaan terbuka
 

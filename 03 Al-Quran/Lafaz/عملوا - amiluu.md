@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-9#Teks ayat|Al-Ankabut 29:9]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +385,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `عَمِلُوا`
+  - Makna pada ayat: mereka kerjakan/amalkan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka berbuat/beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:227:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "يَأْخُذَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menimpa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَأْخُذَ — ya'khudha
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَأْخُذَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menimpa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَأْخُذَ  
+**Transliterasi:** ya'khudha  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]
+  - Bentuk ayat: `فَيَأْخُذَكُمْ`
+  - Makna pada ayat: maka akan menimpa kamu
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; الفاء سببية ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC CAUS), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; الفاء سببية ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:156:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A156%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

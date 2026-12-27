@@ -39,6 +39,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -359,6 +363,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 29:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 25:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]
+  - Bentuk ayat: `وَأَصْحَابَ`
+  - Makna pada ayat: dan penduduk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: pengikut-pengikut
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 26:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penduduk
+  - Fungsi gramatikal: N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع`
+  - Sumber: [QAC 26:176:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A176%3A2%29)
 
 ## Pertanyaan terbuka
 

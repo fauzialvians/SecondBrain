@@ -7,6 +7,7 @@ meaning: "pukullah"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 36:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `اضْرِب`
+  - Makna pada ayat: pukullah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 26:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A5%29)
 
 ## Pertanyaan terbuka
 

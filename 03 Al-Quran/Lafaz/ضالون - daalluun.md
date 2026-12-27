@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فلما رأوها قالوا - 68-26#Teks ayat|Al-Qalam 68:26]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثم إنكم أيها - 56-51#Teks ayat|Al-Waqi'ah 56:51]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 37:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]
+  - Bentuk ayat: `الضَّالِّينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 26:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]
+  - Bentuk ayat: `الضَّالِّينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 26:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A86%3A6%29)
 
 ## Pertanyaan terbuka
 

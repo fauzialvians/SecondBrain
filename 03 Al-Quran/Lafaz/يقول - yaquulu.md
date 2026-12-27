@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -282,6 +283,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 29:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "akal"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/هل في ذلك - 89-5#Teks ayat|Al-Fajr 89:5]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 89:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]
+  - Bentuk ayat: `حِجْرًا`
+  - Makna pada ayat: larangan/halangan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `وَحِجْرًا`
+  - Makna pada ayat: dan batas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A14%29)
 
 ## Pertanyaan terbuka
 

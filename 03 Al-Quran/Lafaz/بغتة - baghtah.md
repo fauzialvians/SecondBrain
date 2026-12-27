@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 29:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A53%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]
+  - Bentuk ayat: `بَغْتَةً`
+  - Makna pada ayat: dengan tiba-tiba
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:202:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A202%3A2%29)
 
 ## Pertanyaan terbuka
 

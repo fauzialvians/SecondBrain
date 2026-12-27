@@ -36,6 +36,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد صرفناه بينهم - 25-50#Teks ayat|Al-Furqan 25:50]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]"
 cssclasses:
   - arabic-note
 ---
@@ -313,6 +324,103 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 28:78:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A22%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]
+  - Bentuk ayat: `أَكْثَرَهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد صرفناه بينهم - 25-50#Teks ayat|Al-Furqan 25:50]]
+  - Bentuk ayat: `أَكْثَرُ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 25:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-8#Teks ayat|Ash-Shu'ara 26:8]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-67#Teks ayat|Ash-Shu'ara 26:67]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-103#Teks ayat|Ash-Shu'ara 26:103]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-121#Teks ayat|Ash-Shu'ara 26:121]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A121%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأهلكناهم إن - 26-139#Teks ayat|Ash-Shu'ara 26:139]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:139:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A139%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخذهم العذاب إن - 26-158#Teks ayat|Ash-Shu'ara 26:158]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:158:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A158%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-174#Teks ayat|Ash-Shu'ara 26:174]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:174:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A174%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن في ذلك - 26-190#Teks ayat|Ash-Shu'ara 26:190]]
+  - Bentuk ayat: `أَكْثَرُهُم`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:190:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A190%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]
+  - Bentuk ayat: `وَأَكْثَرُهُمْ`
+  - Makna pada ayat: dan kebanyakan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:223:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A223%3A3%29)
 
 ## Pertanyaan terbuka
 

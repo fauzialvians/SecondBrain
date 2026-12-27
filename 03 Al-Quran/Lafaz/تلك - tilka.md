@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تلك آيات الكتاب - 26-2#Teks ayat|Ash-Shu'ara 26:2]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +138,36 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
   - Sumber: [QAC 29:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تلك آيات الكتاب - 26-2#Teks ayat|Ash-Shu'ara 26:2]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: inilah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 26:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: inilah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `فَتِلْكَ`
+  - Makna pada ayat: maka itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 27:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A1%29)
 
 ## Pertanyaan terbuka
 

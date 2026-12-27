@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -344,6 +346,23 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]
+  - Bentuk ayat: `أَرْسَلْنَاكَ`
+  - Makna pada ayat: Kami mengutus kamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: Kami telah mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A45%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -130,6 +130,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن نشأ ننزل - 26-4#Teks ayat|Ash-Shu'ara 26:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأسقط علينا كسفا - 26-187#Teks ayat|Ash-Shu'ara 26:187]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]"
 cssclasses:
   - arabic-note
 ---
@@ -1190,7 +1207,139 @@ cssclasses:
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 29:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A20%29)
 
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 25:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن نشأ ننزل - 26-4#Teks ayat|Ash-Shu'ara 26:4]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]
+  - Bentuk ayat: `لَئِنِ`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 26:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:113:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A113%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]
+  - Bentuk ayat: `لَئِن`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 26:116:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A116%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:154:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]
+  - Bentuk ayat: `لَئِن`
+  - Makna pada ayat: sesungguhnya jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 26:167:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A167%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 26:186:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأسقط علينا كسفا - 26-187#Teks ayat|Ash-Shu'ara 26:187]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:187:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A187%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 26:205:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A205%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]
+  - Bentuk ayat: `فَإِنْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 26:216:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A216%3A1%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `إِن` (25:42:1) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “sesungguhnya”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `إِن` (26:97:2) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “sesungguhnya”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `إِنْ` (26:113:1) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “tidak lain”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `وَإِن` (26:186:6) sebagai COND (syarat), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “dan sesungguhnya”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 29:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]
+  - Bentuk ayat: `وَأَحْسَنُ`
+  - Makna pada ayat: dan lebih baik/indah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 25:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]
+  - Bentuk ayat: `وَأَحْسَنَ`
+  - Makna pada ayat: dan sebaik-baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; الواو عاطفة ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; الواو عاطفة ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 25:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A33%3A7%29)
 
 ## Pertanyaan terbuka
 

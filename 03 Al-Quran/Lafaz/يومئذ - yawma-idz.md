@@ -55,6 +55,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فعميت عليهم الأنباء - 28-66#Teks ayat|Al-Qasas 28:66]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -457,6 +460,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 28:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 25:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 25:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 25:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A26%3A2%29)
 
 ## Pertanyaan terbuka
 

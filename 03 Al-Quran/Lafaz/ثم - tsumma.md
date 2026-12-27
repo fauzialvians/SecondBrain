@@ -119,6 +119,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ثم قبضناه إلينا - 25-46#Teks ayat|Al-Furqan 25:46]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -1036,6 +1047,83 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 29:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ثم قبضناه إلينا - 25-46#Teks ayat|Al-Furqan 25:46]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:59:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A66%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:120:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A120%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:172:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A172%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم جاءهم ما - 26-206#Teks ayat|Ash-Shu'ara 26:206]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:206:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A206%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A49%3A6%29)
 
 ## Pertanyaan terbuka
 

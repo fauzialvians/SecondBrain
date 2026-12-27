@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هل يسمعونكم - 26-72#Teks ayat|Ash-Shu'ara 26:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هل يسمعونكم - 26-72#Teks ayat|Ash-Shu'ara 26:72]]
+  - Bentuk ayat: `تَدْعُونَ`
+  - Makna pada ayat: kamu menyeru
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A72%3A5%29)
 
 ## Pertanyaan terbuka
 

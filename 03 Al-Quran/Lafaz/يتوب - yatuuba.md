@@ -7,6 +7,7 @@ meaning: "menerima tobat"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ومن تاب وعمل - 25-71#Teks ayat|Al-Furqan 25:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 33:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ومن تاب وعمل - 25-71#Teks ayat|Al-Furqan 25:71]]
+  - Bentuk ayat: `يَتُوبُ`
+  - Makna pada ayat: dia bertaubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A71%3A6%29)
 
 ## Pertanyaan terbuka
 

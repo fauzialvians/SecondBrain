@@ -343,6 +343,58 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا ذكروا - 25-73#Teks ayat|Al-Furqan 25:73]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إني - 26-12#Teks ayat|Ash-Shu'ara 26:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا آمنا برب - 26-47#Teks ayat|Ash-Shu'ara 26:47]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لا ضير - 26-50#Teks ayat|Ash-Shu'ara 26:50]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإنهم عدو لي - 26-77#Teks ayat|Ash-Shu'ara 26:77]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إن - 26-117#Teks ayat|Ash-Shu'ara 26:117]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -3585,6 +3637,468 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]
+  - Bentuk ayat: `رَبَّنَا ۗ`
+  - Makna pada ayat: Tuhan kita
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]
+  - Bentuk ayat: `يَا رَبِّ`
+  - Makna pada ayat: Ya tuhanku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `بِرَبِّكَ`
+  - Makna pada ayat: dengan Tuhanmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `رَبِّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `رَبُّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]
+  - Bentuk ayat: `رَبِّهِ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A55%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما أسألكم - 25-57#Teks ayat|Al-Furqan 25:57]]
+  - Bentuk ayat: `رَبِّهِ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:57:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A57%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]
+  - Bentuk ayat: `لِرَبِّهِمْ`
+  - Makna pada ayat: kepada Tuhan mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]
+  - Bentuk ayat: `رَبَّنَا`
+  - Makna pada ayat: ya Tuhan kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا ذكروا - 25-73#Teks ayat|Al-Furqan 25:73]]
+  - Bentuk ayat: `رَبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]
+  - Bentuk ayat: `رَبَّنَا`
+  - Makna pada ayat: ya Tuhan kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-9#Teks ayat|Ash-Shu'ara 26:9]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `رَبُّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إني - 26-12#Teks ayat|Ash-Shu'ara 26:12]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فرعون وما - 26-23#Teks ayat|Ash-Shu'ara 26:23]]
+  - Bentuk ayat: `رَبُّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]
+  - Bentuk ayat: `رَبُّ`
+  - Makna pada ayat: Tuhan/Pemelihara
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]
+  - Bentuk ayat: `رَبُّكُمْ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]
+  - Bentuk ayat: `وَرَبُّ`
+  - Makna pada ayat: dan Tuhan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 26:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]
+  - Bentuk ayat: `رَبُّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا آمنا برب - 26-47#Teks ayat|Ash-Shu'ara 26:47]]
+  - Bentuk ayat: `بِرَبِّ`
+  - Makna pada ayat: kepada Tuhan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 26:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لا ضير - 26-50#Teks ayat|Ash-Shu'ara 26:50]]
+  - Bentuk ayat: `رَبِّنَا`
+  - Makna pada ayat: Tuhan kami
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]
+  - Bentuk ayat: `رَبُّنَا`
+  - Makna pada ayat: Tuhan kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال كلا إن - 26-62#Teks ayat|Ash-Shu'ara 26:62]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-68#Teks ayat|Ash-Shu'ara 26:68]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإنهم عدو لي - 26-77#Teks ayat|Ash-Shu'ara 26:77]]
+  - Bentuk ayat: `رَبَّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ نسويكم برب - 26-98#Teks ayat|Ash-Shu'ara 26:98]]
+  - Bentuk ayat: `بِرَبِّ`
+  - Makna pada ayat: dengan Tuhan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 26:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-104#Teks ayat|Ash-Shu'ara 26:104]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:104:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A104%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-109#Teks ayat|Ash-Shu'ara 26:109]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A109%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]
+  - Bentuk ayat: `رَبِّي ۖ`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:113:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A113%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إن - 26-117#Teks ayat|Ash-Shu'ara 26:117]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A117%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-122#Teks ayat|Ash-Shu'ara 26:122]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:122:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A122%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-127#Teks ayat|Ash-Shu'ara 26:127]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A127%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-140#Teks ayat|Ash-Shu'ara 26:140]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:140:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A140%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-145#Teks ayat|Ash-Shu'ara 26:145]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:145:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A145%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-159#Teks ayat|Ash-Shu'ara 26:159]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:159:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A159%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-164#Teks ayat|Ash-Shu'ara 26:164]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:164:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A164%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]
+  - Bentuk ayat: `رَبُّكُم`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:166:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:169:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A169%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-175#Teks ayat|Ash-Shu'ara 26:175]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:175:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A175%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أسألكم عليه - 26-180#Teks ayat|Ash-Shu'ara 26:180]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:180:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A180%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربي أعلم - 26-188#Teks ayat|Ash-Shu'ara 26:188]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:188:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A188%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإن ربك لهو - 26-191#Teks ayat|Ash-Shu'ara 26:191]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:191:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A191%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:192:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A192%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]
+  - Bentuk ayat: `رَبُّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 27:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A23%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:40:36](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A36%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:44:19](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A19%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:44:27](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A27%29)
 
 ## Pertanyaan terbuka
 

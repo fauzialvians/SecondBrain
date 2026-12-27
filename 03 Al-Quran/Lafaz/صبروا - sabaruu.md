@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A54%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]
+  - Bentuk ayat: `صَبَرُوا`
+  - Makna pada ayat: mereka bersabar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A75%3A5%29)
 
 ## Pertanyaan terbuka
 

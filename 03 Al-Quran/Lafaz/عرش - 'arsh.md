@@ -14,6 +14,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +118,57 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
   - Sumber: [QAC 32:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `الْعَرْشِ ۚ`
+  - Makna pada ayat: Arsy'
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 25:59:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]
+  - Bentuk ayat: `عَرْشٌ`
+  - Makna pada ayat: singgasana
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 27:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: 'Arsy'
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 27:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]
+  - Bentuk ayat: `بِعَرْشِهَا`
+  - Makna pada ayat: dengan singgasananya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]
+  - Bentuk ayat: `عَرْشَهَا`
+  - Makna pada ayat: singgasananya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]
+  - Bentuk ayat: `عَرْشُكِ ۖ`
+  - Makna pada ayat: singgasanamu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person feminine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person feminine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A5%29)
 
 ## Pertanyaan terbuka
 

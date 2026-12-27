@@ -92,6 +92,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/خلق الله السماوات - 29-44#Teks ayat|Al-Ankabut 29:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -830,6 +833,30 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 29:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: hak/benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 25:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 25:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 25:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A68%3A15%29)
 
 ## Pertanyaan terbuka
 

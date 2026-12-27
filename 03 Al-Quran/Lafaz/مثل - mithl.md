@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +245,24 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:79:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A13%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `مِّثْلُنَا`
+  - Makna pada ayat: seperti kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:154:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]
+  - Bentuk ayat: `مِّثْلُنَا`
+  - Makna pada ayat: seperti kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:186:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A5%29)
 
 ## Pertanyaan terbuka
 

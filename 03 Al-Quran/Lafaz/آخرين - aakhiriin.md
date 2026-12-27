@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-108#Teks ayat|As-Saffat 37:108]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليهما في - 37-119#Teks ayat|As-Saffat 37:119]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-129#Teks ayat|As-Saffat 37:129]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 37:129:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A129%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]
+  - Bentuk ayat: `الْآخِرِينَ`
+  - Makna pada ayat: orang-orang yang kemudian
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A84%3A6%29)
 
 ## Pertanyaan terbuka
 

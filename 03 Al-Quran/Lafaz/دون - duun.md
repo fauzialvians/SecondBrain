@@ -56,6 +56,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/من دون الله - 26-93#Teks ayat|Ash-Shu'ara 26:93]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -485,6 +490,41 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 25:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/من دون الله - 26-93#Teks ayat|Ash-Shu'ara 26:93]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 26:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A93%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 27:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 27:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain/bukan
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 27:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A6%29)
 
 ## Pertanyaan terbuka
 

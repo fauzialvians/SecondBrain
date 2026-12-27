@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أم حسب الذين - 29-4#Teks ayat|Al-Ankabut 29:4]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال وما علمي - 26-112#Teks ayat|Ash-Shu'ara 26:112]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A112%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:169:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A169%3A5%29)
 
 ## Pertanyaan terbuka
 

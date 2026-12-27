@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu memanaskan badan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:29:27](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A27%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]
+  - Bentuk ayat: `تَصْطَلُونَ`
+  - Makna pada ayat: kamu berdiang/memanaskan badan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A16%29)
 
 ## Pertanyaan terbuka
 

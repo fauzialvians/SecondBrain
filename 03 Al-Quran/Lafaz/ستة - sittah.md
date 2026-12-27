@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 32:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `سِتَّةِ`
+  - Makna pada ayat: enam
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 25:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A8%29)
 
 ## Pertanyaan terbuka
 

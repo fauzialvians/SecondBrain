@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku kafir"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 40:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `أَكْفُرُ ۖ`
+  - Makna pada ayat: aku ingkar
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:40:27](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A27%29)
 
 ## Pertanyaan terbuka
 

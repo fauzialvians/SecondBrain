@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ما خلقنا السماوات - 46-3#Teks ayat|Al-Ahqaf 46:3]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أنتم عنه معرضون - 38-68#Teks ayat|Sad 38:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 38:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]
+  - Bentuk ayat: `مُعْرِضِينَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 26:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A11%29)
 
 ## Pertanyaan terbuka
 

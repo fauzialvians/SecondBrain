@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sembilan"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/عليها تسعة عشر - 74-30#Teks ayat|Al-Muddaththir 74:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 74:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]
+  - Bentuk ayat: `تِسْعَةُ`
+  - Makna pada ayat: sembilan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 27:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A48%3A4%29)
 
 ## Pertanyaan terbuka
 

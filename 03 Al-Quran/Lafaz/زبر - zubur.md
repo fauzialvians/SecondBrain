@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لفي زبر - 26-196#Teks ayat|Ash-Shu'ara 26:196]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural noun ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 35:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لفي زبر - 26-196#Teks ayat|Ash-Shu'ara 26:196]]
+  - Bentuk ayat: `زُبُرِ`
+  - Makna pada ayat: kitab-kitab
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:196:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A196%3A3%29)
 
 ## Pertanyaan terbuka
 

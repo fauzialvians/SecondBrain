@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنود إبليس أجمعون - 26-95#Teks ayat|Ash-Shu'ara 26:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Iblis ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Iblis ; اسم علم مرفوع`
   - Sumber: [QAC 34:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنود إبليس أجمعون - 26-95#Teks ayat|Ash-Shu'ara 26:95]]
+  - Bentuk ayat: `إِبْلِيسَ`
+  - Makna pada ayat: iblis
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Iblis ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
+  - Sumber: [QAC 26:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A95%3A2%29)
 
 ## Pertanyaan terbuka
 

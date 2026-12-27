@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذين يحشرون على - 25-34#Teks ayat|Al-Furqan 25:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine singular noun ; اللام لام التوكيد ; اسم منصوب`
   - Sumber: [QAC 38:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذين يحشرون على - 25-34#Teks ayat|Al-Furqan 25:34]]
+  - Bentuk ayat: `شَرٌّ`
+  - Makna pada ayat: paling jelek
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A34%3A8%29)
 
 ## Pertanyaan terbuka
 

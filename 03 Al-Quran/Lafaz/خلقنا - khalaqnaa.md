@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاستفتهم أهم أشد - 37-11#Teks ayat|As-Saffat 37:11]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -238,6 +239,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 38:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah ciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A49%3A7%29)
 
 ## Pertanyaan terbuka
 

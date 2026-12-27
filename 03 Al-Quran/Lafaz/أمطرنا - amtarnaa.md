@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami turunkan hujan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأمطرنا عليهم مطرا - 27-58#Teks ayat|An-Naml 27:58]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]
+  - Bentuk ayat: `وَأَمْطَرْنَا`
+  - Makna pada ayat: dan Kami hujani
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:173:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A173%3A1%29)
 
 ## Pertanyaan terbuka
 

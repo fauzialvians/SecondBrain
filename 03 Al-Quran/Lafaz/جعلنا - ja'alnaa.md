@@ -48,6 +48,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجعلناهم أئمة يدعون - 28-41#Teks ayat|Al-Qasas 28:41]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -450,6 +455,48 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `فَجَعَلْنَاهُ`
+  - Makna pada ayat: lalu Kami jadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami telah menjadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami telah menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `وَجَعَلْنَاهُمْ`
+  - Makna pada ayat: dan Kami jadikan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 25:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A13%29)
 
 ## Pertanyaan terbuka
 

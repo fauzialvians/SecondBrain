@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليعلمن الله الذين - 29-11#Teks ayat|Al-Ankabut 29:11]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إن الله يعلم - 29-42#Teks ayat|Al-Ankabut 29:42]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -306,6 +308,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 29:45:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A19%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `وَسَيَعْلَمُ`
+  - Makna pada ayat: dan pasti akan mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 26:227:14](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]
+  - Bentuk ayat: `وَيَعْلَمُ`
+  - Makna pada ayat: dan mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 27:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A10%29)
 
 ## Pertanyaan terbuka
 

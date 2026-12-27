@@ -7,6 +7,7 @@ meaning: "kamu minta disegerakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]
+  - Bentuk ayat: `تَسْتَعْجِلُونَ`
+  - Makna pada ayat: kamu minta disegerakan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular (form VIII) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
   - Sumber: [QAC 36:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]
+  - Bentuk ayat: `أَتَّخِذْ`
+  - Makna pada ayat: mengambil/menjadikan
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 25:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A28%3A4%29)
 
 ## Pertanyaan terbuka
 

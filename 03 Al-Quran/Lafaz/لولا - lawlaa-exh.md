@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +170,27 @@ cssclasses:
   - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
   - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
   - Sumber: [QAC 28:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 25:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 25:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 27:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A8%29)
 
 ## Pertanyaan terbuka
 

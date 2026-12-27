@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ووقع القول عليهم - 27-85#Teks ayat|An-Naml 27:85]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:227:16](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `ظَلَمُوا ۗ`
+  - Makna pada ayat: mereka zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A5%29)
 
 ## Pertanyaan terbuka
 

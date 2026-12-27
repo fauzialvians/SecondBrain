@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناه وأهله من - 37-76#Teks ayat|As-Saffat 37:76]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناهما وقومهما من - 37-115#Teks ayat|As-Saffat 37:115]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ نجيناه وأهله - 37-134#Teks ayat|As-Saffat 37:134]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A134%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]
+  - Bentuk ayat: `فَنَجَّيْنَاهُ`
+  - Makna pada ayat: maka Kami selamatkan dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:170:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A170%3A1%29)
 
 ## Pertanyaan terbuka
 

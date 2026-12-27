@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-20#Teks ayat|Ar-Rum 30:20]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +137,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 30:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `بَشَرًا`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: seorang manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:154:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: seorang manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:186:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A4%29)
 
 ## Pertanyaan terbuka
 

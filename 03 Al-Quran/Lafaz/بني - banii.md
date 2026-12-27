@@ -16,6 +16,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +130,34 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 27:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A76%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 26:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 26:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
+  - Sumber: [QAC 26:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 26:197:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A197%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -61,6 +61,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -532,6 +537,46 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 28:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 27:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 27:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 27:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 27:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 27:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A2%29)
 
 ## Pertanyaan terbuka
 

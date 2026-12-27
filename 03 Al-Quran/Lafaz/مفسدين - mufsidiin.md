@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 29:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]
+  - Bentuk ayat: `مُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang membuat kerusakan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 26:183:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A183%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 27:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A14%3A11%29)
 
 ## Pertanyaan terbuka
 

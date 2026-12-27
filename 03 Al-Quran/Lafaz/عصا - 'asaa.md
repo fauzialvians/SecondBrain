@@ -6,6 +6,10 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tongkat"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +45,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]
+  - Bentuk ayat: `عَصَاهُ`
+  - Makna pada ayat: tongkatnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]
+  - Bentuk ayat: `عَصَاهُ`
+  - Makna pada ayat: tongkatnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `بِّعَصَاكَ`
+  - Makna pada ayat: dengan tongkatmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِّ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `عَصَاكَ ۚ`
+  - Makna pada ayat: tongkatmu
+  - Fungsi gramatikal: N – nominative noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A2%29)
 
 ## Pertanyaan terbuka
 

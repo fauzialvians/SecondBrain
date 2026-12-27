@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هؤلاء لشرذمة - 26-54#Teks ayat|Ash-Shu'ara 26:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 28:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هؤلاء لشرذمة - 26-54#Teks ayat|Ash-Shu'ara 26:54]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A54%3A2%29)
 
 ## Pertanyaan terbuka
 

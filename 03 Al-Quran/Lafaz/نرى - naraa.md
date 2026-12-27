@@ -7,6 +7,7 @@ meaning: "Kami memandang"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/ونراه قريبا - 70-7#Teks ayat|Al-Ma'arij 70:7]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 38:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]
+  - Bentuk ayat: `نَرَىٰ`
+  - Makna pada ayat: kita melihat
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A21%3A11%29)
 
 ## Pertanyaan terbuka
 

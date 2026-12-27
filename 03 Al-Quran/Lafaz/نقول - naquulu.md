@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]
+  - Bentuk ayat: `لَنَقُولَنَّ`
+  - Makna pada ayat: kita akan mengatakan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 27:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A49%3A7%29)
 
 ## Pertanyaan terbuka
 

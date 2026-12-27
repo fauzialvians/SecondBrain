@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما بلغ أشده - 28-14#Teks ayat|Al-Qasas 28:14]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +134,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 28:88:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A17%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah/ilmu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hikmah/ilmu pengetahuan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 26:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A83%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 28:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A17%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: yang dahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 26:184:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A184%3A5%29)
 
 ## Pertanyaan terbuka
 

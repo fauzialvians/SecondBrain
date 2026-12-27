@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "gugusan bintang-bintang"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/والسماء ذات البروج - 85-1#Teks ayat|Al-Buruj 85:1]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Constellation ; اسم مجرور`
   - Sumber: [QAC 85:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]
+  - Bentuk ayat: `بُرُوجًا`
+  - Makna pada ayat: gugusan bintang
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun → Constellation ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun → Constellation ; اسم منصوب`
+  - Sumber: [QAC 25:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A6%29)
 
 ## Pertanyaan terbuka
 

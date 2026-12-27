@@ -7,6 +7,7 @@ meaning: "orang-orang yang diberi tangguh"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فما بكت عليهم - 44-29#Teks ayat|Ad-Dukhan 44:29]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال فإنك من - 38-80#Teks ayat|Sad 38:80]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 38:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]
+  - Bentuk ayat: `مُنظَرُونَ`
+  - Makna pada ayat: orang-orang yang diberi tangguh
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 26:203:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A203%3A4%29)
 
 ## Pertanyaan terbuka
 

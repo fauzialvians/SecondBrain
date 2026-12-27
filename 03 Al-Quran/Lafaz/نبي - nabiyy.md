@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +255,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 33:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]
+  - Bentuk ayat: `نَبِيٍّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 25:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

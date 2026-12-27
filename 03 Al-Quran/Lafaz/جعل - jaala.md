@@ -46,6 +46,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -450,6 +457,78 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 29:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `لَجَعَلَهُ`
+  - Makna pada ayat: niscaya dia menjadikannya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: telah menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 25:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 25:53:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي خلق - 25-54#Teks ayat|Al-Furqan 25:54]]
+  - Bentuk ayat: `فَجَعَلَهُ`
+  - Makna pada ayat: lalu Dia jadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 25:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: telah menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: Dan dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 25:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]
+  - Bentuk ayat: `وَجَعَلَنِي`
+  - Makna pada ayat: dan Dia menjadikan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A9%29)
 
 ## Pertanyaan terbuka
 

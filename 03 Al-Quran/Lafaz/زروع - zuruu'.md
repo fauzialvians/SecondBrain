@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tanaman-tanaman"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وزروع ومقام كريم - 44-26#Teks ayat|Ad-Dukhan 44:26]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزروع ونخل طلعها - 26-148#Teks ayat|Ash-Shu'ara 26:148]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 44:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزروع ونخل طلعها - 26-148#Teks ayat|Ash-Shu'ara 26:148]]
+  - Bentuk ayat: `وَزُرُوعٍ`
+  - Makna pada ayat: dan tanam-tanaman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:148:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A148%3A1%29)
 
 ## Pertanyaan terbuka
 

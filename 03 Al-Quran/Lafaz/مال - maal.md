@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ما أغنى عني - 69-28#Teks ayat|Al-Haqqah 69:28]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وجعلت له مالا - 74-12#Teks ayat|Al-Muddaththir 74:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يوم لا ينفع - 26-88#Teks ayat|Ash-Shu'ara 26:88]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +140,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 74:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يوم لا ينفع - 26-88#Teks ayat|Ash-Shu'ara 26:88]]
+  - Bentuk ayat: `مَالٌ`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `بِمَالٍ`
+  - Makna pada ayat: dengan harta
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 27:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A6%29)
 
 ## Pertanyaan terbuka
 

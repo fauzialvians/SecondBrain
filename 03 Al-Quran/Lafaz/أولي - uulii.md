@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,21 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 28:76:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A17%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 27:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]
+  - Bentuk ayat: `وَأُولُو`
+  - Makna pada ayat: dan mempunyai
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 27:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

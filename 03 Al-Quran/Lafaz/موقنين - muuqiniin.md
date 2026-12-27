@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رب السماوات والأرض - 44-7#Teks ayat|Ad-Dukhan 44:7]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 32:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]
+  - Bentuk ayat: `مُّوقِنِينَ`
+  - Makna pada ayat: orang-orang yang meyakini/mempercayai
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 26:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

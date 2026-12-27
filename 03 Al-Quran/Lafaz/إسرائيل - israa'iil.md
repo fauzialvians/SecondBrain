@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد آتينا موسى - 40-53#Teks ayat|Ghafir 40:53]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +108,34 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 27:76:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A76%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك وأورثناها بني - 26-59#Teks ayat|Ash-Shu'ara 26:59]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:197:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A197%3A9%29)
 
 ## Pertanyaan terbuka
 

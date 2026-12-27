@@ -7,6 +7,7 @@ meaning: "yang mulia"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/كرام بررة - 80-16#Teks ayat|'Abasa 80:16]]"
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/كراما كاتبين - 82-11#Teks ayat|Al-Infitar 82:11]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 82:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]
+  - Bentuk ayat: `كِرَامًا`
+  - Makna pada ayat: kemuliaan/kehormatan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A72%3A9%29)
 
 ## Pertanyaan terbuka
 

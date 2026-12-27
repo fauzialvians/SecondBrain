@@ -7,6 +7,7 @@ meaning: "Kami menghidupi"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/إنا نحن نحيي - 50-43#Teks ayat|Qaf 50:43]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 36:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]
+  - Bentuk ayat: `لِّنُحْيِيَ`
+  - Makna pada ayat: untuk Kami hidupkan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِّ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 25:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A49%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kaca-kaca"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/قوارير من فضة - 76-16#Teks ayat|Al-Insan 76:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 76:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `قَوَارِيرَ ۗ`
+  - Makna pada ayat: kaca
+  - Fungsi gramatikal: N – genitive masculine plural noun → Glass ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Glass ; اسم مجرور`
+  - Sumber: [QAC 27:44:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A17%29)
 
 ## Pertanyaan terbuka
 

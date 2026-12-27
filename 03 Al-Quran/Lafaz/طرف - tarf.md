@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وعندهم قاصرات الطرف - 37-48#Teks ayat|As-Saffat 37:48]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وعندهم قاصرات الطرف - 38-52#Teks ayat|Sad 38:52]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 38:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `طَرْفُكَ ۚ`
+  - Makna pada ayat: matamu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -50,6 +50,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -456,6 +458,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 29:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 27:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

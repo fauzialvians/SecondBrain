@@ -16,6 +16,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +128,48 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 28:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 26:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 26:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 26:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 26:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 27:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 27:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A45%3A7%29)
 
 ## Pertanyaan terbuka
 

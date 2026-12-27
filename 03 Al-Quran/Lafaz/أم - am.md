@@ -66,6 +66,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل الحمد لله - 27-59#Teks ayat|An-Naml 27:59]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أم حسب الذين - 29-4#Teks ayat|Al-Ankabut 29:4]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا سواء علينا - 26-136#Teks ayat|Ash-Shu'ara 26:136]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال سننظر أصدقت - 27-27#Teks ayat|An-Naml 27:27]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -555,6 +561,48 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 29:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 25:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا سواء علينا - 26-136#Teks ayat|Ash-Shu'ara 26:136]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 26:136:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A136%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال سننظر أصدقت - 27-27#Teks ayat|An-Naml 27:27]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:40:26](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A26%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 27:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A41%3A7%29)
 
 ## Pertanyaan terbuka
 

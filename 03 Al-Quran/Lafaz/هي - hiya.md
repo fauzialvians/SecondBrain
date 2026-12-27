@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولو دخلت عليهم - 33-14#Teks ayat|Al-Ahzab 33:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +268,27 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل`
   - Sumber: [QAC 27:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى عصاه فإذا - 26-32#Teks ayat|Ash-Shu'ara 26:32]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/tongkat itu
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/tangan itu
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقى موسى عصاه - 26-45#Teks ayat|Ash-Shu'ara 26:45]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia (tongkat itu)
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

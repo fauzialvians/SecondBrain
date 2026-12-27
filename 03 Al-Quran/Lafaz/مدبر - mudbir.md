@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berbalik ke belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 28:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `مُدْبِرًا`
+  - Makna pada ayat: berbalik kebelakang
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 27:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A9%29)
 
 ## Pertanyaan terbuka
 

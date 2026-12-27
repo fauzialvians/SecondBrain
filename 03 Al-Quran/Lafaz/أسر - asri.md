@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berjalanlah (pada malam hari)"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 44:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]
+  - Bentuk ayat: `أَسْرِ`
+  - Makna pada ayat: pergilah diwaktu malam
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 26:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A52%3A5%29)
 
 ## Pertanyaan terbuka
 

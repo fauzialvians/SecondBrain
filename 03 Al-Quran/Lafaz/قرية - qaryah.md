@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +127,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 29:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]
+  - Bentuk ayat: `الْقَرْيَةِ`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 25:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 25:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 26:208:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A208%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]
+  - Bentuk ayat: `قَرْيَةً`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 27:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A6%29)
 
 ## Pertanyaan terbuka
 

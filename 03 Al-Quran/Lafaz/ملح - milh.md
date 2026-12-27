@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "asin"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun → Salt ; اسم مرفوع`
   - Sumber: [QAC 35:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `مِلْحٌ`
+  - Makna pada ayat: asin
+  - Fungsi gramatikal: N – nominative masculine indefinite noun → Salt ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun → Salt ; اسم مرفوع`
+  - Sumber: [QAC 25:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A9%29)
 
 ## Pertanyaan terbuka
 

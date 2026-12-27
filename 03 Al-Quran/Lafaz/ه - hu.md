@@ -176,6 +176,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقرأه عليهم ما - 26-199#Teks ayat|Ash-Shu'ara 26:199]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لا يؤمنون به - 26-201#Teks ayat|Ash-Shu'ara 26:201]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1691,6 +1707,134 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 29:40:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A16%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (air itu)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengan-Nya/Dia
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/tentang itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:59:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A16%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: untuknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya/Musa
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (Al-Qur'an)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:193:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A193%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقرأه عليهم ما - 26-199#Teks ayat|Ash-Shu'ara 26:199]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:199:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A199%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لا يؤمنون به - 26-201#Teks ayat|Ash-Shu'ara 26:201]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:201:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A201%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (Al Qur'an
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:210:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A210%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 27:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A9%29)
 
 ## Pertanyaan terbuka
 

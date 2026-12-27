@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesialan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine active participle ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]
+  - Bentuk ayat: `طَائِرُكُمْ`
+  - Makna pada ayat: kecelakaanmu
+  - Fungsi gramatikal: N – nominative masculine active participle ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine active participle ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A7%29)
 
 ## Pertanyaan terbuka
 

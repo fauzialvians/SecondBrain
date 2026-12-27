@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 29:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 26:220:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A220%3A3%29)
 
 ## Pertanyaan terbuka
 

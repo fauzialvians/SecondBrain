@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقي السحرة ساجدين - 26-46#Teks ayat|Ash-Shu'ara 26:46]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 43:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقي السحرة ساجدين - 26-46#Teks ayat|Ash-Shu'ara 26:46]]
+  - Bentuk ayat: `فَأُلْقِيَ`
+  - Makna pada ayat: maka terjatuhlah/tersungkurlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 26:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]
+  - Bentuk ayat: `أُلْقِيَ`
+  - Makna pada ayat: dijatuhkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 27:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A29%3A5%29)
 
 ## Pertanyaan terbuka
 

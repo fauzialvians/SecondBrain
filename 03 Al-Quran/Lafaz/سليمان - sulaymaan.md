@@ -8,6 +8,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +63,57 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PN – genitive proper noun → Solomon ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 34:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]
+  - Bentuk ayat: `وَسُلَيْمَانَ`
+  - Makna pada ayat: dan Sulaiman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Solomon ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Solomon ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `سُلَيْمَانُ`
+  - Makna pada ayat: Sulaeman
+  - Fungsi gramatikal: PN – nominative proper noun → Solomon ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Solomon ; اسم علم مرفوع`
+  - Sumber: [QAC 27:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]
+  - Bentuk ayat: `لِسُلَيْمَانَ`
+  - Makna pada ayat: untuk Sulaeman
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Solomon ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Solomon ; جار ومجرور`
+  - Sumber: [QAC 27:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]
+  - Bentuk ayat: `سُلَيْمَانُ`
+  - Makna pada ayat: Sulaiman
+  - Fungsi gramatikal: PN – nominative proper noun → Solomon ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Solomon ; اسم علم مرفوع`
+  - Sumber: [QAC 27:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]
+  - Bentuk ayat: `سُلَيْمَانَ`
+  - Makna pada ayat: Sulaeman
+  - Fungsi gramatikal: PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]
+  - Bentuk ayat: `سُلَيْمَانَ`
+  - Makna pada ayat: Sulaeman
+  - Fungsi gramatikal: PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `سُلَيْمَانَ`
+  - Makna pada ayat: Sulaeman
+  - Fungsi gramatikal: PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:44:25](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 31:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]
+  - Bentuk ayat: `وَاحِدَةً ۚ`
+  - Makna pada ayat: satu/sekaligus
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

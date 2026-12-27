@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليكفروا بما آتيناهم - 30-34#Teks ayat|Ar-Rum 30:34]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +183,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]
+  - Bentuk ayat: `تَعْلَمُونَ ۚ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:49:14](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي أمدكم - 26-132#Teks ayat|Ash-Shu'ara 26:132]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:132:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A132%3A5%29)
 
 ## Pertanyaan terbuka
 

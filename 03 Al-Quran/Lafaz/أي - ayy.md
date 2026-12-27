@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-67#Teks ayat|Ar-Rahman 55:67]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-69#Teks ayat|Ar-Rahman 55:69]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-71#Teks ayat|Ar-Rahman 55:71]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +195,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; INTG – genitive interrogative noun ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 55:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]
+  - Bentuk ayat: `أَيَّ`
+  - Makna pada ayat: dimana/mana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 26:227:17](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A17%29)
 
 ## Pertanyaan terbuka
 

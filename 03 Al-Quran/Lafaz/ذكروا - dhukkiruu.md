@@ -7,6 +7,7 @@ meaning: "mereka diberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا ذكروا - 25-73#Teks ayat|Al-Furqan 25:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 32:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا ذكروا - 25-73#Teks ayat|Al-Furqan 25:73]]
+  - Bentuk ayat: `ذُكِّرُوا`
+  - Makna pada ayat: mereka diberi peringatan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 25:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A73%3A3%29)
 
 ## Pertanyaan terbuka
 

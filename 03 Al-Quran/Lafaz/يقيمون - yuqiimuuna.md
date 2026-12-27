@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mendirikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/الذين يقيمون الصلاة - 27-3#Teks ayat|An-Naml 27:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 31:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/الذين يقيمون الصلاة - 27-3#Teks ayat|An-Naml 27:3]]
+  - Bentuk ayat: `يُقِيمُونَ`
+  - Makna pada ayat: (mereka) mendirikan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +137,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 28:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]
+  - Bentuk ayat: `بِسُوءٍ`
+  - Makna pada ayat: dengan kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 26:156:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A156%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]
+  - Bentuk ayat: `سُوءُ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 27:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]
+  - Bentuk ayat: `سُوءٍ`
+  - Makna pada ayat: keburukan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `سُوءٍ ۖ`
+  - Makna pada ayat: cacat (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

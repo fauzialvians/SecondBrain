@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu melakukan kejahatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]
+  - Bentuk ayat: `تَعْثَوْا`
+  - Makna pada ayat: kamu melewati batas
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:183:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A183%3A6%29)
 
 ## Pertanyaan terbuka
 

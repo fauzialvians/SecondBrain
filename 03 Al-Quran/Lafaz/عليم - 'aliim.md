@@ -52,6 +52,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يأتوك بكل سحار - 26-37#Teks ayat|Ash-Shu'ara 26:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -455,6 +459,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 29:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: yang pandai
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يأتوك بكل سحار - 26-37#Teks ayat|Ash-Shu'ara 26:37]]
+  - Bentuk ayat: `عَلِيمٍ`
+  - Makna pada ayat: yang pandai
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنه هو السميع - 26-220#Teks ayat|Ash-Shu'ara 26:220]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 26:220:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A220%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]
+  - Bentuk ayat: `عَلِيمٍ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A6%3A7%29)
 
 ## Pertanyaan terbuka
 

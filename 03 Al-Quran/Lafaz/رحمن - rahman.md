@@ -26,6 +26,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +227,62 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 36:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الملك يومئذ الحق - 25-26#Teks ayat|Al-Furqan 25:26]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ ۚ`
+  - Makna pada ayat: kepunyaan Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 25:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 25:59:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: kepada Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 25:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih itu
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 25:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A60%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 25:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 26:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A30%3A7%29)
 
 ## Pertanyaan terbuka
 

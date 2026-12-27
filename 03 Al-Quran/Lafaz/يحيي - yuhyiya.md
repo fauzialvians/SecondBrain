@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 30:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي يميتني ثم - 26-81#Teks ayat|Ash-Shu'ara 26:81]]
+  - Bentuk ayat: `يُحْيِينِ`
+  - Makna pada ayat: Dia menghidupkan aku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A81%3A4%29)
 
 ## Pertanyaan terbuka
 

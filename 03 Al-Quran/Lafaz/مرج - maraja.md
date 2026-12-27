@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia alirkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/مرج البحرين يلتقيان - 55-19#Teks ayat|Ar-Rahman 55:19]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 55:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `مَرَجَ`
+  - Makna pada ayat: membiarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A3%29)
 
 ## Pertanyaan terbuka
 

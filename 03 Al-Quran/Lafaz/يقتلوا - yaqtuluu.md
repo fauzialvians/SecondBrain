@@ -7,6 +7,7 @@ meaning: "mereka membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-33#Teks ayat|Al-Qasas 28:33]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولهم علي ذنب - 26-14#Teks ayat|Ash-Shu'ara 26:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:33:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A33%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولهم علي ذنب - 26-14#Teks ayat|Ash-Shu'ara 26:14]]
+  - Bentuk ayat: `يَقْتُلُونِ`
+  - Makna pada ayat: mereka membunuhku
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 26:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

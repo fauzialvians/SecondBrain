@@ -7,6 +7,7 @@ meaning: "mereka melakukan tipu daya"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ومكروا مكرا كبارا - 71-22#Teks ayat|Nuh 71:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]
+  - Bentuk ayat: `وَمَكَرُوا`
+  - Makna pada ayat: dan mereka membuat tipu daya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A50%3A1%29)
 
 ## Pertanyaan terbuka
 

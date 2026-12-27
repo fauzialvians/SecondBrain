@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إذ جاءتهم الرسل - 41-14#Teks ayat|Fussilat 41:14]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 41:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 26:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: agar tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 27:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A1%29)
 
 ## Pertanyaan terbuka
 

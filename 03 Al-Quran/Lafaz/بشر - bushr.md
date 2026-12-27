@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 27:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]
+  - Bentuk ayat: `بُشْرًا`
+  - Makna pada ayat: kabar gembira
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A5%29)
 
 ## Pertanyaan terbuka
 

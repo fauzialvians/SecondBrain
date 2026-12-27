@@ -22,6 +22,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنهم لنا لغائظون - 26-55#Teks ayat|Ash-Shu'ara 26:55]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +199,54 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 28:82:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A22%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنهم لنا لغائظون - 26-55#Teks ayat|Ash-Shu'ara 26:55]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kita
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kita
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kita
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 26:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A102%3A3%29)
 
 ## Pertanyaan terbuka
 

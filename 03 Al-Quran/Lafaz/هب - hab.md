@@ -7,6 +7,8 @@ meaning: "berilah/anugerahkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/رب هب لي - 37-100#Teks ayat|As-Saffat 37:100]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 38:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]
+  - Bentuk ayat: `هَبْ`
+  - Makna pada ayat: anugerahkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 25:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]
+  - Bentuk ayat: `هَبْ`
+  - Makna pada ayat: berilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 26:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A83%3A2%29)
 
 ## Pertanyaan terbuka
 

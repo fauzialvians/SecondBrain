@@ -111,6 +111,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقلنا اذهبا إلى - 25-36#Teks ayat|Al-Furqan 25:36]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قوم فرعون ألا - 26-11#Teks ayat|Ash-Shu'ara 26:11]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إن - 26-117#Teks ayat|Ash-Shu'ara 26:117]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -1114,6 +1133,172 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]
+  - Bentuk ayat: `قَوْمِي`
+  - Makna pada ayat: kaumku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/فقلنا اذهبا إلى - 25-36#Teks ayat|Al-Furqan 25:36]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `وَقَوْمَ`
+  - Makna pada ayat: dan kaum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `الْقَوْمَ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قوم فرعون ألا - 26-11#Teks ayat|Ash-Shu'ara 26:11]]
+  - Bentuk ayat: `قَوْمَ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لأبيه - 26-70#Teks ayat|Ash-Shu'ara 26:70]]
+  - Bentuk ayat: `وَقَوْمِهِ`
+  - Makna pada ayat: dan kaumnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]
+  - Bentuk ayat: `قَوْمُ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:105:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A105%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب إن - 26-117#Teks ayat|Ash-Shu'ara 26:117]]
+  - Bentuk ayat: `قَوْمِي`
+  - Makna pada ayat: kaumku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A117%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]
+  - Bentuk ayat: `قَوْمُ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 26:160:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A160%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 26:166:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `وَقَوْمِهِ ۚ`
+  - Makna pada ayat: dan kaumnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 27:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A18%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]
+  - Bentuk ayat: `وَقَوْمَهَا`
+  - Makna pada ayat: dan kaumnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]
+  - Bentuk ayat: `قَوْمٍ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 27:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 27:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]
+  - Bentuk ayat: `وَقَوْمَهُمْ`
+  - Makna pada ayat: dan kaum mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 27:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]
+  - Bentuk ayat: `لِقَوْمِهِ`
+  - Makna pada ayat: kepada kaumnya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 27:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A10%29)
 
 ## Pertanyaan terbuka
 

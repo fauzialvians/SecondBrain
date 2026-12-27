@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/ولا يخاف عقباها - 91-15#Teks ayat|Ash-Shams 91:15]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 50:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]
+  - Bentuk ayat: `يَخَافُ`
+  - Makna pada ayat: takut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A17%29)
 
 ## Pertanyaan terbuka
 

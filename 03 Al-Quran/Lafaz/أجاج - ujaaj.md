@@ -7,6 +7,7 @@ meaning: "asin"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 35:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `أُجَاجٌ`
+  - Makna pada ayat: pahit
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A10%29)
 
 ## Pertanyaan terbuka
 

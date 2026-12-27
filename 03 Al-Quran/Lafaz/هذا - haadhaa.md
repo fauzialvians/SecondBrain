@@ -99,6 +99,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءتهم آياتنا - 27-13#Teks ayat|An-Naml 27:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -854,6 +863,78 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
   - Sumber: [QAC 28:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الرسول يا رب - 25-30#Teks ayat|Al-Furqan 25:30]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 25:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا رأوك إن - 25-41#Teks ayat|Al-Furqan 25:41]]
+  - Bentuk ayat: `أَهَٰذَا`
+  - Makna pada ayat: inikah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; DEM – masculine singular demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – masculine singular demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
+  - Sumber: [QAC 25:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 25:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]
+  - Bentuk ayat: `وَهَٰذَا`
+  - Makna pada ayat: dan ini
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 25:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال للملإ حوله - 26-34#Teks ayat|Ash-Shu'ara 26:34]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: lain ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 26:137:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A137%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءتهم آياتنا - 27-13#Teks ayat|An-Naml 27:13]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:40:20](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A20%29)
 
 ## Pertanyaan terbuka
 

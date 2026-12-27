@@ -6,6 +6,8 @@ part_of_speech: "fiil mudhari bentuk V orang ketiga tunggal feminin"
 meaning: "dia turun"
 occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 97:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]
+  - Bentuk ayat: `تَنَزَّلُ`
+  - Makna pada ayat: turun
+  - Fungsi gramatikal: V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 26:221:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A221%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]
+  - Bentuk ayat: `تَنَزَّلُ`
+  - Makna pada ayat: (mereka) turun
+  - Fungsi gramatikal: V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 26:222:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A222%3A1%29)
 
 ## Pertanyaan terbuka
 

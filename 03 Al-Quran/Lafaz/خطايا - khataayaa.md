@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesalahan/dosa-dosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]
+  - Bentuk ayat: `خَطَايَانَا`
+  - Makna pada ayat: kesalahan-kesalahan kami
+  - Fungsi gramatikal: N – genitive plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A7%29)
 
 ## Pertanyaan terbuka
 

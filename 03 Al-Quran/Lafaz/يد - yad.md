@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +222,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: dua tangannya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 25:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: hadapan
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 25:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]
+  - Bentuk ayat: `يَدَهُ`
+  - Makna pada ayat: tangannya
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `يَدَكَ`
+  - Makna pada ayat: tanganmu
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

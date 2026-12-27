@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا يستطيعون نصرهم - 36-75#Teks ayat|Ya-Sin 36:75]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A75%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka kuasa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:211:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A211%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kalian meninggalkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وتذرون الآخرة - 75-21#Teks ayat|Al-Qiyamah 75:21]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A125%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتذرون ما خلق - 26-166#Teks ayat|Ash-Shu'ara 26:166]]
+  - Bentuk ayat: `وَتَذَرُونَ`
+  - Makna pada ayat: kamu tinggalkan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:166:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A166%3A1%29)
 
 ## Pertanyaan terbuka
 

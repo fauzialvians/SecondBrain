@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dikumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وجمع الشمس والقمر - 75-9#Teks ayat|Al-Qiyamah 75:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 75:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]
+  - Bentuk ayat: `فَجُمِعَ`
+  - Makna pada ayat: maka dikumpulkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 26:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A38%3A1%29)
 
 ## Pertanyaan terbuka
 

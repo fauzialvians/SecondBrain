@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إني لعملكم - 26-168#Teks ayat|Ash-Shu'ara 26:168]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +121,31 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:15:33](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A33%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]
+  - Bentuk ayat: `عَمَلٍ`
+  - Makna pada ayat: amal-amal
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 25:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]
+  - Bentuk ayat: `عَمَلًا`
+  - Makna pada ayat: pekerjaan/amal
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إني لعملكم - 26-168#Teks ayat|Ash-Shu'ara 26:168]]
+  - Bentuk ayat: `لِعَمَلِكُم`
+  - Makna pada ayat: kepada perbuatanmu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:168:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A168%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +115,28 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 28:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]
+  - Bentuk ayat: `فَمَاذَا`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 26:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 27:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apa itu
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 27:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A11%29)
 
 ## Pertanyaan terbuka
 

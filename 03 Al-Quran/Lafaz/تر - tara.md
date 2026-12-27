@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,7 +124,23 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 31:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A2%29)
 
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu perhatikan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 25:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 26:225:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A225%3A2%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَرَ` (25:45:2) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

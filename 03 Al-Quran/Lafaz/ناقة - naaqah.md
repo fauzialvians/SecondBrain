@@ -7,6 +7,7 @@ meaning: "unta betina"
 occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/فقال لهم رسول - 91-13#Teks ayat|Ash-Shams 91:13]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Camel ; اسم مجرور`
   - Sumber: [QAC 54:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]
+  - Bentuk ayat: `نَاقَةٌ`
+  - Makna pada ayat: seekor unta betina
+  - Fungsi gramatikal: N – nominative feminine indefinite noun → Camel ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun → Camel ; اسم مرفوع`
+  - Sumber: [QAC 26:155:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A155%3A3%29)
 
 ## Pertanyaan terbuka
 

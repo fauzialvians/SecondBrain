@@ -47,6 +47,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -390,6 +393,29 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 28:72:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A72%3A14%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]
+  - Bentuk ayat: `غَيْرِي`
+  - Makna pada ayat: selain aku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]
+  - Bentuk ayat: `غَيْرِ`
+  - Makna pada ayat: bukan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 27:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak jauh/tidak lama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 27:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A2%29)
 
 ## Pertanyaan terbuka
 

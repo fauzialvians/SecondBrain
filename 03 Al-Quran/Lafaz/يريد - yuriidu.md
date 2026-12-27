@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 35:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: ia hendak
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 26:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A35%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perbendaharaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وكنوز ومقام كريم - 26-58#Teks ayat|Ash-Shu'ara 26:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 28:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وكنوز ومقام كريم - 26-58#Teks ayat|Ash-Shu'ara 26:58]]
+  - Bentuk ayat: `وَكُنُوزٍ`
+  - Makna pada ayat: dan perbendaharaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A58%3A1%29)
 
 ## Pertanyaan terbuka
 

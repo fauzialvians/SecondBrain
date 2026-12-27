@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تطيعوا أمر - 26-151#Teks ayat|Ash-Shu'ara 26:151]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -499,6 +502,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تطيعوا أمر - 26-151#Teks ayat|Ash-Shu'ara 26:151]]
+  - Bentuk ayat: `أَمْرَ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:151:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A151%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]
+  - Bentuk ayat: `أَمْرِي`
+  - Makna pada ayat: urusanku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 27:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-32#Teks ayat|An-Naml 27:32]]
+  - Bentuk ayat: `أَمْرًا`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 27:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]
+  - Bentuk ayat: `وَالْأَمْرُ`
+  - Makna pada ayat: dan perkara/keputusan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 27:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم إن لهم - 37-67#Teks ayat|As-Saffat 37:67]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا فليذوقوه حميم - 38-57#Teks ayat|Sad 38:57]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا صديق حميم - 26-101#Teks ayat|Ash-Shu'ara 26:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 38:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا صديق حميم - 26-101#Teks ayat|Ash-Shu'ara 26:101]]
+  - Bentuk ayat: `حَمِيمٍ`
+  - Makna pada ayat: setia/akrab
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 26:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A101%3A3%29)
 
 ## Pertanyaan terbuka
 

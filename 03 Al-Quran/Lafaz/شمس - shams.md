@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-61#Teks ayat|Al-Ankabut 29:61]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +168,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
   - Sumber: [QAC 31:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `الشَّمْسَ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – accusative feminine noun → Sun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
+  - Sumber: [QAC 25:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A14%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]
+  - Bentuk ayat: `لِلشَّمْسِ`
+  - Makna pada ayat: kepada matahari
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور`
+  - Sumber: [QAC 27:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

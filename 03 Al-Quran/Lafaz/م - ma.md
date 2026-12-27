@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي لم - 66-1#Teks ayat|At-Tahrim 66:1]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 41:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]
+  - Bentuk ayat: `بِمَ`
+  - Makna pada ayat: pada apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 27:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 27:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

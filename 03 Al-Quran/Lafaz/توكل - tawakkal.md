@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتوكل على الله - 27-79#Teks ayat|An-Naml 27:79]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 27:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]
+  - Bentuk ayat: `وَتَوَكَّلْ`
+  - Makna pada ayat: dan bertawakallah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 25:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]
+  - Bentuk ayat: `وَتَوَكَّلْ`
+  - Makna pada ayat: dan bertawakallah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 26:217:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A217%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما كنتم تستترون - 41-22#Teks ayat|Fussilat 41:22]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنهم عن السمع - 26-212#Teks ayat|Ash-Shu'ara 26:212]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +118,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 32:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنهم عن السمع - 26-212#Teks ayat|Ash-Shu'ara 26:212]]
+  - Bentuk ayat: `السَّمْعِ`
+  - Makna pada ayat: mendengar
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:212:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A212%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]
+  - Bentuk ayat: `السَّمْعَ`
+  - Makna pada ayat: pendengaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:223:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A223%3A2%29)
 
 ## Pertanyaan terbuka
 

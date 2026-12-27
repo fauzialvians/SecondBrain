@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +127,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 32:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]
+  - Bentuk ayat: `كَالْأَنْعَامِ ۖ`
+  - Makna pada ayat: seperti binatang ternak
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 25:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]
+  - Bentuk ayat: `أَنْعَامًا`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]
+  - Bentuk ayat: `بِأَنْعَامٍ`
+  - Makna pada ayat: dengan binatang ternak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 26:133:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A133%3A2%29)
 
 ## Pertanyaan terbuka
 

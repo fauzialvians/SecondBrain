@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل عسى أن - 27-72#Teks ayat|An-Naml 27:72]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولو نزلناه على - 26-198#Teks ayat|Ash-Shu'ara 26:198]]"
 cssclasses:
   - arabic-note
 ---
@@ -466,6 +467,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 29:25:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A21%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولو نزلناه على - 26-198#Teks ayat|Ash-Shu'ara 26:198]]
+  - Bentuk ayat: `بَعْضِ`
+  - Makna pada ayat: sebagian
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 26:198:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A198%3A4%29)
 
 ## Pertanyaan terbuka
 

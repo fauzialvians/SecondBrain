@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على نوح - 37-79#Teks ayat|As-Saffat 37:79]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-106#Teks ayat|Ash-Shu'ara 26:106]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +147,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 33:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 25:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم نوح - 26-105#Teks ayat|Ash-Shu'ara 26:105]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 26:105:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A105%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-106#Teks ayat|Ash-Shu'ara 26:106]]
+  - Bentuk ayat: `نُوحٌ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع`
+  - Sumber: [QAC 26:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]
+  - Bentuk ayat: `يَا نُوحُ`
+  - Makna pada ayat: Hai Nuh
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Nuh ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Nuh ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 26:116:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A116%3A5%29)
 
 ## Pertanyaan terbuka
 

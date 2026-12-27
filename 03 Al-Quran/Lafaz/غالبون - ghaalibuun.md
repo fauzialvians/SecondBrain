@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونصرناهم فكانوا هم - 37-116#Teks ayat|As-Saffat 37:116]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +61,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 28:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]
+  - Bentuk ayat: `الْغَالِبِينَ`
+  - Makna pada ayat: orang-orang yang menang
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 26:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]
+  - Bentuk ayat: `الْغَالِبِينَ`
+  - Makna pada ayat: orang-orang yang menang
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 26:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]
+  - Bentuk ayat: `الْغَالِبُونَ`
+  - Makna pada ayat: orang-orang yang menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 26:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

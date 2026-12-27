@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
   - Sumber: [QAC 38:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: menyeru
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 26:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +138,27 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
   - Sumber: [QAC 28:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A53%3A15%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 27:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang menyerahkan diri
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 27:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 27:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/نعمة من عندنا - 54-35#Teks ayat|Al-Qamar 54:35]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 54:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]
+  - Bentuk ayat: `شَكَرَ`
+  - Makna pada ayat: bersyukur
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:40:29](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A29%29)
 
 ## Pertanyaan terbuka
 

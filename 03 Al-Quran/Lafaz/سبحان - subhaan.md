@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فسبحان الله حين - 30-17#Teks ayat|Ar-Rum 30:17]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +163,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]
+  - Bentuk ayat: `وَسُبْحَانَ`
+  - Makna pada ayat: dan Maha Suci
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 27:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A11%29)
 
 ## Pertanyaan terbuka
 

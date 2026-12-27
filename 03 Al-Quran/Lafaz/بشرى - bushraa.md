@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,21 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 29:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]
+  - Bentuk ayat: `بُشْرَىٰ`
+  - Makna pada ayat: kabar gembira
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 25:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/هدى وبشرى للمؤمنين - 27-2#Teks ayat|An-Naml 27:2]]
+  - Bentuk ayat: `وَبُشْرَىٰ`
+  - Makna pada ayat: dan kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 27:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A2%3A2%29)
 
 ## Pertanyaan terbuka
 

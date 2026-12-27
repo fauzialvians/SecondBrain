@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "laki-laki"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 42:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتأتون الذكران من - 26-165#Teks ayat|Ash-Shu'ara 26:165]]
+  - Bentuk ayat: `الذُّكْرَانَ`
+  - Makna pada ayat: jenis lelaki
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:165:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A165%3A2%29)
 
 ## Pertanyaan terbuka
 

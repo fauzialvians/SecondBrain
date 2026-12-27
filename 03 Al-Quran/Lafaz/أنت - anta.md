@@ -29,6 +29,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا إنما أنت - 26-153#Teks ayat|Ash-Shu'ara 26:153]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا إنما أنت - 26-185#Teks ayat|Ash-Shu'ara 26:185]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +235,50 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 27:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أرأيت من اتخذ - 25-43#Teks ayat|Al-Furqan 25:43]]
+  - Bentuk ayat: `أَفَأَنتَ`
+  - Makna pada ayat: apakah maka kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 25:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 26:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا إنما أنت - 26-153#Teks ayat|Ash-Shu'ara 26:153]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:153:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A153%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:154:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A154%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا إنما أنت - 26-185#Teks ayat|Ash-Shu'ara 26:185]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:185:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A185%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أنت إلا - 26-186#Teks ayat|Ash-Shu'ara 26:186]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 26:186:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A186%3A2%29)
 
 ## Pertanyaan terbuka
 

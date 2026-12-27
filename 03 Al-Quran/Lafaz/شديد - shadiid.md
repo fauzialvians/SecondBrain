@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هنالك ابتلي المؤمنون - 33-11#Teks ayat|Al-Ahzab 33:11]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +247,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 33:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]
+  - Bentuk ayat: `شَدِيدًا`
+  - Makna pada ayat: yang keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 27:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]
+  - Bentuk ayat: `شَدِيدٍ`
+  - Makna pada ayat: yang sangat
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 27:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A33%3A7%29)
 
 ## Pertanyaan terbuka
 

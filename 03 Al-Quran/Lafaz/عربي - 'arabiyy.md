@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
   - Sumber: [QAC 39:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]
+  - Bentuk ayat: `عَرَبِيٍّ`
+  - Makna pada ayat: Arab
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective → Arabic ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective → Arabic ; صفة مجرورة`
+  - Sumber: [QAC 26:195:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A195%3A2%29)
 
 ## Pertanyaan terbuka
 

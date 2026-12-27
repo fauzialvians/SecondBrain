@@ -6,6 +6,7 @@ part_of_speech: "partisip aktif jamak maskulin (QAC POS N)"
 meaning: "orang-orang yang absen/tidak hadir"
 occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وما هم عنها - 82-16#Teks ayat|Al-Infitar 82:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 82:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]
+  - Bentuk ayat: `الْغَائِبِينَ`
+  - Makna pada ayat: yang gaib/tidak hadir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 27:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A12%29)
 
 ## Pertanyaan terbuka
 

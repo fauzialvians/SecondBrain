@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/تنزيل العزيز الرحيم - 36-5#Teks ayat|Ya-Sin 36:5]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +127,23 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 32:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]
+  - Bentuk ayat: `تَنزِيلًا`
+  - Makna pada ayat: sebenar-benar turun
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 25:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لتنزيل رب - 26-192#Teks ayat|Ash-Shu'ara 26:192]]
+  - Bentuk ayat: `لَتَنزِيلُ`
+  - Makna pada ayat: benar-benar diturunkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine (form II) verbal noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine (form II) verbal noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 26:192:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A192%3A2%29)
 
 ## Pertanyaan terbuka
 

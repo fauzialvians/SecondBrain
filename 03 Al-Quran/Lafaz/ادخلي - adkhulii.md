@@ -7,6 +7,7 @@ meaning: "masuklah"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/فادخلي في عبادي - 89-29#Teks ayat|Al-Fajr 89:29]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وادخلي جنتي - 89-30#Teks ayat|Al-Fajr 89:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ى` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person feminine singular imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والياء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 89:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]
+  - Bentuk ayat: `ادْخُلِي`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person feminine singular imperative verb ; PRON – subject pronoun ; فعل أمر والياء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ي` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person feminine singular imperative verb ; PRON – subject pronoun ; فعل أمر والياء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 27:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A3%29)
 
 ## Pertanyaan terbuka
 

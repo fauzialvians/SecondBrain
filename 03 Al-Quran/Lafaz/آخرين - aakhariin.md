@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم أغرقنا الآخرين - 37-82#Teks ayat|As-Saffat 37:82]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ثم دمرنا الآخرين - 37-136#Teks ayat|As-Saffat 37:136]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وآخرين مقرنين في - 38-38#Teks ayat|Sad 38:38]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفنا ثم الآخرين - 26-64#Teks ayat|Ash-Shu'ara 26:64]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +79,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 38:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفنا ثم الآخرين - 26-64#Teks ayat|Ash-Shu'ara 26:64]]
+  - Bentuk ayat: `الْآخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]
+  - Bentuk ayat: `الْآخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]
+  - Bentuk ayat: `الْآخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:172:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A172%3A3%29)
 
 ## Pertanyaan terbuka
 

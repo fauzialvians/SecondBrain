@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنات وعيون - 26-134#Teks ayat|Ash-Shu'ara 26:134]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/في جنات وعيون - 26-147#Teks ayat|Ash-Shu'ara 26:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +102,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun → Eye ; اسم مجرور`
   - Sumber: [QAC 32:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنات وعيون - 26-134#Teks ayat|Ash-Shu'ara 26:134]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A134%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/في جنات وعيون - 26-147#Teks ayat|Ash-Shu'ara 26:147]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:147:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A147%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد مننا على - 37-114#Teks ayat|As-Saffat 37:114]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +60,28 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Harun ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Harun ; اسم علم مرفوع`
   - Sumber: [QAC 28:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]
+  - Bentuk ayat: `هَارُونَ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Harun ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Harun ; اسم علم منصوب`
+  - Sumber: [QAC 25:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]
+  - Bentuk ayat: `هَارُونَ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 26:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب موسى وهارون - 26-48#Teks ayat|Ash-Shu'ara 26:48]]
+  - Bentuk ayat: `وَهَارُونَ`
+  - Makna pada ayat: dan Harun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 26:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A48%3A3%29)
 
 ## Pertanyaan terbuka
 

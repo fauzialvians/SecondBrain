@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لفي زبر - 26-196#Teks ayat|Ash-Shu'ara 26:196]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 27:68:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A12%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:137:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A137%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لفي زبر - 26-196#Teks ayat|Ash-Shu'ara 26:196]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 26:196:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A196%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "huruf pembuka (QAC POS INL)"
 meaning: "Ṭā Sīn Mīm (huruf pembuka surah)"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/طسم - 28-1#Teks ayat|Al-Qasas 28:1]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/طسم - 26-1#Teks ayat|Ash-Shu'ara 26:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 28:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/طسم - 26-1#Teks ayat|Ash-Shu'ara 26:1]]
+  - Bentuk ayat: `طسم`
+  - Makna pada ayat: Thaa siin miim
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 26:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

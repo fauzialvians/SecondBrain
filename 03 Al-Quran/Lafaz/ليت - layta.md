@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +112,24 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 28:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: kiranya dulu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 25:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]
+  - Bentuk ayat: `لَيْتَنِي`
+  - Makna pada ayat: kiranya aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 25:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A28%3A2%29)
 
 ## Pertanyaan terbuka
 

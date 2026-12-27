@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang memberi pertolongan/syafaat"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما تنفعهم شفاعة - 74-48#Teks ayat|Al-Muddaththir 74:48]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 74:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فما لنا من - 26-100#Teks ayat|Ash-Shu'ara 26:100]]
+  - Bentuk ayat: `شَافِعِينَ`
+  - Makna pada ayat: pemberi syafa'at
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 26:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A100%3A4%29)
 
 ## Pertanyaan terbuka
 

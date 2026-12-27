@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]"
   - "[[03 Al-Quran/Ayat/038 Sad/والشياطين كل بناء - 38-37#Teks ayat|Sad 38:37]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural proper noun → Satan ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 38:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما تنزلت به - 26-210#Teks ayat|Ash-Shu'ara 26:210]]
+  - Bentuk ayat: `الشَّيَاطِينُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 26:210:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A210%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/هل أنبئكم على - 26-221#Teks ayat|Ash-Shu'ara 26:221]]
+  - Bentuk ayat: `الشَّيَاطِينُ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 26:221:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A221%3A6%29)
 
 ## Pertanyaan terbuka
 

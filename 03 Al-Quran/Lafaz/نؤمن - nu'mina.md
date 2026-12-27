@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 34:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]
+  - Bentuk ayat: `أَنُؤْمِنُ`
+  - Makna pada ayat: apakah kami akan beriman
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 1st person plural (form IV) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person plural (form IV) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 26:111:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A111%3A2%29)
 
 ## Pertanyaan terbuka
 

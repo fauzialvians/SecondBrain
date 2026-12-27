@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وظل من يحموم - 56-43#Teks ayat|Al-Waqi'ah 56:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا الظل ولا - 35-21#Teks ayat|Fatir 35:21]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]
+  - Bentuk ayat: `الظِّلَّ`
+  - Makna pada ayat: bayang-bayang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A45%3A7%29)
 
 ## Pertanyaan terbuka
 

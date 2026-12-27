@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "أَشْيَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "hak-hak/barang-barang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَشْيَاء — ashyaa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَشْيَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** hak-hak/barang-barang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَشْيَاء  
+**Transliterasi:** ashyaa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]
+  - Bentuk ayat: `أَشْيَاءَهُمْ`
+  - Makna pada ayat: sesuatu/hak-hak mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:183:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A183%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

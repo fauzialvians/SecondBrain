@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mondar-mandir"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتقلبك في الساجدين - 26-219#Teks ayat|Ash-Shu'ara 26:219]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine (form V) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتقلبك في الساجدين - 26-219#Teks ayat|Ash-Shu'ara 26:219]]
+  - Bentuk ayat: `وَتَقَلُّبَكَ`
+  - Makna pada ayat: dan gerak-gerik badanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form V) verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form V) verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:219:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A219%3A1%29)
 
 ## Pertanyaan terbuka
 

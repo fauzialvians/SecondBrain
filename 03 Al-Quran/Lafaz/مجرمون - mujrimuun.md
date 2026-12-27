@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 28:78:28](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A28%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أضلنا إلا - 26-99#Teks ayat|Ash-Shu'ara 26:99]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: para pendosa (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 26:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A99%3A4%29)
 
 ## Pertanyaan terbuka
 

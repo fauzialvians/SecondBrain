@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلناك إلا - 25-56#Teks ayat|Al-Furqan 25:56]]
+  - Bentuk ayat: `مُبَشِّرًا`
+  - Makna pada ayat: pembawa kabar gembira
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 25:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A56%3A4%29)
 
 ## Pertanyaan terbuka
 

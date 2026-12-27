@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وثمود وقوم لوط - 38-13#Teks ayat|Sad 38:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +156,28 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Thamud ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 29:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]
+  - Bentuk ayat: `وَثَمُودَ`
+  - Makna pada ayat: dan Tsamud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 25:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]
+  - Bentuk ayat: `ثَمُودُ`
+  - Makna pada ayat: kaum Samud
+  - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
+  - Sumber: [QAC 26:141:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A141%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]
+  - Bentuk ayat: `ثَمُودَ`
+  - Makna pada ayat: Samud
+  - Fungsi gramatikal: PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 27:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

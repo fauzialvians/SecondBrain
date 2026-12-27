@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami adalah/menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 28:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A47%3A16%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]
+  - Bentuk ayat: `فَنَكُونَ`
+  - Makna pada ayat: maka kita adalah/menjadi
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 1st person plural imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
+  - Sumber: [QAC 26:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A102%3A5%29)
 
 ## Pertanyaan terbuka
 

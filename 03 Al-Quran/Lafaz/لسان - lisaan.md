@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فإنما يسرناه بلسانك - 44-58#Teks ayat|Ad-Dukhan 44:58]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +83,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]
+  - Bentuk ayat: `لِسَانِي`
+  - Makna pada ayat: lisanku
+  - Fungsi gramatikal: N – nominative masculine noun → Tongue ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun → Tongue ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 26:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]
+  - Bentuk ayat: `لِسَانَ`
+  - Makna pada ayat: buah tutur
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 26:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]
+  - Bentuk ayat: `بِلِسَانٍ`
+  - Makna pada ayat: dengan lisan/bahasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun → Language ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun → Language ; جار ومجرور`
+  - Sumber: [QAC 26:195:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A195%3A1%29)
 
 ## Pertanyaan terbuka
 

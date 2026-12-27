@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وبنين شهودا - 74-13#Teks ayat|Al-Muddaththir 74:13]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 37:153:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A153%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أمدكم بأنعام وبنين - 26-133#Teks ayat|Ash-Shu'ara 26:133]]
+  - Bentuk ayat: `وَبَنِينَ`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 26:133:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A133%3A3%29)
 
 ## Pertanyaan terbuka
 

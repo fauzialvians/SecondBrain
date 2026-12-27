@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولحم طير مما - 56-21#Teks ayat|Al-Waqi'ah 56:21]]"
   - "[[03 Al-Quran/Ayat/038 Sad/والطير محشورة كل - 38-19#Teks ayat|Sad 38:19]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +78,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Bird ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 34:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]
+  - Bentuk ayat: `الطَّيْرِ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – genitive masculine noun → Bird ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
+  - Sumber: [QAC 27:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]
+  - Bentuk ayat: `وَالطَّيْرِ`
+  - Makna pada ayat: dan burung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Bird ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Bird ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 27:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]
+  - Bentuk ayat: `الطَّيْرَ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – accusative masculine noun → Bird ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Bird ; اسم منصوب`
+  - Sumber: [QAC 27:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "didekatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفت الجنة للمتقين - 26-90#Teks ayat|Ash-Shu'ara 26:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 50:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفت الجنة للمتقين - 26-90#Teks ayat|Ash-Shu'ara 26:90]]
+  - Bentuk ayat: `وَأُزْلِفَتِ`
+  - Makna pada ayat: dan didekatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 26:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A90%3A1%29)
 
 ## Pertanyaan terbuka
 

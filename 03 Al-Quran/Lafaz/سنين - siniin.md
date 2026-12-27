@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tahun"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/في بضع سنين - 30-4#Teks ayat|Ar-Rum 30:4]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ألم نربك - 26-18#Teks ayat|Ash-Shu'ara 26:18]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 30:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ألم نربك - 26-18#Teks ayat|Ash-Shu'ara 26:18]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: beberapa tahun
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: bertahun-tahun
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 26:205:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A205%3A4%29)
 
 ## Pertanyaan terbuka
 

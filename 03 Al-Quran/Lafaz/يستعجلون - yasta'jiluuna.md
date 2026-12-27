@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أفبعذابنا يستعجلون - 37-176#Teks ayat|As-Saffat 37:176]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يستعجلونك بالعذاب وإن - 29-54#Teks ayat|Al-Ankabut 29:54]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفبعذابنا يستعجلون - 26-204#Teks ayat|Ash-Shu'ara 26:204]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفبعذابنا يستعجلون - 26-204#Teks ayat|Ash-Shu'ara 26:204]]
+  - Bentuk ayat: `يَسْتَعْجِلُونَ`
+  - Makna pada ayat: mereka meminta disegerakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 26:204:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A204%3A2%29)
 
 ## Pertanyaan terbuka
 

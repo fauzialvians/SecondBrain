@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/إن يوم الفصل - 78-17#Teks ayat|An-Naba 78:17]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]"
+  - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 44:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]
+  - Bentuk ayat: `لِمِيقَاتِ`
+  - Makna pada ayat: pada waktu-waktu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 26:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 
