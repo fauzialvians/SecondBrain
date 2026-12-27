@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا سواء علينا - 26-136#Teks ayat|Ash-Shu'ara 26:136]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 22:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]
+  - Bentuk ayat: `سَوَاءٌ ۚ`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:71:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A19%29)
 
 ## Pertanyaan terbuka
 

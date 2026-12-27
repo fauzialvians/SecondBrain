@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menyempurnakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 48:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]
+  - Bentuk ayat: `يُتِمُّ`
+  - Makna pada ayat: Dia menyempurnakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:81:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A81%3A21%29)
 
 ## Pertanyaan terbuka
 

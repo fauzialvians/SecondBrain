@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/حم - 45-1#Teks ayat|Al-Jathiyah 45:1]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/حم - 40-1#Teks ayat|Ghafir 40:1]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/حم - 41-1#Teks ayat|Fussilat 41:1]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 41:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]
+  - Bentuk ayat: `الر ۚ`
+  - Makna pada ayat: Alif Laam Raa
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 15:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وبرزت الجحيم للغاوين - 26-91#Teks ayat|Ash-Shu'ara 26:91]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكبكبوا فيها هم - 26-94#Teks ayat|Ash-Shu'ara 26:94]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والشعراء يتبعهم الغاوون - 26-224#Teks ayat|Ash-Shu'ara 26:224]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 26:224:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A224%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]
+  - Bentuk ayat: `الْغَاوِينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 15:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A11%29)
 
 ## Pertanyaan terbuka
 

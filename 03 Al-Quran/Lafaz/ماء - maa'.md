@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أو يصبح ماؤها - 18-41#Teks ayat|Al-Kahf 18:41]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأرسلنا الرياح لواقح - 15-22#Teks ayat|Al-Hijr 15:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -406,6 +409,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 18:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأرسلنا الرياح لواقح - 15-22#Teks ayat|Al-Hijr 15:22]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 15:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]
+  - Bentuk ayat: `مَاءً ۖ`
+  - Makna pada ayat: air/hujan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air/hujan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A5%29)
 
 ## Pertanyaan terbuka
 

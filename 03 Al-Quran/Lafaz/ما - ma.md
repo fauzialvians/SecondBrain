@@ -519,6 +519,55 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ذلك ما - 18-64#Teks ayat|Al-Kahf 18:64]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/كما أنزلنا على - 15-90#Teks ayat|Al-Hijr 15:90]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد نعلم أنك - 15-97#Teks ayat|Al-Hijr 15:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -5126,6 +5175,421 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
   - Sumber: [QAC 18:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 15:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 15:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 15:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 15:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 15:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 15:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/كما أنزلنا على - 15-90#Teks ayat|Al-Hijr 15:90]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/segala apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد نعلم أنك - 15-97#Teks ayat|Al-Hijr 15:97]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/disebabkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]
+  - Bentuk ayat: `لِمَا`
+  - Makna pada ayat: untuk apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:59:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:71:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A87%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/disebabkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:91:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:92:29](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A29%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/disebabkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:96:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A96%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:97:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:110:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:111:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A111%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/disebabkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:112:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A22%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 16:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]
+  - Bentuk ayat: `لِمَا`
+  - Makna pada ayat: terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A118%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 16:126:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A126%3A5%29)
 
 ## Pertanyaan terbuka
 

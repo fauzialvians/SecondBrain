@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `فَأَحْيَا`
+  - Makna pada ayat: maka/lalu Dia menghidupkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 16:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

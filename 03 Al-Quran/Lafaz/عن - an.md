@@ -177,6 +177,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونبئهم عن ضيف - 15-51#Teks ayat|Al-Hijr 15:51]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -1655,6 +1669,114 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 18:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ونبئهم عن ضيف - 15-51#Teks ayat|Al-Hijr 15:51]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 15:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 15:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]
+  - Bentuk ayat: `عَنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 15:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 15:94:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A94%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]
+  - Bentuk ayat: `عَنكُمْ`
+  - Makna pada ayat: dari kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:111:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A111%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 16:125:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A18%29)
 
 ## Pertanyaan terbuka
 

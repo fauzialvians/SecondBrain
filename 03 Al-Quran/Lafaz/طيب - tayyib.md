@@ -7,6 +7,7 @@ meaning: "yang baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 22:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]
+  - Bentuk ayat: `طَيِّبًا`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 16:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A114%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebodohan/ketidaktahuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-6#Teks ayat|Al-Hujurat 49:6]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 49:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]
+  - Bentuk ayat: `بِجَهَالَةٍ`
+  - Makna pada ayat: dengan/karena kebodohan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 16:119:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A7%29)
 
 ## Pertanyaan terbuka
 

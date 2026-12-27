@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-61#Teks ayat|Al-Hajj 22:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -369,6 +370,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 17:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]
+  - Bentuk ayat: `وَالنَّهَارَ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A4%29)
 
 ## Pertanyaan terbuka
 

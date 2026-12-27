@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 20:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `يَمُوتُ ۚ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A9%29)
 
 ## Pertanyaan terbuka
 

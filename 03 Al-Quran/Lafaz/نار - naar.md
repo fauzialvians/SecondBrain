@@ -79,6 +79,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -742,6 +744,21 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 18:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]
+  - Bentuk ayat: `نَّارِ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]
+  - Bentuk ayat: `النَّارَ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 16:62:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A62%3A15%29)
 
 ## Pertanyaan terbuka
 

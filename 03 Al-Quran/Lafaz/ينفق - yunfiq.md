@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memberi nafkah"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 65:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `يُنفِقُ`
+  - Makna pada ayat: menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:75:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A16%29)
 
 ## Pertanyaan terbuka
 

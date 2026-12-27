@@ -122,6 +122,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/واتقوا الله ولا - 15-69#Teks ayat|Al-Hijr 15:69]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -1181,6 +1196,123 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
   - Sumber: [QAC 18:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 15:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 15:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 15:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/واتقوا الله ولا - 15-69#Teks ayat|Al-Hijr 15:69]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 15:69:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A69%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 15:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 16:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 16:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 16:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 16:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A74%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:116:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 16:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A9%29)
 
 ## Pertanyaan terbuka
 

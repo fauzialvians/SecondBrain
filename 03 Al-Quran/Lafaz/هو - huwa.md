@@ -262,6 +262,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/لكنا هو الله - 18-38#Teks ayat|Al-Kahf 18:38]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأن عذابي هو - 15-50#Teks ayat|Al-Hijr 15:50]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن ربك هو - 15-86#Teks ayat|Al-Hijr 15:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -2443,6 +2460,157 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 18:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأن عذابي هو - 15-50#Teks ayat|Al-Hijr 15:50]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/adalah
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن ربك هو - 15-86#Teks ayat|Al-Hijr 15:86]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 16:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 16:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A58%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 16:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 16:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A63%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka/lalu dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 16:75:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 16:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:76:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A22%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 16:76:26](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A26%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/itulah
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 16:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:125:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 16:125:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]
+  - Bentuk ayat: `لَهُوَ`
+  - Makna pada ayat: sesungguhnya itu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person masculine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 16:126:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A126%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mondar-mandir"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ما يجادل في - 40-4#Teks ayat|Ghafir 40:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتقلبك في الساجدين - 26-219#Teks ayat|Ash-Shu'ara 26:219]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form V) verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:219:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A219%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]
+  - Bentuk ayat: `تَقَلُّبِهِمْ`
+  - Makna pada ayat: perjalanan mereka
+  - Fungsi gramatikal: N – genitive masculine (form V) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form V) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

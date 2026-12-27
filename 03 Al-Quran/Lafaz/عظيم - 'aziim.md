@@ -60,6 +60,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس اتقوا - 22-1#Teks ayat|Al-Hajj 22:1]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -527,6 +530,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]
+  - Bentuk ayat: `الْعَظِيمَ`
+  - Makna pada ayat: agung
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 15:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:94:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:106:24](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]
+  - Bentuk ayat: `فَأَصَابَهُمْ`
+  - Makna pada ayat: maka menimpa mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A1%29)
 
 ## Pertanyaan terbuka
 

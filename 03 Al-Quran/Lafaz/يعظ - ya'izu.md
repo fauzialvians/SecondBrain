@@ -7,6 +7,7 @@ meaning: "memberi pelajaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يعظكم الله أن - 24-17#Teks ayat|An-Nur 24:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]
+  - Bentuk ayat: `يَعِظُكُمْ`
+  - Makna pada ayat: Dia memberi pengajaran kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "hina"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
   - Sumber: [QAC 41:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `هُونٍ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:59:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A11%29)
 
 ## Pertanyaan terbuka
 

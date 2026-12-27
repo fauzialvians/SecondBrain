@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 19:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]
+  - Bentuk ayat: `وَتَحْمِلُ`
+  - Makna pada ayat: dan ia membawa/mengangkat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 16:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

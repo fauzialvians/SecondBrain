@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]
+  - Bentuk ayat: `يَجْزِي`
+  - Makna pada ayat: memberi balasan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A31%3A13%29)
 
 ## Pertanyaan terbuka
 

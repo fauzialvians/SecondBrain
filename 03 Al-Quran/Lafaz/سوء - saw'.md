@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 19:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]
+  - Bentuk ayat: `السَّوْءِ ۖ`
+  - Makna pada ayat: buruk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A60%3A6%29)
 
 ## Pertanyaan terbuka
 

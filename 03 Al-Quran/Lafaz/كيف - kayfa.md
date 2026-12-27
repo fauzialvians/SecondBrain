@@ -51,6 +51,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -411,6 +412,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
   - Sumber: [QAC 18:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A68%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 16:36:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A25%29)
 
 ## Pertanyaan terbuka
 

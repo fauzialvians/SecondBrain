@@ -68,6 +68,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -642,6 +645,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]
+  - Bentuk ayat: `رَّحْمَةِ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]
+  - Bentuk ayat: `وَرَحْمَةً`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A64%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `وَرَحْمَةً`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:89:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A22%29)
 
 ## Pertanyaan terbuka
 

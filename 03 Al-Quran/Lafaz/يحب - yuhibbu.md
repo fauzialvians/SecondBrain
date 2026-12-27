@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدافع - 22-38#Teks ayat|Al-Hajj 22:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 22:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: Dia menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A23%3A12%29)
 
 ## Pertanyaan terbuka
 

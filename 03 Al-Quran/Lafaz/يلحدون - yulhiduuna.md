@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka ingkar"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]
+  - Bentuk ayat: `يُلْحِدُونَ`
+  - Makna pada ayat: mereka tuduhkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:103:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A10%29)
 
 ## Pertanyaan terbuka
 

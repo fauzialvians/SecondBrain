@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]
+  - Bentuk ayat: `وَاعْبُدْ`
+  - Makna pada ayat: dan sembahlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 15:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A99%3A1%29)
 
 ## Pertanyaan terbuka
 

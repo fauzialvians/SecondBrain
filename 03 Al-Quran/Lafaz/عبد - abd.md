@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -225,6 +226,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `عَبْدًا`
+  - Makna pada ayat: hamba
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

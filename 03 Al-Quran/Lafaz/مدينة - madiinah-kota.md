@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 18:19:26](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A26%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]
+  - Bentuk ayat: `الْمَدِينَةِ`
+  - Makna pada ayat: kota itu
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A67%3A3%29)
 
 ## Pertanyaan terbuka
 

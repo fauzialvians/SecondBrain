@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 17:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]
+  - Bentuk ayat: `أَكْبَرُ ۚ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A41%3A15%29)
 
 ## Pertanyaan terbuka
 

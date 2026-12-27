@@ -134,6 +134,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أم حسبت أن - 18-9#Teks ayat|Al-Kahf 18:9]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/عما كانوا يعملون - 15-93#Teks ayat|Al-Hijr 15:93]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -1241,6 +1260,158 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 18:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]
+  - Bentuk ayat: `فَكَانُوا`
+  - Makna pada ayat: maka/tetapi mereka adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]
+  - Bentuk ayat: `وَكَانُوا`
+  - Makna pada ayat: dan adalah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/عما كانوا يعملون - 15-93#Teks ayat|Al-Hijr 15:93]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A93%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:33:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:41:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A41%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:96:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A96%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:97:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:112:23](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A23%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:118:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A118%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 16:124:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A15%29)
 
 ## Pertanyaan terbuka
 

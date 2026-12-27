@@ -200,6 +200,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -1791,6 +1797,52 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
   - Sumber: [QAC 18:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 15:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 15:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 16:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 16:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 16:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 16:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A120%3A8%29)
 
 ## Pertanyaan terbuka
 

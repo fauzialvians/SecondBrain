@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka sama"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أفمن كان مؤمنا - 32-18#Teks ayat|As-Sajdah 32:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 32:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `يَسْتَوُونَ ۚ`
+  - Makna pada ayat: mereka sama
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:75:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A21%29)
 
 ## Pertanyaan terbuka
 

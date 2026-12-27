@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]
+  - Bentuk ayat: `وَلَدَارُ`
+  - Makna pada ayat: dan sungguh kampung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 16:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]
+  - Bentuk ayat: `دَارُ`
+  - Makna pada ayat: perkampungan
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 16:30:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A19%29)
 
 ## Pertanyaan terbuka
 

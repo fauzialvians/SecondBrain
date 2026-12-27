@@ -66,6 +66,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -556,6 +557,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 20:109:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 16:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A87%3A4%29)
 
 ## Pertanyaan terbuka
 

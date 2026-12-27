@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/حتى أتانا اليقين - 74-47#Teks ayat|Al-Muddaththir 74:47]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إن هذا لهو - 56-95#Teks ayat|Al-Waqi'ah 56:95]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 27:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A14%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]
+  - Bentuk ayat: `الْيَقِينُ`
+  - Makna pada ayat: keyakinan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 15:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A99%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "laki-laki yang baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 24:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]
+  - Bentuk ayat: `طَيِّبِينَ ۙ`
+  - Makna pada ayat: dalam keadaan baik/suci
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 16:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

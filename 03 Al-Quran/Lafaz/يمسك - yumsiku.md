@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 22:65:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `أَيُمْسِكُهُ`
+  - Makna pada ayat: apakah ia akan memelihara
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الهمزة همزة استفهام ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الهمزة همزة استفهام ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:59:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `يُمْسِكُهُنَّ`
+  - Makna pada ayat: menahannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:79:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A10%29)
 
 ## Pertanyaan terbuka
 

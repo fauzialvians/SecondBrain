@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "harapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:46:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `الْأَمَلُ ۖ`
+  - Makna pada ayat: angan-angan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A5%29)
 
 ## Pertanyaan terbuka
 

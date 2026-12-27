@@ -62,6 +62,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -609,6 +612,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A71%3A11%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `بِأَهْلِكَ`
+  - Makna pada ayat: dengan keluargamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]
+  - Bentuk ayat: `أَهْلُ`
+  - Makna pada ayat: penduduk
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]
+  - Bentuk ayat: `أَهْلَ`
+  - Makna pada ayat: ahli/mempunyai pengetahuan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A43%3A10%29)
 
 ## Pertanyaan terbuka
 

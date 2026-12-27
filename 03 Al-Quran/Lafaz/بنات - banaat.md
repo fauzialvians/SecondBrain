@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أصطفى البنات على - 37-153#Teks ayat|As-Saffat 37:153]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +113,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]
+  - Bentuk ayat: `بَنَاتِي`
+  - Makna pada ayat: puteri-puteriku
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]
+  - Bentuk ayat: `الْبَنَاتِ`
+  - Makna pada ayat: anak-anak perempuan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

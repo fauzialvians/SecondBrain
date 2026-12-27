@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +99,27 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 20:69:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A15%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 15:65:13](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: tempat/jurusan
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: arah/tempat
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

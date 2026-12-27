@@ -126,6 +126,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأتيناك بالحق وإنا - 15-64#Teks ayat|Al-Hijr 15:64]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -1159,6 +1166,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 18:56:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 15:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 15:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأتيناك بالحق وإنا - 15-64#Teks ayat|Al-Hijr 15:64]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 15:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `بِالْحَقِّ ۗ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 15:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]
+  - Bentuk ayat: `بِالْحَقِّ ۚ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 16:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `حَقًّا`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 16:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A7%29)
 
 ## Pertanyaan terbuka
 

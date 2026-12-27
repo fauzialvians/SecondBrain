@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وقيل لهم أين - 26-92#Teks ayat|Ash-Shu'ara 26:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 26:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 16:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A6%29)
 
 ## Pertanyaan terbuka
 

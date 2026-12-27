@@ -7,6 +7,7 @@ meaning: "(mereka) membuat kerusakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذين يفسدون في - 26-152#Teks ayat|Ash-Shu'ara 26:152]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وكان في المدينة - 27-48#Teks ayat|An-Naml 27:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `يُفْسِدُونَ`
+  - Makna pada ayat: mereka membuat kerusakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A13%29)
 
 ## Pertanyaan terbuka
 

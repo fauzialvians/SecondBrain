@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -208,6 +211,31 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 22:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A19%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `فَوْقِهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]
+  - Bentuk ayat: `فَوْقِهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A9%29)
 
 ## Pertanyaan terbuka
 

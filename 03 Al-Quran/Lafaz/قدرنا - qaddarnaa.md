@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]
+  - Bentuk ayat: `قَدَّرْنَا ۙ`
+  - Makna pada ayat: Kami telah menentukan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A60%3A3%29)
 
 ## Pertanyaan terbuka
 

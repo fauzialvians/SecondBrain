@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد نعلم أنك - 15-97#Teks ayat|Al-Hijr 15:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,20 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 18:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد نعلم أنك - 15-97#Teks ayat|Al-Hijr 15:97]]
+  - Bentuk ayat: `نَعْلَمُ`
+  - Makna pada ayat: Kami mengetahui
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 15:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]
+  - Bentuk ayat: `نَعْلَمُ`
+  - Makna pada ayat: Kami mengetahui
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:103:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A2%29)
 
 ## Pertanyaan terbuka
 

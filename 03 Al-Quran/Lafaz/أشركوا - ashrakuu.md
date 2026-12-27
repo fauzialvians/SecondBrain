@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(mereka) musyrik"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `أَشْرَكُوا`
+  - Makna pada ayat: (mereka) musyrik
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]
+  - Bentuk ayat: `أَشْرَكُوا`
+  - Makna pada ayat: (mereka) mempersekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A86%3A4%29)
 
 ## Pertanyaan terbuka
 

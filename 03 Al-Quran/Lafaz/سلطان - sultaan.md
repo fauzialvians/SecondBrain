@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما سلطانه على - 16-100#Teks ayat|An-Nahl 16:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +233,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 18:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]
+  - Bentuk ayat: `سُلْطَانٌ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 15:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]
+  - Bentuk ayat: `سُلْطَانٌ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A99%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما سلطانه على - 16-100#Teks ayat|An-Nahl 16:100]]
+  - Bentuk ayat: `سُلْطَانُهُ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A100%3A2%29)
 
 ## Pertanyaan terbuka
 

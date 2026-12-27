@@ -335,6 +335,28 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا عبادك منهم - 15-40#Teks ayat|Al-Hijr 15:40]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -2855,6 +2877,167 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 18:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا عبادك منهم - 15-40#Teks ayat|Al-Hijr 15:40]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 15:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:2:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A2%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:35:30](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A30%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:106:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 16:127:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A4%29)
 
 ## Pertanyaan terbuka
 

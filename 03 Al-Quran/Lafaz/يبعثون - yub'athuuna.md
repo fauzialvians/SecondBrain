@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تخزني يوم - 26-87#Teks ayat|Ash-Shu'ara 26:87]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 23:100:16](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A16%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 15:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]
+  - Bentuk ayat: `يُبْعَثُونَ`
+  - Makna pada ayat: mereka dibangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 16:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A21%3A7%29)
 
 ## Pertanyaan terbuka
 

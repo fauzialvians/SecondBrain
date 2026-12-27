@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +224,30 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 20:69:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]
+  - Bentuk ayat: `أَتَىٰ`
+  - Makna pada ayat: telah/pasti datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `فَأَتَى`
+  - Makna pada ayat: maka mendatangkan/menghancurkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 16:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `وَأَتَاهُمُ`
+  - Makna pada ayat: dan datang kepada mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/هدى ورحمة للمحسنين - 31-3#Teks ayat|Luqman 31:3]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما بلغ أشده - 28-14#Teks ayat|Al-Qasas 28:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله مع - 16-128#Teks ayat|An-Nahl 16:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +158,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 22:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله مع - 16-128#Teks ayat|An-Nahl 16:128]]
+  - Bentuk ayat: `مُّحْسِنُونَ`
+  - Makna pada ayat: orang-orang yang berbuat kebaikan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:128:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A128%3A8%29)
 
 ## Pertanyaan terbuka
 

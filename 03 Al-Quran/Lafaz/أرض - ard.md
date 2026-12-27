@@ -273,6 +273,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم نسير الجبال - 18-47#Teks ayat|Al-Kahf 18:47]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما أشهدتهم خلق - 18-51#Teks ayat|Al-Kahf 18:51]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -2531,6 +2544,110 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 18:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 15:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 15:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 15:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]
+  - Bentuk ayat: `وَالْأَرْضَ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Earth ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 16:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 16:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 16:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A23%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 16:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 16:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 16:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `وَالْأَرْضِ ۚ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A4%29)
 
 ## Pertanyaan terbuka
 

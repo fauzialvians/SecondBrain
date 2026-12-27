@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +72,24 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 21:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]
+  - Bentuk ayat: `لَتُسْأَلُنَّ`
+  - Makna pada ayat: sungguh kamu akan ditanya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural passive imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع مبني للمجهول والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural passive imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع مبني للمجهول والنون للتوكيد`
+  - Sumber: [QAC 16:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]
+  - Bentuk ayat: `وَلَتُسْأَلُنَّ`
+  - Makna pada ayat: dan sungguh kamu akan ditanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine plural passive imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع مبني للمجهول والنون للتوكيد
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine plural passive imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع مبني للمجهول والنون للتوكيد`
+  - Sumber: [QAC 16:93:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A93%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami cabut"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]
+  - Bentuk ayat: `وَنَزَعْنَا`
+  - Makna pada ayat: dan Kami cabut/hilangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A47%3A1%29)
 
 ## Pertanyaan terbuka
 

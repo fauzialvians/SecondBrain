@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أوفوا الكيل ولا - 26-181#Teks ayat|Ash-Shu'ara 26:181]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]
+  - Bentuk ayat: `وَأَوْفُوا`
+  - Makna pada ayat: dan penuhilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A1%29)
 
 ## Pertanyaan terbuka
 

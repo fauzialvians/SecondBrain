@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن غضب - 24-9#Teks ayat|An-Nur 24:9]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 20:86:22](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A22%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `غَضَبٌ`
+  - Makna pada ayat: kemurkaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:106:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A19%29)
 
 ## Pertanyaan terbuka
 

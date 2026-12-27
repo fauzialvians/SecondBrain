@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال سننظر أصدقت - 27-27#Teks ayat|An-Naml 27:27]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنك كنت بنا - 20-35#Teks ayat|Taha 20:35]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +202,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 20:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 15:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A7%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang taat/beribadat"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 39:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]
+  - Bentuk ayat: `قَانِتًا`
+  - Makna pada ayat: taat/patuh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 16:120:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A120%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فذرهم حتى يلاقوا - 52-45#Teks ayat|At-Tur 52:45]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فذرهم في غمرتهم - 23-54#Teks ayat|Al-Mu'minun 23:54]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `ذَرْهُمْ`
+  - Makna pada ayat: biarkanlah mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A1%29)
 
 ## Pertanyaan terbuka
 

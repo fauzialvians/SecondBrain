@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 26:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A86%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]
+  - Bentuk ayat: `الضَّالُّونَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 15:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A56%3A8%29)
 
 ## Pertanyaan terbuka
 

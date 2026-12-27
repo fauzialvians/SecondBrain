@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 17:99:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A20%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]
+  - Bentuk ayat: `أَبَىٰ`
+  - Makna pada ayat: ia enggan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A31%3A3%29)
 
 ## Pertanyaan terbuka
 

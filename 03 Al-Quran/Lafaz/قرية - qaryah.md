@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +242,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 17:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 15:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `قَرْيَةً`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A4%29)
 
 ## Pertanyaan terbuka
 

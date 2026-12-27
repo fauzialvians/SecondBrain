@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والأنعام خلقها لكم - 16-5#Teks ayat|An-Nahl 16:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 22:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والأنعام خلقها لكم - 16-5#Teks ayat|An-Nahl 16:5]]
+  - Bentuk ayat: `وَمَنَافِعُ`
+  - Makna pada ayat: dan berbagi manfaat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 16:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A5%3A6%29)
 
 ## Pertanyaan terbuka
 

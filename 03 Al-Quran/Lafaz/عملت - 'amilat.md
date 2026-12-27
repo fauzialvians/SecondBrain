@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 36:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]
+  - Bentuk ayat: `عَمِلَتْ`
+  - Makna pada ayat: telah dikerjakan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:111:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A111%3A12%29)
 
 ## Pertanyaan terbuka
 

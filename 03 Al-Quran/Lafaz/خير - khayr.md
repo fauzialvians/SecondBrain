@@ -82,6 +82,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -773,6 +777,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 18:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]
+  - Bentuk ayat: `خَيْرًا ۗ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]
+  - Bentuk ayat: `خَيْرٌ ۚ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:30:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `بِخَيْرٍ ۖ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 16:76:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:95:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A95%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:126:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A126%3A11%29)
 
 ## Pertanyaan terbuka
 

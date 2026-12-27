@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `أَدْبَارَهُمْ`
+  - Makna pada ayat: belakang mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A7%29)
 
 ## Pertanyaan terbuka
 

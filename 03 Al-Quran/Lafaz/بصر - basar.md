@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A36%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `الْبَصَرِ`
+  - Makna pada ayat: penglihatan mata
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A10%29)
 
 ## Pertanyaan terbuka
 

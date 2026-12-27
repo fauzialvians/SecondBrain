@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم نسير الجبال - 18-47#Teks ayat|Al-Kahf 18:47]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +268,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 18:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]
+  - Bentuk ayat: `الْجِبَالِ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A82%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]
+  - Bentuk ayat: `الْجِبَالِ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]
+  - Bentuk ayat: `الْجِبَالِ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:81:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A81%3A10%29)
 
 ## Pertanyaan terbuka
 

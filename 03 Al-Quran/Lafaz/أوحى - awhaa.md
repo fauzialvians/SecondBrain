@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 17:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]
+  - Bentuk ayat: `وَأَوْحَىٰ`
+  - Makna pada ayat: dan telah mewahyukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A68%3A1%29)
 
 ## Pertanyaan terbuka
 

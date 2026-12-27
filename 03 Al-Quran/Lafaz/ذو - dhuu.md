@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -267,6 +268,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 18:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: memiliki hubungan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 16:90:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A7%29)
 
 ## Pertanyaan terbuka
 

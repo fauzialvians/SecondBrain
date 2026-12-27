@@ -85,6 +85,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أم حسبت أن - 18-9#Teks ayat|Al-Kahf 18:9]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -707,6 +708,13 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 18:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A12%29)
 
 ## Pertanyaan terbuka
 

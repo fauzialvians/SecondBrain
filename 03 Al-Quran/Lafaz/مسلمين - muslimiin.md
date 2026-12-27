@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +179,29 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine plural (form IV) active participle → Islam ; اسم علم منصوب`
   - Sumber: [QAC 22:78:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A20%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang muslim
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 15:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `لِلْمُسْلِمِينَ`
+  - Makna pada ayat: bagi orang-orang yang berserah diri
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine plural (form IV) active participle → Islam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine plural (form IV) active participle → Islam ; جار ومجرور`
+  - Sumber: [QAC 16:89:24](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A24%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]
+  - Bentuk ayat: `لِلْمُسْلِمِينَ`
+  - Makna pada ayat: bagi orang-orang yang berserah diri
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine plural (form IV) active participle → Islam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine plural (form IV) active participle → Islam ; جار ومجرور`
+  - Sumber: [QAC 16:102:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فإذا سويته ونفخت - 15-29#Teks ayat|Al-Hijr 15:29]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +165,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 17:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فإذا سويته ونفخت - 15-29#Teks ayat|Al-Hijr 15:29]]
+  - Bentuk ayat: `رُّوحِي`
+  - Makna pada ayat: ruh-Ku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]
+  - Bentuk ayat: `بِالرُّوحِ`
+  - Makna pada ayat: dengan ruh/wahyu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 16:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]
+  - Bentuk ayat: `رُوحُ`
+  - Makna pada ayat: Ruhul
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A3%29)
 
 ## Pertanyaan terbuka
 

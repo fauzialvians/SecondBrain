@@ -7,6 +7,7 @@ meaning: "dimana saja"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ملعونين أينما ثقفوا - 33-61#Teks ayat|Al-Ahzab 33:61]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 19:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `أَيْنَمَا`
+  - Makna pada ayat: dimana saja
+  - Fungsi gramatikal: LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول
+  - Morfologi QAC: `LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول`
+  - Sumber: [QAC 16:76:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A15%29)
 
 ## Pertanyaan terbuka
 

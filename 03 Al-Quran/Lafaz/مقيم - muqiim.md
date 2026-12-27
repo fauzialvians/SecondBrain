@@ -7,6 +7,7 @@ meaning: "kekal"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنها لبسبيل مقيم - 15-76#Teks ayat|Al-Hijr 15:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 39:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإنها لبسبيل مقيم - 15-76#Teks ayat|Al-Hijr 15:76]]
+  - Bentuk ayat: `مُّقِيمٍ`
+  - Makna pada ayat: yang tetap
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 15:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A76%3A3%29)
 
 ## Pertanyaan terbuka
 

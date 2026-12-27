@@ -237,6 +237,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -2096,6 +2100,34 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 18:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A10%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:36:26](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A26%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:123:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A10%29)
 
 ## Pertanyaan terbuka
 

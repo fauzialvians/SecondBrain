@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 35:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]
+  - Bentuk ayat: `مُخْتَلِفًا`
+  - Makna pada ayat: berlainan/bermacam-macam
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 16:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]
+  - Bentuk ayat: `مُّخْتَلِفٌ`
+  - Makna pada ayat: bermacam-macam
+  - Fungsi gramatikal: N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:69:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A69%3A14%29)
 
 ## Pertanyaan terbuka
 

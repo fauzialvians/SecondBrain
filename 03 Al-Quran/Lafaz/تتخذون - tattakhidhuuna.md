@@ -7,6 +7,8 @@ meaning: "kamu menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتتخذون مصانع لعلكم - 26-129#Teks ayat|Ash-Shu'ara 26:129]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:50:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]
+  - Bentuk ayat: `تَتَّخِذُونَ`
+  - Makna pada ayat: kamu mengambil/membuat
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `تَتَّخِذُونَ`
+  - Makna pada ayat: kamu menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -45,6 +45,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم نسير الجبال - 18-47#Teks ayat|Al-Kahf 18:47]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -408,6 +411,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:49:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A27%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `أَحَدٌ`
+  - Makna pada ayat: seorang
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 15:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]
+  - Bentuk ayat: `أَحَدُهُم`
+  - Makna pada ayat: seseorang dari mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `أَحَدُهُمَا`
+  - Makna pada ayat: salah satu dari keduanya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A5%29)
 
 ## Pertanyaan terbuka
 

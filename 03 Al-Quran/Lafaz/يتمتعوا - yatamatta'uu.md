@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bersenang-senang"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ليكفروا بما آتيناهم - 29-66#Teks ayat|Al-Ankabut 29:66]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `وَيَتَمَتَّعُوا`
+  - Makna pada ayat: dan mereka bersenang-senang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form V) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A3%29)
 
 ## Pertanyaan terbuka
 

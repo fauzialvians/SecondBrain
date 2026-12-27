@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 17:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]
+  - Bentuk ayat: `الْأَمْثَالَ ۚ`
+  - Makna pada ayat: perumpamaan (sekutu-sekutu)
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 16:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A74%3A4%29)
 
 ## Pertanyaan terbuka
 

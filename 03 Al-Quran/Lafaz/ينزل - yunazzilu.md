@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 22:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]
+  - Bentuk ayat: `يُنَزِّلُ`
+  - Makna pada ayat: Dia menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]
+  - Bentuk ayat: `يُنَزِّلُ`
+  - Makna pada ayat: Dia turunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A9%29)
 
 ## Pertanyaan terbuka
 

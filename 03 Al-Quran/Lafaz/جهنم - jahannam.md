@@ -51,6 +51,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -404,6 +406,20 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
   - Sumber: [QAC 17:97:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A23%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 15:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 16:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A29%3A3%29)
 
 ## Pertanyaan terbuka
 

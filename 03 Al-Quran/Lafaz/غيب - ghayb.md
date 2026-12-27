@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -281,6 +282,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 18:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `غَيْبُ`
+  - Makna pada ayat: kegaiban
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A2%29)
 
 ## Pertanyaan terbuka
 

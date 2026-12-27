@@ -44,6 +44,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -365,6 +366,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 18:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `وَيَقُولُ`
+  - Makna pada ayat: dan Dia berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 16:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A5%29)
 
 ## Pertanyaan terbuka
 

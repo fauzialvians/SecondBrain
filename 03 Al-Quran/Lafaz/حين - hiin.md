@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولكم فيها جمال - 16-6#Teks ayat|An-Nahl 16:6]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +222,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 21:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A111%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولكم فيها جمال - 16-6#Teks ayat|An-Nahl 16:6]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولكم فيها جمال - 16-6#Teks ayat|An-Nahl 16:6]]
+  - Bentuk ayat: `وَحِينَ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:80:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A25%29)
 
 ## Pertanyaan terbuka
 

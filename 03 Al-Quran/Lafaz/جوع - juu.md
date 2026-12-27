@@ -7,6 +7,7 @@ meaning: "kelaparan"
 occurrences:
   - "[[03 Al-Quran/Ayat/106 Quraysh/الذي أطعمهم من - 106-4#Teks ayat|Quraysh 106:4]]"
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 88:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `الْجُوعِ`
+  - Makna pada ayat: kelaparan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:112:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A20%29)
 
 ## Pertanyaan terbuka
 

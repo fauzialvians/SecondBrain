@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka makan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ليأكلوا من ثمره - 36-35#Teks ayat|Ya-Sin 36:35]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `يَأْكُلُوا`
+  - Makna pada ayat: mereka makan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

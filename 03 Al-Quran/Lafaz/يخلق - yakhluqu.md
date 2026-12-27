@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفمن يخلق كمن - 16-17#Teks ayat|An-Nahl 16:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 17:99:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]
+  - Bentuk ayat: `وَيَخْلُقُ`
+  - Makna pada ayat: dan Dia menciptakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 16:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفمن يخلق كمن - 16-17#Teks ayat|An-Nahl 16:17]]
+  - Bentuk ayat: `يَخْلُقُ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفمن يخلق كمن - 16-17#Teks ayat|An-Nahl 16:17]]
+  - Bentuk ayat: `يَخْلُقُ ۗ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A17%3A5%29)
 
 ## Pertanyaan terbuka
 

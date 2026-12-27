@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +183,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 17:99:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]
+  - Bentuk ayat: `ظَالِمُونَ`
+  - Makna pada ayat: orang-orang zalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:113:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A113%3A9%29)
 
 ## Pertanyaan terbuka
 

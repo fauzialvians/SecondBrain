@@ -26,6 +26,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/عما كانوا يعملون - 15-93#Teks ayat|Al-Hijr 15:93]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +212,41 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 17:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/عما كانوا يعملون - 15-93#Teks ayat|Al-Hijr 15:93]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 15:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A93%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 16:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 16:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 16:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 16:93:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A93%3A15%29)
 
 ## Pertanyaan terbuka
 

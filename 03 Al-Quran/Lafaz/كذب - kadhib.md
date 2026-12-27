@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +135,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:105:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A105%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:116:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]
+  - Bentuk ayat: `الْكَذِبَ ۚ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:116:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:116:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا قيل لهم - 16-24#Teks ayat|An-Nahl 16:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 23:83:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A83%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا قيل لهم - 16-24#Teks ayat|An-Nahl 16:24]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 16:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

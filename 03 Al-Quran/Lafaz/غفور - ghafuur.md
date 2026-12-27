@@ -46,6 +46,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/نبئ عبادي أني - 15-49#Teks ayat|Al-Hijr 15:49]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -402,6 +407,49 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 18:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/نبئ عبادي أني - 15-49#Teks ayat|Al-Hijr 15:49]]
+  - Bentuk ayat: `الْغَفُورُ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 15:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]
+  - Bentuk ayat: `لَغَفُورٌ`
+  - Makna pada ayat: sungguh Maha Pengampun
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 16:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]
+  - Bentuk ayat: `لَغَفُورٌ`
+  - Makna pada ayat: sungguh Maha Pengampun
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 16:110:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:115:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A115%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]
+  - Bentuk ayat: `لَغَفُورٌ`
+  - Makna pada ayat: sungguh Maha Pengampun
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 16:119:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A18%29)
 
 ## Pertanyaan terbuka
 

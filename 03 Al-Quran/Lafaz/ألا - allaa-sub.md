@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,13 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 18:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 15:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A32%3A5%29)
 
 ## Pertanyaan terbuka
 

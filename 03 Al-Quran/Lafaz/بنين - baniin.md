@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيحسبون أنما نمدهم - 23-55#Teks ayat|Al-Mu'minun 23:55]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 17:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]
+  - Bentuk ayat: `بَنِينَ`
+  - Makna pada ayat: anak-anak
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 16:72:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A11%29)
 
 ## Pertanyaan terbuka
 

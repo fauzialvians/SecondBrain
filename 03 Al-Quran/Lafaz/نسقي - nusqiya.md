@@ -7,6 +7,7 @@ meaning: "Kami beri minum"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لنحيي به بلدة - 25-49#Teks ayat|Al-Furqan 25:49]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]
+  - Bentuk ayat: `نُّسْقِيكُم`
+  - Makna pada ayat: Kami memberi minuman kamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A66%3A6%29)
 
 ## Pertanyaan terbuka
 

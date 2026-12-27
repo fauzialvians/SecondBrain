@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +398,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 18:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `حَيَاةً`
+  - Makna pada ayat: penghidupan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:97:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]
+  - Bentuk ayat: `الْحَيَاةَ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 16:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A107%3A4%29)
 
 ## Pertanyaan terbuka
 

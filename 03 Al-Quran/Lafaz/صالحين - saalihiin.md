@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناه في رحمتنا - 21-75#Teks ayat|Al-Anbiya 21:75]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناهم في رحمتنا - 21-86#Teks ayat|Al-Anbiya 21:86]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 17:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 16:122:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A122%3A9%29)
 
 ## Pertanyaan terbuka
 

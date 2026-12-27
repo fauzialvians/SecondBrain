@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن المتقين في - 15-45#Teks ayat|Al-Hijr 15:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +260,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
   - Sumber: [QAC 19:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن المتقين في - 15-45#Teks ayat|Al-Hijr 15:45]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 16:30:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 16:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A31%3A15%29)
 
 ## Pertanyaan terbuka
 

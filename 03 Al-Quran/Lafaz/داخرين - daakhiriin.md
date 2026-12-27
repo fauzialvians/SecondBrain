@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال ربكم ادعوني - 40-60#Teks ayat|Ghafir 40:60]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قل نعم وأنتم - 37-18#Teks ayat|As-Saffat 37:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 27:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `دَاخِرُونَ`
+  - Makna pada ayat: orang-orang yang berrendah diri
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:48:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A17%29)
 
 ## Pertanyaan terbuka
 

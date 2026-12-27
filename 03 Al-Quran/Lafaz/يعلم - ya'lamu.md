@@ -51,6 +51,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -446,6 +450,34 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:91:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +124,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka merasa/mengerti
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:26:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:45:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A16%29)
 
 ## Pertanyaan terbuka
 

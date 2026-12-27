@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]
+  - Bentuk ayat: `وَالْقَمَرَ ۖ`
+  - Makna pada ayat: dan bulan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

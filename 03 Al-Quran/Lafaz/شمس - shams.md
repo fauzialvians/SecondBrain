@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +248,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
   - Sumber: [QAC 18:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]
+  - Bentuk ayat: `وَالشَّمْسَ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

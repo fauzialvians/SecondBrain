@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]
+  - Bentuk ayat: `أَوْحَيْنَا`
+  - Makna pada ayat: kami wahyukan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:123:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A2%29)
 
 ## Pertanyaan terbuka
 

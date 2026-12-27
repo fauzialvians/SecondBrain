@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأوحينا إلى موسى - 26-52#Teks ayat|Ash-Shu'ara 26:52]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 20:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `فَأَسْرِ`
+  - Makna pada ayat: maka berjalanlah/pergilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 15:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A1%29)
 
 ## Pertanyaan terbuka
 

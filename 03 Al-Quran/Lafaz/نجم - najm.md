@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/النجم الثاقب - 86-3#Teks ayat|At-Tariq 86:3]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/والنجم إذا هوى - 53-1#Teks ayat|An-Najm 53:1]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والنجم والشجر يسجدان - 55-6#Teks ayat|Ar-Rahman 55:6]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلامات وبالنجم هم - 16-16#Teks ayat|An-Nahl 16:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Star ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 55:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلامات وبالنجم هم - 16-16#Teks ayat|An-Nahl 16:16]]
+  - Bentuk ayat: `وَبِالنَّجْمِ`
+  - Makna pada ayat: dan dengan bintang-bintang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun → Star ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun → Star ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 16:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A16%3A2%29)
 
 ## Pertanyaan terbuka
 

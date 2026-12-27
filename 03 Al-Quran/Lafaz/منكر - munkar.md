@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 22:72:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]
+  - Bentuk ayat: `وَالْمُنكَرِ`
+  - Makna pada ayat: dan munkar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A12%29)
 
 ## Pertanyaan terbuka
 

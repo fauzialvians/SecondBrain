@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وقوم إبراهيم وقوم - 22-43#Teks ayat|Al-Hajj 22:43]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +197,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
   - Sumber: [QAC 22:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 15:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]
+  - Bentuk ayat: `لُوطٍ`
+  - Makna pada ayat: Luth
+  - Fungsi gramatikal: PN – genitive proper noun → Lut ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun → Lut ; اسم علم مجرور`
+  - Sumber: [QAC 15:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A4%29)
 
 ## Pertanyaan terbuka
 

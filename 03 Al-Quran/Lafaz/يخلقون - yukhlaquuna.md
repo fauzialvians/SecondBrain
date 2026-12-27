@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka diciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين يدعون من - 16-20#Teks ayat|An-Nahl 16:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 25:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين يدعون من - 16-20#Teks ayat|An-Nahl 16:20]]
+  - Bentuk ayat: `يُخْلَقُونَ`
+  - Makna pada ayat: mereka diciptakan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 16:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A20%3A10%29)
 
 ## Pertanyaan terbuka
 

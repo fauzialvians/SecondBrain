@@ -6,6 +6,7 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "kepada-Ku/Aku"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
   - Sumber: [QAC 29:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]
+  - Bentuk ayat: `فَإِيَّايَ`
+  - Makna pada ayat: maka kepadaKu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 16:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإن ربك ليعلم - 27-74#Teks ayat|An-Naml 27:74]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يعلم ما - 28-69#Teks ayat|Al-Qasas 28:69]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]
+  - Bentuk ayat: `يُعْلِنُونَ ۚ`
+  - Makna pada ayat: mereka lahirkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

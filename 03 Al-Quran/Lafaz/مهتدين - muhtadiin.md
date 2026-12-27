@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
   - Sumber: [QAC 28:56:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]
+  - Bentuk ayat: `بِالْمُهْتَدِينَ`
+  - Makna pada ayat: dengan/pada orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
+  - Sumber: [QAC 16:125:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A22%29)
 
 ## Pertanyaan terbuka
 

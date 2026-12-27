@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/متكئين عليها متقابلين - 56-16#Teks ayat|Al-Waqi'ah 56:16]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/على سرر متقابلين - 37-44#Teks ayat|As-Saffat 37:44]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
   - Sumber: [QAC 37:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]
+  - Bentuk ayat: `مُّتَقَابِلِينَ`
+  - Makna pada ayat: mereka berhadap-hadapan
+  - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -208,6 +209,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
   - Sumber: [QAC 33:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `إِيمَانِهِ`
+  - Makna pada ayat: imannya
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `بِالْإِيمَانِ`
+  - Makna pada ayat: dengan iman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 16:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وجنات وعيون - 26-134#Teks ayat|Ash-Shu'ara 26:134]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/في جنات وعيون - 26-147#Teks ayat|Ash-Shu'ara 26:147]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن المتقين في - 15-45#Teks ayat|Al-Hijr 15:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 26:147:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A147%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن المتقين في - 15-45#Teks ayat|Al-Hijr 15:45]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 15:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

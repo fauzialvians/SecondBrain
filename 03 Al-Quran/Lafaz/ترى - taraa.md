@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم نسير الجبال - 18-47#Teks ayat|Al-Kahf 18:47]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -276,6 +277,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
   - Sumber: [QAC 18:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]
+  - Bentuk ayat: `وَتَرَى`
+  - Makna pada ayat: dan kamu melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 16:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A13%29)
 
 ## Pertanyaan terbuka
 

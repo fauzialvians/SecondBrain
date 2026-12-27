@@ -75,6 +75,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -668,6 +669,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 18:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
+  - Sumber: [QAC 15:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A1%29)
 
 ## Pertanyaan terbuka
 

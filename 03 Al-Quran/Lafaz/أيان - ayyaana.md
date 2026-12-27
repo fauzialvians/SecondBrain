@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يسأل أيان يوم - 75-6#Teks ayat|Al-Qiyamah 75:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 27:65:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]
+  - Bentuk ayat: `أَيَّانَ`
+  - Makna pada ayat: kapan
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 16:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A21%3A6%29)
 
 ## Pertanyaan terbuka
 

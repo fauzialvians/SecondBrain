@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]"
   - "[[03 Al-Quran/Ayat/020 Taha/خالدين فيه وساء - 20-101#Teks ayat|Taha 20:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +111,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 17:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]
+  - Bentuk ayat: `سَاءَ`
+  - Makna pada ayat: amat jelek
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `سَاءَ`
+  - Makna pada ayat: alangkah buruknya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A17%29)
 
 ## Pertanyaan terbuka
 

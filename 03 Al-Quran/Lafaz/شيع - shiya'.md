@@ -7,6 +7,7 @@ meaning: "berpecah-belah/golongan-golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 30:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]
+  - Bentuk ayat: `شِيَعِ`
+  - Makna pada ayat: bangsa/umat-umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -47,6 +47,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أم حسبت أن - 18-9#Teks ayat|Al-Kahf 18:9]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -425,6 +427,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun → Companions of the Cave ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun → Companions of the Cave ; اسم منصوب`
   - Sumber: [QAC 18:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penduduk
+  - Fungsi gramatikal: N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع`
+  - Sumber: [QAC 15:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penduduk
+  - Fungsi gramatikal: N – nominative masculine plural noun → People of al-Hijr ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → People of al-Hijr ; اسم مرفوع`
+  - Sumber: [QAC 15:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A80%3A3%29)
 
 ## Pertanyaan terbuka
 

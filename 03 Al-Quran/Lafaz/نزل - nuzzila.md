@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقالوا يا أيها الذي - 15-6#Teks ayat|Al-Hijr 15:6]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +66,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 25:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقالوا يا أيها الذي - 15-6#Teks ayat|Al-Hijr 15:6]]
+  - Bentuk ayat: `نُزِّلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 15:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]
+  - Bentuk ayat: `نُزِّلَ`
+  - Makna pada ayat: telah diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 16:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

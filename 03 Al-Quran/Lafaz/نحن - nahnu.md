@@ -56,6 +56,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لقالوا إنما سكرت - 15-15#Teks ayat|Al-Hijr 15:15]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنا لنحن نحيي - 15-23#Teks ayat|Al-Hijr 15:23]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -466,6 +470,44 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 18:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لقالوا إنما سكرت - 15-15#Teks ayat|Al-Hijr 15:15]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإنا لنحن نحيي - 15-23#Teks ayat|Al-Hijr 15:23]]
+  - Bentuk ayat: `لَنَحْنُ`
+  - Makna pada ayat: sungguh Kami
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 15:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإنا لنحن نحيي - 15-23#Teks ayat|Al-Hijr 15:23]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 15:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ودانية عليهم ظلالها - 76-14#Teks ayat|Al-Insan 76:14]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إن المتقين في - 77-41#Teks ayat|Al-Mursalat 77:41]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/هم وأزواجهم في - 36-56#Teks ayat|Ya-Sin 36:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 36:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `ظِلَالُهُ`
+  - Makna pada ayat: bayangannya/naungannya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]
+  - Bentuk ayat: `ظِلَالًا`
+  - Makna pada ayat: naungan/tempat berteduh
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A81%3A6%29)
 
 ## Pertanyaan terbuka
 

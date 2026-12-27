@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berilah tangguh"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب فأنظرني - 38-79#Teks ayat|Sad 38:79]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:79:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A79%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]
+  - Bentuk ayat: `فَأَنظِرْنِي`
+  - Makna pada ayat: maka beri tangguhlah aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A36%3A3%29)
 
 ## Pertanyaan terbuka
 

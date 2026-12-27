@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تكون لك - 17-91#Teks ayat|Al-Isra 17:91]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور`
   - Sumber: [QAC 17:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]
+  - Bentuk ayat: `وَالنَّخِيلَ`
+  - Makna pada ayat: dan kurma
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun → Date Palm ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun → Date Palm ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]
+  - Bentuk ayat: `النَّخِيلِ`
+  - Makna pada ayat: kurma
+  - Fungsi gramatikal: N – genitive masculine plural noun → Date Palm ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Date Palm ; اسم مجرور`
+  - Sumber: [QAC 16:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A67%3A3%29)
 
 ## Pertanyaan terbuka
 

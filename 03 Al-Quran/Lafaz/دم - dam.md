@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "دَم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دمو|دمو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "darah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
+cssclasses:
+  - arabic-note
+---
+
+# دَم — dam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دَم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دمو|دمو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** darah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دَم  
+**Transliterasi:** dam  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دمو|دمو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]
+  - Bentuk ayat: `وَدَمٍ`
+  - Makna pada ayat: dan darah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:66:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A66%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]
+  - Bentuk ayat: `وَالدَّمَ`
+  - Makna pada ayat: dan darah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:115:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A115%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دمو|دمو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -7,6 +7,7 @@ meaning: "dua buah mata"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/ألم نجعل له - 90-8#Teks ayat|Al-Balad 90:8]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine dual noun → Eye ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:131:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]
+  - Bentuk ayat: `عَيْنَيْكَ`
+  - Makna pada ayat: kedua matamu/pandanganmu
+  - Fungsi gramatikal: N – nominative feminine dual noun → Eye ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun → Eye ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A3%29)
 
 ## Pertanyaan terbuka
 

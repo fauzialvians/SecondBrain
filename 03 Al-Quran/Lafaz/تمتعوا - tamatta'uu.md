@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا وتمتعوا قليلا - 77-46#Teks ayat|Al-Mursalat 77:46]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليكفروا بما آتيناهم - 30-34#Teks ayat|Ar-Rum 30:34]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]
+  - Bentuk ayat: `فَتَمَتَّعُوا ۖ`
+  - Makna pada ayat: maka bersenang-senanglah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A55%3A4%29)
 
 ## Pertanyaan terbuka
 

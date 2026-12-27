@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 17:71:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A71%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]
+  - Bentuk ayat: `يُظْلَمُونَ`
+  - Makna pada ayat: dianiaya/dirugikan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 16:111:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A111%3A15%29)
 
 ## Pertanyaan terbuka
 

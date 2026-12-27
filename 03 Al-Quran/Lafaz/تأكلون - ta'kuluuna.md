@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والأنعام خلقها لكم - 16-5#Teks ayat|An-Nahl 16:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والأنعام خلقها لكم - 16-5#Teks ayat|An-Nahl 16:5]]
+  - Bentuk ayat: `تَأْكُلُونَ`
+  - Makna pada ayat: kamu memakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A5%3A8%29)
 
 ## Pertanyaan terbuka
 

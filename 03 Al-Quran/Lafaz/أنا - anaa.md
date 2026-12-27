@@ -41,6 +41,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/نبئ عبادي أني - 15-49#Teks ayat|Al-Hijr 15:49]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -334,6 +337,27 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 18:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A15%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/نبئ عبادي أني - 15-49#Teks ayat|Al-Hijr 15:49]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 15:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A89%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:2:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A2%3A17%29)
 
 ## Pertanyaan terbuka
 

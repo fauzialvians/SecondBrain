@@ -167,6 +167,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -1375,6 +1377,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 18:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]
+  - Bentuk ayat: `وَقُلْ`
+  - Makna pada ayat: dan katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 15:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 16:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A1%29)
 
 ## Pertanyaan terbuka
 

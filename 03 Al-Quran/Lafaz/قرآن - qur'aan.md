@@ -58,6 +58,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقرآنا فرقناه لتقرأه - 17-106#Teks ayat|Al-Isra 17:106]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين جعلوا القرآن - 15-91#Teks ayat|Al-Hijr 15:91]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -521,6 +525,39 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
   - Sumber: [QAC 18:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]
+  - Bentuk ayat: `وَقُرْآنٍ`
+  - Makna pada ayat: dan Al Qur'an
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 15:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]
+  - Bentuk ayat: `وَالْقُرْآنَ`
+  - Makna pada ayat: dan Al Quran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Quran ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Quran ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 15:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الذين جعلوا القرآن - 15-91#Teks ayat|Al-Hijr 15:91]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 15:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A91%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 16:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A98%3A3%29)
 
 ## Pertanyaan terbuka
 

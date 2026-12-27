@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diringankan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 35:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]
+  - Bentuk ayat: `يُخَفَّفُ`
+  - Makna pada ayat: diringankan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 16:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A85%3A7%29)
 
 ## Pertanyaan terbuka
 

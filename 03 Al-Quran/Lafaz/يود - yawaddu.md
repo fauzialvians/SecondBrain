@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ingin"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 70:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]
+  - Bentuk ayat: `يَوَدُّ`
+  - Makna pada ayat: menginginkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 15:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A2%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hina (pikun)"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 22:5:48](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A48%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `أَرْذَلِ`
+  - Makna pada ayat: paling lemah
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 16:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

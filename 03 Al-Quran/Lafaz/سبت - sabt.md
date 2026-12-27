@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "سَبْت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سبت|سبت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "hari Sabtu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَبْت — sabt
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَبْت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبت|سبت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** hari Sabtu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَبْت  
+**Transliterasi:** sabt  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبت|سبت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]
+  - Bentuk ayat: `السَّبْتُ`
+  - Makna pada ayat: hari Sabtu
+  - Fungsi gramatikal: N – nominative masculine noun → Sabbath ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Sabbath ; اسم مرفوع`
+  - Sumber: [QAC 16:124:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سبت|سبت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

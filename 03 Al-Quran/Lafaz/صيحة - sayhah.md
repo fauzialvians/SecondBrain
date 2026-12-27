@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 23:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]
+  - Bentuk ayat: `الصَّيْحَةُ`
+  - Makna pada ayat: suara keras
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A73%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]
+  - Bentuk ayat: `الصَّيْحَةُ`
+  - Makna pada ayat: suara keras
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A83%3A2%29)
 
 ## Pertanyaan terbuka
 

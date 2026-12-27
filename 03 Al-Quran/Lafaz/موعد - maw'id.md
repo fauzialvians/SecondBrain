@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]
+  - Bentuk ayat: `لَمَوْعِدُهُمْ`
+  - Makna pada ayat: sungguh dijanjikan kepada mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لَ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

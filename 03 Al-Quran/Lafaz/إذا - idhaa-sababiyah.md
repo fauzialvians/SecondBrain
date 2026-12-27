@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
   - Sumber: [QAC 18:57:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A29%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: tiba-tiba/ketika itu
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 15:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A8%3A8%29)
 
 ## Pertanyaan terbuka
 
