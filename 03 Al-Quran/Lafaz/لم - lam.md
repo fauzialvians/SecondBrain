@@ -71,6 +71,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -625,6 +630,43 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
   - Sumber: [QAC 50:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 41:53:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A53%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 44:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 45:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]
+  - Bentuk ayat: `أَفَلَمْ`
+  - Makna pada ayat: apakah belum/tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 45:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

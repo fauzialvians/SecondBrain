@@ -7,6 +7,8 @@ meaning: "penjaga"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/قد علمنا ما - 50-4#Teks ayat|Qaf 50:4]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/هذا ما توعدون - 50-32#Teks ayat|Qaf 50:32]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite active participle ; صفة مجرورة`
   - Sumber: [QAC 50:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]
+  - Bentuk ayat: `حَفِيظٌ`
+  - Makna pada ayat: Penjaga
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 42:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]
+  - Bentuk ayat: `حَفِيظًا ۖ`
+  - Makna pada ayat: penjaga
+  - Fungsi gramatikal: N – accusative masculine singular indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 42:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A6%29)
 
 ## Pertanyaan terbuka
 

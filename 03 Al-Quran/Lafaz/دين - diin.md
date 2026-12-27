@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6#Teks ayat|Adh-Dhariyat 51:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +242,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 51:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 42:13:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A20%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A21%3A7%29)
 
 ## Pertanyaan terbuka
 

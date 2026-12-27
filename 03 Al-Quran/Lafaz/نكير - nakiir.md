@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kemurkaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 67:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]
+  - Bentuk ayat: `نَّكِيرٍ`
+  - Makna pada ayat: mengingkari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:47:21](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A21%29)
 
 ## Pertanyaan terbuka
 

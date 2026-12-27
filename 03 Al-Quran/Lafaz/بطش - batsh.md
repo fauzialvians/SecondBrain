@@ -7,6 +7,7 @@ meaning: "kekuatan (azab)"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن بطش ربك - 85-12#Teks ayat|Al-Buruj 85:12]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 50:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]
+  - Bentuk ayat: `بَطْشًا`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 43:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

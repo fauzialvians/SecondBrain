@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami wasiatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `وَصَّيْنَا`
+  - Makna pada ayat: yang Kami wasiatkan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 42:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلها كلمة باقية - 43-28#Teks ayat|Az-Zukhruf 43:28]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلها كلمة باقية - 43-28#Teks ayat|Az-Zukhruf 43:28]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A13%29)
 
 ## Pertanyaan terbuka
 

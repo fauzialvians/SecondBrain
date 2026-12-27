@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "يَقْضِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "memutuskan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَقْضِي — yaqdii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَقْضِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** memutuskan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَقْضِي  
+**Transliterasi:** yaqdii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `يَقْضِي`
+  - Makna pada ayat: Dia akan memutuskan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 45:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

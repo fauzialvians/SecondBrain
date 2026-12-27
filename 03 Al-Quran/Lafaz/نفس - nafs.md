@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت كل نفس - 50-21#Teks ayat|Qaf 50:21]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من عمل صالحا - 45-15#Teks ayat|Al-Jathiyah 45:15]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +231,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 50:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من عمل صالحا - 45-15#Teks ayat|Al-Jathiyah 45:15]]
+  - Bentuk ayat: `فَلِنَفْسِهِ ۖ`
+  - Makna pada ayat: maka untuk dirinya sendiri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: jiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

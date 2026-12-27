@@ -7,6 +7,7 @@ meaning: "mereka menulis"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]
+  - Bentuk ayat: `يَكْتُبُونَ`
+  - Makna pada ayat: mereka tulis
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A11%29)
 
 ## Pertanyaan terbuka
 

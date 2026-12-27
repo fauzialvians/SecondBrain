@@ -7,6 +7,7 @@ meaning: "ketakutan"
 occurrences:
   - "[[03 Al-Quran/Ayat/106 Quraysh/الذي أطعمهم من - 106-4#Teks ayat|Quraysh 106:4]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/إن الذين قالوا - 46-13#Teks ayat|Al-Ahqaf 46:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يا عباد لا خوف - 43-68#Teks ayat|Az-Zukhruf 43:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 46:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/يا عباد لا خوف - 43-68#Teks ayat|Az-Zukhruf 43:68]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: ketakutan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A68%3A3%29)
 
 ## Pertanyaan terbuka
 

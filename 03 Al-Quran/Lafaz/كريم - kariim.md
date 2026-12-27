@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنه لقرآن كريم - 56-77#Teks ayat|Al-Waqi'ah 56:77]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وزروع ومقام كريم - 44-26#Teks ayat|Ad-Dukhan 44:26]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 57:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 44:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/وزروع ومقام كريم - 44-26#Teks ayat|Ad-Dukhan 44:26]]
+  - Bentuk ayat: `كَرِيمٍ`
+  - Makna pada ayat: mulia/indah
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 44:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]
+  - Bentuk ayat: `الْكَرِيمُ`
+  - Makna pada ayat: seorang mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 44:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

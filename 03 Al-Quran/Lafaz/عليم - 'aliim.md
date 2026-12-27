@@ -24,6 +24,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat|Adh-Dhariyat 51:28]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +209,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 51:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 42:24:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A20%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 42:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A50%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:84:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A84%3A11%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 44:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A6%3A7%29)
 
 ## Pertanyaan terbuka
 

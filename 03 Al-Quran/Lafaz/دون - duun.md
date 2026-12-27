@@ -19,6 +19,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن لا يجب - 46-32#Teks ayat|Al-Ahqaf 46:32]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +157,61 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 48:27:25](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A25%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 42:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 42:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 43:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A86%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 45:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A14%29)
 
 ## Pertanyaan terbuka
 

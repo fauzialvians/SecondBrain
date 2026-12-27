@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "زُخْرُف"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perhiasan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
+cssclasses:
+  - arabic-note
+---
+
+# زُخْرُف — zukhruf
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زُخْرُف
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perhiasan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زُخْرُف  
+**Transliterasi:** zukhruf  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]
+  - Bentuk ayat: `وَزُخْرُفًا ۚ`
+  - Makna pada ayat: dan perhiasan-perhiasan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Gold ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Gold ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 43:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

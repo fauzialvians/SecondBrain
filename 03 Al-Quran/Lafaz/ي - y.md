@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,38 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 46:15:37](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A37%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 41:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: bagiku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 41:50:21](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A21%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: kepunyaanku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 43:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/وإن لم تؤمنوا - 44-21#Teks ayat|Ad-Dukhan 44:21]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: kepadaku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 44:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A21%3A4%29)
 
 ## Pertanyaan terbuka
 

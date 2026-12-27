@@ -7,6 +7,8 @@ meaning: "menghinakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 58:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]
+  - Bentuk ayat: `الْمُهِينِ`
+  - Makna pada ayat: yang hina
+  - Fungsi gramatikal: N – genitive masculine (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 44:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: menghinakan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 45:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A11%29)
 
 ## Pertanyaan terbuka
 

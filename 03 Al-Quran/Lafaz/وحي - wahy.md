@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "wahyu"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هو إلا - 53-4#Teks ayat|An-Najm 53:4]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 53:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `وَحْيًا`
+  - Makna pada ayat: wahyu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 42:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A8%29)
 
 ## Pertanyaan terbuka
 

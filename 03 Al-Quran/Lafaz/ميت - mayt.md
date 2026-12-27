@@ -7,6 +7,7 @@ meaning: "yang mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 50:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]
+  - Bentuk ayat: `مَّيْتًا ۚ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 43:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A11%3A10%29)
 
 ## Pertanyaan terbuka
 

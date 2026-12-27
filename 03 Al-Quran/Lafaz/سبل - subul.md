@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "jalan-jalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/لتسلكوا منها سبلا - 71-20#Teks ayat|Nuh 71:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 71:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]
+  - Bentuk ayat: `سُبُلًا`
+  - Makna pada ayat: jalan-jalan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A10%3A9%29)
 
 ## Pertanyaan terbuka
 

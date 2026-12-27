@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia menimpakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +45,28 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 69:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `سَخَّرَ`
+  - Makna pada ayat: menundukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A14%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]
+  - Bentuk ayat: `سَخَّرَ`
+  - Makna pada ayat: menundukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 45:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]
+  - Bentuk ayat: `وَسَخَّرَ`
+  - Makna pada ayat: dan Dia menundukkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 45:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

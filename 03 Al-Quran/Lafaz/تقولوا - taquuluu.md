@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 61:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `وَتَقُولُوا`
+  - Makna pada ayat: dan kamu mengucapkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A11%29)
 
 ## Pertanyaan terbuka
 

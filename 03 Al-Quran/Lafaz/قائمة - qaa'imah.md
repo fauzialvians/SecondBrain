@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berdiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 59:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `قَائِمَةً`
+  - Makna pada ayat: terjadi
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 41:50:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "masa"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 76:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `الدَّهْرُ ۚ`
+  - Makna pada ayat: masa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 45:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A12%29)
 
 ## Pertanyaan terbuka
 

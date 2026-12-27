@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia mengadu"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فدعا ربه أني - 54-10#Teks ayat|Al-Qamar 54:10]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 54:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]
+  - Bentuk ayat: `فَدَعَا`
+  - Makna pada ayat: maka dia berdo'a
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 44:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A22%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,67 @@
+---
+type: quran-lexeme
+lemma: "يَدْعُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka sembah/mereka minta"
+occurrences:
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَدْعُونَ — yad'uuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَدْعُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka sembah/mereka minta
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَدْعُونَ  
+**Transliterasi:** yad'uuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: mereka sembah
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 41:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: mereka sembah
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A86%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]
+  - Bentuk ayat: `يَدْعُونَ`
+  - Makna pada ayat: mereka meminta
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 44:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A55%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

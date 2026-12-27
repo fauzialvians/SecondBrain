@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 50:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]
+  - Bentuk ayat: `أَيَّامَ`
+  - Makna pada ayat: hari-hari
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 45:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A14%3A8%29)
 
 ## Pertanyaan terbuka
 

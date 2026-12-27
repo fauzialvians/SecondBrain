@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم لا يغني - 44-41#Teks ayat|Ad-Dukhan 44:41]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 53:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم لا يغني - 44-41#Teks ayat|Ad-Dukhan 44:41]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 44:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 45:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

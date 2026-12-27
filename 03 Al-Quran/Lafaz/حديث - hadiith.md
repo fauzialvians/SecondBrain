@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفمن هذا الحديث - 53-59#Teks ayat|An-Najm 53:59]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +120,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 51:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]
+  - Bentuk ayat: `حَدِيثٍ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A8%29)
 
 ## Pertanyaan terbuka
 

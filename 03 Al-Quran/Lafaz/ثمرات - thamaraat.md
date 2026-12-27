@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "buah-buahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 47:15:31](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A31%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `ثَمَرَاتٍ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A8%29)
 
 ## Pertanyaan terbuka
 

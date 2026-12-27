@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 48:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A5%3A18%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فضلا من ربك - 44-57#Teks ayat|Ad-Dukhan 44:57]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 44:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 45:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kalian menyembah"
 occurrences:
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لا أعبد ما - 109-2#Teks ayat|Al-Kafirun 109:2]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A26%3A9%29)
 
 ## Pertanyaan terbuka
 

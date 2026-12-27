@@ -52,6 +52,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قل أتعلمون الله - 49-16#Teks ayat|Al-Hujurat 49:16]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم لا يغني - 44-41#Teks ayat|Ad-Dukhan 44:41]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -463,6 +474,94 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 50:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:53:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A53%3A18%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A9%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]
+  - Bentuk ayat: `شَيْءٌ ۖ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 42:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم لا يغني - 44-41#Teks ayat|Ad-Dukhan 44:41]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu/sedikit
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 44:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]
+  - Bentuk ayat: `شَيْئًا ۚ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A7%29)
 
 ## Pertanyaan terbuka
 

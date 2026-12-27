@@ -86,6 +86,30 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يلفظ من - 50-18#Teks ayat|Qaf 50:18]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إلا الذي فطرني - 43-27#Teks ayat|Az-Zukhruf 43:27]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -737,6 +761,188 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 50:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 41:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 42:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 42:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 42:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 42:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إلا الذي فطرني - 43-27#Teks ayat|Az-Zukhruf 43:27]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 43:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 44:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 44:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 44:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 44:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 44:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A11%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:24:20](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A20%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 45:32:18](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A18%29)
 
 ## Pertanyaan terbuka
 

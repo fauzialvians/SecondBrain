@@ -37,6 +37,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -309,6 +312,28 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 49:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 42:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 42:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 45:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A8%29)
 
 ## Pertanyaan terbuka
 

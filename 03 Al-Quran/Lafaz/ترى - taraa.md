@@ -11,6 +11,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +96,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `تَرَى`
+  - Makna pada ayat: kamu akan melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `وَتَرَى`
+  - Makna pada ayat: dan kamu akan melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 42:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]
+  - Bentuk ayat: `وَتَرَاهُمْ`
+  - Makna pada ayat: dan kamu akan melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 42:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]
+  - Bentuk ayat: `وَتَرَىٰ`
+  - Makna pada ayat: dan kamu lihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 45:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

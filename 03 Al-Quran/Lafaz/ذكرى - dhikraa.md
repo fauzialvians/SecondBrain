@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فهل ينظرون إلا - 47-18#Teks ayat|Muhammad 47:18]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/تبصرة وذكرى لكل - 50-8#Teks ayat|Qaf 50:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أنى لهم الذكرى - 44-13#Teks ayat|Ad-Dukhan 44:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 50:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أنى لهم الذكرى - 44-13#Teks ayat|Ad-Dukhan 44:13]]
+  - Bentuk ayat: `الذِّكْرَىٰ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 44:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A13%3A3%29)
 
 ## Pertanyaan terbuka
 

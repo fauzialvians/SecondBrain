@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين ارتدوا - 47-25#Teks ayat|Muhammad 47:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يصدنكم الشيطان - 43-62#Teks ayat|Az-Zukhruf 43:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 47:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]
+  - Bentuk ayat: `شَيْطَانًا`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Satan ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Satan ; اسم منصوب`
+  - Sumber: [QAC 43:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يصدنكم الشيطان - 43-62#Teks ayat|Az-Zukhruf 43:62]]
+  - Bentuk ayat: `الشَّيْطَانُ ۖ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 43:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A62%3A3%29)
 
 ## Pertanyaan terbuka
 

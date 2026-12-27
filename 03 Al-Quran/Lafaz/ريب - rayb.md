@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ragu-ragu"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,27 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 52:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]
+  - Bentuk ayat: `رَيْبَ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 42:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]
+  - Bentuk ayat: `رَيْبَ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 45:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `رَيْبَ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 45:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

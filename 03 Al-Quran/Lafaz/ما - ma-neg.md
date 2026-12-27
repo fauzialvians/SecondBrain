@@ -78,6 +78,38 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويعلم الذين يجادلون - 42-35#Teks ayat|Ash-Shuraa 42:35]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فما بكت عليهم - 44-29#Teks ayat|Ad-Dukhan 44:29]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وما خلقنا السماوات - 44-38#Teks ayat|Ad-Dukhan 44:38]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -755,6 +787,327 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
   - Sumber: [QAC 50:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 41:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 41:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 41:47:25](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A25%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 41:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 41:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ويعلم الذين يجادلون - 42-35#Teks ayat|Ash-Shuraa 42:35]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A41%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidak ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 42:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidak ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 42:46:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A46%3A13%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:47:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A13%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 42:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `۞ وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 42:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 42:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 43:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 43:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A17%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 43:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 43:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 43:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 43:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 43:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 43:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فما بكت عليهم - 44-29#Teks ayat|Ad-Dukhan 44:29]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 44:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فما بكت عليهم - 44-29#Teks ayat|Ad-Dukhan 44:29]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 44:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 44:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/وما خلقنا السماوات - 44-38#Teks ayat|Ad-Dukhan 44:38]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 44:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ما خلقناهما إلا - 44-39#Teks ayat|Ad-Dukhan 44:39]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 44:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 45:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 45:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 45:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 45:24:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A13%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 45:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 45:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 45:32:20](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A20%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 45:34:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A11%29)
 
 ## Pertanyaan terbuka
 

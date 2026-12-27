@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menurunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]
+  - Bentuk ayat: `يُنَزِّلُ`
+  - Makna pada ayat: Dia menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]
+  - Bentuk ayat: `يُنَزِّلُ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A28%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن الذين لا - 53-27#Teks ayat|An-Najm 53:27]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 49:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `أُنثَىٰ`
+  - Makna pada ayat: perempuan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 41:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A14%29)
 
 ## Pertanyaan terbuka
 

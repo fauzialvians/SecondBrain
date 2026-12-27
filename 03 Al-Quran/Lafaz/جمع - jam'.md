@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إن علينا جمعه - 75-17#Teks ayat|Al-Qiyamah 75:17]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/سيهزم الجمع ويولون - 54-45#Teks ayat|Al-Qamar 54:45]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 54:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]
+  - Bentuk ayat: `الْجَمْعِ`
+  - Makna pada ayat: berkumpul
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]
+  - Bentuk ayat: `جَمْعِهِمْ`
+  - Makna pada ayat: mengumpulkan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

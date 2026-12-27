@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وإبراهيم الذي وفى - 53-37#Teks ayat|An-Najm 53:37]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,20 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 51:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
+  - Sumber: [QAC 42:13:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]
+  - Bentuk ayat: `إِبْرَاهِيمُ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع`
+  - Sumber: [QAC 43:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A26%3A3%29)
 
 ## Pertanyaan terbuka
 

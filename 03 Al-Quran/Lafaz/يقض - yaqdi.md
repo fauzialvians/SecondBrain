@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia melaksanakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/كلا لما يقض - 80-23#Teks ayat|'Abasa 80:23]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادوا يا مالك ليقض - 43-77#Teks ayat|Az-Zukhruf 43:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 80:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادوا يا مالك ليقض - 43-77#Teks ayat|Az-Zukhruf 43:77]]
+  - Bentuk ayat: `لِيَقْضِ`
+  - Makna pada ayat: hendaklah mengakhiri
+  - Fungsi gramatikal: IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `لِ` (segmen QAC IMPV)
+  - Morfologi QAC: `IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 43:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A77%3A3%29)
 
 ## Pertanyaan terbuka
 

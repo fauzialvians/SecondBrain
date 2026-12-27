@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطاف عليهم بآنية - 76-15#Teks ayat|Al-Insan 76:15]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/قوارير من فضة - 76-16#Teks ayat|Al-Insan 76:16]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun → Silver ; اسم مجرور`
   - Sumber: [QAC 76:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]
+  - Bentuk ayat: `فِضَّةٍ`
+  - Makna pada ayat: perak
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Silver ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Silver ; اسم مجرور`
+  - Sumber: [QAC 43:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A33%3A14%29)
 
 ## Pertanyaan terbuka
 

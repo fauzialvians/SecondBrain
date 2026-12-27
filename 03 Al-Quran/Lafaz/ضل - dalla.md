@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما ضل صاحبكم - 53-2#Teks ayat|An-Najm 53:2]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ذلك مبلغهم من - 53-30#Teks ayat|An-Najm 53:30]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 53:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]
+  - Bentuk ayat: `وَضَلَّ`
+  - Makna pada ayat: dan sesat/lenyap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 41:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A48%3A1%29)
 
 ## Pertanyaan terbuka
 

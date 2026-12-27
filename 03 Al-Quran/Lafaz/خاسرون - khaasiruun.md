@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين حق - 46-18#Teks ayat|Al-Ahqaf 46:18]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 46:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:45:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A15%29)
 
 ## Pertanyaan terbuka
 

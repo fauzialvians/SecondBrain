@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 49:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]
+  - Bentuk ayat: `الْإِثْمِ`
+  - Makna pada ayat: dosa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

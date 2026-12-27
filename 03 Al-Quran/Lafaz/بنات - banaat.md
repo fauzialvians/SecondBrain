@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anak-anak perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 52:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]
+  - Bentuk ayat: `بَنَاتٍ`
+  - Makna pada ayat: anak perempuan
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A5%29)
 
 ## Pertanyaan terbuka
 

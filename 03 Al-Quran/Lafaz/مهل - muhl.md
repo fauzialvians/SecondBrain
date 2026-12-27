@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "zat lebur kental"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم تكون السماء - 70-8#Teks ayat|Al-Ma'arij 70:8]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 70:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]
+  - Bentuk ayat: `كَالْمُهْلِ`
+  - Makna pada ayat: seperti minyak
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 44:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

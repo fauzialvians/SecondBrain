@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +91,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 50:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]
+  - Bentuk ayat: `فَوْقِهِنَّ ۚ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 43:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 44:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A48%3A3%29)
 
 ## Pertanyaan terbuka
 

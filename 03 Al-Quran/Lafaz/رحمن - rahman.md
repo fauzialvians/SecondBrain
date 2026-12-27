@@ -14,6 +14,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الرحمن - 55-1#Teks ayat|Ar-Rahman 55:1]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +120,62 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 50:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: bagi Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 43:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 43:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 43:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]
+  - Bentuk ayat: `بِالرَّحْمَٰنِ`
+  - Makna pada ayat: kepada Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 43:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ومن يعش عن - 43-36#Teks ayat|Az-Zukhruf 43:36]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 43:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 43:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A45%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: bagi Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 43:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A4%29)
 
 ## Pertanyaan terbuka
 

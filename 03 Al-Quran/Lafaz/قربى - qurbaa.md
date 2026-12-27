@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hubungan kerabat"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 59:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]
+  - Bentuk ayat: `الْقُرْبَىٰ ۗ`
+  - Makna pada ayat: kekeluargaan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 42:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A23%3A18%29)
 
 ## Pertanyaan terbuka
 

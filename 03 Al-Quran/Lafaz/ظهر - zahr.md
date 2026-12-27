@@ -7,6 +7,7 @@ meaning: "punggung"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]"
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/الذي أنقض ظهرك - 94-3#Teks ayat|Ash-Sharh 94:3]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 94:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]
+  - Bentuk ayat: `ظَهْرِهِ ۚ`
+  - Makna pada ayat: permukaan
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

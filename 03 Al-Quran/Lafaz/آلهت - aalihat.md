@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 46:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `أَآلِهَتُنَا`
+  - Makna pada ayat: (manakah yang lebih baik,) tuhan-tuhan kami (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A2%29)
 
 ## Pertanyaan terbuka
 

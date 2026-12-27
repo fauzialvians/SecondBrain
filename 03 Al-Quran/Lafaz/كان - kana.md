@@ -59,6 +59,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/قال قرينه ربنا - 50-27#Teks ayat|Qaf 50:27]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -494,6 +503,76 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 50:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ia adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 41:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 44:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 45:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A7%29)
 
 ## Pertanyaan terbuka
 

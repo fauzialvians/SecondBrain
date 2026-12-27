@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "تَحْمِلُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mengandung"
+occurrences:
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَحْمِلُ — tahmilu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَحْمِلُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mengandung
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَحْمِلُ  
+**Transliterasi:** tahmilu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `تَحْمِلُ`
+  - Makna pada ayat: mengandung
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 41:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

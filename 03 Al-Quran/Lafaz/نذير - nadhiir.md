@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا أرسلناك شاهدا - 48-8#Teks ayat|Al-Fath 48:8]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 48:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]
+  - Bentuk ayat: `نَّذِيرٍ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

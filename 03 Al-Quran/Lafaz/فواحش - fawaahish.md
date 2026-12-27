@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perbuatan-perbuatan keji"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 53:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]
+  - Bentuk ayat: `وَالْفَوَاحِشَ`
+  - Makna pada ayat: dan perbuatan keji
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 42:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A37%3A5%29)
 
 ## Pertanyaan terbuka
 

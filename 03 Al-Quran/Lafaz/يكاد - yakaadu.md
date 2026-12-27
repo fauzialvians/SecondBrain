@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "hampir"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 68:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]
+  - Bentuk ayat: `يَكَادُ`
+  - Makna pada ayat: hampir
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 43:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A10%29)
 
 ## Pertanyaan terbuka
 

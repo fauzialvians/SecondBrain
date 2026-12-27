@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "negeri/tanah"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 50:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]
+  - Bentuk ayat: `بَلْدَةً`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A11%3A9%29)
 
 ## Pertanyaan terbuka
 

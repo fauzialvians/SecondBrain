@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/وكأين من قرية - 47-13#Teks ayat|Muhammad 47:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +132,27 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 47:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/ayat
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 43:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 44:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 45:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A3%29)
 
 ## Pertanyaan terbuka
 

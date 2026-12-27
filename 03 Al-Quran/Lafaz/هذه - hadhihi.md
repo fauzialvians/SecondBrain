@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/هذه النار التي - 52-14#Teks ayat|At-Tur 52:14]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,14 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 48:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `وَهَٰذِهِ`
+  - Makna pada ayat: dan ini
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 43:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A11%29)
 
 ## Pertanyaan terbuka
 

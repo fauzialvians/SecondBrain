@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لنجعلها لكم تذكرة - 69-12#Teks ayat|Al-Haqqah 69:12]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 69:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]
+  - Bentuk ayat: `نَّجْعَلَهُمْ`
+  - Makna pada ayat: Kami menjadikan mereka
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A21%3A7%29)
 
 ## Pertanyaan terbuka
 

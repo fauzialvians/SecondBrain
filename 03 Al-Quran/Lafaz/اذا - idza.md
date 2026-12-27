@@ -107,6 +107,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فكيف إذا توفتهم - 47-27#Teks ayat|Muhammad 47:27]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين إذا أصابهم - 42-39#Teks ayat|Ash-Shuraa 42:39]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما جاءهم بآياتنا - 43-47#Teks ayat|Az-Zukhruf 43:47]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما كشفنا عنهم - 43-50#Teks ayat|Az-Zukhruf 43:50]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -921,6 +935,118 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
   - Sumber: [QAC 50:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 41:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 41:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 42:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 42:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين إذا أصابهم - 42-39#Teks ayat|Ash-Shuraa 42:39]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 42:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 42:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 43:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما جاءهم بآياتنا - 43-47#Teks ayat|Az-Zukhruf 43:47]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما كشفنا عنهم - 43-50#Teks ayat|Az-Zukhruf 43:50]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 45:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 45:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 45:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A1%29)
 
 ## Pertanyaan terbuka
 

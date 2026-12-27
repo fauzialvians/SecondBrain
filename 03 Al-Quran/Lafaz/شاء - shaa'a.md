@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فمن شاء ذكره - 74-55#Teks ayat|Al-Muddaththir 74:55]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 48:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A3%29)
 
 ## Pertanyaan terbuka
 

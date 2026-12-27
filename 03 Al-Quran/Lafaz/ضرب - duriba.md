@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dipasang atau didirikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 57:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]
+  - Bentuk ayat: `ضُرِبَ`
+  - Makna pada ayat: dijadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 43:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A57%3A2%29)
 
 ## Pertanyaan terbuka
 

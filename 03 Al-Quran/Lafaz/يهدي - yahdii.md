@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/سيهديهم ويصلح بالهم - 47-5#Teks ayat|Muhammad 47:5]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إلا الذي فطرني - 43-27#Teks ayat|Az-Zukhruf 43:27]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +130,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A16%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `وَيَهْدِي`
+  - Makna pada ayat: dan Dia memberi petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 42:13:35](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A35%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إلا الذي فطرني - 43-27#Teks ayat|Az-Zukhruf 43:27]]
+  - Bentuk ayat: `سَيَهْدِينِ`
+  - Makna pada ayat: akan memberi petunjuk kepadaku
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 43:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `يَهْدِيهِ`
+  - Makna pada ayat: memberi petunjuk kepadanya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A19%29)
 
 ## Pertanyaan terbuka
 

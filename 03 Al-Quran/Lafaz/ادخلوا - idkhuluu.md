@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "masuklah"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 50:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ادخلوا الجنة أنتم - 43-70#Teks ayat|Az-Zukhruf 43:70]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A70%3A1%29)
 
 ## Pertanyaan terbuka
 

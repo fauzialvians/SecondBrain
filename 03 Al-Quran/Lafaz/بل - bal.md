@@ -34,6 +34,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفعيينا بالخلق الأول - 50-15#Teks ayat|Qaf 50:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/بل هم في - 44-9#Teks ayat|Ad-Dukhan 44:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -272,6 +276,34 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 50:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 43:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 43:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 43:58:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A11%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/بل هم في - 44-9#Teks ayat|Ad-Dukhan 44:9]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 44:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

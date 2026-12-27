@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mereka bersuka ria"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ونعمة كانوا فيها - 44-27#Teks ayat|Ad-Dukhan 44:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 52:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ونعمة كانوا فيها - 44-27#Teks ayat|Ad-Dukhan 44:27]]
+  - Bentuk ayat: `فَاكِهِينَ`
+  - Makna pada ayat: bersenang-senang
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 44:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A27%3A4%29)
 
 ## Pertanyaan terbuka
 

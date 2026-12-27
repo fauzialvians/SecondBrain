@@ -7,6 +7,7 @@ meaning: "perut"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فمالئون منها البطون - 56-53#Teks ayat|Al-Waqi'ah 56:53]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 56:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]
+  - Bentuk ayat: `الْبُطُونِ`
+  - Makna pada ayat: perut
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 44:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

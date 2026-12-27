@@ -6,6 +6,13 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bapak-bapak"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأتوا بآبائنا إن - 44-36#Teks ayat|Ad-Dukhan 44:36]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +49,69 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 58:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]
+  - Bentuk ayat: `آبَاءَنَا`
+  - Makna pada ayat: bapak-bapak kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]
+  - Bentuk ayat: `آبَاءَنَا`
+  - Makna pada ayat: bapak-bapak kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]
+  - Bentuk ayat: `آبَاءَكُمْ ۖ`
+  - Makna pada ayat: bapak-bapak kamu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]
+  - Bentuk ayat: `وَآبَاءَهُمْ`
+  - Makna pada ayat: dan bapak-bapak mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]
+  - Bentuk ayat: `آبَائِكُمُ`
+  - Makna pada ayat: bapak-bapak kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 44:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فأتوا بآبائنا إن - 44-36#Teks ayat|Ad-Dukhan 44:36]]
+  - Bentuk ayat: `بِآبَائِنَا`
+  - Makna pada ayat: dengan bapak-bapak kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 44:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `بِآبَائِنَا`
+  - Makna pada ayat: dengan bapak-bapak kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A13%29)
 
 ## Pertanyaan terbuka
 

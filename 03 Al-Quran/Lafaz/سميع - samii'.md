@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا خلقنا الإنسان - 76-2#Teks ayat|Al-Insan 76:2]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-1#Teks ayat|Al-Hujurat 49:1]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 49:1:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A1%3A14%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 42:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A18%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/رحمة من ربك - 44-6#Teks ayat|Ad-Dukhan 44:6]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 44:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A6%3A6%29)
 
 ## Pertanyaan terbuka
 

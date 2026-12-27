@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/أإذا متنا وكنا - 50-3#Teks ayat|Qaf 50:3]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/قال قرينه ربنا - 50-27#Teks ayat|Qaf 50:27]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/يستعجل بها الذين - 42-18#Teks ayat|Ash-Shuraa 42:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 50:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/قل أرأيتم إن - 41-52#Teks ayat|Fussilat 41:52]]
+  - Bentuk ayat: `بَعِيدٍ`
+  - Makna pada ayat: jauh
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:52:17](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A52%3A17%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/يستعجل بها الذين - 42-18#Teks ayat|Ash-Shuraa 42:18]]
+  - Bentuk ayat: `بَعِيدٍ`
+  - Makna pada ayat: jauh
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 42:18:22](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A18%3A22%29)
 
 ## Pertanyaan terbuka
 

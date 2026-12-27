@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -255,6 +257,21 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 51:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 43:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]
+  - Bentuk ayat: `إِذ`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A39%3A4%29)
 
 ## Pertanyaan terbuka
 

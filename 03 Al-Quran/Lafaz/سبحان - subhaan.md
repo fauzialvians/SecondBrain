@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/قالوا سبحان ربنا - 68-29#Teks ayat|Al-Qalam 68:29]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 52:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci Dia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 43:13:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 43:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A82%3A1%29)
 
 ## Pertanyaan terbuka
 

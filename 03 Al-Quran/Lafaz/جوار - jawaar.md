@@ -7,6 +7,7 @@ meaning: "beredar/terbit"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/الجوار الكنس - 81-16#Teks ayat|At-Takwir 81:16]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وله الجوار المنشآت - 55-24#Teks ayat|Ar-Rahman 55:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine plural active participle → Ship ; اسم مرفوع`
   - Sumber: [QAC 55:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]
+  - Bentuk ayat: `الْجَوَارِ`
+  - Makna pada ayat: kapal-kapal
+  - Fungsi gramatikal: ADJ – genitive feminine plural active participle → Ship ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine plural active participle → Ship ; صفة مجرورة`
+  - Sumber: [QAC 42:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A32%3A3%29)
 
 ## Pertanyaan terbuka
 

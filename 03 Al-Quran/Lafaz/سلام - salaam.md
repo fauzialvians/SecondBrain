@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ادخلوها بسلام ذلك - 50-34#Teks ayat|Qaf 50:34]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 51:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]
+  - Bentuk ayat: `سَلَامٌ ۚ`
+  - Makna pada ayat: selamat/sejahtera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A89%3A4%29)
 
 ## Pertanyaan terbuka
 

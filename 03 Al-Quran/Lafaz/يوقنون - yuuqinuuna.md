@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka meyakini"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]
+  - Bentuk ayat: `يُوقِنُونَ`
+  - Makna pada ayat: mereka meyakini
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]
+  - Bentuk ayat: `يُوقِنُونَ`
+  - Makna pada ayat: mereka meyakini
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A20%3A7%29)
 
 ## Pertanyaan terbuka
 

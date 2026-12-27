@@ -7,6 +7,7 @@ meaning: "seorang tukang sihir"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 51:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]
+  - Bentuk ayat: `السَّاحِرُ`
+  - Makna pada ayat: ahli sihir
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A49%3A3%29)
 
 ## Pertanyaan terbuka
 

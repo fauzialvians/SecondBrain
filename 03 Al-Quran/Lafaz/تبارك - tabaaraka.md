@@ -7,6 +7,7 @@ meaning: "Maha Suci"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
   - Sumber: [QAC 55:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]
+  - Bentuk ayat: `وَتَبَارَكَ`
+  - Makna pada ayat: Maha Berkah (Allah) (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VI) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VI) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 43:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A85%3A1%29)
 
 ## Pertanyaan terbuka
 

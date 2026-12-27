@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +64,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 50:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]
+  - Bentuk ayat: `مَّسَّهُ`
+  - Makna pada ayat: menimpa dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `مَسَّهُ`
+  - Makna pada ayat: menimpanya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 41:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A9%29)
 
 ## Pertanyaan terbuka
 

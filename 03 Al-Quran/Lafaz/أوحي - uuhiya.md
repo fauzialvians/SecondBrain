@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diwahyukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 72:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]
+  - Bentuk ayat: `أُوحِيَ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 43:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

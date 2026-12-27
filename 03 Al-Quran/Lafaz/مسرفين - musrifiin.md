@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34#Teks ayat|Adh-Dhariyat 51:34]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,21 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 51:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]
+  - Bentuk ayat: `مُّسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 43:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]
+  - Bentuk ayat: `الْمُسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 44:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A31%3A7%29)
 
 ## Pertanyaan terbuka
 

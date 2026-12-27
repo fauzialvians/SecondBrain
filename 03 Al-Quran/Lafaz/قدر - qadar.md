@@ -7,6 +7,8 @@ meaning: "ketentuan/waktu"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إلى قدر معلوم - 77-22#Teks ayat|Al-Mursalat 77:22]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 54:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]
+  - Bentuk ayat: `بِقَدَرٍ`
+  - Makna pada ayat: dengan ketentuan/ukuran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 42:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A27%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]
+  - Bentuk ayat: `بِقَدَرٍ`
+  - Makna pada ayat: menurut ukuran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 43:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

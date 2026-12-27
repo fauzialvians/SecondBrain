@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون عليه من - 56-54#Teks ayat|Al-Waqi'ah 56:54]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كغلي الحميم - 44-46#Teks ayat|Ad-Dukhan 44:46]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 47:15:42](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A42%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كغلي الحميم - 44-46#Teks ayat|Ad-Dukhan 44:46]]
+  - Bentuk ayat: `الْحَمِيمِ`
+  - Makna pada ayat: air yang sangat panas
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 44:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ثم صبوا فوق - 44-48#Teks ayat|Ad-Dukhan 44:48]]
+  - Bentuk ayat: `الْحَمِيمِ`
+  - Makna pada ayat: air yang sangat panas
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 44:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

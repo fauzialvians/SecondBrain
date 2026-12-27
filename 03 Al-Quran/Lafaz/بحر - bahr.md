@@ -7,6 +7,9 @@ meaning: "lautan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/والبحر المسجور - 52-6#Teks ayat|At-Tur 52:6]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وله الجوار المنشآت - 55-24#Teks ayat|Ar-Rahman 55:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/واترك البحر رهوا - 44-24#Teks ayat|Ad-Dukhan 44:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 55:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]
+  - Bentuk ayat: `الْبَحْرِ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/واترك البحر رهوا - 44-24#Teks ayat|Ad-Dukhan 44:24]]
+  - Bentuk ayat: `الْبَحْرَ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 44:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]
+  - Bentuk ayat: `الْبَحْرَ`
+  - Makna pada ayat: lautan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 45:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

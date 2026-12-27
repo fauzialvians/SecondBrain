@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang yakin"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي الأرض آيات - 51-20#Teks ayat|Adh-Dhariyat 51:20]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/رب السماوات والأرض - 44-7#Teks ayat|Ad-Dukhan 44:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 51:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/رب السماوات والأرض - 44-7#Teks ayat|Ad-Dukhan 44:7]]
+  - Bentuk ayat: `مُّوقِنِينَ`
+  - Makna pada ayat: orang yang meyakini
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 44:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

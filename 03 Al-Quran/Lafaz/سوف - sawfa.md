@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/ولسوف يرضى - 92-21#Teks ayat|Al-Layl 92:21]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ولسوف يعطيك ربك - 93-5#Teks ayat|Ad-Duhaa 93:5]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن سعيه سوف - 53-40#Teks ayat|An-Najm 53:40]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Fungsi gramatikal: FUT – future particle ; حرف استقبال
   - Morfologi QAC: `FUT – future particle ; حرف استقبال`
   - Sumber: [QAC 53:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]
+  - Bentuk ayat: `وَسَوْفَ`
+  - Makna pada ayat: dan kelak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; FUT – future particle ; الواو عاطفة ; حرف استقبال
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; FUT – future particle ; الواو عاطفة ; حرف استقبال`
+  - Sumber: [QAC 43:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 43:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A89%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتول عنهم فما - 51-54#Teks ayat|Adh-Dhariyat 51:54]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فذكر فما أنت - 52-29#Teks ayat|At-Tur 52:29]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +126,28 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 50:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 42:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]
+  - Bentuk ayat: `أَفَأَنتَ`
+  - Makna pada ayat: apakah maka kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 43:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 44:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A49%3A3%29)
 
 ## Pertanyaan terbuka
 

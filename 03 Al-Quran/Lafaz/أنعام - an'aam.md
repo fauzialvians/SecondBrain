@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/متاعا لكم ولأنعامكم - 79-33#Teks ayat|An-Nazi'at 79:33]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 47:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A12%3A19%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]
+  - Bentuk ayat: `الْأَنْعَامِ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 42:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]
+  - Bentuk ayat: `وَالْأَنْعَامِ`
+  - Makna pada ayat: dan binatang ternak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 43:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

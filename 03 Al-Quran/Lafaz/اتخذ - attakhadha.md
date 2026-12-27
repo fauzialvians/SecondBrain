@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه تعالى جد - 72-3#Teks ayat|Al-Jinn 72:3]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +67,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 76:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]
+  - Bentuk ayat: `اتَّخَذَ`
+  - Makna pada ayat: Dia mengambil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 43:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]
+  - Bentuk ayat: `اتَّخَذَهَا`
+  - Makna pada ayat: dia menjadikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `اتَّخَذَ`
+  - Makna pada ayat: ia menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 45:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A3%29)
 
 ## Pertanyaan terbuka
 

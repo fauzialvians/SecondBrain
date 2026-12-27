@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami membuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]
+  - Bentuk ayat: `أَفَنَضْرِبُ`
+  - Makna pada ayat: apakah maka Kami jadikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع`
+  - Sumber: [QAC 43:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A5%3A1%29)
 
 ## Pertanyaan terbuka
 

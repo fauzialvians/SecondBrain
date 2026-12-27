@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60#Teks ayat|Adh-Dhariyat 51:60]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +205,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A17%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاختلف الأحزاب من - 43-65#Teks ayat|Az-Zukhruf 43:65]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka kecelakaanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 43:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaanlah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 45:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

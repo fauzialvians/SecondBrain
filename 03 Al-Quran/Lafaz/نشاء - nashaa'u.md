@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء لجعلناه - 56-65#Teks ayat|Al-Waqi'ah 56:65]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولو نشاء لجعلنا - 43-60#Teks ayat|Az-Zukhruf 43:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 47:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]
+  - Bentuk ayat: `نَّشَاءُ`
+  - Makna pada ayat: Kami kehendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:52:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A52%3A20%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولو نشاء لجعلنا - 43-60#Teks ayat|Az-Zukhruf 43:60]]
+  - Bentuk ayat: `نَشَاءُ`
+  - Makna pada ayat: Kami menghendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 43:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A60%3A2%29)
 
 ## Pertanyaan terbuka
 

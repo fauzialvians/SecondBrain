@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا رأوهم قالوا - 83-32#Teks ayat|Al-Mutaffifin 83:32]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هؤلاء يحبون - 76-27#Teks ayat|Al-Insan 76:27]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +60,34 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 47:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 44:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 44:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A34%3A2%29)
 
 ## Pertanyaan terbuka
 

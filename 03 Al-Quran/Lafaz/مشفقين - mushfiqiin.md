@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/قالوا إنا كنا - 52-26#Teks ayat|At-Tur 52:26]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 52:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `مُشْفِقِينَ`
+  - Makna pada ayat: mereka ketakutan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 42:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

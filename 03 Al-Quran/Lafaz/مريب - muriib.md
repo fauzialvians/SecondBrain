@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ragu-ragu"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/مناع للخير معتد - 50-25#Teks ayat|Qaf 50:25]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 50:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `مُرِيبٍ`
+  - Makna pada ayat: kebimbangan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 42:14:30](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A30%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "gunung-gunung"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وله الجوار المنشآت - 55-24#Teks ayat|Ar-Rahman 55:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 55:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته الجوار - 42-32#Teks ayat|Ash-Shuraa 42:32]]
+  - Bentuk ayat: `كَالْأَعْلَامِ`
+  - Makna pada ayat: seperti gunung-gunung
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 42:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

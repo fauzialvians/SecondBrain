@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/والليل إذا يغشاها - 91-4#Teks ayat|Ash-Shams 91:4]]"
   - "[[03 Al-Quran/Ayat/092 Al-Layl/والليل إذا يغشى - 92-1#Teks ayat|Al-Layl 92:1]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/إذ يغشى السدرة - 53-16#Teks ayat|An-Najm 53:16]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 53:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]
+  - Bentuk ayat: `يَغْشَى`
+  - Makna pada ayat: menutupi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 44:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A11%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وأمه وأبيه - 80-35#Teks ayat|'Abasa 80:35]]"
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأمه هاوية - 101-9#Teks ayat|Al-Qari'ah 101:9]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]
+  - Bentuk ayat: `أُمَّ`
+  - Makna pada ayat: ibu
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 42:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]
+  - Bentuk ayat: `أُمِّ`
+  - Makna pada ayat: induk
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 43:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A4%3A3%29)
 
 ## Pertanyaan terbuka
 

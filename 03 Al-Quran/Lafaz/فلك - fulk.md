@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "فُلْك"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فلك|فلك]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bahtera"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# فُلْك — fulk
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فُلْك
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فلك|فلك]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bahtera
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فُلْك  
+**Transliterasi:** fulk  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فلك|فلك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي خلق الأزواج - 43-12#Teks ayat|Az-Zukhruf 43:12]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: bahtera
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 43:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]
+  - Bentuk ayat: `الْفُلْكُ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – nominative masculine noun → Ship ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Ship ; اسم مرفوع`
+  - Sumber: [QAC 45:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فلك|فلك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,21 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Jesus ; جار ومجرور`
   - Sumber: [QAC 57:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `وَعِيسَىٰ ۖ`
+  - Makna pada ayat: dan 'Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Jesus ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Jesus ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 42:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A17%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]
+  - Bentuk ayat: `عِيسَىٰ`
+  - Makna pada ayat: 'Isa
+  - Fungsi gramatikal: PN – genitive proper noun → Jesus ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Jesus ; اسم علم مجرور`
+  - Sumber: [QAC 43:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/تنزيل من رب - 69-43#Teks ayat|Al-Haqqah 69:43]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/تنزيل من رب - 56-80#Teks ayat|Al-Waqi'ah 56:80]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولقد أرسلنا موسى - 43-46#Teks ayat|Az-Zukhruf 43:46]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد اخترناهم على - 44-32#Teks ayat|Ad-Dukhan 44:32]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فلله الحمد رب - 45-36#Teks ayat|Al-Jathiyah 45:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +99,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 56:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولقد أرسلنا موسى - 43-46#Teks ayat|Az-Zukhruf 43:46]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 43:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد اخترناهم على - 44-32#Teks ayat|Ad-Dukhan 44:32]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: alam semesta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 44:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: alam semesta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 45:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/فلله الحمد رب - 45-36#Teks ayat|Al-Jathiyah 45:36]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 45:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A36%3A8%29)
 
 ## Pertanyaan terbuka
 

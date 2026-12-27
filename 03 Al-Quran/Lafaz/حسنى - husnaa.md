@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
   - Sumber: [QAC 57:10:33](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A33%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `لَلْحُسْنَىٰ ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid), `لْ` (artikel penentu isim)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 41:50:23](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A23%29)
 
 ## Pertanyaan terbuka
 

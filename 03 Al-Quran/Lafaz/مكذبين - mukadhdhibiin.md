@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +176,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form II) active participle ; اسم مجرور`
   - Sumber: [QAC 56:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]
+  - Bentuk ayat: `الْمُكَذِّبِينَ`
+  - Makna pada ayat: orang-orang yang mendustakan
+  - Fungsi gramatikal: N – genitive masculine plural (form II) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form II) active participle ; اسم مجرور`
+  - Sumber: [QAC 43:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A25%3A7%29)
 
 ## Pertanyaan terbuka
 

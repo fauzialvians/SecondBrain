@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kelopak mayang"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيها فاكهة والنخل - 55-11#Teks ayat|Ar-Rahman 55:11]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Leaf ; اسم مجرور`
   - Sumber: [QAC 55:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `أَكْمَامِهَا`
+  - Makna pada ayat: kelopaknya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

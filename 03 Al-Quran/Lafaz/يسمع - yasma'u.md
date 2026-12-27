@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 58:1:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A13%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]
+  - Bentuk ayat: `يَسْمَعُ`
+  - Makna pada ayat: dia mendengar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 45:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]
+  - Bentuk ayat: `يَسْمَعْهَا ۖ`
+  - Makna pada ayat: dia mendengar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A11%29)
 
 ## Pertanyaan terbuka
 

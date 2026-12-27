@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menjodohkan/mengawinkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/متكئين على سرر - 52-20#Teks ayat|At-Tur 52:20]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وزوجناهم بحور - 44-54#Teks ayat|Ad-Dukhan 44:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 52:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وزوجناهم بحور - 44-54#Teks ayat|Ad-Dukhan 44:54]]
+  - Bentuk ayat: `وَزَوَّجْنَاهُم`
+  - Makna pada ayat: Kami jodohkan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 44:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A54%3A2%29)
 
 ## Pertanyaan terbuka
 

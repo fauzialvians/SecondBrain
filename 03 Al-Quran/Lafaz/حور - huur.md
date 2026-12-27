@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/متكئين على سرر - 52-20#Teks ayat|At-Tur 52:20]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/حور مقصورات في - 55-72#Teks ayat|Ar-Rahman 55:72]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وحور عين - 56-22#Teks ayat|Al-Waqi'ah 56:22]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وزوجناهم بحور - 44-54#Teks ayat|Ad-Dukhan 44:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 56:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وزوجناهم بحور - 44-54#Teks ayat|Ad-Dukhan 44:54]]
+  - Bentuk ayat: `بِحُورٍ`
+  - Makna pada ayat: dengan jelita/bidadari
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive plural indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive plural indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 44:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A54%3A3%29)
 
 ## Pertanyaan terbuka
 

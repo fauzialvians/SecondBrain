@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وفاكهة كثيرة - 56-32#Teks ayat|Al-Waqi'ah 56:32]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لكم فيها فاكهة - 43-73#Teks ayat|Az-Zukhruf 43:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 48:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لكم فيها فاكهة - 43-73#Teks ayat|Az-Zukhruf 43:73]]
+  - Bentuk ayat: `كَثِيرَةٌ`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A73%3A4%29)
 
 ## Pertanyaan terbuka
 

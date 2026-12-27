@@ -1,0 +1,67 @@
+---
+type: quran-lexeme
+lemma: "بَغْي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kedengkian/kezaliman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين إذا أصابهم - 42-39#Teks ayat|Ash-Shuraa 42:39]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَغْي — baghy
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَغْي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kedengkian/kezaliman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَغْي  
+**Transliterasi:** baghy  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `بَغْيًا`
+  - Makna pada ayat: kedengkian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 42:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين إذا أصابهم - 42-39#Teks ayat|Ash-Shuraa 42:39]]
+  - Bentuk ayat: `الْبَغْيُ`
+  - Makna pada ayat: kezaliman
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `بَغْيًا`
+  - Makna pada ayat: kedengkian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

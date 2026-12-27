@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ikutilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا قرأناه فاتبع - 75-18#Teks ayat|Al-Qiyamah 75:18]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ثم جعلناك على - 45-18#Teks ayat|Al-Jathiyah 45:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
   - Sumber: [QAC 75:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ثم جعلناك على - 45-18#Teks ayat|Al-Jathiyah 45:18]]
+  - Bentuk ayat: `فَاتَّبِعْهَا`
+  - Makna pada ayat: maka ikutilah ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A18%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "اصْفَحْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صفح|صفح]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "maafkanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
+cssclasses:
+  - arabic-note
+---
+
+# اصْفَحْ — isfah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اصْفَحْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صفح|صفح]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** maafkanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اصْفَحْ  
+**Transliterasi:** isfah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صفح|صفح]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]
+  - Bentuk ayat: `فَاصْفَحْ`
+  - Makna pada ayat: maka maafkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 43:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A89%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صفح|صفح]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "مَمَات"
+root: "[[03 Al-Quran/Akar Kata/Referensi/موت|موت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kematian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَمَات — mamaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَمَات
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kematian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَمَات  
+**Transliterasi:** mamaat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]
+  - Bentuk ayat: `وَمَمَاتُهُمْ ۚ`
+  - Makna pada ayat: dan kematian mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A21%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

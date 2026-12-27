@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "دَابَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دبب|دبب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "makhluk melata"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# دَابَّة — daabbah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دَابَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبب|دبب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** makhluk melata
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دَابَّة  
+**Transliterasi:** daabbah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبب|دبب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]
+  - Bentuk ayat: `دَابَّةٍ ۚ`
+  - Makna pada ayat: makhluk melata
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A4%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دبب|دبب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

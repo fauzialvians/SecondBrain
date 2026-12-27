@@ -6,6 +6,7 @@ part_of_speech: "partikel pengecualian (QAC POS EXP)"
 meaning: "melainkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
   - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
   - Sumber: [QAC 86:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 43:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

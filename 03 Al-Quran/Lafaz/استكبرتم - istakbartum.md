@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menyombongkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A18%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]
+  - Bentuk ayat: `فَاسْتَكْبَرْتُمْ`
+  - Makna pada ayat: lalu kamu menyombongkan diri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A9%29)
 
 ## Pertanyaan terbuka
 

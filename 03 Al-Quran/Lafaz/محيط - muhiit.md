@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "meliputi/mengepung"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/والله من ورائهم - 85-20#Teks ayat|Al-Buruj 85:20]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 85:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]
+  - Bentuk ayat: `مُّحِيطٌ`
+  - Makna pada ayat: Maha Meliputi
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 41:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A54%3A12%29)
 
 ## Pertanyaan terbuka
 

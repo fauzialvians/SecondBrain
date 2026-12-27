@@ -7,6 +7,7 @@ meaning: "Nuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Nuh ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Nuh ; اسم علم منصوب`
   - Sumber: [QAC 57:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `نُوحًا`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Nuh ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine proper noun → Nuh ; اسم علم منصوب`
+  - Sumber: [QAC 42:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A8%29)
 
 ## Pertanyaan terbuka
 

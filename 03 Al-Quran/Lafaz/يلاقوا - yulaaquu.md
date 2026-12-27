@@ -7,6 +7,7 @@ meaning: "mereka menemui"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فذرهم يخوضوا ويلعبوا - 70-42#Teks ayat|Al-Ma'arij 70:42]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فذرهم حتى يلاقوا - 52-45#Teks ayat|At-Tur 52:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]
+  - Bentuk ayat: `يُلَاقُوا`
+  - Makna pada ayat: mereka menemui
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A83%3A5%29)
 
 ## Pertanyaan terbuka
 

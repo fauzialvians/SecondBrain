@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia usahakan/ia perbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كل نفس بما - 74-38#Teks ayat|Al-Muddaththir 74:38]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 74:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]
+  - Bentuk ayat: `كَسَبَتْ`
+  - Makna pada ayat: perbuatan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 42:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]
+  - Bentuk ayat: `كَسَبَتْ`
+  - Makna pada ayat: ia usahakan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 45:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A22%3A10%29)
 
 ## Pertanyaan terbuka
 

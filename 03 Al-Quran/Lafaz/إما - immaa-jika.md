@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "إِمَّا"
+root: null
+part_of_speech: "partikel pemerinci (QAC POS EXL)"
+meaning: "jika"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِمَّا — immaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِمَّا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel pemerinci (QAC POS EXL)</span>
+> **Arti ringkas:** jika
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِمَّا  
+**Transliterasi:** immaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Dipisah dari [[03 Al-Quran/Lafaz/إما - immaa]] karena catatan itu memuat makna “adakalanya”.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 43:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A41%3A1%29)
+
+## Pertanyaan terbuka
+
+- QAC menandai `فَإِمَّا` pada 43:41 sebagai partikel pemerinci (EXL), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya “jika”. Perlu dibandingkan dengan rujukan i‘rab.
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]
