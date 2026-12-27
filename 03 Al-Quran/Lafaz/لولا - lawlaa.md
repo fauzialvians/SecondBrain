@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-20#Teks ayat|An-Nur 24:20]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +174,38 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 25:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan kalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 24:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan kalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 24:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-20#Teks ayat|An-Nur 24:20]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan kalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 24:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan kalau tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 24:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A16%29)
 
 ## Pertanyaan terbuka
 

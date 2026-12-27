@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang memelihara"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 70:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]
+  - Bentuk ayat: `رَاعُونَ`
+  - Makna pada ayat: mereka memelihara
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A8%3A5%29)
 
 ## Pertanyaan terbuka
 

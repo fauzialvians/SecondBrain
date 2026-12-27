@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولا يأتونك بمثل - 25-33#Teks ayat|Al-Furqan 25:33]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +152,27 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; الواو عاطفة ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 25:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: paling baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 23:14:20](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A20%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 23:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]
+  - Bentuk ayat: `أَحْسَنَ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 24:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang memelihara/menjaga"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لفروجهم - 70-29#Teks ayat|Al-Ma'arij 70:29]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لفروجهم - 23-5#Teks ayat|Al-Mu'minun 23:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 70:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لفروجهم - 23-5#Teks ayat|Al-Mu'minun 23:5]]
+  - Bentuk ayat: `حَافِظُونَ`
+  - Makna pada ayat: mereka memelihara/menjaga
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A5%3A4%29)
 
 ## Pertanyaan terbuka
 

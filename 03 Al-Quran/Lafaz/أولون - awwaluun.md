@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ربكم ورب - 26-26#Teks ayat|Ash-Shu'ara 26:26]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتقوا الذي خلقكم - 26-184#Teks ayat|Ash-Shu'ara 26:184]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
   - Sumber: [QAC 26:184:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A184%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 23:24:26](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A26%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 23:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 23:83:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A83%3A12%29)
 
 ## Pertanyaan terbuka
 

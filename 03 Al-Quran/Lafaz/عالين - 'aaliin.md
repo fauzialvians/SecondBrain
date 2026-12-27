@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang lebih tinggi"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلى فرعون وملئه - 23-46#Teks ayat|Al-Mu'minun 23:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 38:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلى فرعون وملئه - 23-46#Teks ayat|Al-Mu'minun 23:46]]
+  - Bentuk ayat: `عَالِينَ`
+  - Makna pada ayat: tinggi/sombong
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 23:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A46%3A7%29)
 
 ## Pertanyaan terbuka
 

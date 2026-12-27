@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-27#Teks ayat|An-Nur 24:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -476,6 +478,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `وَأَهْلَكَ`
+  - Makna pada ayat: dari keluargamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:27:19](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A19%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-27#Teks ayat|An-Nur 24:27]]
+  - Bentuk ayat: `أَهْلِهَا ۚ`
+  - Makna pada ayat: penghuninya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

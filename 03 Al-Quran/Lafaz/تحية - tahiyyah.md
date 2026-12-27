@@ -7,6 +7,7 @@ meaning: "penghormatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 25:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `تَحِيَّةً`
+  - Makna pada ayat: penghormatan
+  - Fungsi gramatikal: N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 24:61:64](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A64%29)
 
 ## Pertanyaan terbuka
 

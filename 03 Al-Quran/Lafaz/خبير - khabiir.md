@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي خلق السماوات - 25-59#Teks ayat|Al-Furqan 25:59]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +252,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A59%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A53%3A15%29)
 
 ## Pertanyaan terbuka
 

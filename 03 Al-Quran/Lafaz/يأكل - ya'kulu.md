@@ -7,6 +7,9 @@ meaning: "ia memakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 49:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]
+  - Bentuk ayat: `يَأْكُلُ`
+  - Makna pada ayat: ia makan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 23:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A33%3A19%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `يَأْكُلُ`
+  - Makna pada ayat: dia memakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]
+  - Bentuk ayat: `يَأْكُلُ`
+  - Makna pada ayat: dia memakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A8%3A9%29)
 
 ## Pertanyaan terbuka
 

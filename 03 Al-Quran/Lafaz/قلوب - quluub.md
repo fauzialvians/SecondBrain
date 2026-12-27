@@ -44,6 +44,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك سلكناه في - 26-200#Teks ayat|Ash-Shu'ara 26:200]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين يؤتون ما - 23-60#Teks ayat|Al-Mu'minun 23:60]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -426,6 +430,41 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; اسم مجرور`
   - Sumber: [QAC 26:200:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A200%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين يؤتون ما - 23-60#Teks ayat|Al-Mu'minun 23:60]]
+  - Bentuk ayat: `وَّقُلُوبُهُمْ`
+  - Makna pada ayat: dan hati mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; الواو حالية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَّ` (segmen QAC CIRC), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; الواو حالية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]
+  - Bentuk ayat: `قُلُوبُهُمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]
+  - Bentuk ayat: `الْقُلُوبُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; اسم مرفوع`
+  - Sumber: [QAC 24:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A18%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `قُلُوبِهِم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A2%29)
 
 ## Pertanyaan terbuka
 

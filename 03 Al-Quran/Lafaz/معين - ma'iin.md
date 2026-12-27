@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بأكواب وأباريق وكأس - 56-18#Teks ayat|Al-Waqi'ah 56:18]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/يطاف عليهم بكأس - 37-45#Teks ayat|As-Saffat 37:45]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 37:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]
+  - Bentuk ayat: `وَمَعِينٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 23:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A50%3A11%29)
 
 ## Pertanyaan terbuka
 

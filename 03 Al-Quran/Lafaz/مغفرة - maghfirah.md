@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 36:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]
+  - Bentuk ayat: `مَّغْفِرَةٌ`
+  - Makna pada ayat: ampunan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A14%29)
 
 ## Pertanyaan terbuka
 

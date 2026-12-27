@@ -7,6 +7,7 @@ meaning: "celah-celah"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `خِلَالِهِ`
+  - Makna pada ayat: celah-celahnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A17%29)
 
 ## Pertanyaan terbuka
 

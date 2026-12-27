@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tolonglah"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال رب انصرني - 23-26#Teks ayat|Al-Mu'minun 23:26]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال رب انصرني - 23-39#Teks ayat|Al-Mu'minun 23:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال رب انصرني - 23-26#Teks ayat|Al-Mu'minun 23:26]]
+  - Bentuk ayat: `انصُرْنِي`
+  - Makna pada ayat: tolonglah aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال رب انصرني - 23-39#Teks ayat|Al-Mu'minun 23:39]]
+  - Bentuk ayat: `انصُرْنِي`
+  - Makna pada ayat: tolonglah aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 23:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "masukkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 28:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `فَاسْلُكْ`
+  - Makna pada ayat: maka masukkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 23:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

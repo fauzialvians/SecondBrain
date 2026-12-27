@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +160,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form IV) active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 33:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `وَالْمُؤْمِنَاتُ`
+  - Makna pada ayat: dan orang-orang mu'minat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 24:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]
+  - Bentuk ayat: `الْمُؤْمِنَاتِ`
+  - Makna pada ayat: wanita yang beriman
+  - Fungsi gramatikal: ADJ – accusative feminine plural (form IV) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 24:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `لِّلْمُؤْمِنَاتِ`
+  - Makna pada ayat: kepada wanita-wanita yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 24:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -271,6 +272,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 31:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]
+  - Bentuk ayat: `بِالسَّاعَةِ ۖ`
+  - Makna pada ayat: dengan hari kiamat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 25:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]
+  - Bentuk ayat: `بِالسَّاعَةِ`
+  - Makna pada ayat: dengan hari kiamat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 25:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A7%29)
 
 ## Pertanyaan terbuka
 

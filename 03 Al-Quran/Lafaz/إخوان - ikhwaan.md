@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +112,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `إِخْوَانِهِنَّ`
+  - Makna pada ayat: saudara laki-laki mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:31:35](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A35%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `إِخْوَانِهِنَّ`
+  - Makna pada ayat: saudara laki-laki mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:31:38](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A38%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `إِخْوَانِكُمْ`
+  - Makna pada ayat: saudara laki-laki kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:61:28](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A28%29)
 
 ## Pertanyaan terbuka
 

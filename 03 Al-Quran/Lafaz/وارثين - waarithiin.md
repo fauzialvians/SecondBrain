@@ -7,6 +7,7 @@ meaning: "orang-orang yang mewarisi"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك هم الوارثون - 23-10#Teks ayat|Al-Mu'minun 23:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 28:58:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A17%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك هم الوارثون - 23-10#Teks ayat|Al-Mu'minun 23:10]]
+  - Bentuk ayat: `الْوَارِثُونَ`
+  - Makna pada ayat: orang-orang yang mewarisi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A10%3A3%29)
 
 ## Pertanyaan terbuka
 

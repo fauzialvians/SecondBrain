@@ -7,6 +7,7 @@ meaning: "kekekalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فذوقوا بما نسيتم - 32-14#Teks ayat|As-Sajdah 32:14]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 32:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `الْخُلْدِ`
+  - Makna pada ayat: kekal
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 25:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

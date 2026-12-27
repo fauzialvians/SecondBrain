@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tercela"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إلا على أزواجهم - 70-30#Teks ayat|Al-Ma'arij 70:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural passive participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural passive participle ; اسم مجرور`
   - Sumber: [QAC 70:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]
+  - Bentuk ayat: `مَلُومِينَ`
+  - Makna pada ayat: tercela
+  - Fungsi gramatikal: N – genitive masculine plural passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural passive participle ; اسم مجرور`
+  - Sumber: [QAC 23:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A6%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والله خلق كل - 24-45#Teks ayat|An-Nur 24:45]]
+  - Bentuk ayat: `يَخْلُقُ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:45:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A45%3A22%29)
 
 ## Pertanyaan terbuka
 

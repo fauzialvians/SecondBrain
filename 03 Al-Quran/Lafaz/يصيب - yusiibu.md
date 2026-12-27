@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `فَيُصِيبُ`
+  - Makna pada ayat: lalu Dia timpakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 24:43:26](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A26%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `يُصِيبَهُمْ`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 24:63:25](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang memakan; para pemakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لآكلون من شجر - 56-52#Teks ayat|Al-Waqi'ah 56:52]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 37:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]
+  - Bentuk ayat: `لِّلْآكِلِينَ`
+  - Makna pada ayat: bagi orang-orang yang makan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 23:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A20%3A9%29)
 
 ## Pertanyaan terbuka
 

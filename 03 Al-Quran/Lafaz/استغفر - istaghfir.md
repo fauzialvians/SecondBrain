@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 40:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]
+  - Bentuk ayat: `وَاسْتَغْفِرْ`
+  - Makna pada ayat: dan mohonkan ampunan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 24:62:33](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A33%29)
 
 ## Pertanyaan terbuka
 

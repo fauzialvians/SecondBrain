@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا جعلناها فتنة - 37-63#Teks ayat|As-Saffat 37:63]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولو دخلت عليهم - 33-14#Teks ayat|Al-Ahzab 33:14]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 29:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:63:23](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A23%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A16%29)
 
 ## Pertanyaan terbuka
 

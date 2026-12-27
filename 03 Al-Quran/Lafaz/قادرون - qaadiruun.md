@@ -7,6 +7,8 @@ meaning: "yang menentukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فلا أقسم برب - 70-40#Teks ayat|Al-Ma'arij 70:40]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فقدرنا فنعم القادرون - 77-23#Teks ayat|Al-Mursalat 77:23]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنا على أن - 23-95#Teks ayat|Al-Mu'minun 23:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,24 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 77:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]
+  - Bentuk ayat: `لَقَادِرُونَ`
+  - Makna pada ayat: sungguh berkuasa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 23:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنا على أن - 23-95#Teks ayat|Al-Mu'minun 23:95]]
+  - Bentuk ayat: `لَقَادِرُونَ`
+  - Makna pada ayat: benar-benar kuasa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 23:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A95%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 26:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A82%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]
+  - Bentuk ayat: `يَغْفِرَ`
+  - Makna pada ayat: mengampuni
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 24:22:21](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A21%29)
 
 ## Pertanyaan terbuka
 

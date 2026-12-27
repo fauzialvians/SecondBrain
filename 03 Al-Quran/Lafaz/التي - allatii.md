@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +277,21 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 27:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]
+  - Bentuk ayat: `بِالَّتِي`
+  - Makna pada ayat: dengan yang
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – feminine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – feminine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A96%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 25:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A7%29)
 
 ## Pertanyaan terbuka
 

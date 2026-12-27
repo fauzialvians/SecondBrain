@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وصدها ما كانت - 27-43#Teks ayat|An-Naml 27:43]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قد كانت آياتي - 23-66#Teks ayat|Al-Mu'minun 23:66]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +158,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 27:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قد كانت آياتي - 23-66#Teks ayat|Al-Mu'minun 23:66]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 23:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +83,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 30:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلا على أزواجهم - 23-6#Teks ayat|Al-Mu'minun 23:6]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 23:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:31:46](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A46%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: kamu miliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

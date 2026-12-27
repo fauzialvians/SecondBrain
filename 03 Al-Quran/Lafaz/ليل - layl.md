@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-62#Teks ayat|Al-Furqan 25:62]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -424,6 +426,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 25:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A80%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A44%3A3%29)
 
 ## Pertanyaan terbuka
 

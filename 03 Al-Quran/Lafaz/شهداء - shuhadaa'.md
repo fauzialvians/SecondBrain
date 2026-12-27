@@ -7,6 +7,9 @@ meaning: "para saksi"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأشرقت الأرض بنور - 39-69#Teks ayat|Az-Zumar 39:69]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,35 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 39:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]
+  - Bentuk ayat: `شُهَدَاءَ`
+  - Makna pada ayat: saksi-saksi
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 24:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]
+  - Bentuk ayat: `شُهَدَاءُ`
+  - Makna pada ayat: saksi-saksi
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 24:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `شُهَدَاءَ ۚ`
+  - Makna pada ayat: saksi-saksi itu
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 24:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `بِالشُّهَدَاءِ`
+  - Makna pada ayat: dengan saksi-saksi
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 24:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A9%29)
 
 ## Pertanyaan terbuka
 

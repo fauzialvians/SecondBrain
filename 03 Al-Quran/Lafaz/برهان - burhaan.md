@@ -7,6 +7,7 @@ meaning: "bukti"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]
+  - Bentuk ayat: `بُرْهَانَ`
+  - Makna pada ayat: dalil/beralasan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:117:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A117%3A8%29)
 
 ## Pertanyaan terbuka
 

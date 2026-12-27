@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذين يحشرون على - 25-34#Teks ayat|Al-Furqan 25:34]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]
+  - Bentuk ayat: `مَّكَانٍ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 25:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]
+  - Bentuk ayat: `مَكَانًا`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

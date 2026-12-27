@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 31:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A21%3A21%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]
+  - Bentuk ayat: `سَعِيرًا`
+  - Makna pada ayat: neraka yang menyala-nyala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A8%29)
 
 ## Pertanyaan terbuka
 

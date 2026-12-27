@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menyucikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 62:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]
+  - Bentuk ayat: `يُزَكِّي`
+  - Makna pada ayat: membersihkan/mensucikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:21:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A29%29)
 
 ## Pertanyaan terbuka
 

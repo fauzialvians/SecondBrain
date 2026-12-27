@@ -91,6 +91,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -853,6 +856,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 27:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: sebuah kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 23:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: catatan/perjanjian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A13%29)
 
 ## Pertanyaan terbuka
 

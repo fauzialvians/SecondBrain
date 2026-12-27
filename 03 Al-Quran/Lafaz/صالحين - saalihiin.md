@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
   - Sumber: [QAC 27:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]
+  - Bentuk ayat: `وَالصَّالِحِينَ`
+  - Makna pada ayat: dan orang-orang yang layak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 24:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

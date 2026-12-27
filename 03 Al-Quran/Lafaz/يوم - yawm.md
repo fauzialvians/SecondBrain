@@ -191,6 +191,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم إنكم يوم - 23-16#Teks ayat|Al-Mu'minun 23:16]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لا تجأروا اليوم - 23-65#Teks ayat|Al-Mu'minun 23:65]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إني جزيتهم اليوم - 23-111#Teks ayat|Al-Mu'minun 23:111]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا لبثنا يوما - 23-113#Teks ayat|Al-Mu'minun 23:113]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -1695,6 +1706,99 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 26:189:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A189%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم إنكم يوم - 23-16#Teks ayat|Al-Mu'minun 23:16]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 23:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لا تجأروا اليوم - 23-65#Teks ayat|Al-Mu'minun 23:65]]
+  - Bentuk ayat: `الْيَوْمَ ۖ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:100:15](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إني جزيتهم اليوم - 23-111#Teks ayat|Al-Mu'minun 23:111]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A111%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا لبثنا يوما - 23-113#Teks ayat|Al-Mu'minun 23:113]]
+  - Bentuk ayat: `يَوْمًا`
+  - Makna pada ayat: sehari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:113:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A113%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا لبثنا يوما - 23-113#Teks ayat|Al-Mu'minun 23:113]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A113%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 24:2:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A20%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 24:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]
+  - Bentuk ayat: `يَوْمًا`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 24:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari ini
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 25:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 25:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

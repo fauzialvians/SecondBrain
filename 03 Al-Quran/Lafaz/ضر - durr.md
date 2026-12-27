@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا مس الناس - 30-33#Teks ayat|Ar-Rum 30:33]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 30:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]
+  - Bentuk ayat: `ضُرٍّ`
+  - Makna pada ayat: bahaya
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A75%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A15%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `وَلَدٍ`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A5%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A8%29)
 
 ## Pertanyaan terbuka
 

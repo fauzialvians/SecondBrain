@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يحيي - 40-68#Teks ayat|Ghafir 40:68]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: patut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A16%3A6%29)
 
 ## Pertanyaan terbuka
 

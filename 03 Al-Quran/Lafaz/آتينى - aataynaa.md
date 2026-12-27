@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +284,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]
+  - Bentuk ayat: `آتَيْنَا`
+  - Makna pada ayat: Kami telah datangkan/memberikan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A49%3A2%29)
 
 ## Pertanyaan terbuka
 

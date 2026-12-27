@@ -98,6 +98,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب السماوات - 26-24#Teks ayat|Ash-Shu'ara 26:24]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فافتح بيني وبينهم - 26-118#Teks ayat|Ash-Shu'ara 26:118]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -1073,6 +1079,60 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:118:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A118%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا نفخ في - 23-101#Teks ayat|Al-Mu'minun 23:101]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `بَيْنَهُ`
+  - Makna pada ayat: diantaranya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `بَيْنَكُمْ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A5%29)
 
 ## Pertanyaan terbuka
 

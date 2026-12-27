@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليحملن أثقالهم وأثقالا - 29-13#Teks ayat|Al-Ankabut 29:13]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +154,27 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 29:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dalam waktu
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 23:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 23:91:23](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A23%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 23:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A92%3A5%29)
 
 ## Pertanyaan terbuka
 

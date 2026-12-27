@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذين يحشرون على - 25-34#Teks ayat|Al-Furqan 25:34]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +163,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 25:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]
+  - Bentuk ayat: `شَرًّا`
+  - Makna pada ayat: buruk
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A9%29)
 
 ## Pertanyaan terbuka
 

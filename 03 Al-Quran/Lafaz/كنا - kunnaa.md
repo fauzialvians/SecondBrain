@@ -42,6 +42,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ذكرى وما كنا - 26-209#Teks ayat|Ash-Shu'ara 26:209]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -375,6 +379,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 27:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: Kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 23:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: Kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 23:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]
+  - Bentuk ayat: `وَكُنَّا`
+  - Makna pada ayat: dan kami adalah/menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 23:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A82%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]
+  - Bentuk ayat: `وَكُنَّا`
+  - Makna pada ayat: dan kami adalah/menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 23:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A106%3A6%29)
 
 ## Pertanyaan terbuka
 

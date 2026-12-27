@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tunggulah"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-25#Teks ayat|Al-Mu'minun 23:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-25#Teks ayat|Al-Mu'minun 23:25]]
+  - Bentuk ayat: `فَتَرَبَّصُوا`
+  - Makna pada ayat: maka tunggulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A25%3A7%29)
 
 ## Pertanyaan terbuka
 

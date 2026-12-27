@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menolong/melindungi"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 67:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]
+  - Bentuk ayat: `يُجِيرُ`
+  - Makna pada ayat: Dia melindungi
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 23:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A88%3A8%29)
 
 ## Pertanyaan terbuka
 

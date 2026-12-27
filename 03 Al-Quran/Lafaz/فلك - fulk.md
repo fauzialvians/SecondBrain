@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأنجيناه ومن معه - 26-119#Teks ayat|Ash-Shu'ara 26:119]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وعليها وعلى الفلك - 23-22#Teks ayat|Al-Mu'minun 23:22]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +124,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
   - Sumber: [QAC 26:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A119%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وعليها وعلى الفلك - 23-22#Teks ayat|Al-Mu'minun 23:22]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 23:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `الْفُلْكَ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – accusative masculine noun → Ship ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
+  - Sumber: [QAC 23:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 23:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

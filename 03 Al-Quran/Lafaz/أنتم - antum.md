@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -462,6 +465,29 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 27:55:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 24:19:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A18%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 24:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 25:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

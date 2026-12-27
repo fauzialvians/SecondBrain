@@ -37,6 +37,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -324,6 +329,41 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 27:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A29%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 24:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "dia pergi"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم ذهب إلى - 75-33#Teks ayat|Al-Qiyamah 75:33]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 33:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A17%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `لَّذَهَبَ`
+  - Makna pada ayat: tentu pergi/membawa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 23:91:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A12%29)
 
 ## Pertanyaan terbuka
 

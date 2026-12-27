@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pelajaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إن في ذلك - 79-26#Teks ayat|An-Nazi'at 79:26]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
   - Sumber: [QAC 79:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]
+  - Bentuk ayat: `لَعِبْرَةً ۖ`
+  - Makna pada ayat: sungguh pelajaran
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 23:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]
+  - Bentuk ayat: `لَعِبْرَةً`
+  - Makna pada ayat: sungguh pelajaran
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 24:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A44%3A8%29)
 
 ## Pertanyaan terbuka
 

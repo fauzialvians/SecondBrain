@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +119,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 28:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: berpaling/mengambil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 24:11:23](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A23%29)
 
 ## Pertanyaan terbuka
 

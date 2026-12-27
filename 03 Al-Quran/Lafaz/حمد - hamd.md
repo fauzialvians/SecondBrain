@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -272,6 +273,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 27:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

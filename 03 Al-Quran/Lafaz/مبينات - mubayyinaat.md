@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menjelaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 65:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]
+  - Bentuk ayat: `مُّبَيِّنَاتٍ`
+  - Makna pada ayat: memberikan penerangan
+  - Fungsi gramatikal: ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 24:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]
+  - Bentuk ayat: `مُّبَيِّنَاتٍ ۚ`
+  - Makna pada ayat: nyata/jelas
+  - Fungsi gramatikal: ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 24:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

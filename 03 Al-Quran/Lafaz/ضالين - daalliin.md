@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "orang-orang yang sesat"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
   - Sumber: [QAC 56:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]
+  - Bentuk ayat: `ضَالِّينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 23:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +231,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 29:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: nyata/jelas
+  - Fungsi gramatikal: ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 24:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A1%3A7%29)
 
 ## Pertanyaan terbuka
 

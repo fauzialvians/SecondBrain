@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +360,23 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 25:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]
+  - Bentuk ayat: `رُسُلَنَا`
+  - Makna pada ayat: Rasul-rasul kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]
+  - Bentuk ayat: `الرُّسُلُ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 23:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A51%3A2%29)
 
 ## Pertanyaan terbuka
 

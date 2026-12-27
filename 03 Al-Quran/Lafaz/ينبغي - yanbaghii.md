@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 26:211:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A211%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]
+  - Bentuk ayat: `يَنبَغِي`
+  - Makna pada ayat: patut
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 25:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A5%29)
 
 ## Pertanyaan terbuka
 

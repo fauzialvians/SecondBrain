@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وبالليل أفلا تعقلون - 37-138#Teks ayat|As-Saffat 37:138]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A80%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:61:76](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A76%29)
 
 ## Pertanyaan terbuka
 

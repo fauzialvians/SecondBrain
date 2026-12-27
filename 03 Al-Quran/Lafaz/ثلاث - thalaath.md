@@ -7,6 +7,7 @@ meaning: "tiga"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 39:6:25](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A25%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `ثَلَاثَ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `ثَلَاثُ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 24:58:28](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A28%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وإن عليك لعنتي - 38-78#Teks ayat|Sad 38:78]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأتبعناهم في هذه - 28-42#Teks ayat|Al-Qasas 28:42]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن لعنت - 24-7#Teks ayat|An-Nur 24:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن لعنت - 24-7#Teks ayat|An-Nur 24:7]]
+  - Bentuk ayat: `لَعْنَتَ`
+  - Makna pada ayat: kutukan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 24:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A7%3A3%29)
 
 ## Pertanyaan terbuka
 

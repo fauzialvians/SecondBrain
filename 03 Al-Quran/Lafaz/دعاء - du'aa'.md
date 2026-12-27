@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A7%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `دُعَاءَ`
+  - Makna pada ayat: seruan/panggilan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 24:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]
+  - Bentuk ayat: `كَدُعَاءِ`
+  - Makna pada ayat: seperti seruan/panggilan
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 24:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A63%3A6%29)
 
 ## Pertanyaan terbuka
 

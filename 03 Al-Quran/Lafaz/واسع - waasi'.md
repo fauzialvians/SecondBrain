@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Maha Luas"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 53:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 24:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A32%3A16%29)
 
 ## Pertanyaan terbuka
 

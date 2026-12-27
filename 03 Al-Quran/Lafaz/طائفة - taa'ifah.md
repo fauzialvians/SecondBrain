@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]
+  - Bentuk ayat: `طَائِفَةٌ`
+  - Makna pada ayat: golongan
+  - Fungsi gramatikal: ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:2:24](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A24%29)
 
 ## Pertanyaan terbuka
 

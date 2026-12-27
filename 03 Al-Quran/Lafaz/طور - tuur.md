@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/والطور - 52-1#Teks ayat|At-Tur 52:1]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]
+  - Bentuk ayat: `طُورِ`
+  - Makna pada ayat: gunung
+  - Fungsi gramatikal: N – genitive masculine noun → Mount Sinai ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Mount Sinai ; اسم مجرور`
+  - Sumber: [QAC 23:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

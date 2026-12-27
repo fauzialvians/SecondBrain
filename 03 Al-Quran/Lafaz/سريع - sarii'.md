@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "amat cepat"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 40:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `سَرِيعُ`
+  - Makna pada ayat: sangat cepat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:39:21](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A21%29)
 
 ## Pertanyaan terbuka
 

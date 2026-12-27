@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +77,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
   - Sumber: [QAC 25:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]
+  - Bentuk ayat: `فَتَبَارَكَ`
+  - Makna pada ayat: maka Maha Besar/Suci
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VI) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VI) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 23:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]
+  - Bentuk ayat: `تَبَارَكَ`
+  - Makna pada ayat: Maha Berkah/Suci
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]
+  - Bentuk ayat: `تَبَارَكَ`
+  - Makna pada ayat: Maha Berkah/Maha Suci
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 25:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يخلق ما - 28-68#Teks ayat|Al-Qasas 28:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 28:68:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A68%3A12%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]
+  - Bentuk ayat: `فَتَعَالَىٰ`
+  - Makna pada ayat: maka Maha Tinggi Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 23:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]
+  - Bentuk ayat: `فَتَعَالَى`
+  - Makna pada ayat: maka Maha Tinggi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 23:116:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A1%29)
 
 ## Pertanyaan terbuka
 

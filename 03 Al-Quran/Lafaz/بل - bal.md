@@ -75,6 +75,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قالوا مثل - 23-81#Teks ayat|Al-Mu'minun 23:81]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل أتيناهم بالحق - 23-90#Teks ayat|Al-Mu'minun 23:90]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -621,6 +630,69 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 27:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/نسارع لهم في - 23-56#Teks ayat|Al-Mu'minun 23:56]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قالوا مثل - 23-81#Teks ayat|Al-Mu'minun 23:81]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل أتيناهم بالحق - 23-90#Teks ayat|Al-Mu'minun 23:90]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 23:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 24:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: sebenarnya
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 24:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 25:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A1%29)
 
 ## Pertanyaan terbuka
 

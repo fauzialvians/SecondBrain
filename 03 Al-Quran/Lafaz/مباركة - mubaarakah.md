@@ -7,6 +7,8 @@ meaning: "yang diberkati"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
   - Sumber: [QAC 28:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `مُّبَارَكَةٍ`
+  - Makna pada ayat: yang banyak keberkatan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:35:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A20%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]
+  - Bentuk ayat: `مُبَارَكَةً`
+  - Makna pada ayat: diberi berkat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 24:61:68](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A68%29)
 
 ## Pertanyaan terbuka
 

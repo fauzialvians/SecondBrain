@@ -82,6 +82,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-177#Teks ayat|Ash-Shu'ara 26:177]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -679,6 +683,35 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 27:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 24:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `فَإِذْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 24:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 24:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 24:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A16%3A2%29)
 
 ## Pertanyaan terbuka
 

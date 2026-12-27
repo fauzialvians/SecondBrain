@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hujan"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Rain ; اسم منصوب`
   - Sumber: [QAC 30:48:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A15%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `الْوَدْقَ`
+  - Makna pada ayat: hujan
+  - Fungsi gramatikal: N – accusative masculine noun → Rain ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Rain ; اسم منصوب`
+  - Sumber: [QAC 24:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -130,6 +130,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتلك بيوتهم خاوية - 27-52#Teks ayat|An-Naml 27:52]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولوطا إذ قال - 27-54#Teks ayat|An-Naml 27:54]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلى فرعون وملئه - 23-46#Teks ayat|Al-Mu'minun 23:46]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -1299,6 +1311,116 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 27:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]
+  - Bentuk ayat: `قَوْمِهِ`
+  - Makna pada ayat: kaumnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `قَوْمِهِ`
+  - Makna pada ayat: kaumnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]
+  - Bentuk ayat: `قَوْمِهِ`
+  - Makna pada ayat: kaumnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]
+  - Bentuk ayat: `لِّلْقَوْمِ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 23:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 23:44:17](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A44%3A17%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إلى فرعون وملئه - 23-46#Teks ayat|Al-Mu'minun 23:46]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]
+  - Bentuk ayat: `وَقَوْمُهُمَا`
+  - Makna pada ayat: dan/sedang kaum keduanya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person dual possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person dual possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:94:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A94%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا ربنا غلبت - 23-106#Teks ayat|Al-Mu'minun 23:106]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:106:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A106%3A7%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 25:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A20%29)
 
 ## Pertanyaan terbuka
 

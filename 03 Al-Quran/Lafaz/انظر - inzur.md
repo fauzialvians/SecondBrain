@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 27:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]
+  - Bentuk ayat: `انظُرْ`
+  - Makna pada ayat: perhatikanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 25:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

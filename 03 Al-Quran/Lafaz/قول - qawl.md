@@ -43,6 +43,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد وصلنا لهم - 28-51#Teks ayat|Al-Qasas 28:51]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -387,6 +390,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]
+  - Bentuk ayat: `الْقَوْلُ`
+  - Makna pada ayat: perkataan/ketetapan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 23:27:24](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A24%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]
+  - Bentuk ayat: `الْقَوْلَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 23:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]
+  - Bentuk ayat: `قَوْلَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 24:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A3%29)
 
 ## Pertanyaan terbuka
 

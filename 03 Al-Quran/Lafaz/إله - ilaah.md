@@ -44,6 +44,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لئن اتخذت - 26-29#Teks ayat|Ash-Shu'ara 26:29]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلا تدع مع - 26-213#Teks ayat|Ash-Shu'ara 26:213]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/الله لا إله - 27-26#Teks ayat|An-Naml 27:26]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -415,6 +420,53 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 27:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `إِلَٰهٍ ۚ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:91:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:91:14](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 23:116:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:117:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A117%3A5%29)
 
 ## Pertanyaan terbuka
 

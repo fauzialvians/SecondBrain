@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mencari"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمن ابتغى وراء - 70-31#Teks ayat|Al-Ma'arij 70:31]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 70:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]
+  - Bentuk ayat: `ابْتَغَىٰ`
+  - Makna pada ayat: ia mencari
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 23:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

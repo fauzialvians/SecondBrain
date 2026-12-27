@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -260,6 +263,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]
+  - Bentuk ayat: `قَلِيلٍ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 23:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]
+  - Bentuk ayat: `قَلِيلًا ۖ`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 23:114:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A114%3A5%29)
 
 ## Pertanyaan terbuka
 

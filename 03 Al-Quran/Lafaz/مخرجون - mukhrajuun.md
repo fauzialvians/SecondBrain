@@ -7,6 +7,7 @@ meaning: "orang-orang yang dikeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 26:167:8](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A167%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]
+  - Bentuk ayat: `مُّخْرَجُونَ`
+  - Makna pada ayat: dikeluarkan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 23:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A35%3A9%29)
 
 ## Pertanyaan terbuka
 

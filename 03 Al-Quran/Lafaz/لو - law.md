@@ -65,6 +65,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن حسابهم إلا - 26-113#Teks ayat|Ash-Shu'ara 26:113]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولو نزلناه على - 26-198#Teks ayat|Ash-Shu'ara 26:198]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -555,6 +560,45 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 26:198:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A198%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 23:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]
+  - Bentuk ayat: `وَلَوِ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 23:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]
+  - Bentuk ayat: `۞ وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 23:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]
+  - Bentuk ayat: `لَّوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 23:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A114%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 24:35:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما تأتيهم من - 36-46#Teks ayat|Ya-Sin 36:46]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أنتم عنه معرضون - 38-68#Teks ayat|Sad 38:68]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,27 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 26:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]
+  - Bentuk ayat: `مُعْرِضُونَ`
+  - Makna pada ayat: mereka berpaling/menjauhkan diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]
+  - Bentuk ayat: `مُّعْرِضُونَ`
+  - Makna pada ayat: mereka berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]
+  - Bentuk ayat: `مُّعْرِضُونَ`
+  - Makna pada ayat: mereka berpaling
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 24:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A48%3A11%29)
 
 ## Pertanyaan terbuka
 

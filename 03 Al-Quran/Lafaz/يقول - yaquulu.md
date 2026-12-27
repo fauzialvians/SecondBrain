@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +291,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]
+  - Bentuk ayat: `فَيَقُولُ`
+  - Makna pada ayat: maka (Allah) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 25:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A8%29)
 
 ## Pertanyaan terbuka
 

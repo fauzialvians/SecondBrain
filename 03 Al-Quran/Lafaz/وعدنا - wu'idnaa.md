@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami diberi ancaman"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 27:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]
+  - Bentuk ayat: `وُعِدْنَا`
+  - Makna pada ayat: kami diancam
+  - Fungsi gramatikal: V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 23:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A83%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -228,6 +229,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 27:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]
+  - Bentuk ayat: `الْغَيْبِ`
+  - Makna pada ayat: yang gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 23:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A92%3A2%29)
 
 ## Pertanyaan terbuka
 

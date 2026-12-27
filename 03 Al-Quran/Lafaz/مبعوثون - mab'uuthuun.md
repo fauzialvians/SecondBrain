@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ألا يظن أولئك - 83-4#Teks ayat|Al-Mutaffifin 83:4]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يقولون أئذا - 56-47#Teks ayat|Al-Waqi'ah 56:47]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أإذا متنا وكنا - 37-16#Teks ayat|As-Saffat 37:16]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هي إلا - 23-37#Teks ayat|Al-Mu'minun 23:37]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 37:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هي إلا - 23-37#Teks ayat|Al-Mu'minun 23:37]]
+  - Bentuk ayat: `بِمَبْعُوثِينَ`
+  - Makna pada ayat: dengan dibangkitkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural passive participle ; جار ومجرور`
+  - Sumber: [QAC 23:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]
+  - Bentuk ayat: `لَمَبْعُوثُونَ`
+  - Makna pada ayat: pasti dibangkitkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural passive participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 23:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A82%3A8%29)
 
 ## Pertanyaan terbuka
 

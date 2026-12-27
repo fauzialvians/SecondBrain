@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ketaatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 47:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]
+  - Bentuk ayat: `طَاعَةٌ`
+  - Makna pada ayat: ketaatan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:53:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A53%3A11%29)
 
 ## Pertanyaan terbuka
 

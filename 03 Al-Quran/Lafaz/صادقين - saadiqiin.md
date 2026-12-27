@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فأت به - 26-31#Teks ayat|Ash-Shu'ara 26:31]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أنت إلا - 26-154#Teks ayat|Ash-Shu'ara 26:154]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأسقط علينا كسفا - 26-187#Teks ayat|Ash-Shu'ara 26:187]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن غضب - 24-9#Teks ayat|An-Nur 24:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +234,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 26:187:9](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A187%3A9%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 24:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A6%3A17%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن غضب - 24-9#Teks ayat|An-Nur 24:9]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 24:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

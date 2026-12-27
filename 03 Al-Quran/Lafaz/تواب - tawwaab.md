@@ -7,6 +7,7 @@ meaning: "maha penerima tobat"
 occurrences:
   - "[[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
   - Sumber: [QAC 49:12:30](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A30%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]
+  - Bentuk ayat: `تَوَّابٌ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 24:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

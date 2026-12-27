@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتنحتون من الجبال - 26-149#Teks ayat|Ash-Shu'ara 26:149]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 26:149:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A149%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `جِبَالٍ`
+  - Makna pada ayat: gunung
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 24:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A22%29)
 
 ## Pertanyaan terbuka
 

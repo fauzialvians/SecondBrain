@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ألم تكن آياتي - 23-105#Teks ayat|Al-Mu'minun 23:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 45:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ألم تكن آياتي - 23-105#Teks ayat|Al-Mu'minun 23:105]]
+  - Bentuk ayat: `تَكُنْ`
+  - Makna pada ayat: tidak ada/tidakkah
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 23:105:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A105%3A2%29)
 
 ## Pertanyaan terbuka
 

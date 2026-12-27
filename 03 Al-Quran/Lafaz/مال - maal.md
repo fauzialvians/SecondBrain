@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وجعلت له مالا - 74-12#Teks ayat|Al-Muddaththir 74:12]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يوم لا ينفع - 26-88#Teks ayat|Ash-Shu'ara 26:88]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيحسبون أنما نمدهم - 23-55#Teks ayat|Al-Mu'minun 23:55]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +159,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 27:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أيحسبون أنما نمدهم - 23-55#Teks ayat|Al-Mu'minun 23:55]]
+  - Bentuk ayat: `مَّالٍ`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 23:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]
+  - Bentuk ayat: `مَّالِ`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 24:33:24](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A24%29)
 
 ## Pertanyaan terbuka
 

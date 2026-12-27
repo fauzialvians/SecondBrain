@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – accusative masculine proper noun → Nuh ; اسم علم منصوب`
   - Sumber: [QAC 29:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد أرسلنا نوحا - 23-23#Teks ayat|Al-Mu'minun 23:23]]
+  - Bentuk ayat: `نُوحًا`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Nuh ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine proper noun → Nuh ; اسم علم منصوب`
+  - Sumber: [QAC 23:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A23%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 33:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
+  - Sumber: [QAC 23:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A50%3A3%29)
 
 ## Pertanyaan terbuka
 

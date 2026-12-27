@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا ما توعدون - 38-53#Teks ayat|Sad 38:53]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/هيهات هيهات لما - 23-36#Teks ayat|Al-Mu'minun 23:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 38:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/هيهات هيهات لما - 23-36#Teks ayat|Al-Mu'minun 23:36]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: kamu dijanjikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 23:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A36%3A4%29)
 
 ## Pertanyaan terbuka
 

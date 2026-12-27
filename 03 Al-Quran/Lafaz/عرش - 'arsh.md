@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من رب - 23-86#Teks ayat|Al-Mu'minun 23:86]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +171,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person feminine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من رب - 23-86#Teks ayat|Al-Mu'minun 23:86]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: 'Aras'
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 23:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A86%3A7%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: 'Arasy
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 23:116:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A10%29)
 
 ## Pertanyaan terbuka
 

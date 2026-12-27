@@ -7,6 +7,7 @@ meaning: "fajar"
 occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/سلام هي حتى - 97-5#Teks ayat|Al-Qadr 97:5]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/والفجر - 89-1#Teks ayat|Al-Fajr 89:1]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive masculine noun → Dawn ; جار ومجرور`
   - Sumber: [QAC 89:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]
+  - Bentuk ayat: `الْفَجْرِ`
+  - Makna pada ayat: fajar/subuh
+  - Fungsi gramatikal: N – genitive masculine noun → Dawn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Dawn ; اسم مجرور`
+  - Sumber: [QAC 24:58:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A58%3A18%29)
 
 ## Pertanyaan terbuka
 

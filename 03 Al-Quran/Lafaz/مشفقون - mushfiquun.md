@@ -7,6 +7,7 @@ meaning: "orang-orang yang takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم من - 70-27#Teks ayat|Al-Ma'arij 70:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/يستعجل بها الذين - 42-18#Teks ayat|Ash-Shuraa 42:18]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن الذين هم - 23-57#Teks ayat|Al-Mu'minun 23:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 42:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إن الذين هم - 23-57#Teks ayat|Al-Mu'minun 23:57]]
+  - Bentuk ayat: `مُّشْفِقُونَ`
+  - Makna pada ayat: mereka berhati-hati/menjaga diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 23:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A57%3A7%29)
 
 ## Pertanyaan terbuka
 

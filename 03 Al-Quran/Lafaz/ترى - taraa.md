@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +215,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 27:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `فَتَرَى`
+  - Makna pada ayat: maka kamu lihat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 24:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A13%29)
 
 ## Pertanyaan terbuka
 

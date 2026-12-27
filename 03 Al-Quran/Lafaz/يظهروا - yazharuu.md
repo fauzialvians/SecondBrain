@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَظْهَرُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "terang/mengerti"
+occurrences:
+  - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَظْهَرُوا — yazharuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَظْهَرُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** terang/mengerti
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَظْهَرُوا  
+**Transliterasi:** yazharuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]
+  - Bentuk ayat: `يَظْهَرُوا`
+  - Makna pada ayat: terang/mengerti
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:31:59](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A59%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

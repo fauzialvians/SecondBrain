@@ -28,6 +28,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أنؤمن لك - 26-111#Teks ayat|Ash-Shu'ara 26:111]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +267,46 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 27:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]
+  - Bentuk ayat: `بِكَ`
+  - Makna pada ayat: kepada Engkau
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]
+  - Bentuk ayat: `بِكَ`
+  - Makna pada ayat: kepada Engkau
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 23:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: padamu/tentang kamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]
+  - Bentuk ayat: `لَّكَ`
+  - Makna pada ayat: untukmu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 25:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A16%29)
 
 ## Pertanyaan terbuka
 

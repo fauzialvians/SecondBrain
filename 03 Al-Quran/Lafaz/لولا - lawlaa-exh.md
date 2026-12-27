@@ -24,6 +24,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين لا - 25-21#Teks ayat|Al-Furqan 25:21]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +195,35 @@ cssclasses:
   - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
   - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
   - Sumber: [QAC 27:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]
+  - Bentuk ayat: `لَّوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 24:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]
+  - Bentuk ayat: `لَّوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 24:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan mengapa tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXH – exhortation particle ; الواو عاطفة ; حرف تحضيض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXH – exhortation particle ; الواو عاطفة ; حرف تحضيض`
+  - Sumber: [QAC 24:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 25:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A10%29)
 
 ## Pertanyaan terbuka
 

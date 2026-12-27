@@ -7,6 +7,8 @@ meaning: "timbangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]"
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 101:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]
+  - Bentuk ayat: `مَوَازِينُهُ`
+  - Makna pada ayat: timbangannya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A102%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]
+  - Bentuk ayat: `مَوَازِينُهُ`
+  - Makna pada ayat: timbangannya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 23:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A3%29)
 
 ## Pertanyaan terbuka
 

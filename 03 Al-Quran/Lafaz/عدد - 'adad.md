@@ -7,6 +7,7 @@ meaning: "bilangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 72:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]
+  - Bentuk ayat: `عَدَدَ`
+  - Makna pada ayat: bilangan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 23:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A112%3A6%29)
 
 ## Pertanyaan terbuka
 

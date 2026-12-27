@@ -44,6 +44,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -459,6 +460,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 27:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]
+  - Bentuk ayat: `مَالِ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 25:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

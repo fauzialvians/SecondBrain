@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/في بضع سنين - 30-4#Teks ayat|Ar-Rum 30:4]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ألم نربك - 26-18#Teks ayat|Ash-Shu'ara 26:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 26:205:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A205%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 23:112:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A112%3A7%29)
 
 ## Pertanyaan terbuka
 

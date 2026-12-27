@@ -7,6 +7,7 @@ meaning: "mereka melahirkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 65:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A6%3A18%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]
+  - Bentuk ayat: `يَضَعْنَ`
+  - Makna pada ayat: mereka menanggalkan
+  - Fungsi gramatikal: V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:60:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A60%3A12%29)
 
 ## Pertanyaan terbuka
 

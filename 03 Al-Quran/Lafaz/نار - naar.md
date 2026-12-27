@@ -68,6 +68,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -627,6 +630,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 27:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/تلفح وجوههم النار - 23-104#Teks ayat|Al-Mu'minun 23:104]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 23:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]
+  - Bentuk ayat: `نَارٌ ۚ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 24:35:32](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A32%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]
+  - Bentuk ayat: `النَّارُ ۖ`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 24:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
   - Sumber: [QAC 26:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 23:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 23:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A11%29)
 
 ## Pertanyaan terbuka
 

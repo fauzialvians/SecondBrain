@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد سبقت كلمتنا - 37-171#Teks ayat|As-Saffat 37:171]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن حق عليه - 39-19#Teks ayat|Az-Zumar 39:19]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 39:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]
+  - Bentuk ayat: `كَلِمَةٌ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 23:100:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A8%29)
 
 ## Pertanyaan terbuka
 

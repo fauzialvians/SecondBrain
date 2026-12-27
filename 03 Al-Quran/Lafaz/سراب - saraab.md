@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "fatamorgana"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وسيرت الجبال فكانت - 78-20#Teks ayat|An-Naba 78:20]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 78:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]
+  - Bentuk ayat: `كَسَرَابٍ`
+  - Makna pada ayat: seperti fatamorgana
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 24:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A4%29)
 
 ## Pertanyaan terbuka
 

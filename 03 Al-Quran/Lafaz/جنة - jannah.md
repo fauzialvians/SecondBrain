@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أصحاب الجنة يومئذ - 25-24#Teks ayat|Al-Furqan 25:24]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعلني من ورثة - 26-85#Teks ayat|Ash-Shu'ara 26:85]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفت الجنة للمتقين - 26-90#Teks ayat|Ash-Shu'ara 26:90]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -309,6 +311,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع`
   - Sumber: [QAC 26:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]
+  - Bentuk ayat: `جَنَّةٌ`
+  - Makna pada ayat: kebun
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 25:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]
+  - Bentuk ayat: `جَنَّةُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine noun → Paradise ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Paradise ; اسم مرفوع`
+  - Sumber: [QAC 25:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A5%29)
 
 ## Pertanyaan terbuka
 

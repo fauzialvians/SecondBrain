@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هنالك ابتلي المؤمنون - 33-11#Teks ayat|Al-Ahzab 33:11]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 33:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: disana
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 25:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kilat"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Lightning ; اسم منصوب`
   - Sumber: [QAC 30:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]
+  - Bentuk ayat: `بَرْقِهِ`
+  - Makna pada ayat: berkilatnya (awan)
+  - Fungsi gramatikal: N – genitive masculine noun → Lightning ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun → Lightning ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 24:43:36](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A36%29)
 
 ## Pertanyaan terbuka
 

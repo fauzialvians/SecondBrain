@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-20#Teks ayat|Ar-Rum 30:20]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
   - Sumber: [QAC 27:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]
+  - Bentuk ayat: `تُرَابًا`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 23:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]
+  - Bentuk ayat: `تُرَابًا`
+  - Makna pada ayat: tanah/debu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 23:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A82%3A5%29)
 
 ## Pertanyaan terbuka
 

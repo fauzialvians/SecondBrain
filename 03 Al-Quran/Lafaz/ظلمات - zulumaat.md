@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا الظلمات ولا - 35-20#Teks ayat|Fatir 35:20]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,23 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 27:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]
+  - Bentuk ayat: `كَظُلُمَاتٍ`
+  - Makna pada ayat: seperti gelap gulita
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine plural indefinite noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine plural indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 24:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]
+  - Bentuk ayat: `ظُلُمَاتٌ`
+  - Makna pada ayat: gelap gulita
+  - Fungsi gramatikal: ADJ – nominative feminine plural indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative feminine plural indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 24:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A14%29)
 
 ## Pertanyaan terbuka
 

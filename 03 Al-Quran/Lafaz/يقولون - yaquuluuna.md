@@ -52,6 +52,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-65#Teks ayat|Al-Furqan 25:65]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-85#Teks ayat|Al-Mu'minun 23:85]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-87#Teks ayat|Al-Mu'minun 23:87]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-89#Teks ayat|Al-Mu'minun 23:89]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -466,6 +473,62 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:226:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A226%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]
+  - Bentuk ayat: `يَقُولُونَ`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-85#Teks ayat|Al-Mu'minun 23:85]]
+  - Bentuk ayat: `سَيَقُولُونَ`
+  - Makna pada ayat: mereka akan mengatakan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-87#Teks ayat|Al-Mu'minun 23:87]]
+  - Bentuk ayat: `سَيَقُولُونَ`
+  - Makna pada ayat: mereka akan mengatakan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-89#Teks ayat|Al-Mu'minun 23:89]]
+  - Bentuk ayat: `سَيَقُولُونَ`
+  - Makna pada ayat: mereka akan mengatakan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]
+  - Bentuk ayat: `يَقُولُونَ`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:109:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A109%3A6%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]
+  - Bentuk ayat: `يَقُولُونَ ۖ`
+  - Makna pada ayat: mereka katakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]
+  - Bentuk ayat: `وَيَقُولُونَ`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A47%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن هذا إلا - 26-137#Teks ayat|Ash-Shu'ara 26:137]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإنه لفي زبر - 26-196#Teks ayat|Ash-Shu'ara 26:196]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قالوا مثل - 23-81#Teks ayat|Al-Mu'minun 23:81]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 26:196:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A196%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قالوا مثل - 23-81#Teks ayat|Al-Mu'minun 23:81]]
+  - Bentuk ayat: `الْأَوَّلُونَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 23:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A81%3A6%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 25:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

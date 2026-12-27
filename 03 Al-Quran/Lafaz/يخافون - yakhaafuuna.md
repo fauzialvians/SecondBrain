@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا بل لا - 74-53#Teks ayat|Al-Muddaththir 74:53]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]
+  - Bentuk ayat: `يَخَافُونَ`
+  - Makna pada ayat: mereka takut
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A14%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]
+  - Bentuk ayat: `يَخَافُونَ`
+  - Makna pada ayat: mereka takut
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 24:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A50%3A7%29)
 
 ## Pertanyaan terbuka
 

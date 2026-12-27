@@ -7,6 +7,7 @@ meaning: "buah anggur"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/حدائق وأعنابا - 78-32#Teks ayat|An-Naba 78:32]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 36:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]
+  - Bentuk ayat: `وَأَعْنَابٍ`
+  - Makna pada ayat: dan anggur
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 23:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A19%3A7%29)
 
 ## Pertanyaan terbuka
 

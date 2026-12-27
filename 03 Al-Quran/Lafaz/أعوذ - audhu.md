@@ -7,6 +7,8 @@ meaning: "aku berlindung"
 occurrences:
   - "[[03 Al-Quran/Ayat/113 Al-Falaq/قل أعوذ برب - 113-1#Teks ayat|Al-Falaq 113:1]]"
   - "[[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,21 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 114:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أعوذ - 23-97#Teks ayat|Al-Mu'minun 23:97]]
+  - Bentuk ayat: `أَعُوذُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 23:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]
+  - Bentuk ayat: `وَأَعُوذُ`
+  - Makna pada ayat: dan aku berlindung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 23:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A98%3A1%29)
 
 ## Pertanyaan terbuka
 

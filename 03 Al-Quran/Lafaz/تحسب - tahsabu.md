@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وترى الجبال تحسبها - 27-88#Teks ayat|An-Naml 27:88]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أم تحسب أن - 25-44#Teks ayat|Al-Furqan 25:44]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/لا تحسبن الذين - 24-57#Teks ayat|An-Nur 24:57]]
+  - Bentuk ayat: `تَحْسَبَنَّ`
+  - Makna pada ayat: kamu mengira
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد`
+  - Sumber: [QAC 24:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A57%3A2%29)
 
 ## Pertanyaan terbuka
 

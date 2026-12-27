@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang terikat"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وآخرين مقرنين في - 38-38#Teks ayat|Sad 38:38]]"
+  - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural (form II) passive participle ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural (form II) passive participle ; صفة منصوبة`
   - Sumber: [QAC 38:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]
+  - Bentuk ayat: `مُّقَرَّنِينَ`
+  - Makna pada ayat: mereka dibelenggu
+  - Fungsi gramatikal: N – accusative masculine plural (form II) passive participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form II) passive participle ; اسم منصوب`
+  - Sumber: [QAC 25:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

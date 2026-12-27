@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memelihara/menjaga"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم على - 70-34#Teks ayat|Al-Ma'arij 70:34]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 70:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم على - 23-9#Teks ayat|Al-Mu'minun 23:9]]
+  - Bentuk ayat: `يُحَافِظُونَ`
+  - Makna pada ayat: mereka menjaga/memelihara
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 23:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A9%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "diizinkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ولا يؤذن لهم - 77-36#Teks ayat|Al-Mursalat 77:36]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 33:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A10%29)
+
+- [[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]
+  - Bentuk ayat: `يُؤْذَنَ`
+  - Makna pada ayat: diizinkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 24:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

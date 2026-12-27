@@ -7,6 +7,7 @@ meaning: "orang-orang yang akan mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أفما نحن بميتين - 37-58#Teks ayat|As-Saffat 37:58]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]"
+  - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم إنكم بعد - 23-15#Teks ayat|Al-Mu'minun 23:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 39:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم إنكم بعد - 23-15#Teks ayat|Al-Mu'minun 23:15]]
+  - Bentuk ayat: `لَمَيِّتُونَ`
+  - Makna pada ayat: pasti mati
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 23:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A15%3A5%29)
 
 ## Pertanyaan terbuka
 
