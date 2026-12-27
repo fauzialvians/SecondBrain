@@ -36,6 +36,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت لا تعبد - 19-44#Teks ayat|Maryam 19:44]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن الذين آمنوا - 19-96#Teks ayat|Maryam 19:96]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -319,6 +339,166 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 21:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]
+  - Bentuk ayat: `بِالرَّحْمَٰنِ`
+  - Makna pada ayat: dengan/kepada Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 19:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: kepada yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 19:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت لا تعبد - 19-44#Teks ayat|Maryam 19:44]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: kepada Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 19:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 19:58:26](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A26%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 19:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 19:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A87%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 19:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A88%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: bagi/terhadap Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 19:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A91%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: bagi Yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 19:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 19:93:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن الذين آمنوا - 19-96#Teks ayat|Maryam 19:96]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 19:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A96%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 20:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 20:90:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]
+  - Bentuk ayat: `لِلرَّحْمَٰنِ`
+  - Makna pada ayat: kepada yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 20:108:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A108%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 20:109:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A9%29)
 
 ## Pertanyaan terbuka
 

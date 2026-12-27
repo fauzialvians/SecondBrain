@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلك باخع نفسك - 26-3#Teks ayat|Ash-Shu'ara 26:3]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن لك ألا - 20-118#Teks ayat|Taha 20:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +92,34 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 27:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 19:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 19:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 20:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A93%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن لك ألا - 20-118#Teks ayat|Taha 20:118]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 20:118:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A118%3A3%29)
 
 ## Pertanyaan terbuka
 

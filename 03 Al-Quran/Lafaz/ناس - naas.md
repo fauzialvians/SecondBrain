@@ -90,6 +90,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -838,6 +841,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:78:32](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A32%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 19:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `لِّلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 19:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 20:59:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A59%3A7%29)
 
 ## Pertanyaan terbuka
 

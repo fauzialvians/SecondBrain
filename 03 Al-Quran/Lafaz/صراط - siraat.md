@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -208,6 +211,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:54:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A54%3A20%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]
+  - Bentuk ayat: `صِرَاطٌ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 19:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]
+  - Bentuk ayat: `صِرَاطًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]
+  - Bentuk ayat: `الصِّرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:135:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A8%29)
 
 ## Pertanyaan terbuka
 

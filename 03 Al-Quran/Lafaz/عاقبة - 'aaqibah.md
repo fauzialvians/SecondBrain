@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -187,6 +188,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 22:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]
+  - Bentuk ayat: `وَالْعَاقِبَةُ`
+  - Makna pada ayat: dan akibat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:132:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A132%3A11%29)
 
 ## Pertanyaan terbuka
 

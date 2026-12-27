@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إني لعملكم - 26-168#Teks ayat|Ash-Shu'ara 26:168]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +156,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 21:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]
+  - Bentuk ayat: `عَمَلًا`
+  - Makna pada ayat: pekerjaan/amalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:110:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A18%29)
 
 ## Pertanyaan terbuka
 

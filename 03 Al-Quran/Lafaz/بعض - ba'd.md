@@ -40,6 +40,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -619,6 +621,41 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 22:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `بَعْضَهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `بَعْضٍ ۖ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `بَعْضُكُمْ`
+  - Makna pada ayat: sebagian kamu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:123:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `لِبَعْضٍ`
+  - Makna pada ayat: bagi sebagian yang lain
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 20:123:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A6%29)
 
 ## Pertanyaan terbuka
 

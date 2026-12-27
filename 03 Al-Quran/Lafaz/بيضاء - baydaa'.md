@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
   - Sumber: [QAC 27:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]
+  - Bentuk ayat: `بَيْضَاءَ`
+  - Makna pada ayat: putih
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 20:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A6%29)
 
 ## Pertanyaan terbuka
 

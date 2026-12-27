@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tinggallah/diamlah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]
+  - Bentuk ayat: `امْكُثُوا`
+  - Makna pada ayat: tinggallah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

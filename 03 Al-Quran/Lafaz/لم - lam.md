@@ -167,6 +167,27 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -1481,6 +1502,175 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 22:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah/bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 18:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A75%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: yang tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:82:32](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A32%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 18:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A90%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak/belum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 19:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 19:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak/belum
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي`
+  - Sumber: [QAC 19:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 19:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 19:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak/bukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 19:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 19:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 19:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 19:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي`
+  - Sumber: [QAC 19:67:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A67%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 19:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 20:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 20:94:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A16%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: yang tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 20:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 20:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan dia tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 20:127:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A127%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]
+  - Bentuk ayat: `أَفَلَمْ`
+  - Makna pada ayat: apakah maka tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 20:128:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 20:133:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A7%29)
 
 ## Pertanyaan terbuka
 

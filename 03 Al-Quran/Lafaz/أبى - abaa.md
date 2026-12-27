@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "enggan"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد صرفناه بينهم - 25-50#Teks ayat|Al-Furqan 25:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 25:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]
+  - Bentuk ayat: `وَأَبَىٰ`
+  - Makna pada ayat: dan dia enggan/menolak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]
+  - Bentuk ayat: `أَبَىٰ`
+  - Makna pada ayat: ia enggan/menolak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:116:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A9%29)
 
 ## Pertanyaan terbuka
 

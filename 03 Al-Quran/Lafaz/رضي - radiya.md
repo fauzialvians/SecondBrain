@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 48:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]
+  - Bentuk ayat: `وَرَضِيَ`
+  - Makna pada ayat: dan Dia rida
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A10%29)
 
 ## Pertanyaan terbuka
 

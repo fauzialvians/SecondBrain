@@ -39,6 +39,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -350,6 +353,33 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 22:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]
+  - Bentuk ayat: `بِمِثْلِهِ`
+  - Makna pada ayat: dengan semisal/sebabnya itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:109:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A109%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]
+  - Bentuk ayat: `مِّثْلُكُمْ`
+  - Makna pada ayat: seperti kamu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:110:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `مِّثْلِهِ`
+  - Makna pada ayat: serupanya/seperti itu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A3%29)
 
 ## Pertanyaan terbuka
 

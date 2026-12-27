@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 63:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب إني - 19-4#Teks ayat|Maryam 19:4]]
+  - Bentuk ayat: `أَكُن`
+  - Makna pada ayat: ada/pernah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 19:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `أَكُ`
+  - Makna pada ayat: aku adalah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 19:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A10%29)
 
 ## Pertanyaan terbuka
 

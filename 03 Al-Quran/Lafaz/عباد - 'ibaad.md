@@ -65,6 +65,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/تلك الجنة التي - 19-63#Teks ayat|Maryam 19:63]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -627,6 +631,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:105:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A105%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `عِبَادِي`
+  - Makna pada ayat: hamba-hambaKu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]
+  - Bentuk ayat: `عِبَادَهُ`
+  - Makna pada ayat: hamba-hambaNya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/تلك الجنة التي - 19-63#Teks ayat|Maryam 19:63]]
+  - Bentuk ayat: `عِبَادِنَا`
+  - Makna pada ayat: hamba-hamba Kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]
+  - Bentuk ayat: `بِعِبَادِي`
+  - Makna pada ayat: dengan hamba-hamba-Ku
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A7%29)
 
 ## Pertanyaan terbuka
 

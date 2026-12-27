@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/103 Al-Asr/إلا الذين آمنوا - 103-3#Teks ayat|Al-Asr 103:3]]"
   - "[[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +60,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 70:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: bersabar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: bersabar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: bersabar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:82:35](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A35%29)
 
 ## Pertanyaan terbuka
 

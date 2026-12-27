@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +111,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun → Language ; جار ومجرور`
   - Sumber: [QAC 26:195:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A195%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]
+  - Bentuk ayat: `لِسَانَ`
+  - Makna pada ayat: lisan/buah tutur
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 19:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]
+  - Bentuk ayat: `بِلِسَانِكَ`
+  - Makna pada ayat: dengan lisan/bahasamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]
+  - Bentuk ayat: `لِّسَانِي`
+  - Makna pada ayat: lisanku
+  - Fungsi gramatikal: N – genitive masculine noun → Tongue ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun → Tongue ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A27%3A4%29)
 
 ## Pertanyaan terbuka
 

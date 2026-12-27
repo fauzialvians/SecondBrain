@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 23:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `لَغْوًا`
+  - Makna pada ayat: perkataan sia-sia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A4%29)
 
 ## Pertanyaan terbuka
 

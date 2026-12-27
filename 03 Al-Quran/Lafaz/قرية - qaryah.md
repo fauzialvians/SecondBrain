@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: suatu negri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A77%3A6%29)
 
 ## Pertanyaan terbuka
 

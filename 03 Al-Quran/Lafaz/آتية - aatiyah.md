@@ -7,6 +7,7 @@ meaning: "yang akan datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الساعة لآتية - 40-59#Teks ayat|Ghafir 40:59]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 22:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]
+  - Bentuk ayat: `آتِيَةٌ`
+  - Makna pada ayat: pasti datang
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 20:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A3%29)
 
 ## Pertanyaan terbuka
 

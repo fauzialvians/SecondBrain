@@ -6,6 +6,12 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Adam"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +45,51 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Adam ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Adam ; اسم علم منصوب`
   - Sumber: [QAC 36:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `آدَمَ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 19:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]
+  - Bentuk ayat: `آدَمَ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 20:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A115%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]
+  - Bentuk ayat: `لِآدَمَ`
+  - Makna pada ayat: kepada Adam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور`
+  - Sumber: [QAC 20:116:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]
+  - Bentuk ayat: `يَا آدَمُ`
+  - Makna pada ayat: wahai adam
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A117%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]
+  - Bentuk ayat: `يَا آدَمُ`
+  - Makna pada ayat: wahai adam
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:120:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]
+  - Bentuk ayat: `آدَمُ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Adam ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Adam ; اسم علم مرفوع`
+  - Sumber: [QAC 20:121:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A13%29)
 
 ## Pertanyaan terbuka
 

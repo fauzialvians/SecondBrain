@@ -40,6 +40,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن يقل منهم - 21-29#Teks ayat|Al-Anbiya 21:29]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضنا جهنم يومئذ - 18-100#Teks ayat|Al-Kahf 18:100]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونسوق المجرمين إلى - 19-86#Teks ayat|Maryam 19:86]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -316,6 +322,48 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 21:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A98%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضنا جهنم يومئذ - 18-100#Teks ayat|Al-Kahf 18:100]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 18:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 18:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 18:106:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A106%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 19:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونسوق المجرمين إلى - 19-86#Teks ayat|Maryam 19:86]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 19:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A86%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – accusative proper noun → Hell ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Hell ; اسم علم منصوب`
+  - Sumber: [QAC 20:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +259,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 22:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: jelas/terang
+  - Fungsi gramatikal: ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 19:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `الْبَيِّنَاتِ`
+  - Makna pada ayat: bukti-bukti yang nyata
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 20:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A8%29)
 
 ## Pertanyaan terbuka
 

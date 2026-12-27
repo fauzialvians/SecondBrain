@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia berjalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 28:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `تَمْشِي`
+  - Makna pada ayat: berjalan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

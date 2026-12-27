@@ -243,6 +243,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الله لا إله - 20-8#Teks ayat|Taha 20:8]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -2283,6 +2289,49 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 22:78:39](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A39%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 19:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/hal itu
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 19:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 19:75:21](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A21%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الله لا إله - 20-8#Teks ayat|Taha 20:8]]
+  - Bentuk ayat: `هُوَ ۖ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]
+  - Bentuk ayat: `هُوَ ۚ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan/sedang ia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 20:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A5%29)
 
 ## Pertanyaan terbuka
 

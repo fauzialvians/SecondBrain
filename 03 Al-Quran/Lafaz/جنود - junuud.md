@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -172,6 +173,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور`
   - Sumber: [QAC 27:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]
+  - Bentuk ayat: `بِجُنُودِهِ`
+  - Makna pada ayat: dengan bala tentaranya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A78%3A3%29)
 
 ## Pertanyaan terbuka
 

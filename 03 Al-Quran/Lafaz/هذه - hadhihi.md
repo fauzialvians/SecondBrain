@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن هذه أمتكم - 23-52#Teks ayat|Al-Mu'minun 23:52]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 21:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 20:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A17%29)
 
 ## Pertanyaan terbuka
 

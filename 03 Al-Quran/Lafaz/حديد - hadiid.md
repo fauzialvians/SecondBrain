@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولهم مقامع من - 22-21#Teks ayat|Al-Hajj 22:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Iron ; اسم مجرور`
   - Sumber: [QAC 22:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `الْحَدِيدِ ۖ`
+  - Makna pada ayat: besi
+  - Fungsi gramatikal: N – genitive masculine noun → Iron ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Iron ; اسم مجرور`
+  - Sumber: [QAC 18:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A3%29)
 
 ## Pertanyaan terbuka
 

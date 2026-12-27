@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/بل كذبوا بالساعة - 25-11#Teks ayat|Al-Furqan 25:11]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `أَعْتَدْنَا`
+  - Makna pada ayat: Kami sediakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A11%29)
 
 ## Pertanyaan terbuka
 

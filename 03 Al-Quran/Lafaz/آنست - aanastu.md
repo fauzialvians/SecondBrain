@@ -7,6 +7,7 @@ meaning: "aku telah melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]
+  - Bentuk ayat: `آنَسْتُ`
+  - Makna pada ayat: aku melihat
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

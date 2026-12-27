@@ -55,6 +55,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لنحن أعلم - 19-70#Teks ayat|Maryam 19:70]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -490,6 +494,38 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 22:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: padanya/dihadapannya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لنحن أعلم - 19-70#Teks ayat|Maryam 19:70]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -223,6 +223,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والبدن جعلناها لكم - 22-36#Teks ayat|Al-Hajj 22:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -2031,6 +2042,93 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 22:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-77#Teks ayat|Al-Kahf 18:77]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A77%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:86:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A93%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 18:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A98%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila/tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala/apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:58:22](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A22%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]
+  - Bentuk ayat: `أَإِذَا`
+  - Makna pada ayat: apakah apabila
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
+  - Sumber: [QAC 19:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 19:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:75:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A11%29)
 
 ## Pertanyaan terbuka
 

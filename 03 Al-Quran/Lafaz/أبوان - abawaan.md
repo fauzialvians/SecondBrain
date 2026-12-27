@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "أَبَوَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kedua orang tua"
+occurrences:
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَبَوَان — abawaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَبَوَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kedua orang tua
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَبَوَان  
+**Transliterasi:** abawaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Dual pada token kehilangan nun karena idafah; bentuk canonical ditulis dengan nun.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]
+  - Bentuk ayat: `أَبَوَاهُ`
+  - Makna pada ayat: kedua orang tuanya
+  - Fungsi gramatikal: N – nominative masculine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A80%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

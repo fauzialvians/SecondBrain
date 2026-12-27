@@ -7,6 +7,8 @@ meaning: "dia lupa"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 39:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]
+  - Bentuk ayat: `فَنَسِيَ`
+  - Makna pada ayat: maka dia melupakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد عهدنا إلى - 20-115#Teks ayat|Taha 20:115]]
+  - Bentuk ayat: `فَنَسِيَ`
+  - Makna pada ayat: maka dia lupa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:115:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A115%3A7%29)
 
 ## Pertanyaan terbuka
 

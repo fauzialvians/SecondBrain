@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Tuwa"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 79:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]
+  - Bentuk ayat: `طُوًى`
+  - Makna pada ayat: Tuwa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

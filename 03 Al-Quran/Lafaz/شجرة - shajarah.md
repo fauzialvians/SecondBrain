@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun → Tree ; اسم مجرور`
   - Sumber: [QAC 24:35:19](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]
+  - Bentuk ayat: `شَجَرَةِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive feminine noun → Tree ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 20:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A9%29)
 
 ## Pertanyaan terbuka
 

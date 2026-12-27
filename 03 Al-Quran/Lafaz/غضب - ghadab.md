@@ -7,6 +7,8 @@ meaning: "kemurkaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن غضب - 24-9#Teks ayat|An-Nur 24:9]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,32 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 24:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]
+  - Bentuk ayat: `غَضَبِي ۖ`
+  - Makna pada ayat: kemurkaan-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]
+  - Bentuk ayat: `غَضَبِي`
+  - Makna pada ayat: kemurkaan-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:81:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A15%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `غَضَبٌ`
+  - Makna pada ayat: kemurkaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 20:86:22](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأعمى - 35-19#Teks ayat|Fatir 35:19]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,20 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 24:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `أَعْمَىٰ`
+  - Makna pada ayat: buta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:124:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]
+  - Bentuk ayat: `أَعْمَىٰ`
+  - Makna pada ayat: buta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya mengucapkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالا ربنا إننا - 20-45#Teks ayat|Taha 20:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالا ربنا إننا - 20-45#Teks ayat|Taha 20:45]]
+  - Bentuk ayat: `قَالَا`
+  - Makna pada ayat: keduanya berkata
+  - Fungsi gramatikal: V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

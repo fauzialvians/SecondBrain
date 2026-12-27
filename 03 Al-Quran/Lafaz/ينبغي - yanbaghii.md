@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]
+  - Bentuk ayat: `يَنبَغِي`
+  - Makna pada ayat: layak/patut
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A92%3A2%29)
 
 ## Pertanyaan terbuka
 

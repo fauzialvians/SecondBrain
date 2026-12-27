@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاء سليمان - 27-36#Teks ayat|An-Naml 27:36]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيحسبون أنما نمدهم - 23-55#Teks ayat|Al-Mu'minun 23:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +175,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 24:33:24](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A24%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]
+  - Bentuk ayat: `مَالًا`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A77%3A7%29)
 
 ## Pertanyaan terbuka
 

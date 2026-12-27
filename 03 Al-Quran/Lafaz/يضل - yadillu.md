@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia sesat"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]
+  - Bentuk ayat: `يَضِلُّ`
+  - Makna pada ayat: sesat/salah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]
+  - Bentuk ayat: `يَضِلُّ`
+  - Makna pada ayat: tersesat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:123:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A123%3A16%29)
 
 ## Pertanyaan terbuka
 

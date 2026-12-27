@@ -45,6 +45,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -467,6 +469,22 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 25:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 20:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]
+  - Bentuk ayat: `۞ وَمَا`
+  - Makna pada ayat: dan mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 20:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

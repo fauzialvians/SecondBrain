@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل قلوبهم في - 23-63#Teks ayat|Al-Mu'minun 23:63]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -269,6 +271,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]
+  - Bentuk ayat: `أَعْمَالًا`
+  - Makna pada ayat: perbuatan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:103:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A103%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]
+  - Bentuk ayat: `أَعْمَالُهُمْ`
+  - Makna pada ayat: amalan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:105:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mendahului"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 23:27:22](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A22%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]
+  - Bentuk ayat: `سَبَقَ ۚ`
+  - Makna pada ayat: telah lalu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:99:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A99%3A8%29)
 
 ## Pertanyaan terbuka
 

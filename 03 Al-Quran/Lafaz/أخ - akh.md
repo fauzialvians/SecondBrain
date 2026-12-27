@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-161#Teks ayat|Ash-Shu'ara 26:161]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا موسى - 23-45#Teks ayat|Al-Mu'minun 23:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/هارون أخي - 20-30#Teks ayat|Taha 20:30]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +193,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]
+  - Bentuk ayat: `أَخَاهُ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/هارون أخي - 20-30#Teks ayat|Taha 20:30]]
+  - Bentuk ayat: `أَخِي`
+  - Makna pada ayat: saudaraku
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]
+  - Bentuk ayat: `وَأَخُوكَ`
+  - Makna pada ayat: dan saudaramu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A42%3A3%29)
 
 ## Pertanyaan terbuka
 

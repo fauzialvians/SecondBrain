@@ -76,6 +76,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واتخذوا من دون - 19-81#Teks ayat|Maryam 19:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -657,6 +664,63 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 22:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]
+  - Bentuk ayat: `دُونِهَا`
+  - Makna pada ayat: selain ia (matahari)
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A90%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]
+  - Bentuk ayat: `دُونِهِمَا`
+  - Makna pada ayat: selain (disekeliling) keduanya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:93:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A93%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]
+  - Bentuk ayat: `دُونِي`
+  - Makna pada ayat: selain Aku
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A102%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]
+  - Bentuk ayat: `دُونِهِمْ`
+  - Makna pada ayat: selain mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واتخذوا من دون - 19-81#Teks ayat|Maryam 19:81]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 19:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A81%3A3%29)
 
 ## Pertanyaan terbuka
 

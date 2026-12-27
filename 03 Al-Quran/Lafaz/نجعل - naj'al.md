@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/ألم نجعل الأرض - 78-6#Teks ayat|An-Naba 78:6]]"
   - "[[03 Al-Quran/Ayat/090 Al-Balad/ألم نجعل له - 90-8#Teks ayat|Al-Balad 90:8]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; PRON – 3rd person dual object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]
+  - Bentuk ayat: `نَجْعَل`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:90:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A90%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]
+  - Bentuk ayat: `نَجْعَل`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 19:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

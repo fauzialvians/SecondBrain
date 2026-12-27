@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة`
   - Sumber: [QAC 25:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A64%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `سُجَّدًا`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 19:58:28](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A28%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]
+  - Bentuk ayat: `سُجَّدًا`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة`
+  - Sumber: [QAC 20:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A70%3A3%29)
 
 ## Pertanyaan terbuka
 

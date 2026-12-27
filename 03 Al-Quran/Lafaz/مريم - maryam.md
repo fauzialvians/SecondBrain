@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +92,28 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
   - Sumber: [QAC 23:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
+  - Sumber: [QAC 19:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]
+  - Bentuk ayat: `يَا مَرْيَمُ`
+  - Makna pada ayat: Hai Maryam
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 19:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `مَرْيَمَ ۚ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 19:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A4%29)
 
 ## Pertanyaan terbuka
 

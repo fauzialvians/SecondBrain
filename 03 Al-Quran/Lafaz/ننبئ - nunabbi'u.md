@@ -7,6 +7,7 @@ meaning: "Kami beritakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 31:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل هل ننبئكم - 18-103#Teks ayat|Al-Kahf 18:103]]
+  - Bentuk ayat: `نُنَبِّئُكُم`
+  - Makna pada ayat: Kami jelaskan/beritahukan kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A103%3A3%29)
 
 ## Pertanyaan terbuka
 

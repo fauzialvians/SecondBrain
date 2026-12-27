@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pembantu"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد آتينا موسى - 25-35#Teks ayat|Al-Furqan 25:35]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]
+  - Bentuk ayat: `وَزِيرًا`
+  - Makna pada ayat: seorang pembantu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A29%3A3%29)
 
 ## Pertanyaan terbuka
 

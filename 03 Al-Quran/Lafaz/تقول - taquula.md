@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول لو - 39-57#Teks ayat|Az-Zumar 39:57]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 39:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `فَتَقُولُ`
+  - Makna pada ayat: maka/lalu ia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 20:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

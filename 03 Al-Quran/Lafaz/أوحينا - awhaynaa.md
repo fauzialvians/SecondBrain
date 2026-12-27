@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأوحينا إلى موسى - 26-63#Teks ayat|Ash-Shu'ara 26:63]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]
+  - Bentuk ayat: `أَوْحَيْنَا`
+  - Makna pada ayat: Kami wahyukan/ilhamkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]
+  - Bentuk ayat: `أَوْحَيْنَا`
+  - Makna pada ayat: telah Kami wahyukan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A2%29)
 
 ## Pertanyaan terbuka
 

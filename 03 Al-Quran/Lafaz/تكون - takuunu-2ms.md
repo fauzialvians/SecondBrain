@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-167#Teks ayat|Ash-Shu'ara 26:167]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلا تدع مع - 26-213#Teks ayat|Ash-Shu'ara 26:213]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
   - Sumber: [QAC 26:213:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A213%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]
+  - Bentuk ayat: `فَتَكُونَ`
+  - Makna pada ayat: maka adalah kamu/menjadi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء استئنافية ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء استئنافية ; فعل مضارع منصوب`
+  - Sumber: [QAC 19:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

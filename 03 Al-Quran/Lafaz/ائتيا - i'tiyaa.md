@@ -7,6 +7,7 @@ meaning: "datanglah kamu berdua"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتيا فرعون فقولا - 26-16#Teks ayat|Ash-Shu'ara 26:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]
+  - Bentuk ayat: `فَأْتِيَاهُ`
+  - Makna pada ayat: maka datanglah kamu berdua kepadanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والألف ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والألف ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A1%29)
 
 ## Pertanyaan terbuka
 

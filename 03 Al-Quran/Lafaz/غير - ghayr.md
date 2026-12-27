@@ -63,6 +63,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -529,6 +530,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 22:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]
+  - Bentuk ayat: `غَيْرِ`
+  - Makna pada ayat: selain/tanpa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

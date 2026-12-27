@@ -154,6 +154,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين كفروا - 22-25#Teks ayat|Al-Hajj 22:25]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدافع - 22-38#Teks ayat|Al-Hajj 22:38]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -1444,6 +1456,98 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 22:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال إن سألتك - 18-76#Teks ayat|Al-Kahf 18:76]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:82:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A27%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ويسألونك عن ذي - 18-83#Teks ayat|Al-Kahf 18:83]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 18:101:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]
+  - Bentuk ayat: `عَنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `عَنكَ`
+  - Makna pada ayat: dari kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 19:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A14%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال أراغب أنت - 19-46#Teks ayat|Maryam 19:46]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 19:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلا يصدنك عنها - 20-16#Teks ayat|Taha 20:16]]
+  - Bentuk ayat: `عَنْهَا`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:105:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A105%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 20:124:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A3%29)
 
 ## Pertanyaan terbuka
 

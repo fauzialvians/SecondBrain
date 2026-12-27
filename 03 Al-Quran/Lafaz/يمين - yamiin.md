@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +201,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]
+  - Bentuk ayat: `بِيَمِينِكَ`
+  - Makna pada ayat: ditangan kananmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]
+  - Bentuk ayat: `يَمِينِكَ`
+  - Makna pada ayat: tangan kananmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A4%29)
 
 ## Pertanyaan terbuka
 

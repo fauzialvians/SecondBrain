@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأرادوا به كيدا - 37-98#Teks ayat|As-Saffat 37:98]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأرادوا به كيدا - 21-70#Teks ayat|Al-Anbiya 21:70]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +142,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:15:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A20%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]
+  - Bentuk ayat: `كَيْدَهُ`
+  - Makna pada ayat: tipu dayanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأجمعوا كيدكم ثم - 20-64#Teks ayat|Taha 20:64]]
+  - Bentuk ayat: `كَيْدَكُمْ`
+  - Makna pada ayat: tipu dayamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]
+  - Bentuk ayat: `كَيْدُ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A10%29)
 
 ## Pertanyaan terbuka
 

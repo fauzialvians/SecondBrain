@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tongkat-tongkat"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]
+  - Bentuk ayat: `وَعِصِيُّهُمْ`
+  - Makna pada ayat: dan tongkat-tongkat mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:15:29](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A29%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]
+  - Bentuk ayat: `يَفْقَهُونَ`
+  - Makna pada ayat: mereka mengerti
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A93%3A12%29)
 
 ## Pertanyaan terbuka
 

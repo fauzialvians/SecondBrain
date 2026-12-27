@@ -7,6 +7,7 @@ meaning: "Kami mengulang-ulang"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد صرفناه بينهم - 25-50#Teks ayat|Al-Furqan 25:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 25:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]
+  - Bentuk ayat: `وَصَرَّفْنَا`
+  - Makna pada ayat: dan Kami telah menjelaskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:113:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A113%3A5%29)
 
 ## Pertanyaan terbuka
 

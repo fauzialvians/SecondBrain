@@ -56,6 +56,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -555,6 +561,56 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 22:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `جَعَلَهُ`
+  - Makna pada ayat: dia menjadikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:96:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا رحمة - 18-98#Teks ayat|Al-Kahf 18:98]]
+  - Bentuk ayat: `جَعَلَهُ`
+  - Makna pada ayat: Dia menjadikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:98:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A98%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: telah menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 19:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]
+  - Bentuk ayat: `وَجَعَلَنِي`
+  - Makna pada ayat: dan Dia menjadikan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `وَجَعَلَنِي`
+  - Makna pada ayat: dan Dia menjadikan aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: telah menjadikan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A2%29)
 
 ## Pertanyaan terbuka
 

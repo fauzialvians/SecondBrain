@@ -111,6 +111,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -1199,6 +1213,165 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 22:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `بَيْنِي`
+  - Makna pada ayat: diantaraku
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `وَبَيْنِكَ ۚ`
+  - Makna pada ayat: dan diantara kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 18:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A93%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `بَيْنَنَا`
+  - Makna pada ayat: antara kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:94:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `وَبَيْنَهُمْ`
+  - Makna pada ayat: dan antara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:94:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]
+  - Bentuk ayat: `بَيْنَكُمْ`
+  - Makna pada ayat: antara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]
+  - Bentuk ayat: `وَبَيْنَهُمْ`
+  - Makna pada ayat: dan antara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:95:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A95%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/آتوني زبر الحديد - 18-96#Teks ayat|Al-Kahf 18:96]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara ia
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 18:96:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A96%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]
+  - Bentuk ayat: `بَيْنِهِمْ ۖ`
+  - Makna pada ayat: antara mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]
+  - Bentuk ayat: `بَيْنَهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `بَيْنَهُمَا`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `بَيْنَنَا`
+  - Makna pada ayat: antara kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `وَبَيْنَكَ`
+  - Makna pada ayat: dan antara kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 20:94:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:103:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 20:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A3%29)
 
 ## Pertanyaan terbuka
 

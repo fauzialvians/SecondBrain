@@ -286,6 +286,21 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإن منكم إلا - 19-71#Teks ayat|Maryam 19:71]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الله لا إله - 20-8#Teks ayat|Taha 20:8]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -2442,6 +2457,111 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 22:65:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A21%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإن منكم إلا - 19-71#Teks ayat|Maryam 19:71]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 19:93:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الله لا إله - 20-8#Teks ayat|Taha 20:8]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:103:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:104:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:108:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A108%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:109:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 20:116:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A7%29)
 
 ## Pertanyaan terbuka
 

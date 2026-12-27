@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +174,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]
+  - Bentuk ayat: `فَاعْبُدُوهُ ۚ`
+  - Makna pada ayat: maka sembahlah Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A36%3A5%29)
 
 ## Pertanyaan terbuka
 

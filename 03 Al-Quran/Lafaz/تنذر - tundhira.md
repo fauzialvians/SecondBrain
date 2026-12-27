@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 28:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]
+  - Bentuk ayat: `وَتُنذِرَ`
+  - Makna pada ayat: dan kamu memberi peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 19:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A97%3A7%29)
 
 ## Pertanyaan terbuka
 

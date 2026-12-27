@@ -14,6 +14,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +120,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 21:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]
+  - Bentuk ayat: `وَلَدٍ ۖ`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 19:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]
+  - Bentuk ayat: `وَوَلَدًا`
+  - Makna pada ayat: dan anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A91%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A92%3A6%29)
 
 ## Pertanyaan terbuka
 

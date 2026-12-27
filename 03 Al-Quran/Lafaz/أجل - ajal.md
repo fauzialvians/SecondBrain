@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما تسبق من - 23-43#Teks ayat|Al-Mu'minun 23:43]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]
+  - Bentuk ayat: `وَأَجَلٌ`
+  - Makna pada ayat: dan ajal/waktu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 20:129:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A129%3A8%29)
 
 ## Pertanyaan terbuka
 

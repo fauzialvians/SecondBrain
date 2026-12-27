@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 24:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `لَّهُمَا`
+  - Makna pada ayat: bagi keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]
+  - Bentuk ayat: `لَهُمَا`
+  - Makna pada ayat: bagi keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:121:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A4%29)
 
 ## Pertanyaan terbuka
 

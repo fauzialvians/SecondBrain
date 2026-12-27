@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +241,22 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
   - Sumber: [QAC 21:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يوم نحشر المتقين - 19-85#Teks ayat|Maryam 19:85]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 19:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 19:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A97%3A6%29)
 
 ## Pertanyaan terbuka
 

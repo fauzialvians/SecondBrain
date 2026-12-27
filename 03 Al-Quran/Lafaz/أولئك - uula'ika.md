@@ -83,6 +83,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -717,6 +721,36 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
   - Sumber: [QAC 22:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 19:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 19:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 20:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A75%3A7%29)
 
 ## Pertanyaan terbuka
 

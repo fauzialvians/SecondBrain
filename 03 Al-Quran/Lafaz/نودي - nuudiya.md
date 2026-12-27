@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءها نودي - 27-8#Teks ayat|An-Naml 27:8]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form III) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 27:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]
+  - Bentuk ayat: `نُودِيَ`
+  - Makna pada ayat: dia dipanggil
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 20:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A11%3A3%29)
 
 ## Pertanyaan terbuka
 

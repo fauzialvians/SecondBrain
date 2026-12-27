@@ -97,6 +97,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -907,6 +915,70 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 22:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 19:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إني عبد - 19-30#Teks ayat|Maryam 19:30]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 19:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-41#Teks ayat|Maryam 19:41]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-56#Teks ayat|Maryam 19:56]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 19:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]
+  - Bentuk ayat: `كِتَابٍ ۖ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 20:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A6%29)
 
 ## Pertanyaan terbuka
 

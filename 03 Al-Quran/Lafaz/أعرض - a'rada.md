@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/بشيرا ونذيرا فأعرض - 41-4#Teks ayat|Fussilat 41:4]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 32:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/من أعرض عنه - 20-100#Teks ayat|Taha 20:100]]
+  - Bentuk ayat: `أَعْرَضَ`
+  - Makna pada ayat: berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]
+  - Bentuk ayat: `أَعْرَضَ`
+  - Makna pada ayat: ia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 20:124:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A2%29)
 
 ## Pertanyaan terbuka
 

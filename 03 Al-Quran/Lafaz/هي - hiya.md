@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -357,6 +359,20 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل`
   - Sumber: [QAC 22:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هي عصاي - 20-18#Teks ayat|Taha 20:18]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/ini
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/tongkat
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 20:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A20%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -94,6 +94,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -787,6 +788,13 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 21:97:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A97%3A17%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/silahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 20:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ولسوف يعطيك ربك - 93-5#Teks ayat|Ad-Duhaa 93:5]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A19%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]
+  - Bentuk ayat: `لِتَرْضَىٰ`
+  - Makna pada ayat: agar Engkau rida
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 20:84:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A84%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `تَرْضَىٰ`
+  - Makna pada ayat: kamu rela/senang
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:130:20](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A20%29)
 
 ## Pertanyaan terbuka
 

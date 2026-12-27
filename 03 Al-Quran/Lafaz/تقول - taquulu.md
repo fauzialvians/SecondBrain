@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berkata"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 33:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `تَقُولَ`
+  - Makna pada ayat: kamu berkata
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 20:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `تَقُولَ`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 20:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A8%29)
 
 ## Pertanyaan terbuka
 

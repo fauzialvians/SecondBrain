@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليهما في - 37-119#Teks ayat|As-Saffat 37:119]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-129#Teks ayat|As-Saffat 37:129]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]
+  - Bentuk ayat: `۞ وَتَرَكْنَا`
+  - Makna pada ayat: dan Kami tinggalkan/biarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A1%29)
 
 ## Pertanyaan terbuka
 

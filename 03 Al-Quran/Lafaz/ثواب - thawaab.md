@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pahala"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 28:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]
+  - Bentuk ayat: `ثَوَابًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A76%3A11%29)
 
 ## Pertanyaan terbuka
 

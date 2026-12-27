@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال لقد كنتم - 21-54#Teks ayat|Al-Anbiya 21:54]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 22:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 19:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A10%29)
 
 ## Pertanyaan terbuka
 

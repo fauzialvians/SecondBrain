@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sendirian"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 21:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]
+  - Bentuk ayat: `فَرْدًا`
+  - Makna pada ayat: seorang diri
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]
+  - Bentuk ayat: `فَرْدًا`
+  - Makna pada ayat: seorang diri
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:95:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A5%29)
 
 ## Pertanyaan terbuka
 

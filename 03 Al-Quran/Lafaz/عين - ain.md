@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فرددناه إلى أمه - 28-13#Teks ayat|Al-Qasas 28:13]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +117,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun → Eye ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 28:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `عَيْنٍ`
+  - Makna pada ayat: mata (air)
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]
+  - Bentuk ayat: `عَيْنًا ۖ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – accusative feminine indefinite noun → Eye ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun → Eye ; اسم منصوب`
+  - Sumber: [QAC 19:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `عَيْنِي`
+  - Makna pada ayat: pengawasan-Ku
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:39:22](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A22%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `عَيْنُهَا`
+  - Makna pada ayat: matanya
+  - Fungsi gramatikal: N – nominative feminine noun → Eye ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun → Eye ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A15%29)
 
 ## Pertanyaan terbuka
 

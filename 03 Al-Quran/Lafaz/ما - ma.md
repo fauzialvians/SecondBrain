@@ -458,6 +458,41 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -4546,6 +4581,332 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 22:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 18:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 18:82:31](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A31%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/segala apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A91%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 18:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A95%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:106:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A106%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/saja
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/sesuatu
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 19:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 19:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 19:64:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A10%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 19:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 19:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:79:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A79%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/له ما في - 20-6#Teks ayat|Taha 20:6]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]
+  - Bentuk ayat: `لِمَا`
+  - Makna pada ayat: terhadap apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/sesuatu
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka bagaimanakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 20:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:73:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما خطبك - 20-95#Teks ayat|Taha 20:95]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 20:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A95%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/umat
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 20:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:110:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 20:110:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:130:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:131:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 20:133:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A10%29)
 
 ## Pertanyaan terbuka
 

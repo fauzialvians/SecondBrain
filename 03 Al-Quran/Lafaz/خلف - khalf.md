@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +134,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `خَلْفَنَا`
+  - Makna pada ayat: dibelakang kami
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يعلم ما بين - 20-110#Teks ayat|Taha 20:110]]
+  - Bentuk ayat: `خَلْفَهُمْ`
+  - Makna pada ayat: belakang mereka
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A110%3A6%29)
 
 ## Pertanyaan terbuka
 

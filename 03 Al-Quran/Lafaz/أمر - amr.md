@@ -67,6 +67,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتقطعوا أمرهم بينهم - 21-93#Teks ayat|Al-Anbiya 21:93]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ويسر لي أمري - 20-26#Teks ayat|Taha 20:26]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأشركه في أمري - 20-32#Teks ayat|Taha 20:32]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -632,6 +643,101 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 22:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `أَمْرِي ۚ`
+  - Makna pada ayat: urusanku/kemauanku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:82:28](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A28%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]
+  - Bentuk ayat: `أَمْرِنَا`
+  - Makna pada ayat: perintah-perintah kami
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A88%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]
+  - Bentuk ayat: `أَمْرًا`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A14%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]
+  - Bentuk ayat: `أَمْرًا`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `الْأَمْرُ`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 19:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وما نتنزل إلا - 19-64#Teks ayat|Maryam 19:64]]
+  - Bentuk ayat: `بِأَمْرِ`
+  - Makna pada ayat: dengan perintah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 19:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A64%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ويسر لي أمري - 20-26#Teks ayat|Taha 20:26]]
+  - Bentuk ayat: `أَمْرِي`
+  - Makna pada ayat: urusanku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأشركه في أمري - 20-32#Teks ayat|Taha 20:32]]
+  - Bentuk ayat: `أَمْرِي`
+  - Makna pada ayat: urusanku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]
+  - Bentuk ayat: `أَمْرَهُم`
+  - Makna pada ayat: urusan mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]
+  - Bentuk ayat: `أَمْرِي`
+  - Makna pada ayat: perintahku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A16%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]
+  - Bentuk ayat: `أَمْرِي`
+  - Makna pada ayat: perintahku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A93%3A4%29)
 
 ## Pertanyaan terbuka
 

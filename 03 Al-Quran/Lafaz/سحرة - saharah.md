@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما جاء السحرة - 26-41#Teks ayat|Ash-Shu'ara 26:41]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقي السحرة ساجدين - 26-46#Teks ayat|Ash-Shu'ara 26:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 26:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]
+  - Bentuk ayat: `السَّحَرَةُ`
+  - Makna pada ayat: tukang sihir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 20:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A70%3A2%29)
 
 ## Pertanyaan terbuka
 

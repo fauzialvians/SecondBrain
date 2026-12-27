@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من رب - 23-86#Teks ayat|Al-Mu'minun 23:86]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +197,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
   - Sumber: [QAC 21:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: 'Arsy`
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 20:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءتهم آياتنا - 27-13#Teks ayat|An-Naml 27:13]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +157,58 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 21:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]
+  - Bentuk ayat: `بِسِحْرِكَ`
+  - Makna pada ayat: dengan sihirmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]
+  - Bentuk ayat: `بِسِحْرٍ`
+  - Makna pada ayat: dengan sihir
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 20:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]
+  - Bentuk ayat: `بِسِحْرِهِمَا`
+  - Makna pada ayat: dengan sihirnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]
+  - Bentuk ayat: `سِحْرِهِمْ`
+  - Makna pada ayat: sihir mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `السِّحْرَ ۖ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 20:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A12%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]
+  - Bentuk ayat: `السِّحْرِ ۗ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

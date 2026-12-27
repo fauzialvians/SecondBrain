@@ -69,6 +69,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فلما أحسوا بأسنا - 21-12#Teks ayat|Al-Anbiya 21:12]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -615,6 +617,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 21:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 19:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 20:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A11%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -109,6 +109,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -1085,6 +1090,45 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 22:78:26](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A26%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]
+  - Bentuk ayat: `رَسُولُ`
+  - Makna pada ayat: utusan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 19:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]
+  - Bentuk ayat: `رَسُولًا`
+  - Makna pada ayat: seorang rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]
+  - Bentuk ayat: `رَسُولًا`
+  - Makna pada ayat: seorang rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A54%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]
+  - Bentuk ayat: `الرَّسُولِ`
+  - Makna pada ayat: rasul
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]
+  - Bentuk ayat: `رَسُولًا`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 20:134:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A12%29)
 
 ## Pertanyaan terbuka
 

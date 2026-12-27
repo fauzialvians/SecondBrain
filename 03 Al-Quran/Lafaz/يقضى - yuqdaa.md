@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diputuskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 35:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `يُقْضَىٰ`
+  - Makna pada ayat: diselesaikan/disempurnakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 20:114:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -42,6 +42,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/تلك الجنة التي - 19-63#Teks ayat|Maryam 19:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -341,6 +343,20 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 22:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A21%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/تلك الجنة التي - 19-63#Teks ayat|Maryam 19:63]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 19:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A63%3A3%29)
 
 ## Pertanyaan terbuka
 

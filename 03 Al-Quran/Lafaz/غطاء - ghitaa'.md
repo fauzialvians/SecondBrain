@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tabir"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 50:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]
+  - Bentuk ayat: `غِطَاءٍ`
+  - Makna pada ayat: tertutup
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A5%29)
 
 ## Pertanyaan terbuka
 

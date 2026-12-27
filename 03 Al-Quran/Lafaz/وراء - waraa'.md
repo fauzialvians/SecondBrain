@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين ينادونك - 49-4#Teks ayat|Al-Hujurat 49:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ابتغى وراء - 23-7#Teks ayat|Al-Mu'minun 23:7]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,7 +103,27 @@ cssclasses:
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 23:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A7%3A3%29)
 
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `وَرَاءَهُم`
+  - Makna pada ayat: dibelakang mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `وَرَائِي`
+  - Makna pada ayat: belakangku/sepeninggalku
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A5%29)
+
 ## Pertanyaan terbuka
+
+- Gloss Quran.com untuk `وَرَاءَهُم` (18:79:12) adalah “dibelakang mereka”, sedangkan terjemahan Kemenag memakai “di hadapan mereka”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

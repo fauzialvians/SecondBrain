@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +207,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; FUT – future particle ; الفاء استئنافية ; اللام لام التوكيد ; حرف استقبال`
   - Sumber: [QAC 26:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 18:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka akan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 19:59:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A59%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]
+  - Bentuk ayat: `لَسَوْفَ`
+  - Makna pada ayat: sungguh akan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; FUT – future particle ; اللام لام التوكيد ; حرف استقبال
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; FUT – future particle ; اللام لام التوكيد ; حرف استقبال`
+  - Sumber: [QAC 19:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A6%29)
 
 ## Pertanyaan terbuka
 

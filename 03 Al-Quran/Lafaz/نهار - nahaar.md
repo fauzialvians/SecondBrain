@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-61#Teks ayat|Al-Hajj 22:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -343,6 +344,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 22:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:130:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A18%29)
 
 ## Pertanyaan terbuka
 

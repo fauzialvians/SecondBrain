@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا إنه تذكرة - 74-54#Teks ayat|Al-Muddaththir 74:54]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 56:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]
+  - Bentuk ayat: `تَذْكِرَةً`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 20:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A3%3A2%29)
 
 ## Pertanyaan terbuka
 

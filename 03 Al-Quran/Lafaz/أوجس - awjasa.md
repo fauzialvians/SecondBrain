@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "merasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat|Adh-Dhariyat 51:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 51:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]
+  - Bentuk ayat: `فَأَوْجَسَ`
+  - Makna pada ayat: maka merasa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A67%3A1%29)
 
 ## Pertanyaan terbuka
 

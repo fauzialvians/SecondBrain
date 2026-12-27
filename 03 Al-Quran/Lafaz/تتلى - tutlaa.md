@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قد كانت آياتي - 23-66#Teks ayat|Al-Mu'minun 23:66]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ألم تكن آياتي - 23-105#Teks ayat|Al-Mu'minun 23:105]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +122,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 22:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `تُتْلَىٰ`
+  - Makna pada ayat: dibacakan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 19:58:23](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A23%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `تُتْلَىٰ`
+  - Makna pada ayat: dibacakan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 19:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A2%29)
 
 ## Pertanyaan terbuka
 

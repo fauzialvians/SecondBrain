@@ -7,6 +7,7 @@ meaning: "kami adalah/menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
   - Sumber: [QAC 26:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]
+  - Bentuk ayat: `نَّكُونَ`
+  - Makna pada ayat: kami adalah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 20:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A8%29)
 
 ## Pertanyaan terbuka
 

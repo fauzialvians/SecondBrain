@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -241,6 +242,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 22:5:56](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A56%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/لا ترى فيها - 20-107#Teks ayat|Taha 20:107]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu lihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 20:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A107%3A2%29)
 
 ## Pertanyaan terbuka
 

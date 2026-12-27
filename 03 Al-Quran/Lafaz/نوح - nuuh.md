@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إذ قال لهم - 26-106#Teks ayat|Ash-Shu'ara 26:106]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لئن لم - 26-116#Teks ayat|Ash-Shu'ara 26:116]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 22:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 19:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A14%29)
 
 ## Pertanyaan terbuka
 

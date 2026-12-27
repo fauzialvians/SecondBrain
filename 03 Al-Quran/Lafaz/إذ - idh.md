@@ -93,6 +93,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -776,6 +786,77 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 22:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ نادى ربه - 19-3#Teks ayat|Maryam 19:3]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-16#Teks ayat|Maryam 19:16]]
+  - Bentuk ayat: `إِذِ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 19:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 20:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 20:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 20:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 20:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 20:104:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 20:116:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A1%29)
 
 ## Pertanyaan terbuka
 

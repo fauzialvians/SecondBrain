@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أفمن كان مؤمنا - 32-18#Teks ayat|As-Sajdah 32:18]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 21:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A94%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]
+  - Bentuk ayat: `مُؤْمِنًا`
+  - Makna pada ayat: keadaan beriman
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 20:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]
+  - Bentuk ayat: `مُؤْمِنٌ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 20:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dengarkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/واستمع يوم يناد - 50-41#Teks ayat|Qaf 50:41]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 50:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]
+  - Bentuk ayat: `فَاسْتَمِعْ`
+  - Makna pada ayat: maka dengarkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 20:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A13%3A3%29)
 
 ## Pertanyaan terbuka
 

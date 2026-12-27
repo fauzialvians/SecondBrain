@@ -7,6 +7,7 @@ meaning: "Dia menghitung"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لقد أحصاهم وعدهم - 19-94#Teks ayat|Maryam 19:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 58:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لقد أحصاهم وعدهم - 19-94#Teks ayat|Maryam 19:94]]
+  - Bentuk ayat: `أَحْصَاهُمْ`
+  - Makna pada ayat: Dia telah menentukan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A94%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنهم عن السمع - 26-212#Teks ayat|Ash-Shu'ara 26:212]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 23:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A78%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]
+  - Bentuk ayat: `سَمْعًا`
+  - Makna pada ayat: mendengar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A101%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40#Teks ayat|Adh-Dhariyat 51:40]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأخذناه وجنوده فنبذناهم - 28-40#Teks ayat|Al-Qasas 28:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 28:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `الْيَمِّ`
+  - Makna pada ayat: laut/sungai
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]
+  - Bentuk ayat: `الْيَمُّ`
+  - Makna pada ayat: laut/sungai
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]
+  - Bentuk ayat: `الْيَمِّ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]
+  - Bentuk ayat: `الْيَمِّ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 20:97:27](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A27%29)
 
 ## Pertanyaan terbuka
 

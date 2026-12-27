@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
   - Sumber: [QAC 23:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]
+  - Bentuk ayat: `مَّلِكٌ`
+  - Makna pada ayat: seorang raja
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun → King ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun → King ; اسم مرفوع`
+  - Sumber: [QAC 18:79:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: Raja
+  - Fungsi gramatikal: N – nominative masculine singular noun → King ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
+  - Sumber: [QAC 20:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A3%29)
 
 ## Pertanyaan terbuka
 

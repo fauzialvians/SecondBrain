@@ -7,6 +7,7 @@ meaning: "Kami panggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وناديناه أن يا إبراهيم - 37-104#Teks ayat|As-Saffat 37:104]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]
+  - Bentuk ayat: `وَنَادَيْنَاهُ`
+  - Makna pada ayat: dan Kami telah memanggilnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A52%3A1%29)
 
 ## Pertanyaan terbuka
 

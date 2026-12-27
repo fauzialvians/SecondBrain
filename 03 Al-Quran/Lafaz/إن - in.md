@@ -7,6 +7,7 @@ meaning: "sesungguhnya"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
   - Sumber: [QAC 23:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 20:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A63%3A2%29)
 
 ## Pertanyaan terbuka
 

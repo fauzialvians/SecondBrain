@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +85,22 @@ cssclasses:
   - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
   - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
   - Sumber: [QAC 30:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 20:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 20:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ووهبنا له إسحاق - 21-72#Teks ayat|Al-Anbiya 21:72]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Isaac ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 21:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]
+  - Bentuk ayat: `إِسْحَاقَ`
+  - Makna pada ayat: Ishak
+  - Fungsi gramatikal: PN – accusative proper noun → Isaac ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Isaac ; اسم علم منصوب`
+  - Sumber: [QAC 19:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A49%3A10%29)
 
 ## Pertanyaan terbuka
 

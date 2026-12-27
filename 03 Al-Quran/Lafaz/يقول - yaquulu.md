@@ -36,6 +36,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +304,42 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
   - Sumber: [QAC 25:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: Dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]
+  - Bentuk ayat: `وَيَقُولُ`
+  - Makna pada ayat: dan akan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 19:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: dia katakan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:79:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A79%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونرثه ما يقول - 19-80#Teks ayat|Maryam 19:80]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: ia katakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 19:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/نحن أعلم بما - 20-104#Teks ayat|Taha 20:104]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A104%3A6%29)
 
 ## Pertanyaan terbuka
 

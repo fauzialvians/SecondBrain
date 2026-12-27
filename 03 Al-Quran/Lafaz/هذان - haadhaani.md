@@ -6,6 +6,7 @@ part_of_speech: "isim isyarat (QAC POS DEM)"
 meaning: "dua ini"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine dual demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine dual demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 22:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]
+  - Bentuk ayat: `هَٰذَانِ`
+  - Makna pada ayat: dua orang ini
+  - Fungsi gramatikal: DEM – masculine dual demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine dual demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 20:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A63%3A3%29)
 
 ## Pertanyaan terbuka
 

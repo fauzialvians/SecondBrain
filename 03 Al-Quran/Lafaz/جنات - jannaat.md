@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -382,6 +385,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:56:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A56%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 18:107:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A107%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural noun → Garden of Eden ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun → Garden of Eden ; اسم منصوب`
+  - Sumber: [QAC 19:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/جنات عدن تجري - 20-76#Teks ayat|Taha 20:76]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
+  - Sumber: [QAC 20:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A76%3A1%29)
 
 ## Pertanyaan terbuka
 

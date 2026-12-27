@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +63,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]
+  - Bentuk ayat: `عَهْدًا`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]
+  - Bentuk ayat: `عَهْدًا`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `الْعَهْدُ`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:86:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A16%29)
 
 ## Pertanyaan terbuka
 

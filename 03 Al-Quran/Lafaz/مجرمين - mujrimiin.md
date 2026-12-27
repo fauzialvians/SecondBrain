@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكذلك جعلنا لكل - 25-31#Teks ayat|Al-Furqan 25:31]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذلك سلكناه في - 26-200#Teks ayat|Ash-Shu'ara 26:200]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ونسوق المجرمين إلى - 19-86#Teks ayat|Maryam 19:86]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +183,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 26:200:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A200%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ونسوق المجرمين إلى - 19-86#Teks ayat|Maryam 19:86]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 19:86:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A86%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يوم ينفخ في - 20-102#Teks ayat|Taha 20:102]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 20:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A102%3A6%29)
 
 ## Pertanyaan terbuka
 

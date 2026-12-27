@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -409,6 +410,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 22:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni (mempunyai)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 20:135:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A7%29)
 
 ## Pertanyaan terbuka
 

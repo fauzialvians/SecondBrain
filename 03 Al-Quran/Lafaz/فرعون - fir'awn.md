@@ -44,6 +44,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إلى فرعون وملئه - 23-46#Teks ayat|Al-Mu'minun 23:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهب إلى فرعون - 20-24#Teks ayat|Taha 20:24]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/اذهبا إلى فرعون - 20-43#Teks ayat|Taha 20:43]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -373,6 +378,41 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 23:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهب إلى فرعون - 20-24#Teks ayat|Taha 20:24]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 20:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/اذهبا إلى فرعون - 20-43#Teks ayat|Taha 20:43]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 20:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 20:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 20:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 20:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A79%3A2%29)
 
 ## Pertanyaan terbuka
 

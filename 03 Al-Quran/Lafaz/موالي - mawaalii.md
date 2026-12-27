@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "maula-maula"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]
+  - Bentuk ayat: `الْمَوَالِيَ`
+  - Makna pada ayat: kaum keluargaku
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 19:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +120,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `ابْنُ`
+  - Makna pada ayat: putera
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 19:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `يَا ابْنَ أُمَّ`
+  - Makna pada ayat: wahai putra ibuku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A2%29)
 
 ## Pertanyaan terbuka
 

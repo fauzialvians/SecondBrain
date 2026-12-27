@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +138,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan ia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 20:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]
+  - Bentuk ayat: `فَتَوَلَّىٰ`
+  - Makna pada ayat: maka berpaling meninggalkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 20:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A1%29)
 
 ## Pertanyaan terbuka
 

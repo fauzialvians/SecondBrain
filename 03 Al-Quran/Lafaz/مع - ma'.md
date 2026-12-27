@@ -66,6 +66,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال لا تخافا - 20-46#Teks ayat|Taha 20:46]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -604,6 +608,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:84:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]
+  - Bentuk ayat: `مَعِيَ`
+  - Makna pada ayat: bersamaku
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 19:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال لا تخافا - 20-46#Teks ayat|Taha 20:46]]
+  - Bentuk ayat: `مَعَكُمَا`
+  - Makna pada ayat: beserta kamu berdua
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person dual possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person dual possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]
+  - Bentuk ayat: `مَعَنَا`
+  - Makna pada ayat: beserta kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A7%29)
 
 ## Pertanyaan terbuka
 

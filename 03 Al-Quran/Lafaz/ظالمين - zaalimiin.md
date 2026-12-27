@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -395,6 +396,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 22:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 19:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A72%3A6%29)
 
 ## Pertanyaan terbuka
 

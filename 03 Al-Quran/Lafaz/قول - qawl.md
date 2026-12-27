@@ -51,6 +51,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنه يعلم الجهر - 21-110#Teks ayat|Al-Anbiya 21:110]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يفقهوا قولي - 20-28#Teks ayat|Taha 20:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/أفلا يرون ألا - 20-89#Teks ayat|Taha 20:89]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -457,6 +465,71 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 22:30:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A23%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-93#Teks ayat|Al-Kahf 18:93]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan/pembicaraan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 18:93:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A93%3A13%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]
+  - Bentuk ayat: `قَوْلَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 19:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وإن تجهر بالقول - 20-7#Teks ayat|Taha 20:7]]
+  - Bentuk ayat: `بِالْقَوْلِ`
+  - Makna pada ayat: dengan perkataan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 20:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يفقهوا قولي - 20-28#Teks ayat|Taha 20:28]]
+  - Bentuk ayat: `قَوْلِي`
+  - Makna pada ayat: perkataanku
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 20:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/أفلا يرون ألا - 20-89#Teks ayat|Taha 20:89]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan/jawaban
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 20:89:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A89%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]
+  - Bentuk ayat: `قَوْلِي`
+  - Makna pada ayat: perkataanku
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:94:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A18%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 20:109:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A12%29)
 
 ## Pertanyaan terbuka
 

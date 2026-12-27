@@ -59,6 +59,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال ألقها يا موسى - 20-19#Teks ayat|Taha 20:19]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال قد أوتيت - 20-36#Teks ayat|Taha 20:36]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فمن ربكما - 20-49#Teks ayat|Taha 20:49]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -481,6 +499,142 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 22:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-51#Teks ayat|Maryam 19:51]]
+  - Bentuk ayat: `مُوسَىٰ ۚ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 19:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 20:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فلما أتاها نودي - 20-11#Teks ayat|Taha 20:11]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال ألقها يا موسى - 20-19#Teks ayat|Taha 20:19]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال قد أوتيت - 20-36#Teks ayat|Taha 20:36]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:40:34](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A34%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فمن ربكما - 20-49#Teks ayat|Taha 20:49]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 20:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأوجس في نفسه - 20-67#Teks ayat|Taha 20:67]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 20:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]
+  - Bentuk ayat: `وَمُوسَىٰ`
+  - Makna pada ayat: dan Musa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 20:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 20:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وما أعجلك عن - 20-83#Teks ayat|Taha 20:83]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 20:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 20:86:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 20:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 20:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A91%3A9%29)
 
 ## Pertanyaan terbuka
 

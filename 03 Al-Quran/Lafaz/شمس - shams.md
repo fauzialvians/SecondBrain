@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +205,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]
+  - Bentuk ayat: `الشَّمْسِ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – genitive feminine noun → Sun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
+  - Sumber: [QAC 18:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]
+  - Bentuk ayat: `الشَّمْسِ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – genitive feminine noun → Sun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
+  - Sumber: [QAC 18:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A90%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]
+  - Bentuk ayat: `الشَّمْسِ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – genitive feminine noun → Sun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
+  - Sumber: [QAC 20:130:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A10%29)
 
 ## Pertanyaan terbuka
 

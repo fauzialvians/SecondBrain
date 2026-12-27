@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
   - Sumber: [QAC 25:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: kiranya dulu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 19:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A23%3A7%29)
 
 ## Pertanyaan terbuka
 

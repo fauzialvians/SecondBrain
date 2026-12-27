@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فلله الآخرة والأولى - 53-25#Teks ayat|An-Najm 53:25]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه أهلك عادا - 53-50#Teks ayat|An-Najm 53:50]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +158,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 53:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: pertama/semula
+  - Fungsi gramatikal: ADJ – accusative feminine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: dahulu
+  - Fungsi gramatikal: ADJ – genitive feminine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
+  - Sumber: [QAC 20:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: pertama/dahulu
+  - Fungsi gramatikal: ADJ – genitive feminine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
+  - Sumber: [QAC 20:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A13%29)
 
 ## Pertanyaan terbuka
 

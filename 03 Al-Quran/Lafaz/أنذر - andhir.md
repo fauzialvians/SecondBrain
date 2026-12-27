@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/قم فأنذر - 74-2#Teks ayat|Al-Muddaththir 74:2]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنذر عشيرتك الأقربين - 26-214#Teks ayat|Ash-Shu'ara 26:214]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 26:214:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A214%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]
+  - Bentuk ayat: `وَأَنذِرْهُمْ`
+  - Makna pada ayat: dan berilah mereka peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وألق عصاك فلما - 27-10#Teks ayat|An-Naml 27:10]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قلنا لا تخف - 20-68#Teks ayat|Taha 20:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 27:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]
+  - Bentuk ayat: `تَخَفْ ۖ`
+  - Makna pada ayat: kamu takut
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 20:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قلنا لا تخف - 20-68#Teks ayat|Taha 20:68]]
+  - Bentuk ayat: `تَخَفْ`
+  - Makna pada ayat: kamu takut
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 20:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A68%3A3%29)
 
 ## Pertanyaan terbuka
 

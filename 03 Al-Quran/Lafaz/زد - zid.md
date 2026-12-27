@@ -7,6 +7,7 @@ meaning: "lebih"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/أو زد عليه - 73-4#Teks ayat|Al-Muzzammil 73:4]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `زِدْنِي`
+  - Makna pada ayat: tambahkanlah kepadaku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:114:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A16%29)
 
 ## Pertanyaan terbuka
 

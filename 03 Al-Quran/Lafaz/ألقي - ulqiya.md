@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقي السحرة ساجدين - 26-46#Teks ayat|Ash-Shu'ara 26:46]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت يا أيها الملأ - 27-29#Teks ayat|An-Naml 27:29]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 27:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]
+  - Bentuk ayat: `فَأُلْقِيَ`
+  - Makna pada ayat: maka terlempar/tersungkur
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الفاء استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 20:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A70%3A1%29)
 
 ## Pertanyaan terbuka
 

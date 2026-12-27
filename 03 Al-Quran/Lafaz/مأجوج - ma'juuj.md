@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Ma'juj"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Gog and Magog ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 21:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]
+  - Bentuk ayat: `وَمَأْجُوجَ`
+  - Makna pada ayat: dan Ma'juj
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Gog and Magog ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Gog and Magog ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 18:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A6%29)
 
 ## Pertanyaan terbuka
 

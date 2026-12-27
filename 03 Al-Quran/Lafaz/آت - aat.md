@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 29:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إن كل من - 19-93#Teks ayat|Maryam 19:93]]
+  - Bentuk ayat: `آتِي`
+  - Makna pada ayat: dia datang
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 19:93:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A93%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وكلهم آتيه يوم - 19-95#Teks ayat|Maryam 19:95]]
+  - Bentuk ayat: `آتِيهِ`
+  - Makna pada ayat: datang kepadaNya
+  - Fungsi gramatikal: N – nominative active participle ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative active participle ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A95%3A2%29)
 
 ## Pertanyaan terbuka
 

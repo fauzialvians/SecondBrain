@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang berdosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 70:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إنه من يأت - 20-74#Teks ayat|Taha 20:74]]
+  - Bentuk ayat: `مُجْرِمًا`
+  - Makna pada ayat: keadaan berdosa
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 20:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A74%3A5%29)
 
 ## Pertanyaan terbuka
 

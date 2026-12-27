@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإني مرسلة إليهم - 27-35#Teks ayat|An-Naml 27:35]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 27:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 19:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 20:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A3%29)
 
 ## Pertanyaan terbuka
 

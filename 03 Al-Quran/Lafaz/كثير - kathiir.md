@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لا تدعوا اليوم - 25-14#Teks ayat|Al-Furqan 25:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/كي نسبحك كثيرا - 20-33#Teks ayat|Taha 20:33]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ونذكرك كثيرا - 20-34#Teks ayat|Taha 20:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -252,6 +254,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 22:40:27](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A27%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/كي نسبحك كثيرا - 20-33#Teks ayat|Taha 20:33]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ونذكرك كثيرا - 20-34#Teks ayat|Taha 20:34]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 20:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A34%3A2%29)
 
 ## Pertanyaan terbuka
 

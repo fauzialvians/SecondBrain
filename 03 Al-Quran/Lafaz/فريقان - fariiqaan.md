@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 27:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]
+  - Bentuk ayat: `الْفَرِيقَيْنِ`
+  - Makna pada ayat: dua golongan
+  - Fungsi gramatikal: N – genitive masculine dual noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
+  - Sumber: [QAC 19:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A73%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-61#Teks ayat|Al-Ankabut 29:61]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-89#Teks ayat|Al-Mu'minun 23:89]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +148,20 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
   - Sumber: [QAC 23:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimanakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 19:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 19:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

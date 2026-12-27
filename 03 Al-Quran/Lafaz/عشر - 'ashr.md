@@ -7,6 +7,7 @@ meaning: "sepuluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وليال عشر - 89-2#Teks ayat|Al-Fajr 89:2]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 28:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/يتخافتون بينهم إن - 20-103#Teks ayat|Taha 20:103]]
+  - Bentuk ayat: `عَشْرًا`
+  - Makna pada ayat: sepuluh
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 20:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A103%3A6%29)
 
 ## Pertanyaan terbuka
 

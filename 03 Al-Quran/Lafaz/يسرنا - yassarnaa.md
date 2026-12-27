@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-32#Teks ayat|Al-Qamar 54:32]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فإنما يسرناه بلسانك - 44-58#Teks ayat|Ad-Dukhan 44:58]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]
+  - Bentuk ayat: `يَسَّرْنَاهُ`
+  - Makna pada ayat: Kami memudahkannya
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 19:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A97%3A2%29)
 
 ## Pertanyaan terbuka
 

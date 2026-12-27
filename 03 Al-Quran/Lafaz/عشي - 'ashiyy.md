@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 30:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]
+  - Bentuk ayat: `وَعَشِيًّا`
+  - Makna pada ayat: dan petang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `وَعَشِيًّا`
+  - Makna pada ayat: dan petang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 19:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A11%29)
 
 ## Pertanyaan terbuka
 

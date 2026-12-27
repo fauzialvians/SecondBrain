@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +237,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 21:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وسلام عليه يوم - 19-15#Teks ayat|Maryam 19:15]]
+  - Bentuk ayat: `وَسَلَامٌ`
+  - Makna pada ayat: dan sejahtera
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 19:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/والسلام علي يوم - 19-33#Teks ayat|Maryam 19:33]]
+  - Bentuk ayat: `وَالسَّلَامُ`
+  - Makna pada ayat: dan kesejahteraan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 19:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: semoga keselamatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 19:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]
+  - Bentuk ayat: `سَلَامًا ۖ`
+  - Makna pada ayat: selamat/sejahtera
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 19:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]
+  - Bentuk ayat: `وَالسَّلَامُ`
+  - Makna pada ayat: dan keselamatan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `ال` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 20:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil mudhari orang ketiga tunggal maskulin"
 meaning: "dia melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/كلا إن الإنسان - 96-6#Teks ayat|Al-‘Alaq 96:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قالا ربنا إننا - 20-45#Teks ayat|Taha 20:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `لَ` (lam penegasan)
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb اللام لام التوكيد; فعل مضارع`
   - Sumber: [QAC 96:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قالا ربنا إننا - 20-45#Teks ayat|Taha 20:45]]
+  - Bentuk ayat: `يَطْغَىٰ`
+  - Makna pada ayat: lebih melewati batas
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 20:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A45%3A10%29)
 
 ## Pertanyaan terbuka
 

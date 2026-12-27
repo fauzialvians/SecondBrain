@@ -7,6 +7,8 @@ meaning: "siapa"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/سلهم أيهم بذلك - 68-40#Teks ayat|Al-Qalam 68:40]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 2nd person masculine plural object pronoun ; اسم استفهام مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/ثم لننزعن من - 19-69#Teks ayat|Maryam 19:69]]
+  - Bentuk ayat: `أَيُّهُمْ`
+  - Makna pada ayat: siapa diantara mereka
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 19:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `أَيُّنَا`
+  - Makna pada ayat: siapa diantara kita
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 1st person plural object pronoun ; اسم استفهام مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 1st person plural object pronoun ; اسم استفهام مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:71:23](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
   - Sumber: [QAC 22:67:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A67%3A17%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]
+  - Bentuk ayat: `مُّسْتَقِيمٌ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
+  - Sumber: [QAC 19:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A36%3A8%29)
 
 ## Pertanyaan terbuka
 

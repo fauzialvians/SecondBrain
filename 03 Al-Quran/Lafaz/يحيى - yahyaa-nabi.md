@@ -6,6 +6,8 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Yahya"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,21 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Yahya ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Yahya ; اسم علم مرفوع`
   - Sumber: [QAC 21:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A5%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]
+  - Bentuk ayat: `يَحْيَىٰ`
+  - Makna pada ayat: Yahya
+  - Fungsi gramatikal: PN – nominative proper noun → Yahya ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Yahya ; اسم علم مرفوع`
+  - Sumber: [QAC 19:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]
+  - Bentuk ayat: `يَا يَحْيَىٰ`
+  - Makna pada ayat: Hai Yahya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative proper noun → Yahya ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Yahya ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 19:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

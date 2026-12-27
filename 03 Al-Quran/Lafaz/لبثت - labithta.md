@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال ألم نربك - 26-18#Teks ayat|Ash-Shu'ara 26:18]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]
+  - Bentuk ayat: `فَلَبِثْتَ`
+  - Makna pada ayat: maka kamu tinggal
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 20:40:25](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A25%29)
 
 ## Pertanyaan terbuka
 

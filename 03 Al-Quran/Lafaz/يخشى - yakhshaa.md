@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وهو يخشى - 80-9#Teks ayat|'Abasa 80:9]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/سيذكر من يخشى - 87-10#Teks ayat|Al-A'la 87:10]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 35:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/إلا تذكرة لمن - 20-3#Teks ayat|Taha 20:3]]
+  - Bentuk ayat: `يَخْشَىٰ`
+  - Makna pada ayat: ia takut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]
+  - Bentuk ayat: `يَخْشَىٰ`
+  - Makna pada ayat: dia takut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 20:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A44%3A8%29)
 
 ## Pertanyaan terbuka
 

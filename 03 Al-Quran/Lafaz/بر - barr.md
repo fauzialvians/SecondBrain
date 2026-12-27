@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Yang Melimpahkan Kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/إنا كنا من - 52-28#Teks ayat|At-Tur 52:28]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,24 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 52:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]
+  - Bentuk ayat: `وَبَرًّا`
+  - Makna pada ayat: dan seorang yang berbakti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]
+  - Bentuk ayat: `وَبَرًّا`
+  - Makna pada ayat: dan berbakti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 19:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A32%3A1%29)
 
 ## Pertanyaan terbuka
 

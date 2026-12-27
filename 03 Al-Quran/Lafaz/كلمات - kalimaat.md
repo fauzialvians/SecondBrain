@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 31:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]
+  - Bentuk ayat: `لِّكَلِمَاتِ`
+  - Makna pada ayat: untuk kalimat-kalimat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 18:109:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A109%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]
+  - Bentuk ayat: `كَلِمَاتُ`
+  - Makna pada ayat: beberapa kalimat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 18:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A109%3A13%29)
 
 ## Pertanyaan terbuka
 

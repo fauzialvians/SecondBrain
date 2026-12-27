@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "pecah/terbelah"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/تكاد السماوات يتفطرن - 19-90#Teks ayat|Maryam 19:90]]
+  - Bentuk ayat: `يَتَفَطَّرْنَ`
+  - Makna pada ayat: pecah
+  - Fungsi gramatikal: V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 19:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A90%3A3%29)
 
 ## Pertanyaan terbuka
 

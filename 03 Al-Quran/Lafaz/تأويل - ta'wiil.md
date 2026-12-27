@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "تَأْوِيل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "takwil/maksud kejadian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَأْوِيل — ta'wiil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَأْوِيل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** takwil/maksud kejadian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَأْوِيل  
+**Transliterasi:** ta'wiil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]
+  - Bentuk ayat: `بِتَأْوِيلِ`
+  - Makna pada ayat: ta'wil/maksud kejadian
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 18:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]
+  - Bentuk ayat: `تَأْوِيلُ`
+  - Makna pada ayat: ta'wil/maksud kejadian
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 18:82:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A82%3A30%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

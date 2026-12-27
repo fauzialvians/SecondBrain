@@ -6,6 +6,10 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tali"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فأتبع سببا - 18-85#Teks ayat|Al-Kahf 18:85]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +45,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 22:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا مكنا له - 18-84#Teks ayat|Al-Kahf 18:84]]
+  - Bentuk ayat: `سَبَبًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فأتبع سببا - 18-85#Teks ayat|Al-Kahf 18:85]]
+  - Bentuk ayat: `سَبَبًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]
+  - Bentuk ayat: `سَبَبًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A89%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]
+  - Bentuk ayat: `سَبَبًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A92%3A3%29)
 
 ## Pertanyaan terbuka
 

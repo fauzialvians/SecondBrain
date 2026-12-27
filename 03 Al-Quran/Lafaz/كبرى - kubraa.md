@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/الذي يصلى النار - 87-12#Teks ayat|Al-A'la 87:12]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/لقد رأى من - 53-18#Teks ayat|An-Najm 53:18]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم نبطش البطشة - 44-16#Teks ayat|Ad-Dukhan 44:16]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/لنريك من آياتنا - 20-23#Teks ayat|Taha 20:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative feminine adjective ; صفة منصوبة`
   - Sumber: [QAC 44:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/لنريك من آياتنا - 20-23#Teks ayat|Taha 20:23]]
+  - Bentuk ayat: `الْكُبْرَى`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive feminine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
+  - Sumber: [QAC 20:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A23%3A4%29)
 
 ## Pertanyaan terbuka
 

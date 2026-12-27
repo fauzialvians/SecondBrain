@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku memohonkan ampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular (form X) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 60:4:37](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A37%29)
+
+- [[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]
+  - Bentuk ayat: `سَأَسْتَغْفِرُ`
+  - Makna pada ayat: aku akan memohon ampunan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person singular (form X) imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person singular (form X) imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 19:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A47%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "يَذَرُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وذر|وذر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "membiarkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/020 Taha/فيذرها قاعا صفصفا - 20-106#Teks ayat|Taha 20:106]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَذَرُ — yadharu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَذَرُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وذر|وذر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** membiarkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَذَرُ  
+**Transliterasi:** yadharu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وذر|وذر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/020 Taha/فيذرها قاعا صفصفا - 20-106#Teks ayat|Taha 20:106]]
+  - Bentuk ayat: `فَيَذَرُهَا`
+  - Makna pada ayat: Maka Dia biarkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A106%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وذر|وذر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

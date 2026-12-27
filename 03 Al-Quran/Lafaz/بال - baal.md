@@ -7,6 +7,7 @@ meaning: "keadaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/سيهديهم ويصلح بالهم - 47-5#Teks ayat|Muhammad 47:5]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 47:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]
+  - Bentuk ayat: `بَالُ`
+  - Makna pada ayat: keadaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 20:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A51%3A3%29)
 
 ## Pertanyaan terbuka
 

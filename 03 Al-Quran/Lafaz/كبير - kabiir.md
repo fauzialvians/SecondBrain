@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +234,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:62:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A17%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]
+  - Bentuk ayat: `لَكَبِيرُكُمُ`
+  - Makna pada ayat: sungguh pembesar/pemimpinmu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لَ` (penanda taukid), `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 20:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A9%29)
 
 ## Pertanyaan terbuka
 

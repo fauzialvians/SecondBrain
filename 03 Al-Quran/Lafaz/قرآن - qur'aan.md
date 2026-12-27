@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-32#Teks ayat|Al-Furqan 25:32]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/طس تلك آيات - 27-1#Teks ayat|An-Naml 27:1]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإنك لتلقى القرآن - 27-6#Teks ayat|An-Naml 27:6]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/ما أنزلنا عليك - 20-2#Teks ayat|Taha 20:2]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -387,6 +390,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 27:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/ما أنزلنا عليك - 20-2#Teks ayat|Taha 20:2]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 20:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 20:113:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A113%3A3%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]
+  - Bentuk ayat: `بِالْقُرْآنِ`
+  - Makna pada ayat: dengan Al-Qur'an
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
+  - Sumber: [QAC 20:114:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A7%29)
 
 ## Pertanyaan terbuka
 

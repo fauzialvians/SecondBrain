@@ -6,6 +6,10 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mengikuti/mengejar"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا من خطف - 37-10#Teks ayat|As-Saffat 37:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فأتبع سببا - 18-85#Teks ayat|Al-Kahf 18:85]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]"
+  - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +45,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فأتبع سببا - 18-85#Teks ayat|Al-Kahf 18:85]]
+  - Bentuk ayat: `فَأَتْبَعَ`
+  - Makna pada ayat: maka dia mengikuti/menempuh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 18:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-89#Teks ayat|Al-Kahf 18:89]]
+  - Bentuk ayat: `أَتْبَعَ`
+  - Makna pada ayat: dia mengikuti/menempuh
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم أتبع سببا - 18-92#Teks ayat|Al-Kahf 18:92]]
+  - Bentuk ayat: `أَتْبَعَ`
+  - Makna pada ayat: dia mengikuti/menempuh
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 18:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]
+  - Bentuk ayat: `فَأَتْبَعَهُمْ`
+  - Makna pada ayat: maka mengikuti mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 20:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A78%3A1%29)
 
 ## Pertanyaan terbuka
 

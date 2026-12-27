@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 16
+
+- [[03 Al-Quran/Surah/018 Al-Kahf|18 Al-Kahf]] (ayat 75–110) · [[03 Al-Quran/Surah/019 Maryam|19 Maryam]] · [[03 Al-Quran/Surah/020 Taha|20 Taha]]
+
 ### Juz 17
 
 - [[03 Al-Quran/Surah/021 Al-Anbiya|21 Al-Anbiya]] · [[03 Al-Quran/Surah/022 Al-Hajj|22 Al-Hajj]]
