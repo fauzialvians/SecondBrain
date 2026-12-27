@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +178,20 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 35:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]
+  - Bentuk ayat: `ذَٰلِكُم`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:40:16](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A40%3A16%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `ذَٰلِكُمْ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 33:4:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A20%29)
 
 ## Pertanyaan terbuka
 

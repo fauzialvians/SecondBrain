@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما أنزلنا على - 36-28#Teks ayat|Ya-Sin 36:28]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كتاب أنزلناه إليك - 38-29#Teks ayat|Sad 38:29]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا إليك - 39-2#Teks ayat|Az-Zumar 39:2]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +154,38 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami telah turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami telah menurunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami menurunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami turunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A18%29)
 
 ## Pertanyaan terbuka
 

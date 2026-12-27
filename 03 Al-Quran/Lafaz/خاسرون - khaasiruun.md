@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 39:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 29:52:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A19%29)
 
 ## Pertanyaan terbuka
 

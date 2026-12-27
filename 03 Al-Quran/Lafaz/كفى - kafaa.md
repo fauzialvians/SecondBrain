@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +69,29 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 33:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `كَفَىٰ`
+  - Makna pada ayat: cukuplah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]
+  - Bentuk ayat: `وَكَفَىٰ`
+  - Makna pada ayat: dan cukuplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 33:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]
+  - Bentuk ayat: `وَكَفَى`
+  - Makna pada ayat: dan cukuplah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 33:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A9%29)
 
 ## Pertanyaan terbuka
 

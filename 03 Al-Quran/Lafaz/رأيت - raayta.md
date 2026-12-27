@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +162,15 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]
+  - Bentuk ayat: `رَأَيْتَهُمْ`
+  - Makna pada ayat: kamu melihat mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A6%29)
 
 ## Pertanyaan terbuka
 

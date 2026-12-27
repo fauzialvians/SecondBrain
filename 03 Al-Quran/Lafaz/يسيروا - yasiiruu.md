@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]
+  - Bentuk ayat: `يَسِيرُوا`
+  - Makna pada ayat: mereka berjalan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A9%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -72,6 +72,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -651,6 +656,46 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `وَكَفَرُوا`
+  - Makna pada ayat: dan mereka ingkar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:52:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A15%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A4%29)
 
 ## Pertanyaan terbuka
 

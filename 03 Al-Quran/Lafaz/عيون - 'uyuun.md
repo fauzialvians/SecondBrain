@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 36:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]
+  - Bentuk ayat: `أَعْيُنٍ`
+  - Makna pada ayat: pandangan mata
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun → Eye ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 32:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

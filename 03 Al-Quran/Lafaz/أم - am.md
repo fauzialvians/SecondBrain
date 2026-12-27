@@ -61,6 +61,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -515,6 +517,20 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 36:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 30:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 32:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A1%29)
 
 ## Pertanyaan terbuka
 

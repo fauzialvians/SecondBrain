@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أأنزل عليه الذكر - 38-8#Teks ayat|Sad 38:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +66,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 34:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 29:46:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A16%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `وَأُنزِلَ`
+  - Makna pada ayat: dan diturunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 29:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 29:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A50%3A3%29)
 
 ## Pertanyaan terbuka
 

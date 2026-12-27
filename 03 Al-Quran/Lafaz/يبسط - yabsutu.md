@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أولم يعلموا أن - 39-52#Teks ayat|Az-Zumar 39:52]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الله يبسط الرزق - 29-62#Teks ayat|Al-Ankabut 29:62]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +66,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 34:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/الله يبسط الرزق - 29-62#Teks ayat|Al-Ankabut 29:62]]
+  - Bentuk ayat: `يَبْسُطُ`
+  - Makna pada ayat: melapangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 29:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]
+  - Bentuk ayat: `يَبْسُطُ`
+  - Makna pada ayat: melapangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 30:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]
+  - Bentuk ayat: `فَيَبْسُطُهُ`
+  - Makna pada ayat: lalu membentangkannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 30:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن أنت إلا - 35-23#Teks ayat|Fatir 35:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 35:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 30:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A2%29)
 
 ## Pertanyaan terbuka
 

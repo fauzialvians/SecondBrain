@@ -40,6 +40,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +363,44 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 35:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 29:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A65%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 29:68:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A68%3A11%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 31:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 32:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan tatkala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 33:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 35:45:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 29:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]
+  - Bentuk ayat: `مُّسَمًّى ۗ`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 30:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 31:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A20%29)
 
 ## Pertanyaan terbuka
 

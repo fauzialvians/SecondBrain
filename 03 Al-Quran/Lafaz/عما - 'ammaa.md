@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 34:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A14%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 30:40:21](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A40%3A21%29)
 
 ## Pertanyaan terbuka
 

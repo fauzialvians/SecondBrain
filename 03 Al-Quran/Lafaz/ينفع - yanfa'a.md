@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]
+  - Bentuk ayat: `يَنفَعُ`
+  - Makna pada ayat: bermanfaat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 30:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]
+  - Bentuk ayat: `يَنفَعُ`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 32:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]
+  - Bentuk ayat: `يَنفَعَكُمُ`
+  - Makna pada ayat: berguna bagi kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

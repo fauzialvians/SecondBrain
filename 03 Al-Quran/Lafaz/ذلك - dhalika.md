@@ -133,6 +133,28 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -1114,6 +1136,165 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
   - Sumber: [QAC 35:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 29:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 29:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan seperti demikian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 30:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:24:18](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A24%3A18%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 30:28:23](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A23%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: seperti itulah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 30:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 30:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikian
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 30:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 31:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 31:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 31:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A15%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 32:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 32:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A15%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 33:6:26](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A26%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 33:19:32](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A32%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 33:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A13%29)
 
 ## Pertanyaan terbuka
 

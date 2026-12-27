@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +170,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 35:44:30](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A30%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:50:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A19%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]
+  - Bentuk ayat: `الْقَدِيرُ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:54:24](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A54%3A24%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]
+  - Bentuk ayat: `قَدِيرًا`
+  - Makna pada ayat: berkuasa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

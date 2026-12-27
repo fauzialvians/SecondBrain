@@ -164,6 +164,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/لله ما في - 31-26#Teks ayat|Luqman 31:26]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -1530,6 +1547,158 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 35:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia (Al-Qur'an)
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 29:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 29:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan hal itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: lalu ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:50:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-54#Teks ayat|Ar-Rum 30:54]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: Dan dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 30:54:22](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A54%3A22%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 31:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 31:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 31:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/لله ما في - 31-26#Teks ayat|Luqman 31:26]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 31:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 31:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 31:30:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 31:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A14%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/itu(Al Qur'an)
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 32:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 32:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 33:4:26](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A26%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: hal itu
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 33:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

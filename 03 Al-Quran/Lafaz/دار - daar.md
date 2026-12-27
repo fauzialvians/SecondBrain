@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +85,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
   - Sumber: [QAC 35:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]
+  - Bentuk ayat: `الدَّارَ`
+  - Makna pada ayat: rumah/kampung
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 29:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]
+  - Bentuk ayat: `وَالدَّارَ`
+  - Makna pada ayat: dan kampung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

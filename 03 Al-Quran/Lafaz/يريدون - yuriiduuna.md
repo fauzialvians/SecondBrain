@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يريدون كيدا - 52-42#Teks ayat|At-Tur 52:42]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `يُرِيدُونَ`
+  - Makna pada ayat: (mereka) menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]
+  - Bentuk ayat: `يُرِيدُونَ`
+  - Makna pada ayat: mereka hendak
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:13:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A23%29)
 
 ## Pertanyaan terbuka
 

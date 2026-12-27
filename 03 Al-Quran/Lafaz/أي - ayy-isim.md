@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-75#Teks ayat|Ar-Rahman 55:75]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-77#Teks ayat|Ar-Rahman 55:77]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +195,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 45:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `بِأَيِّ`
+  - Makna pada ayat: di mana
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive noun ; جار ومجرور`
+  - Sumber: [QAC 31:34:21](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A21%29)
 
 ## Pertanyaan terbuka
 

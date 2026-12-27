@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +116,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 35:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 30:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 31:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 31:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A3%29)
 
 ## Pertanyaan terbuka
 

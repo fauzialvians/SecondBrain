@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فإذا مس الإنسان - 39-49#Teks ayat|Az-Zumar 39:49]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا مس الناس - 30-33#Teks ayat|Ar-Rum 30:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 36:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا مس الناس - 30-33#Teks ayat|Ar-Rum 30:33]]
+  - Bentuk ayat: `ضُرٌّ`
+  - Makna pada ayat: bahaya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A33%3A4%29)
 
 ## Pertanyaan terbuka
 

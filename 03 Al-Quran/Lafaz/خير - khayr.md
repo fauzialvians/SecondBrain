@@ -39,6 +39,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/فقال إني أحببت - 38-32#Teks ayat|Sad 38:32]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +361,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 34:39:19](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A19%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]
+  - Bentuk ayat: `الْخَيْرِ ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 33:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]
+  - Bentuk ayat: `خَيْرًا ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A8%29)
 
 ## Pertanyaan terbuka
 

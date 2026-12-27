@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/أفعيينا بالخلق الأول - 50-15#Teks ayat|Qaf 50:15]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 35:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]
+  - Bentuk ayat: `جَدِيدٍ ۚ`
+  - Makna pada ayat: baru
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 32:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A10%3A9%29)
 
 ## Pertanyaan terbuka
 

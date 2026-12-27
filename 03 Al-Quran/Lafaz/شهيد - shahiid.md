@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +134,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 34:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `شَهِيدًا ۖ`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A6%29)
 
 ## Pertanyaan terbuka
 

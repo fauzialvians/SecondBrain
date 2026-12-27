@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40#Teks ayat|Adh-Dhariyat 51:40]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أنزل - 48-4#Teks ayat|Al-Fath 48:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,23 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 48:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]
+  - Bentuk ayat: `جُنُودٌ`
+  - Makna pada ayat: bala tentara
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 33:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]
+  - Bentuk ayat: `وَجُنُودًا`
+  - Makna pada ayat: dan bala tentara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A14%29)
 
 ## Pertanyaan terbuka
 

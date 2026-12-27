@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 36:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `فَبَشِّرْهُ`
+  - Makna pada ayat: maka beri kabar gembira dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A14%29)
 
 ## Pertanyaan terbuka
 

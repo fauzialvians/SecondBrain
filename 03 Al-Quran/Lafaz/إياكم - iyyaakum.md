@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 34:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]
+  - Bentuk ayat: `وَإِيَّاكُمْ ۚ`
+  - Makna pada ayat: dan kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 29:60:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A60%3A9%29)
 
 ## Pertanyaan terbuka
 

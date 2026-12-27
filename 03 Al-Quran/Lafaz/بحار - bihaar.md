@@ -7,6 +7,7 @@ meaning: "lautan"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا البحار سجرت - 81-6#Teks ayat|At-Takwir 81:6]]"
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا البحار فجرت - 82-3#Teks ayat|Al-Infitar 82:3]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 82:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]
+  - Bentuk ayat: `أَبْحُرٍ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

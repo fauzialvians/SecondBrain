@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 42:48:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A20%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]
+  - Bentuk ayat: `تُصِبْهُمْ`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 30:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:42:26](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A26%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]
+  - Bentuk ayat: `يَتَفَكَّرُونَ`
+  - Makna pada ayat: mereka berfikir
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:21:20](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 47:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]
+  - Bentuk ayat: `لَهْوٌ`
+  - Makna pada ayat: senda gurau
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 29:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]
+  - Bentuk ayat: `لَهْوَ`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A6%3A5%29)
 
 ## Pertanyaan terbuka
 

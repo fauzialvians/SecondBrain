@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-61#Teks ayat|Ghafir 40:61]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلناك إلا - 34-28#Teks ayat|Saba 34:28]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +181,31 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 34:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 30:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 30:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A30%3A18%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]
+  - Bentuk ayat: `وَلَٰكِنَّكُمْ`
+  - Makna pada ayat: akan tetapi kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 30:56:17](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A56%3A17%29)
 
 ## Pertanyaan terbuka
 

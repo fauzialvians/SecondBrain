@@ -97,6 +97,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -945,6 +955,109 @@ cssclasses:
   - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
   - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 35:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]
+  - Bentuk ayat: `أَنَّا`
+  - Makna pada ayat: bahwasanya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 29:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]
+  - Bentuk ayat: `أَنَّا`
+  - Makna pada ayat: bahwasanya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 29:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 30:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]
+  - Bentuk ayat: `أَنَّمَا`
+  - Makna pada ayat: apa saja
+  - Fungsi gramatikal: ACC – accusative particle ; REL – relative pronoun ; حرف نصب من اخوات «ان» ; اسم موصول
+  - Morfologi QAC: `ACC – accusative particle ; REL – relative pronoun ; حرف نصب من اخوات «ان» ; اسم موصول`
+  - Sumber: [QAC 31:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]
+  - Bentuk ayat: `وَأَنَّ`
+  - Makna pada ayat: dan bahwasanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:29:21](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A21%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `بِأَنَّ`
+  - Makna pada ayat: bahwa sesungguhnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `وَأَنَّ`
+  - Makna pada ayat: dan bahwasanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `وَأَنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 31:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]
+  - Bentuk ayat: `أَنَّا`
+  - Makna pada ayat: bahwasanya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 32:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `أَنَّهُم`
+  - Makna pada ayat: bahwasanya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 33:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A10%29)
 
 ## Pertanyaan terbuka
 

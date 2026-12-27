@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قل إنما أنا - 38-65#Teks ayat|Sad 38:65]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +244,24 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 35:3:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `وَإِلَٰهُنَا`
+  - Makna pada ayat: dan Tuhan kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:46:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A20%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `وَإِلَٰهُكُمْ`
+  - Makna pada ayat: dan Tuhan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A21%29)
 
 ## Pertanyaan terbuka
 

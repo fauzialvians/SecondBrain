@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولا تصعر خدك - 31-18#Teks ayat|Luqman 31:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +83,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: Dia menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 30:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولا تصعر خدك - 31-18#Teks ayat|Luqman 31:18]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 31:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A18%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tunggulah"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]
+  - Bentuk ayat: `فَانظُرُوا`
+  - Makna pada ayat: maka perhatikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A42%3A5%29)
 
 ## Pertanyaan terbuka
 

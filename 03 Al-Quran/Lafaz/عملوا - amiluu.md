@@ -34,6 +34,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -293,6 +300,62 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]
+  - Bentuk ayat: `عَمِلُوا`
+  - Makna pada ayat: mereka perbuat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]
+  - Bentuk ayat: `عَمِلُوا ۚ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

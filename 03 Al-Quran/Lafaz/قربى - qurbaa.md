@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 35:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A18%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `الْقُرْبَىٰ`
+  - Makna pada ayat: kerabat yang dekat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +193,14 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 33:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 31:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]
+  - Bentuk ayat: `تَقْتُلُونَ`
+  - Makna pada ayat: kamu membunuh
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A26%3A14%29)
 
 ## Pertanyaan terbuka
 

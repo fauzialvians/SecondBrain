@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka diberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا ذكروا لا - 37-13#Teks ayat|As-Saffat 37:13]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 37:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]
+  - Bentuk ayat: `ذُكِّرُوا`
+  - Makna pada ayat: mereka diperingatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 32:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

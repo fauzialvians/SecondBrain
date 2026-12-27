@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -255,6 +257,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]
+  - Bentuk ayat: `أَيْدِيهِمْ`
+  - Makna pada ayat: tangan-tangan mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]
+  - Bentuk ayat: `أَيْدِي`
+  - Makna pada ayat: tangan-tangan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 30:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A41%3A8%29)
 
 ## Pertanyaan terbuka
 

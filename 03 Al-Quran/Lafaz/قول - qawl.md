@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-70#Teks ayat|Al-Ahzab 33:70]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -322,6 +324,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
   - Sumber: [QAC 36:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `الْقَوْلُ`
+  - Makna pada ayat: ketetapan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 32:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `قَوْلُكُم`
+  - Makna pada ayat: perkataanmu
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:4:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A21%29)
 
 ## Pertanyaan terbuka
 

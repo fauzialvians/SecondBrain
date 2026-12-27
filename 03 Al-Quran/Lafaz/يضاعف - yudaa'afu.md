@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "akan dilipat gandakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form III) passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 57:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `يُضَاعَفْ`
+  - Makna pada ayat: dilipat gandakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
+  - Sumber: [QAC 33:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "angin"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 35:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]
+  - Bentuk ayat: `الرِّيَاحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 30:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]
+  - Bentuk ayat: `الرِّيَاحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 30:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A4%29)
 
 ## Pertanyaan terbuka
 

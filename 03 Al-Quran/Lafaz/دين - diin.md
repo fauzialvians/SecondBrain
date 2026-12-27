@@ -36,6 +36,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أمرت - 39-11#Teks ayat|Az-Zumar 39:11]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل الله أعبد - 39-14#Teks ayat|Az-Zumar 39:14]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -349,6 +355,63 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: ketaatan/agama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 29:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]
+  - Bentuk ayat: `لِلدِّينِ`
+  - Makna pada ayat: kepada agama
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 30:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]
+  - Bentuk ayat: `الدِّينُ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]
+  - Bentuk ayat: `دِينَهُمْ`
+  - Makna pada ayat: agama mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]
+  - Bentuk ayat: `لِلدِّينِ`
+  - Makna pada ayat: kepada agama
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 30:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: agama/ketaatan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A13%29)
 
 ## Pertanyaan terbuka
 

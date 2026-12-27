@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إن هذا أخي - 38-23#Teks ayat|Sad 38:23]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 34:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]
+  - Bentuk ayat: `وَاحِدَةٍ ۗ`
+  - Makna pada ayat: satu
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

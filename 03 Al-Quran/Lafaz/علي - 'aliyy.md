@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 34:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A21%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `الْعَلِيُّ`
+  - Makna pada ayat: Maha Tinggi
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 31:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A15%29)
 
 ## Pertanyaan terbuka
 

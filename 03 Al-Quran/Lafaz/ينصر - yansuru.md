@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-7#Teks ayat|Muhammad 47:7]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم لكم الملك - 40-29#Teks ayat|Ghafir 40:29]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]
+  - Bentuk ayat: `يَنصُرُ`
+  - Makna pada ayat: Dia menolong
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 30:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

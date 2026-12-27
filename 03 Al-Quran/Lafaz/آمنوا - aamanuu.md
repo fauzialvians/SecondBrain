@@ -89,6 +89,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-70#Teks ayat|Al-Ahzab 33:70]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -819,6 +827,70 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:52:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A3%29)
 
 ## Pertanyaan terbuka
 

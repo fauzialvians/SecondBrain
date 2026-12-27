@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penolong"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 40:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A14%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]
+  - Bentuk ayat: `شَفِيعٍ ۚ`
+  - Makna pada ayat: seorang pemberi syafa'at
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:4:22](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A22%29)
 
 ## Pertanyaan terbuka
 

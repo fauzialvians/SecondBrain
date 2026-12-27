@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "يُدَبِّرُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia mengatur"
+occurrences:
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُدَبِّرُ — yudabbiru
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُدَبِّرُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia mengatur
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُدَبِّرُ  
+**Transliterasi:** yudabbiru  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]
+  - Bentuk ayat: `يُدَبِّرُ`
+  - Makna pada ayat: Dia mengatur
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 32:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A5%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دبر|دبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

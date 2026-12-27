@@ -7,6 +7,7 @@ meaning: "hari esok"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/يا أيها الذين آمنوا - 59-18#Teks ayat|Al-Hashr 59:18]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/سيعلمون غدا من - 54-26#Teks ayat|Al-Qamar 54:26]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 54:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `غَدًا ۖ`
+  - Makna pada ayat: besok
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 31:34:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا علم من - 45-9#Teks ayat|Al-Jathiyah 45:9]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الذين يؤذون - 33-57#Teks ayat|Al-Ahzab 33:57]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 34:14:27](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A14%3A27%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: yang hina
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 31:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A6%3A18%29)
 
 ## Pertanyaan terbuka
 

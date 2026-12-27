@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد مننا على - 37-114#Teks ayat|As-Saffat 37:114]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -179,6 +181,21 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 33:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A69%3A8%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 32:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]
+  - Bentuk ayat: `وَمُوسَىٰ`
+  - Makna pada ayat: dan Musa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 33:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A10%29)
 
 ## Pertanyaan terbuka
 

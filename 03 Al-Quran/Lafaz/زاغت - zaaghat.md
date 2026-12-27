@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tidak melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أتخذناهم سخريا أم - 38-63#Teks ayat|Sad 38:63]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 38:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]
+  - Bentuk ayat: `زَاغَتِ`
+  - Makna pada ayat: berubah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A10%3A9%29)
 
 ## Pertanyaan terbuka
 

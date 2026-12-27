@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menafkahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين استجابوا لربهم - 42-38#Teks ayat|Ash-Shuraa 42:38]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/تتجافى جنوبهم عن - 32-16#Teks ayat|As-Sajdah 32:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/تتجافى جنوبهم عن - 32-16#Teks ayat|As-Sajdah 32:16]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A16%3A11%29)
 
 ## Pertanyaan terbuka
 

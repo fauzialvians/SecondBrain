@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
   - Sumber: [QAC 34:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: antara mereka
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 29:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A47%3A11%29)
 
 ## Pertanyaan terbuka
 

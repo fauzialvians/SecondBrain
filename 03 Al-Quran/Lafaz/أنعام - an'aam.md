@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم يروا أنا - 36-71#Teks ayat|Ya-Sin 36:71]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 35:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]
+  - Bentuk ayat: `أَنْعَامُهُمْ`
+  - Makna pada ayat: binatang ternak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A27%3A14%29)
 
 ## Pertanyaan terbuka
 

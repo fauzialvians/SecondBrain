@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memberi petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 64:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]
+  - Bentuk ayat: `يَهْدُونَ`
+  - Makna pada ayat: mereka memberikan petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

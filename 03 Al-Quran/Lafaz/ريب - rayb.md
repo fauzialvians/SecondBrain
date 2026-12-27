@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الساعة لآتية - 40-59#Teks ayat|Ghafir 40:59]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 40:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]
+  - Bentuk ayat: `رَيْبَ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 32:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A2%3A4%29)
 
 ## Pertanyaan terbuka
 

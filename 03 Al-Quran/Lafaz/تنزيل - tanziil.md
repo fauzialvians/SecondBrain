@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/لا يأتيه الباطل - 41-42#Teks ayat|Fussilat 41:42]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/تنزيل الكتاب من - 39-1#Teks ayat|Az-Zumar 39:1]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/تنزيل العزيز الرحيم - 36-5#Teks ayat|Ya-Sin 36:5]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form II) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 36:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]
+  - Bentuk ayat: `تَنزِيلُ`
+  - Makna pada ayat: turunnya
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 32:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A2%3A1%29)
 
 ## Pertanyaan terbuka
 

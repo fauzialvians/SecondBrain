@@ -7,6 +7,8 @@ meaning: "orang-orang yang mengerjakan kebathilan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 40:78:32](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A78%3A32%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]
+  - Bentuk ayat: `الْمُبْطِلُونَ`
+  - Makna pada ayat: orang-orang yang membatalkan/mengingkari
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 29:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A48%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `مُبْطِلُونَ`
+  - Makna pada ayat: orang-orang yang membuat kepalsuan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 30:58:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قيل ادخلوا أبواب - 39-72#Teks ayat|Az-Zumar 39:72]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن يصبروا فالنار - 41-24#Teks ayat|Fussilat 41:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 41:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]
+  - Bentuk ayat: `مَثْوًى`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 29:68:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A68%3A16%29)
 
 ## Pertanyaan terbuka
 

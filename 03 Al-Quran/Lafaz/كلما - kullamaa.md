@@ -7,6 +7,7 @@ meaning: "setiap kali"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 71:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap kali
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 32:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A6%29)
 
 ## Pertanyaan terbuka
 

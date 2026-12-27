@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menghidupkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive masculine (form IV) active participle ; اللام لام التوكيد ; اسم مجرور`
   - Sumber: [QAC 41:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `لَمُحْيِي`
+  - Makna pada ayat: benar-benar menghidupkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive masculine (form IV) active participle ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive masculine (form IV) active participle ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A13%29)
 
 ## Pertanyaan terbuka
 

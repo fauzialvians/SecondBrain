@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami beritakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person plural (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 41:50:24](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A24%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]
+  - Bentuk ayat: `فَنُنَبِّئُهُم`
+  - Makna pada ayat: lalu Kami jelaskan kepada mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

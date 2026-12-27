@@ -24,6 +24,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-12#Teks ayat|Ar-Rum 30:12]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -227,6 +231,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 34:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-12#Teks ayat|Ar-Rum 30:12]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]
+  - Bentuk ayat: `سَاعَةٍ ۚ`
+  - Makna pada ayat: sesaat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 30:55:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A55%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `السَّاعَةِ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 31:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A5%29)
 
 ## Pertanyaan terbuka
 

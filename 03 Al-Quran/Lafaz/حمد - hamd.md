@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولئن سألتهم من - 31-25#Teks ayat|Luqman 31:25]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +194,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 35:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 29:63:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A63%3A17%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولئن سألتهم من - 31-25#Teks ayat|Luqman 31:25]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 31:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]
+  - Bentuk ayat: `بِحَمْدِ`
+  - Makna pada ayat: dengan memuji
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 32:15:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A11%29)
 
 ## Pertanyaan terbuka
 

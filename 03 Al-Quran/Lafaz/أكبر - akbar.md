@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لخلق السماوات والأرض - 40-57#Teks ayat|Ghafir 40:57]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأذاقهم الله الخزي - 39-26#Teks ayat|Az-Zumar 39:26]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 34:3:28](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A28%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]
+  - Bentuk ayat: `الْأَكْبَرِ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 32:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A21%3A7%29)
 
 ## Pertanyaan terbuka
 

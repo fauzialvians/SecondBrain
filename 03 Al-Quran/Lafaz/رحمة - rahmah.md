@@ -27,6 +27,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا مس الناس - 30-33#Teks ayat|Ar-Rum 30:33]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/هدى ورحمة للمحسنين - 31-3#Teks ayat|Luqman 31:3]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +261,73 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]
+  - Bentuk ayat: `لَرَحْمَةً`
+  - Makna pada ayat: benar-benar rahmat
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 29:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A51%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]
+  - Bentuk ayat: `وَرَحْمَةً ۚ`
+  - Makna pada ayat: dan rasa sayang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 30:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A14%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا مس الناس - 30-33#Teks ayat|Ar-Rum 30:33]]
+  - Bentuk ayat: `رَحْمَةً`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 30:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]
+  - Bentuk ayat: `رَحْمَةً`
+  - Makna pada ayat: suatu rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 30:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]
+  - Bentuk ayat: `رَّحْمَتِهِ`
+  - Makna pada ayat: rahmat-Nya
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `رَحْمَتِ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 30:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/هدى ورحمة للمحسنين - 31-3#Teks ayat|Luqman 31:3]]
+  - Bentuk ayat: `وَرَحْمَةً`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 31:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]
+  - Bentuk ayat: `رَحْمَةً ۚ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A17%3A15%29)
 
 ## Pertanyaan terbuka
 

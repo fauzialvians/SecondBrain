@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "permintaan maaf"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم لا ينفع - 40-52#Teks ayat|Ghafir 40:52]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 40:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]
+  - Bentuk ayat: `مَعْذِرَتُهُمْ`
+  - Makna pada ayat: permintaan uzur mereka
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A57%3A6%29)
 
 ## Pertanyaan terbuka
 

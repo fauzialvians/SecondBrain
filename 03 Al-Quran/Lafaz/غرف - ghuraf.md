@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat yang tinggi"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `غُرَفًا`
+  - Makna pada ayat: tempat yang tinggi
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A8%29)
 
 ## Pertanyaan terbuka
 

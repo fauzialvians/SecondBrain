@@ -7,6 +7,7 @@ meaning: "Maha Tinggi"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه تعالى جد - 72-3#Teks ayat|Al-Jinn 72:3]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 39:67:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]
+  - Bentuk ayat: `وَتَعَالَىٰ`
+  - Makna pada ayat: dan Maha Tinggi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 30:40:20](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A40%3A20%29)
 
 ## Pertanyaan terbuka
 

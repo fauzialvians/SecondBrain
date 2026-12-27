@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "naungan/lapisan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `كَالظُّلَلِ`
+  - Makna pada ayat: seperti naungan/gunung
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 31:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A4%29)
 
 ## Pertanyaan terbuka
 

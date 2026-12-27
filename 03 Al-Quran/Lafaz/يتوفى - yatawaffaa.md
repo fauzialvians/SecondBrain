@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mewafatkan/mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 39:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]
+  - Bentuk ayat: `يَتَوَفَّاكُم`
+  - Makna pada ayat: akan mewafatkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 32:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

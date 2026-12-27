@@ -7,6 +7,7 @@ meaning: "berduka cita"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 36:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]
+  - Bentuk ayat: `يَحْزُنكَ`
+  - Makna pada ayat: menyusahkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A23%3A4%29)
 
 ## Pertanyaan terbuka
 

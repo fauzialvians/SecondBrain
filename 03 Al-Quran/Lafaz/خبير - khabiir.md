@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واتبع ما يوحى - 33-2#Teks ayat|Al-Ahzab 33:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -187,6 +191,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 35:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A15%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 31:16:24](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A24%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:29:25](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A25%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha dalam pengetahuan-Nya
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 31:34:27](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A27%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/واتبع ما يوحى - 33-2#Teks ayat|Al-Ahzab 33:2]]
+  - Bentuk ayat: `خَبِيرًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A2%3A12%29)
 
 ## Pertanyaan terbuka
 

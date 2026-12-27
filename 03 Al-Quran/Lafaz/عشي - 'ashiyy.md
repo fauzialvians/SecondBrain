@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إنا سخرنا الجبال - 38-18#Teks ayat|Sad 38:18]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ عرض عليه - 38-31#Teks ayat|Sad 38:31]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 38:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]
+  - Bentuk ayat: `وَعَشِيًّا`
+  - Makna pada ayat: diwaktu 'isya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 30:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A18%3A6%29)
 
 ## Pertanyaan terbuka
 

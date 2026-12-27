@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أليس الله بكاف - 39-36#Teks ayat|Az-Zumar 39:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 39:23:34](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A34%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]
+  - Bentuk ayat: `بِهَادِ`
+  - Makna pada ayat: dengan memberi petunjuk
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 30:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A3%29)
 
 ## Pertanyaan terbuka
 

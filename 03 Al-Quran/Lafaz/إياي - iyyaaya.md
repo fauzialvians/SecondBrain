@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "إِيَّايَ"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "kepada-Ku/Aku"
+occurrences:
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِيَّايَ — iyyaaya
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِيَّايَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** kepada-Ku/Aku
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِيَّايَ  
+**Transliterasi:** iyyaaya  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]
+  - Bentuk ayat: `فَإِيَّايَ`
+  - Makna pada ayat: maka kepada-Ku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 29:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A56%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

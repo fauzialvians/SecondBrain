@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang pertengahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 35:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `مُّقْتَصِدٌ ۚ`
+  - Makna pada ayat: berlaku tengah-tengah
+  - Fungsi gramatikal: N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 31:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A15%29)
 
 ## Pertanyaan terbuka
 

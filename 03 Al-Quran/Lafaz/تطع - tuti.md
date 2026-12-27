@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,9 +76,26 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 33:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A2%29)
 
+- [[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]
+  - Bentuk ayat: `تُطِعْهُمَا ۖ`
+  - Makna pada ayat: kamu mentaati keduanya
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person dual object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person dual object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]
+  - Bentuk ayat: `تُطِعِ`
+  - Makna pada ayat: kamu mentaati
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 33:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A1%3A6%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `تُطِعِ` (33:48:2) sebagai 2FS, sedangkan terjemahan Kemenag, yang ditujukan kepada Nabi Muhammad, memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `تُطِعْهُمَا` (31:15:13) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

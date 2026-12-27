@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من كفر فعليه - 30-44#Teks ayat|Ar-Rum 30:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 34:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من كفر فعليه - 30-44#Teks ayat|Ar-Rum 30:44]]
+  - Bentuk ayat: `عَمِلَ`
+  - Makna pada ayat: beramal
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 30:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A44%3A6%29)
 
 ## Pertanyaan terbuka
 

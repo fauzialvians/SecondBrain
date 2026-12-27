@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang buta"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 43:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]
+  - Bentuk ayat: `الْعُمْيِ`
+  - Makna pada ayat: orang yang buta
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 30:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A4%29)
 
 ## Pertanyaan terbuka
 

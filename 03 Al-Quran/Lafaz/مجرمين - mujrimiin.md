@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 34:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 32:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A22%3A12%29)
 
 ## Pertanyaan terbuka
 

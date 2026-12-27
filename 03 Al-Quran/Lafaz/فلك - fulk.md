@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم أنا - 36-41#Teks ayat|Ya-Sin 36:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ أبق إلى - 37-140#Teks ayat|As-Saffat 37:140]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
   - Sumber: [QAC 35:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فإذا ركبوا في - 29-65#Teks ayat|Al-Ankabut 29:65]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Ship ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
+  - Sumber: [QAC 29:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]
+  - Bentuk ayat: `الْفُلْكُ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – nominative masculine noun → Ship ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Ship ; اسم مرفوع`
+  - Sumber: [QAC 30:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `الْفُلْكَ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – accusative masculine noun → Ship ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
+  - Sumber: [QAC 31:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

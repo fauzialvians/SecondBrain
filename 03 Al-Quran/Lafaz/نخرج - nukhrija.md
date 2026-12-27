@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لنخرج به حبا - 78-15#Teks ayat|An-Naba 78:15]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 78:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]
+  - Bentuk ayat: `فَنُخْرِجُ`
+  - Makna pada ayat: lalu Kami keluarkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 32:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A27%3A9%29)
 
 ## Pertanyaan terbuka
 

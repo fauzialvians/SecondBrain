@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "keraguan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]
+  - Bentuk ayat: `مِرْيَةٍ`
+  - Makna pada ayat: keragu-raguan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A8%29)
 
 ## Pertanyaan terbuka
 

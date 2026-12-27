@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "مَوَالِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "maula-maula"
+occurrences:
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَوَالِي — mawaalii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَوَالِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** maula-maula
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَوَالِي  
+**Transliterasi:** mawaalii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `وَمَوَالِيكُمْ ۚ`
+  - Makna pada ayat: dan maulana-maulanamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

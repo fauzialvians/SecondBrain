@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perjanjian (yang teguh); janji setia"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 57:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]
+  - Bentuk ayat: `مِيثَاقَهُمْ`
+  - Makna pada ayat: perjanjian mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]
+  - Bentuk ayat: `مِّيثَاقًا`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A16%29)
 
 ## Pertanyaan terbuka
 

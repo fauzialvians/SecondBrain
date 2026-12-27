@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/إلا من تولى - 88-23#Teks ayat|Al-Ghashiyah 88:23]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من كفر فعليه - 30-44#Teks ayat|Ar-Rum 30:44]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +60,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 35:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من كفر فعليه - 30-44#Teks ayat|Ar-Rum 30:44]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 30:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: ingkar
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 31:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 31:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A23%3A2%29)
 
 ## Pertanyaan terbuka
 

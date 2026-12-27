@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن يوحى إلي - 38-70#Teks ayat|Sad 38:70]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واتبع ما يوحى - 33-2#Teks ayat|Al-Ahzab 33:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 38:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/واتبع ما يوحى - 33-2#Teks ayat|Al-Ahzab 33:2]]
+  - Bentuk ayat: `يُوحَىٰ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 33:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A2%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأوجس منهم خيفة - 51-28#Teks ayat|Adh-Dhariyat 51:28]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 51:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]
+  - Bentuk ayat: `كَخِيفَتِكُمْ`
+  - Makna pada ayat: seperti takutmu
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:28:21](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A21%29)
 
 ## Pertanyaan terbuka
 

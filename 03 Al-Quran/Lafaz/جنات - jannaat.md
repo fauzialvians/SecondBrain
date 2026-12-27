@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -294,6 +296,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
   - Sumber: [QAC 35:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 31:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 32:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A7%29)
 
 ## Pertanyaan terbuka
 

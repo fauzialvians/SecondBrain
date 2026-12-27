@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 34:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `تُتْلَىٰ`
+  - Makna pada ayat: dibacakan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 31:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

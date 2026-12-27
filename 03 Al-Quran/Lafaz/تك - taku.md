@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 40:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `تَكُ`
+  - Makna pada ayat: adalah kamu
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 31:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `فَتَكُن`
+  - Makna pada ayat: maka adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 31:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A9%29)
 
 ## Pertanyaan terbuka
 

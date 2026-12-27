@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bertawakkal"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A36%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]
+  - Bentuk ayat: `يَتَوَكَّلُونَ`
+  - Makna pada ayat: mereka bertawakkal
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A59%3A5%29)
 
 ## Pertanyaan terbuka
 

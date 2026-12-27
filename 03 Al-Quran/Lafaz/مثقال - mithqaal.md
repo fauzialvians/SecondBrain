@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 34:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A10%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `مِثْقَالَ`
+  - Makna pada ayat: seberat
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A5%29)
 
 ## Pertanyaan terbuka
 

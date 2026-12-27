@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "beberapa kisah"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاءهم من - 54-4#Teks ayat|Al-Qamar 54:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 54:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `أَنبَائِكُمْ ۖ`
+  - Makna pada ayat: beritamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A16%29)
 
 ## Pertanyaan terbuka
 

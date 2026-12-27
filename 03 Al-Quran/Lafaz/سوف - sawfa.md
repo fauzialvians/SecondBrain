@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فكفروا به فسوف - 37-170#Teks ayat|As-Saffat 37:170]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ليكفروا بما آتيناهم - 29-66#Teks ayat|Al-Ankabut 29:66]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليكفروا بما آتيناهم - 30-34#Teks ayat|Ar-Rum 30:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 37:179:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A179%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ليكفروا بما آتيناهم - 29-66#Teks ayat|Al-Ankabut 29:66]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 29:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ليكفروا بما آتيناهم - 30-34#Teks ayat|Ar-Rum 30:34]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 30:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A34%3A5%29)
 
 ## Pertanyaan terbuka
 

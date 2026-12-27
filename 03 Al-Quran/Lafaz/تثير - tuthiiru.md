@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menggerakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
   - Sumber: [QAC 35:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]
+  - Bentuk ayat: `فَتُثِيرُ`
+  - Makna pada ayat: lalu (angin) menghalau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 30:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 33:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `يَا نِسَاءَ`
+  - Makna pada ayat: hai isteri-isteri
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative feminine plural noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative feminine plural noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 33:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A1%29)
 
 ## Pertanyaan terbuka
 

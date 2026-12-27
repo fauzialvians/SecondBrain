@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يُقِيمُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mendirikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُقِيمُونَ — yuqiimuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُقِيمُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mendirikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُقِيمُونَ  
+**Transliterasi:** yuqiimuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]
+  - Bentuk ayat: `يُقِيمُونَ`
+  - Makna pada ayat: mereka mendirikan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

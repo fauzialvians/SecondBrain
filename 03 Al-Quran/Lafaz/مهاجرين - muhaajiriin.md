@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "orang-orang yang berhijrah"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural (form III) active participle ; صفة مجرورة`
   - Sumber: [QAC 59:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]
+  - Bentuk ayat: `وَالْمُهَاجِرِينَ`
+  - Makna pada ayat: dan orang-orang muhajirin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural (form III) active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural (form III) active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 33:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A18%29)
 
 ## Pertanyaan terbuka
 

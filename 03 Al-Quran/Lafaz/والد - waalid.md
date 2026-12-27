@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bapak"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/ووالد وما ولد - 90-3#Teks ayat|Al-Balad 90:3]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 90:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `وَالِدٌ`
+  - Makna pada ayat: seorang bapak
+  - Fungsi gramatikal: N – nominative indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:33:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `وَالِدِهِ`
+  - Makna pada ayat: bapaknya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/فمن شاء ذكره - 80-12#Teks ayat|'Abasa 80:12]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/وذكر اسم ربه - 87-15#Teks ayat|Al-A'la 87:15]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فمن شاء ذكره - 74-55#Teks ayat|Al-Muddaththir 74:55]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 74:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]
+  - Bentuk ayat: `وَذَكَرَ`
+  - Makna pada ayat: dan mengingat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 33:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A15%29)
 
 ## Pertanyaan terbuka
 

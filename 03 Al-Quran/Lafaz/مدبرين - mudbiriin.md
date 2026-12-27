@@ -7,6 +7,7 @@ meaning: "ke belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم تولون مدبرين - 40-33#Teks ayat|Ghafir 40:33]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فتولوا عنه مدبرين - 37-90#Teks ayat|As-Saffat 37:90]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 37:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]
+  - Bentuk ayat: `مُدْبِرِينَ`
+  - Makna pada ayat: membelakang
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 30:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A52%3A11%29)
 
 ## Pertanyaan terbuka
 
