@@ -65,6 +65,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سواء منكم من - 13-10#Teks ayat|Ar-Ra'd 13:10]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -585,6 +589,39 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 16:86:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A86%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `قَوْلُهُمْ`
+  - Makna pada ayat: ucapan/perkataan mereka
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/سواء منكم من - 13-10#Teks ayat|Ar-Ra'd 13:10]]
+  - Bentuk ayat: `الْقَوْلَ`
+  - Makna pada ayat: perkataan/ucapan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 13:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `الْقَوْلِ ۗ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 13:33:24](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A24%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `بِالْقَوْلِ`
+  - Makna pada ayat: dengan ucapan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 14:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A5%29)
 
 ## Pertanyaan terbuka
 

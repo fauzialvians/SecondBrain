@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-61#Teks ayat|Al-Hajj 22:61]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 17:1:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A1%3A20%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]
+  - Bentuk ayat: `لَسَمِيعُ`
+  - Makna pada ayat: sungguh Maha Mendengar
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 14:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A39%3A12%29)
 
 ## Pertanyaan terbuka
 

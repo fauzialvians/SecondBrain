@@ -67,6 +67,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقوا إلى الله - 16-87#Teks ayat|An-Nahl 16:87]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -565,6 +566,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 16:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 14:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A3%29)
 
 ## Pertanyaan terbuka
 

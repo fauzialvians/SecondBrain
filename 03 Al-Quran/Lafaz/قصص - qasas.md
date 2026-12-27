@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "cerita"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 28:25:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]
+  - Bentuk ayat: `قَصَصِهِمْ`
+  - Makna pada ayat: kisah-kisah mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A4%29)
 
 ## Pertanyaan terbuka
 

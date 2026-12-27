@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/لله ما في - 31-26#Teks ayat|Luqman 31:26]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A64%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `الْحَمِيدِ`
+  - Makna pada ayat: Maha Terpuji
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:1:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]
+  - Bentuk ayat: `حَمِيدٌ`
+  - Makna pada ayat: Maha Terpuji (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 14:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A8%3A13%29)
 
 ## Pertanyaan terbuka
 

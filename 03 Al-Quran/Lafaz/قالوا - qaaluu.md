@@ -176,6 +176,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا سنراود عنه - 12-61#Teks ayat|Yusuf 12:61]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا نفقد صواع - 12-72#Teks ayat|Yusuf 12:72]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-73#Teks ayat|Yusuf 12:73]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا فما جزاؤه - 12-74#Teks ayat|Yusuf 12:74]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-91#Teks ayat|Yusuf 12:91]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -1638,6 +1657,158 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:101:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا سنراود عنه - 12-61#Teks ayat|Yusuf 12:61]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا نفقد صواع - 12-72#Teks ayat|Yusuf 12:72]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-73#Teks ayat|Yusuf 12:73]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا فما جزاؤه - 12-74#Teks ayat|Yusuf 12:74]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A74%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]
+  - Bentuk ayat: `۞ قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-91#Teks ayat|Yusuf 12:91]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:97:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A97%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 14:9:25](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A25%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 14:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A18%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata/menjawab
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 14:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A21%29)
 
 ## Pertanyaan terbuka
 

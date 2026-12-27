@@ -52,6 +52,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -449,6 +453,38 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 16:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 12:75:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A75%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 14:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 14:22:41](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A41%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `الظَّالِمِينَ ۚ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 14:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A14%29)
 
 ## Pertanyaan terbuka
 

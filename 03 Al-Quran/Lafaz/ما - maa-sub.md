@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +247,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 18:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana/seperti
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 12:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A6%29)
 
 ## Pertanyaan terbuka
 

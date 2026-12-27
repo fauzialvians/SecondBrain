@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وكلا ضربنا له - 25-39#Teks ayat|Al-Furqan 25:39]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فضربنا على آذانهم - 18-11#Teks ayat|Al-Kahf 18:11]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `وَضَرَبْنَا`
+  - Makna pada ayat: dan Kami menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 14:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

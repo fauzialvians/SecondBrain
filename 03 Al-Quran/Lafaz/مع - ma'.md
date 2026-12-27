@@ -82,6 +82,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله مع - 16-128#Teks ayat|An-Nahl 16:128]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -746,6 +749,33 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 16:128:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A128%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `مَعَنَا`
+  - Makna pada ayat: bersama kami
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:63:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: bersama-sama kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `مَعَهُ`
+  - Makna pada ayat: besertanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A17%29)
 
 ## Pertanyaan terbuka
 

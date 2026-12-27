@@ -263,6 +263,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -2403,6 +2407,36 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 16:101:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 12:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 12:110:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A110%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `أَإِذَا`
+  - Makna pada ayat: apakah apabila
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
+  - Sumber: [QAC 13:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 13:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A22%29)
 
 ## Pertanyaan terbuka
 

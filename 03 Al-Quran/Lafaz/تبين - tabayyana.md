@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين ارتدوا - 47-25#Teks ayat|Muhammad 47:25]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وعادا وثمود وقد - 29-38#Teks ayat|Al-Ankabut 29:38]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 29:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `وَتَبَيَّنَ`
+  - Makna pada ayat: dan telah jelas/nyata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 14:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A7%29)
 
 ## Pertanyaan terbuka
 

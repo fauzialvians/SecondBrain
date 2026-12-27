@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما أنزلنا على - 36-28#Teks ayat|Ya-Sin 36:28]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب أنزلني - 23-29#Teks ayat|Al-Mu'minun 23:29]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما جهزهم بجهازهم - 12-59#Teks ayat|Yusuf 12:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 23:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما جهزهم بجهازهم - 12-59#Teks ayat|Yusuf 12:59]]
+  - Bentuk ayat: `الْمُنزِلِينَ`
+  - Makna pada ayat: penerima tamu
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 12:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A59%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami kurangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:44:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]
+  - Bentuk ayat: `نَنقُصُهَا`
+  - Makna pada ayat: Kami menguranginya
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 13:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A41%3A6%29)
 
 ## Pertanyaan terbuka
 

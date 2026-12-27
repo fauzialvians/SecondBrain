@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "munajat/dialog"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]
+  - Bentuk ayat: `نَجِيًّا ۖ`
+  - Makna pada ayat: berbisik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "asal/dasar"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنها شجرة تخرج - 37-64#Teks ayat|As-Saffat 37:64]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 37:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `أَصْلُهَا`
+  - Makna pada ayat: akarnya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A11%29)
 
 ## Pertanyaan terbuka
 

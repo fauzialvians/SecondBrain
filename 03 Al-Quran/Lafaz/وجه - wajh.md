@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -183,6 +186,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]
+  - Bentuk ayat: `وَجْهِ`
+  - Makna pada ayat: wajah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]
+  - Bentuk ayat: `وَجْهِهِ`
+  - Makna pada ayat: wajahnya (Yaqub)
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:96:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `وَجْهِ`
+  - Makna pada ayat: wajah/keridhaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

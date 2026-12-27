@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +69,30 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:38:35](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A35%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: hendaknya bertawakkal/berserah diri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 12:67:26](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A26%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: maka hendaknya bertawakkal
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 14:11:28](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A28%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: hendaknya bertawakkal/berserah diri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 14:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine plural indefinite active participle ; صفة منصوبة`
   - Sumber: [QAC 16:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `سُجَّدًا ۖ`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 12:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنا على أن - 23-95#Teks ayat|Al-Mu'minun 23:95]]"
   - "[[03 Al-Quran/Ayat/020 Taha/لنريك من آياتنا - 20-23#Teks ayat|Taha 20:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:1:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A1%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]
+  - Bentuk ayat: `نُرِيَنَّكَ`
+  - Makna pada ayat: Kami perlihatkan kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 13:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

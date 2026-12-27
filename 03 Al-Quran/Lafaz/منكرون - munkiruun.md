@@ -7,6 +7,7 @@ meaning: "orang-orang yang mengingkari"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم لم يعرفوا - 23-69#Teks ayat|Al-Mu'minun 23:69]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 21:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]
+  - Bentuk ayat: `مُنكِرُونَ`
+  - Makna pada ayat: tidak mengenal
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A58%3A9%29)
 
 ## Pertanyaan terbuka
 

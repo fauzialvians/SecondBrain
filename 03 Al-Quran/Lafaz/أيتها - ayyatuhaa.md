@@ -6,6 +6,7 @@ part_of_speech: "penghubung vokatif feminin (QAC POS N)"
 meaning: "penghubung panggilan feminin"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/يا أيتها النفس المطمئنة - 89-27#Teks ayat|Al-Fajr 89:27]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 89:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]
+  - Bentuk ayat: `أَيَّتُهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 12:70:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A12%29)
 
 ## Pertanyaan terbuka
 

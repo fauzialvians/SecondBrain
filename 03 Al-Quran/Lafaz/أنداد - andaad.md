@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 34:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]
+  - Bentuk ayat: `أَندَادًا`
+  - Makna pada ayat: sekutu-sekutu
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 14:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

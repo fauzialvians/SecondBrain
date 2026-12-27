@@ -93,6 +93,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -840,6 +844,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 16:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 13:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 14:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 14:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 14:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A18%29)
 
 ## Pertanyaan terbuka
 

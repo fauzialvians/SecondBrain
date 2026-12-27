@@ -481,6 +481,28 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله مع - 16-128#Teks ayat|An-Nahl 16:128]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكأين من آية - 12-105#Teks ayat|Yusuf 12:105]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما يؤمن أكثرهم - 12-106#Teks ayat|Yusuf 12:106]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -4600,6 +4622,205 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 16:128:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A128%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 12:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]
+  - Bentuk ayat: `لَهُمْ ۚ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:77:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]
+  - Bentuk ayat: `بِهِمْ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:83:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A83%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 12:102:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكأين من آية - 12-105#Teks ayat|Yusuf 12:105]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 12:105:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A105%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما يؤمن أكثرهم - 12-106#Teks ayat|Yusuf 12:106]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 12:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A106%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 12:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 13:5:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A23%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:11:31](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A31%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/namun mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 13:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:18:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A21%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `لَهُمُ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:25:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `وَلَهُمْ`
+  - Makna pada ayat: dan bagi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 13:25:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A21%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/padahal mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 13:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `لَّهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]
+  - Bentuk ayat: `لَهُمْ ۖ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:22:42](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A42%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `بِهِمْ`
+  - Makna pada ayat: dengan/terhadap mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A11%29)
 
 ## Pertanyaan terbuka
 

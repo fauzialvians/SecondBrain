@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memberikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ففررت منكم لما - 26-21#Teks ayat|Ash-Shu'ara 26:21]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 26:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]
+  - Bentuk ayat: `وَهَبَ`
+  - Makna pada ayat: telah menganugerahkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 14:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A39%3A4%29)
 
 ## Pertanyaan terbuka
 

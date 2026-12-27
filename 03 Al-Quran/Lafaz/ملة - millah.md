@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 16:123:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `مِلَّتِنَا ۖ`
+  - Makna pada ayat: agama kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A11%29)
 
 ## Pertanyaan terbuka
 

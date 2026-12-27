@@ -92,6 +92,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -875,6 +882,63 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]
+  - Bentuk ayat: `أَمْرًا ۖ`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A83%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `أَمْرَهُمْ`
+  - Makna pada ayat: perkara mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `الْأَمْرَ`
+  - Makna pada ayat: urusan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 13:2:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `أَمْرِ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `الْأَمْرُ`
+  - Makna pada ayat: perkara/urusan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `الْأَمْرُ`
+  - Makna pada ayat: perkara/hukuman
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 14:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]
+  - Bentuk ayat: `بِأَمْرِهِ ۖ`
+  - Makna pada ayat: dengan perintahNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:32:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A22%29)
 
 ## Pertanyaan terbuka
 

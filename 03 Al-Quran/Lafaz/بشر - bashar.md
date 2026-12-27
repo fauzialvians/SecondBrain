@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإذ قال ربك - 15-28#Teks ayat|Al-Hijr 15:28]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -289,6 +291,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:10:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A22%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `بَشَرٌ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A7%29)
 
 ## Pertanyaan terbuka
 

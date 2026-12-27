@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أن أرسل معنا - 26-17#Teks ayat|Ash-Shu'ara 26:17]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 20:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `فَأَرْسِلْ`
+  - Makna pada ayat: maka kirimlah/ biarkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 12:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A10%29)
 
 ## Pertanyaan terbuka
 

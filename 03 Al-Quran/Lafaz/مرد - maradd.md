@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ويزيد الله الذين - 19-76#Teks ayat|Maryam 19:76]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:76:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A76%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `مَرَدَّ`
+  - Makna pada ayat: menolak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 13:11:28](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A28%29)
 
 ## Pertanyaan terbuka
 

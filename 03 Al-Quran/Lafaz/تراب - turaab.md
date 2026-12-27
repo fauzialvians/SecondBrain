@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 16:59:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `تُرَابًا`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Dust ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
+  - Sumber: [QAC 13:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A7%29)
 
 ## Pertanyaan terbuka
 

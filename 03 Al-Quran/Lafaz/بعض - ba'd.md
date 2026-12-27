@@ -47,6 +47,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -735,6 +738,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 16:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `بَعْضَهَا`
+  - Makna pada ayat: sebagian
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `بَعْضَهُ ۚ`
+  - Makna pada ayat: sebagiannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]
+  - Bentuk ayat: `بَعْضَ`
+  - Makna pada ayat: sebagian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 13:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

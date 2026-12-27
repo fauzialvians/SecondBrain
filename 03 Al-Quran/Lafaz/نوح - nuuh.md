@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -215,6 +216,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
   - Sumber: [QAC 17:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 14:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A8%29)
 
 ## Pertanyaan terbuka
 

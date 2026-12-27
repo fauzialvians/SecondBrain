@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ربنا أخرجنا منها - 23-107#Teks ayat|Al-Mu'minun 23:107]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `أَخْرِجْ`
+  - Makna pada ayat: keluarkanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 14:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A6%29)
 
 ## Pertanyaan terbuka
 

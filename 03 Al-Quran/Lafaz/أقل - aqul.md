@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 18:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]
+  - Bentuk ayat: `أَقُل`
+  - Makna pada ayat: aku katakan
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 12:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A12%29)
 
 ## Pertanyaan terbuka
 

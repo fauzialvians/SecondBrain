@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 16:125:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]
+  - Bentuk ayat: `الْحَسَنَةِ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 13:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `بِالْحَسَنَةِ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 13:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A14%29)
 
 ## Pertanyaan terbuka
 

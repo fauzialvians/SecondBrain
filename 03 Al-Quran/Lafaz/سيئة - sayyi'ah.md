@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 23:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]
+  - Bentuk ayat: `بِالسَّيِّئَةِ`
+  - Makna pada ayat: dengan keburukan/siksa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 13:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `السَّيِّئَةَ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 13:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لن - 72-22#Teks ayat|Al-Jinn 72:22]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فصلت العير - 12-94#Teks ayat|Yusuf 12:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 18:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فصلت العير - 12-94#Teks ayat|Yusuf 12:94]]
+  - Bentuk ayat: `لَأَجِدُ`
+  - Makna pada ayat: aku mendapat/mencium
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; اللام لام التوكيد ; فعل مضارع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; اللام لام التوكيد ; فعل مضارع`
+  - Sumber: [QAC 12:94:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A94%3A7%29)
 
 ## Pertanyaan terbuka
 

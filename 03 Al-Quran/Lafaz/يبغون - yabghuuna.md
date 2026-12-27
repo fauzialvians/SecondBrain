@@ -7,6 +7,7 @@ meaning: "mereka melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/خالدين فيها لا - 18-108#Teks ayat|Al-Kahf 18:108]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A108%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `وَيَبْغُونَهَا`
+  - Makna pada ayat: dan mereka menginginkannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A11%29)
 
 ## Pertanyaan terbuka
 

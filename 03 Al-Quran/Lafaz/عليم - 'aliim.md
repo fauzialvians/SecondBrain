@@ -75,6 +75,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن ربك هو - 15-86#Teks ayat|Al-Hijr 15:86]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -663,6 +667,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 16:70:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: berpengetahuan
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:76:33](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A33%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:83:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A83%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:100:45](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A45%29)
 
 ## Pertanyaan terbuka
 

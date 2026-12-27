@@ -469,6 +469,37 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله مع - 16-128#Teks ayat|An-Nahl 16:128]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولأجر الآخرة خير - 12-57#Teks ayat|Yusuf 12:57]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-7#Teks ayat|Ar-Ra'd 13:7]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين يوفون بعهد - 13-20#Teks ayat|Ar-Ra'd 13:20]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -4371,6 +4402,264 @@ cssclasses:
   - Imbuhan: `وَّ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 16:128:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A128%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولأجر الآخرة خير - 12-57#Teks ayat|Yusuf 12:57]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 12:109:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:109:26](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A26%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-7#Teks ayat|Ar-Ra'd 13:7]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: (sesembahan) yang (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين يوفون بعهد - 13-20#Teks ayat|Ar-Ra'd 13:20]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:31:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A21%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:31:32](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A32%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:33:27](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A27%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 13:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 13:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 14:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 14:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A4%29)
 
 ## Pertanyaan terbuka
 

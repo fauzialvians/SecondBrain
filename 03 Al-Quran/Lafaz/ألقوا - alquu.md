@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال لهم موسى - 26-43#Teks ayat|Ash-Shu'ara 26:43]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]
+  - Bentuk ayat: `فَأَلْقُوهُ`
+  - Makna pada ayat: lalu letakkan ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A93%3A4%29)
 
 ## Pertanyaan terbuka
 

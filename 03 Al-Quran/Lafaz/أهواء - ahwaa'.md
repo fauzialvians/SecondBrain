@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]
+  - Bentuk ayat: `أَهْوَاءَهُم`
+  - Makna pada ayat: hawa nafsu mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A37%3A7%29)
 
 ## Pertanyaan terbuka
 

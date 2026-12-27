@@ -20,6 +20,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إلهكم إله واحد - 16-22#Teks ayat|An-Nahl 16:22]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +173,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 16:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `وَاحِدٍ`
+  - Makna pada ayat: satu
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 12:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `وَاحِدٍ`
+  - Makna pada ayat: satu(sama)
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 13:4:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `الْوَاحِدُ`
+  - Makna pada ayat: Maha Esa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 13:16:44](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A44%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]
+  - Bentuk ayat: `الْوَاحِدِ`
+  - Makna pada ayat: Maha Esa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]
+  - Bentuk ayat: `وَاحِدٌ`
+  - Makna pada ayat: Maha Esa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 14:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A52%3A10%29)
 
 ## Pertanyaan terbuka
 

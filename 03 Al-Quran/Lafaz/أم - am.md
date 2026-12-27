@@ -86,6 +86,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أم حسبت أن - 18-9#Teks ayat|Al-Kahf 18:9]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -715,6 +718,41 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 16:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 13:16:24](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A24%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 13:16:29](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A29%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 13:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `أَم`
+  - Makna pada ayat: ataukah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 13:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 14:21:29](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A29%29)
 
 ## Pertanyaan terbuka
 

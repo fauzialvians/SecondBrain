@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +230,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]
+  - Bentuk ayat: `الْبَحْرِ`
+  - Makna pada ayat: lautan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 14:32:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A21%29)
 
 ## Pertanyaan terbuka
 

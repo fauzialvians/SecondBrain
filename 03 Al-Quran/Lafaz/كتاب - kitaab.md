@@ -119,6 +119,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -1123,6 +1129,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:89:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]
+  - Bentuk ayat: `الْكِتَابِ ۗ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 13:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 13:38:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A38%3A21%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونبئهم عن ضيف - 15-51#Teks ayat|Al-Hijr 15:51]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +275,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 16:123:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]
+  - Bentuk ayat: `إِبْرَاهِيمُ`
+  - Makna pada ayat: Ibrahîm
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع`
+  - Sumber: [QAC 14:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -36,6 +36,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -311,6 +314,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]
+  - Bentuk ayat: `بَصِيرًا`
+  - Makna pada ayat: melihat
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:93:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A93%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]
+  - Bentuk ayat: `بَصِيرًا ۖ`
+  - Makna pada ayat: dapat melihat
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `وَالْبَصِيرُ`
+  - Makna pada ayat: dan orang yang dapat melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 13:16:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A23%29)
 
 ## Pertanyaan terbuka
 

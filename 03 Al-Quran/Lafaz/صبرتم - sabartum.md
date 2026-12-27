@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu bersabar"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:126:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A126%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]
+  - Bentuk ayat: `صَبَرْتُمْ ۚ`
+  - Makna pada ayat: kesabaranmu
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A24%3A4%29)
 
 ## Pertanyaan terbuka
 

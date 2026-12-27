@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-27#Teks ayat|An-Nur 24:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -224,6 +225,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 22:72:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A22%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]
+  - Bentuk ayat: `ذَٰلِكُم`
+  - Makna pada ayat: yang demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 14:6:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -169,6 +169,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -1392,6 +1401,97 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 16:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 12:108:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:16:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:16:38](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A38%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A18%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 13:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 14:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 14:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

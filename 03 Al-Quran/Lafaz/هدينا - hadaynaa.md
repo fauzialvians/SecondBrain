@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/وهديناه النجدين - 90-10#Teks ayat|Al-Balad 90:10]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person dual object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 37:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A118%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `لَهَدَيْنَاكُمْ ۖ`
+  - Makna pada ayat: niscaya kami dapat memberi petunjuk padamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:21:25](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A25%29)
 
 ## Pertanyaan terbuka
 

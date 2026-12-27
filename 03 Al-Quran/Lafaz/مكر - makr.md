@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ومكروا مكرا ومكرنا - 27-50#Teks ayat|An-Naml 27:50]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +105,50 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `مَكْرُهُمْ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:33:29](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A29%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]
+  - Bentuk ayat: `الْمَكْرُ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]
+  - Bentuk ayat: `مَكْرَهُمْ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]
+  - Bentuk ayat: `مَكْرُهُمْ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]
+  - Bentuk ayat: `مَكْرُهُمْ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A46%3A9%29)
 
 ## Pertanyaan terbuka
 

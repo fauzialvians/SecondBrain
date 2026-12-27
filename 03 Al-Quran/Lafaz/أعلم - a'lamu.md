@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "أَعْلَمُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "aku mengetahui"
+occurrences:
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال إنما أشكو - 12-86#Teks ayat|Yusuf 12:86]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعْلَمُ — a'lamu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعْلَمُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** aku mengetahui
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعْلَمُ  
+**Transliterasi:** a'lamu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال إنما أشكو - 12-86#Teks ayat|Yusuf 12:86]]
+  - Bentuk ayat: `وَأَعْلَمُ`
+  - Makna pada ayat: dan aku mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 12:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: aku mengetahui
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 12:96:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A15%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

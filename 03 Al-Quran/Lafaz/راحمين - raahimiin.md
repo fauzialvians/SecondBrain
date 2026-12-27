@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 21:83:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A83%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `الرَّاحِمِينَ`
+  - Makna pada ayat: para penyayang
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:64:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]
+  - Bentuk ayat: `الرَّاحِمِينَ`
+  - Makna pada ayat: para penyayang
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:92:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A92%3A11%29)
 
 ## Pertanyaan terbuka
 

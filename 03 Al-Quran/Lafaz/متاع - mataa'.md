@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "مَتَاع"
 root: "[[03 Al-Quran/Akar Kata/Referensi/متع|متع]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kesenangan"
+meaning: "kesenangan; barang/keperluan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/متاعا لكم ولأنعامكم - 79-33#Teks ayat|An-Nazi'at 79:33]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]"
@@ -20,6 +20,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال معاذ الله - 12-79#Teks ayat|Yusuf 12:79]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -30,7 +34,7 @@ cssclasses:
 > **Lafaz:** مَتَاع
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/متع|متع]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kesenangan
+> **Arti ringkas:** kesenangan; barang/keperluan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -168,6 +172,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:117:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A117%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `مَتَاعَهُمْ`
+  - Makna pada ayat: barang-barang mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال معاذ الله - 12-79#Teks ayat|Yusuf 12:79]]
+  - Bentuk ayat: `مَتَاعَنَا`
+  - Makna pada ayat: harta benda kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `مَتَاعٍ`
+  - Makna pada ayat: kesenangan/alat-alat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:17:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]
+  - Bentuk ayat: `مَتَاعٌ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 13:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A26%3A16%29)
 
 ## Pertanyaan terbuka
 

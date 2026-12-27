@@ -159,6 +159,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -1457,6 +1466,79 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 16:89:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `شَيْءٍ ۖ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:67:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:68:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:111:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `بِشَيْءٍ`
+  - Makna pada ayat: dengan sesuatu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 13:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:16:42](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A42%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: sesuatu/sedikitpun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A18%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: sesuatu/sedikitpun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:21:20](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A20%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A13%29)
 
 ## Pertanyaan terbuka
 

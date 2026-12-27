@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لولا إذ سمعتموه - 24-12#Teks ayat|An-Nur 24:12]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +182,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 24:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 14:11:29](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/عالم الغيب والشهادة - 23-92#Teks ayat|Al-Mu'minun 23:92]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 23:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]
+  - Bentuk ayat: `عَالِمُ`
+  - Makna pada ayat: yang mengetahui
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 13:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

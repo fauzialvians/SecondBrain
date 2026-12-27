@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قد صدقت الرؤيا - 37-105#Teks ayat|As-Saffat 37:105]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 17:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `رُؤْيَايَ`
+  - Makna pada ayat: mimpiku
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:100:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A12%29)
 
 ## Pertanyaan terbuka
 

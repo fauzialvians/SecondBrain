@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hukuman"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
   - Sumber: [QAC 39:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]
+  - Bentuk ayat: `انتِقَامٍ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 14:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A11%29)
 
 ## Pertanyaan terbuka
 

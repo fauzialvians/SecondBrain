@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/فأراد أن يستفزهم - 17-103#Teks ayat|Al-Isra 17:103]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +171,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 17:103:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A103%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `أَرَادَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 13:11:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A23%29)
 
 ## Pertanyaan terbuka
 

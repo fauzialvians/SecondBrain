@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال اهبطا منها - 20-123#Teks ayat|Taha 20:123]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +138,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `اتَّبَعَنِي ۖ`
+  - Makna pada ayat: mengikutiku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:108:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A11%29)
 
 ## Pertanyaan terbuka
 

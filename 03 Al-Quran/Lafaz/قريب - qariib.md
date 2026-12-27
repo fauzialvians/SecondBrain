@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +171,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:51:25](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A25%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `قَرِيبًا`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 13:31:40](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A40%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]
+  - Bentuk ayat: `قَرِيبٍ`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A13%29)
 
 ## Pertanyaan terbuka
 

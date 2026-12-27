@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Maha Penyayang"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 21:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A83%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `أَرْحَمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:64:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]
+  - Bentuk ayat: `أَرْحَمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A92%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +110,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 17:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `الْأَعْمَىٰ`
+  - Makna pada ayat: orang buta
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:16:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A22%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]
+  - Bentuk ayat: `أَعْمَىٰ ۚ`
+  - Makna pada ayat: buta
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A19%3A11%29)
 
 ## Pertanyaan terbuka
 

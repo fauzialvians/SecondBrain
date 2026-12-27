@@ -103,6 +103,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أكثر الناس - 12-103#Teks ayat|Yusuf 12:103]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -971,6 +983,102 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 16:69:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A69%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:68:28](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A28%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أكثر الناس - 12-103#Teks ayat|Yusuf 12:103]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 13:1:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A1%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]
+  - Bentuk ayat: `لِّلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 13:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A6%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 13:17:35](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A35%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 13:31:28](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A28%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 14:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 14:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]
+  - Bentuk ayat: `النَّاسِ ۖ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 14:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 14:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A19%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 14:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]
+  - Bentuk ayat: `لِّلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 14:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A52%3A3%29)
 
 ## Pertanyaan terbuka
 

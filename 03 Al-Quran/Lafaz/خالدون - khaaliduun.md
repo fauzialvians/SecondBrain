@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلنا لبشر - 21-34#Teks ayat|Al-Anbiya 21:34]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 21:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A102%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 13:5:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A25%29)
 
 ## Pertanyaan terbuka
 

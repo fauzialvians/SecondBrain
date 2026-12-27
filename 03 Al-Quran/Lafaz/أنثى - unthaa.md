@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 16:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]
+  - Bentuk ayat: `أُنثَىٰ`
+  - Makna pada ayat: perempuan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A8%3A6%29)
 
 ## Pertanyaan terbuka
 

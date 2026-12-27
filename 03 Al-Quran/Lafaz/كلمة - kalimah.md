@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +137,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `كَلِمَةً`
+  - Makna pada ayat: kalimat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 14:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]
+  - Bentuk ayat: `كَلِمَةٍ`
+  - Makna pada ayat: kalimat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A2%29)
 
 ## Pertanyaan terbuka
 

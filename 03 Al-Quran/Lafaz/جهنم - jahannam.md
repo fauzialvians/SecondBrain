@@ -53,6 +53,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/من ورائه جهنم - 14-16#Teks ayat|Ibrahim 14:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -420,6 +423,27 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 16:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `جَهَنَّمُ ۖ`
+  - Makna pada ayat: jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 13:18:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A25%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/من ورائه جهنم - 14-16#Teks ayat|Ibrahim 14:16]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 14:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 14:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A29%3A1%29)
 
 ## Pertanyaan terbuka
 

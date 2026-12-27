@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,23 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `أَفْئِدَةً`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 14:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]
+  - Bentuk ayat: `وَأَفْئِدَتُهُمْ`
+  - Makna pada ayat: dan hati mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A43%3A8%29)
 
 ## Pertanyaan terbuka
 

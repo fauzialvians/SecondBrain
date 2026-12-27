@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ثم قبضناه إلينا - 25-46#Teks ayat|Al-Furqan 25:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:70:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `يَسِيرٌ`
+  - Makna pada ayat: yang mudah
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:65:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A25%29)
 
 ## Pertanyaan terbuka
 

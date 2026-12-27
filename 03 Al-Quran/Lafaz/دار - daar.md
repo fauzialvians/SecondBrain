@@ -19,6 +19,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +172,63 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 16:30:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `وَلَدَارُ`
+  - Makna pada ayat: dan sesungguhnya kampung
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 12:109:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A23%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:22:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: tempat/kediaman
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:25:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A23%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `دَارِهِمْ`
+  - Makna pada ayat: tempat kediaman mereka
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:31:42](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A42%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]
+  - Bentuk ayat: `الدَّارِ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:42:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A42%3A18%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]
+  - Bentuk ayat: `دَارَ`
+  - Makna pada ayat: tempat/rumah
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 14:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A28%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kami menyembah"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا نعبد أصناما - 26-71#Teks ayat|Ash-Shu'ara 26:71]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 26:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]
+  - Bentuk ayat: `نَّعْبُدَ`
+  - Makna pada ayat: kami menyembah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 14:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A12%29)
 
 ## Pertanyaan terbuka
 

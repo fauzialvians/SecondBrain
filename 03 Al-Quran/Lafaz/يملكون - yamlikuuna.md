@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `يَمْلِكُونَ`
+  - Makna pada ayat: mereka menguasai
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A14%29)
 
 ## Pertanyaan terbuka
 

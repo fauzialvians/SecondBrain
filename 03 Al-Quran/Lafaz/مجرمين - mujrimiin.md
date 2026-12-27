@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/كذلك نسلكه في - 15-12#Teks ayat|Al-Hijr 15:12]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا إنا أرسلنا - 15-58#Teks ayat|Al-Hijr 15:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -225,6 +227,22 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 15:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 12:110:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A110%3A19%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 14:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A2%29)
 
 ## Pertanyaan terbuka
 

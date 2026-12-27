@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناهم في رحمتنا - 21-86#Teks ayat|Al-Anbiya 21:86]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +166,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 16:122:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A122%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `بِالصَّالِحِينَ`
+  - Makna pada ayat: dengan orang-orang yang saleh
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 12:101:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A21%29)
 
 ## Pertanyaan terbuka
 

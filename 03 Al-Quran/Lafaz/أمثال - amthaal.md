@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَمْثَال"
 root: "[[03 Al-Quran/Akar Kata/Referensi/مثل|مثل]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "yang serupa"
+meaning: "yang serupa; perumpamaan-perumpamaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -28,7 +31,7 @@ cssclasses:
 > **Lafaz:** أَمْثَال
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مثل|مثل]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** yang serupa
+> **Arti ringkas:** yang serupa; perumpamaan-perumpamaan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -154,6 +157,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 16:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `الْأَمْثَالَ`
+  - Makna pada ayat: perumpamaan-perumpamaan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 13:17:42](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A42%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]
+  - Bentuk ayat: `الْأَمْثَالَ`
+  - Makna pada ayat: perumpamaan-perumpamaan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 14:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `الْأَمْثَالَ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 14:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

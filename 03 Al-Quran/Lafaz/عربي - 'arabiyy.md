@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/بلسان عربي مبين - 26-195#Teks ayat|Ash-Shu'ara 26:195]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective → Arabic ; صفة مرفوعة`
   - Sumber: [QAC 16:103:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]
+  - Bentuk ayat: `عَرَبِيًّا ۚ`
+  - Makna pada ayat: bahasa Arab
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
+  - Sumber: [QAC 13:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

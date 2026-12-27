@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ويا قوم ما لي - 40-41#Teks ayat|Ghafir 40:41]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/تدعونني لأكفر بالله - 40-42#Teks ayat|Ghafir 40:42]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 19:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `أَدْعُو`
+  - Makna pada ayat: aku berseru
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 12:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `أَدْعُو`
+  - Makna pada ayat: aku menyeru
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A23%29)
 
 ## Pertanyaan terbuka
 

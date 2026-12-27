@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/الله لا إله - 20-8#Teks ayat|Taha 20:8]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 16:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A62%3A10%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `الْحُسْنَىٰ ۚ`
+  - Makna pada ayat: pembalasan yang baik
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 13:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `لِتُخْرِجَ`
+  - Makna pada ayat: agar engkau mengeluarkan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 14:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A5%29)
 
 ## Pertanyaan terbuka
 

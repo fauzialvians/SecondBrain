@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/واجعل لي وزيرا - 20-29#Teks ayat|Taha 20:29]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +118,39 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 17:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]
+  - Bentuk ayat: `اجْعَلْنِي`
+  - Makna pada ayat: jadikanlah aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]
+  - Bentuk ayat: `اجْعَلْ`
+  - Makna pada ayat: jadikanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 14:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `فَاجْعَلْ`
+  - Makna pada ayat: maka jadikanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 14:37:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]
+  - Bentuk ayat: `اجْعَلْنِي`
+  - Makna pada ayat: jadikanlah aku
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

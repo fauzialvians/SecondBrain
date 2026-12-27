@@ -7,6 +7,7 @@ meaning: "percakapan/buah mulut"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أرسلنا رسلنا - 23-44#Teks ayat|Al-Mu'minun 23:44]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 23:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A44%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `الْأَحَادِيثِ ۚ`
+  - Makna pada ayat: mimpi
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "bersegera"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمال الذين كفروا - 70-36#Teks ayat|Al-Ma'arij 70:36]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 54:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]
+  - Bentuk ayat: `مُهْطِعِينَ`
+  - Makna pada ayat: mereka bergegas
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 14:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A43%3A1%29)
 
 ## Pertanyaan terbuka
 

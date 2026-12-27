@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A110%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `أَفَاتَّخَذْتُم`
+  - Makna pada ayat: patutkah kamu mengambil
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A9%29)
 
 ## Pertanyaan terbuka
 

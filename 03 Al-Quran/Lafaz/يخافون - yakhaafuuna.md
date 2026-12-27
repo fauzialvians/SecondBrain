@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]
+  - Bentuk ayat: `وَيَخَافُونَ`
+  - Makna pada ayat: dan mereka takut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A21%3A11%29)
 
 ## Pertanyaan terbuka
 

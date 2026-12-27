@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 16:123:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `الْمُشْرِكِينَ`
+  - Makna pada ayat: orang-orang yang musyrik
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 12:108:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A17%29)
 
 ## Pertanyaan terbuka
 

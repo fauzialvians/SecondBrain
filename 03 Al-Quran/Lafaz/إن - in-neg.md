@@ -78,6 +78,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -631,6 +635,34 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
   - Sumber: [QAC 15:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `إِنِ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 12:67:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: jika/tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 12:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A104%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 14:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 14:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A4%29)
 
 ## Pertanyaan terbuka
 

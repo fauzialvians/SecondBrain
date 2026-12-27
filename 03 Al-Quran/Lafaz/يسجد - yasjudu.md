@@ -7,6 +7,7 @@ meaning: "bersujud"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]
+  - Bentuk ayat: `يَسْجُدُ`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A15%3A2%29)
 
 ## Pertanyaan terbuka
 

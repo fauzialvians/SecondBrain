@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لفروجهم - 70-29#Teks ayat|Al-Ma'arij 70:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لفروجهم - 23-5#Teks ayat|Al-Mu'minun 23:5]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 15:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `لَحَافِظُونَ`
+  - Makna pada ayat: orang-orang yang menjaga
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 12:63:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A16%29)
 
 ## Pertanyaan terbuka
 

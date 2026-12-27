@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فعميت عليهم الأنباء - 28-66#Teks ayat|Al-Qasas 28:66]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 20:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A99%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `أَنبَاءِ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A3%29)
 
 ## Pertanyaan terbuka
 

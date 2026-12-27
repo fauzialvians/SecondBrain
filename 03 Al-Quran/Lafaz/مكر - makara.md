@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membuat tipu daya"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 16:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وقد مكر الذين - 13-42#Teks ayat|Ar-Ra'd 13:42]]
+  - Bentuk ayat: `مَكَرَ`
+  - Makna pada ayat: telah mengadakan tipu daya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 13:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

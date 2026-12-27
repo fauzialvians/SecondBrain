@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +202,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A91%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]
+  - Bentuk ayat: `لَدَيْنَا`
+  - Makna pada ayat: di sisi kami
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A54%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `لَدَيْهِمْ`
+  - Makna pada ayat: pada sisi mereka
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -77,6 +77,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن في ذلك - 15-77#Teks ayat|Al-Hijr 15:77]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أكثر الناس - 12-103#Teks ayat|Yusuf 12:103]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -674,6 +676,22 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 15:88:15](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أكثر الناس - 12-103#Teks ayat|Yusuf 12:103]]
+  - Bentuk ayat: `بِمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 12:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]
+  - Bentuk ayat: `وَلِلْمُؤْمِنِينَ`
+  - Makna pada ayat: dan kepada orang-orang mukmin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 14:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A41%3A5%29)
 
 ## Pertanyaan terbuka
 

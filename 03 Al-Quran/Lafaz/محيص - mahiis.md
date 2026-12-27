@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويعلم الذين يجادلون - 42-35#Teks ayat|Ash-Shuraa 42:35]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite verbal noun ; اسم مجرور`
   - Sumber: [QAC 42:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `مَّحِيصٍ`
+  - Makna pada ayat: tempat berlari
+  - Fungsi gramatikal: N – genitive masculine indefinite verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite verbal noun ; اسم مجرور`
+  - Sumber: [QAC 14:21:34](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A34%29)
 
 ## Pertanyaan terbuka
 

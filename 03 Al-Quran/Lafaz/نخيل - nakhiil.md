@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تكون لك - 17-91#Teks ayat|Al-Isra 17:91]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Date Palm ; اسم مجرور`
   - Sumber: [QAC 16:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `وَنَخِيلٌ`
+  - Makna pada ayat: dan pohon Kurma
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun → Date Palm ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun → Date Palm ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 13:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

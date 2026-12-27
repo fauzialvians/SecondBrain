@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bakankah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/لست عليهم بمصيطر - 88-22#Teks ayat|Al-Ghashiyah 88:22]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»`
   - Sumber: [QAC 88:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]
+  - Bentuk ayat: `لَسْتَ`
+  - Makna pada ayat: kamu bukan
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»`
+  - Sumber: [QAC 13:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A4%29)
 
 ## Pertanyaan terbuka
 

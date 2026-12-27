@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +166,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine active participle ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور`
   - Sumber: [QAC 16:72:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `وَالْبَاطِلَ ۚ`
+  - Makna pada ayat: dan bathil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 13:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A27%29)
 
 ## Pertanyaan terbuka
 

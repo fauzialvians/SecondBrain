@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا سنراود عنه - 12-61#Teks ayat|Yusuf 12:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 15:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A71%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا سنراود عنه - 12-61#Teks ayat|Yusuf 12:61]]
+  - Bentuk ayat: `لَفَاعِلُونَ`
+  - Makna pada ayat: benar-benar melaksanakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 12:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A61%3A6%29)
 
 ## Pertanyaan terbuka
 

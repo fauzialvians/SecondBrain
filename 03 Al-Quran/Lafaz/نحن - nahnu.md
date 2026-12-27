@@ -60,6 +60,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لقالوا إنما سكرت - 15-15#Teks ayat|Al-Hijr 15:15]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنا لنحن نحيي - 15-23#Teks ayat|Al-Hijr 15:23]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -508,6 +509,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 16:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 14:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

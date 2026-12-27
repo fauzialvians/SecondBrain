@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penjaga"
 occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 86:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `حَافِظًا ۖ`
+  - Makna pada ayat: penjaga
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 12:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A14%29)
 
 ## Pertanyaan terbuka
 

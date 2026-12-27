@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله البنات - 16-57#Teks ayat|An-Nahl 16:57]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +293,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `وَسُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 12:108:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A12%29)
 
 ## Pertanyaan terbuka
 

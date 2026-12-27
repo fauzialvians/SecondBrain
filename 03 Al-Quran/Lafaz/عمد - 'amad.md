@@ -7,6 +7,7 @@ meaning: "tiang"
 occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/في عمد ممددة - 104-9#Teks ayat|Al-Humazah 104:9]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 31:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `عَمَدٍ`
+  - Makna pada ayat: tiang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A6%29)
 
 ## Pertanyaan terbuka
 

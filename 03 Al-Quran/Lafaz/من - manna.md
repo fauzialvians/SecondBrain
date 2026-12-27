@@ -7,6 +7,7 @@ meaning: "dia memberi karunia/menganugerahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 28:82:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]
+  - Bentuk ayat: `مَنَّ`
+  - Makna pada ayat: telah melimpahkan karunia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:90:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A90%3A11%29)
 
 ## Pertanyaan terbuka
 

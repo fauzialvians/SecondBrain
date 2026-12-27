@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 17:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `تَأْوِيلُ`
+  - Makna pada ayat: tabir/pengertian
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 12:100:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `تَأْوِيلِ`
+  - Makna pada ayat: tabir/pengertian
+  - Fungsi gramatikal: N – genitive masculine (form II) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form II) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 12:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A8%29)
 
 ## Pertanyaan terbuka
 

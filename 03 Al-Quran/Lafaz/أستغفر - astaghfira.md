@@ -7,6 +7,7 @@ meaning: "aku memohonkan ampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person singular (form X) imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 19:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]
+  - Bentuk ayat: `أَسْتَغْفِرُ`
+  - Makna pada ayat: aku akan mohonkan ampun
+  - Fungsi gramatikal: V – 1st person singular (form X) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form X) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 12:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A98%3A3%29)
 
 ## Pertanyaan terbuka
 

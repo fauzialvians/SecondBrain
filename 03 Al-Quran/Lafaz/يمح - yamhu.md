@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menghapuskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 42:24:13](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]
+  - Bentuk ayat: `يَمْحُو`
+  - Makna pada ayat: menghapus
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

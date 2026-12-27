@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "جَنَّات"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "surga"
+meaning: "surga; kebun-kebun"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وجنات ألفافا - 78-16#Teks ayat|An-Naba 78:16]]"
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]"
@@ -50,6 +50,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن المتقين في - 15-45#Teks ayat|Al-Hijr 15:45]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/جنات عدن يدخلونها - 13-23#Teks ayat|Ar-Ra'd 13:23]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,7 +63,7 @@ cssclasses:
 > **Lafaz:** جَنَّات
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** surga
+> **Arti ringkas:** surga; kebun-kebun
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -431,6 +434,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
   - Sumber: [QAC 16:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `وَجَنَّاتٌ`
+  - Makna pada ayat: dan kebun-kebun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 13:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/جنات عدن يدخلونها - 13-23#Teks ayat|Ar-Ra'd 13:23]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
+  - Sumber: [QAC 13:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A6%29)
 
 ## Pertanyaan terbuka
 

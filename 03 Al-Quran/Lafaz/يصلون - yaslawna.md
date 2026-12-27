@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/يصلونها يوم الدين - 82-15#Teks ayat|Al-Infitar 82:15]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]
+  - Bentuk ayat: `يَصْلَوْنَهَا ۖ`
+  - Makna pada ayat: mereka memasukinya
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A29%3A2%29)
 
 ## Pertanyaan terbuka
 

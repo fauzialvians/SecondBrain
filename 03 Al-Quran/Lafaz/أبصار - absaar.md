@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لقالوا إنما سكرت - 15-15#Teks ayat|Al-Hijr 15:15]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -287,6 +288,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:108:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]
+  - Bentuk ayat: `الْأَبْصَارُ`
+  - Makna pada ayat: pandangan/mata
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 14:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

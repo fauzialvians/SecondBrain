@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
   - Sumber: [QAC 17:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: mencari/membuat
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 13:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 13:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني أخاف - 19-45#Teks ayat|Maryam 19:45]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تكون لك - 17-91#Teks ayat|Al-Isra 17:91]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 15:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]
+  - Bentuk ayat: `تَكُونَ`
+  - Makna pada ayat: adalah engkau
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 12:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]
+  - Bentuk ayat: `تَكُونَ`
+  - Makna pada ayat: adalah engkau
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 12:85:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A85%3A10%29)
 
 ## Pertanyaan terbuka
 

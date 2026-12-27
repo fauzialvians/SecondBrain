@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "يَقْدِرَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "berkuasa"
+meaning: "berkuasa; menyempitkan (rezeki)"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/له مقاليد السماوات - 42-12#Teks ayat|Ash-Shuraa 42:12]]"
@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -26,7 +27,7 @@ cssclasses:
 > **Lafaz:** يَقْدِرَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** berkuasa
+> **Arti ringkas:** berkuasa; menyempitkan (rezeki)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -128,6 +129,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]
+  - Bentuk ayat: `وَيَقْدِرُ ۚ`
+  - Makna pada ayat: dan Dia menyempitkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 13:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A26%3A6%29)
 
 ## Pertanyaan terbuka
 

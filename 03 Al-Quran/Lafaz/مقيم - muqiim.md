@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "مُقِيم"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "kekal"
+meaning: "kekal; yang mendirikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/من يأتيه عذاب - 39-40#Teks ayat|Az-Zumar 39:40]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنها لبسبيل مقيم - 15-76#Teks ayat|Al-Hijr 15:76]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** مُقِيم
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** kekal
+> **Arti ringkas:** kekal; yang mendirikan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -58,6 +59,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 15:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]
+  - Bentuk ayat: `مُقِيمَ`
+  - Makna pada ayat: orang yang mendirikan
+  - Fungsi gramatikal: N – accusative masculine (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 14:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

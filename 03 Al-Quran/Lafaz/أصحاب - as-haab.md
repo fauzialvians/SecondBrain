@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أم حسبت أن - 18-9#Teks ayat|Al-Kahf 18:9]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -441,6 +442,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun → People of al-Hijr ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun → People of al-Hijr ; اسم مرفوع`
   - Sumber: [QAC 15:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 13:5:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A21%29)
 
 ## Pertanyaan terbuka
 

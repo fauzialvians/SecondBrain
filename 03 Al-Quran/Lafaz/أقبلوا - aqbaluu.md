@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka datang/menghadap"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأقبلوا إليه يزفون - 37-94#Teks ayat|As-Saffat 37:94]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]
+  - Bentuk ayat: `وَأَقْبَلُوا`
+  - Makna pada ayat: dan/sambil menghadap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A71%3A2%29)
 
 ## Pertanyaan terbuka
 

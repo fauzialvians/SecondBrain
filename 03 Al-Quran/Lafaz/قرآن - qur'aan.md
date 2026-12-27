@@ -62,6 +62,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين جعلوا القرآن - 15-91#Teks ayat|Al-Hijr 15:91]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -558,6 +559,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 16:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: suatu bacaan
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 13:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A3%29)
 
 ## Pertanyaan terbuka
 

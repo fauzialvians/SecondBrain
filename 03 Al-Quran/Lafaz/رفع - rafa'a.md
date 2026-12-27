@@ -7,6 +7,8 @@ meaning: "Dia meninggikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/رفع سمكها فسواها - 79-28#Teks ayat|An-Nazi'at 79:28]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والسماء رفعها ووضع - 55-7#Teks ayat|Ar-Rahman 55:7]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 55:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `وَرَفَعَ`
+  - Makna pada ayat: dan dia menaikkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `رَفَعَ`
+  - Makna pada ayat: meninggikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 13:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A3%29)
 
 ## Pertanyaan terbuka
 

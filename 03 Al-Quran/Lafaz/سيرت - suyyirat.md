@@ -7,6 +7,7 @@ meaning: "dijalankan/digerakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وسيرت الجبال فكانت - 78-20#Teks ayat|An-Naba 78:20]]"
   - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجبال سيرت - 81-3#Teks ayat|At-Takwir 81:3]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 81:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `سُيِّرَتْ`
+  - Makna pada ayat: digoncangkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 13:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

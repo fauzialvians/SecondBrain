@@ -3,13 +3,14 @@ type: quran-lexeme
 lemma: "يَأْخُذَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "menimpa"
+meaning: "menimpa; mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تمسوها بسوء - 26-156#Teks ayat|Ash-Shu'ara 26:156]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
   - "[[03 Al-Quran/Ayat/020 Taha/أن اقذفيه في - 20-39#Teks ayat|Taha 20:39]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم على - 16-47#Teks ayat|An-Nahl 16:47]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -20,7 +21,7 @@ cssclasses:
 > **Lafaz:** يَأْخُذَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** menimpa
+> **Arti ringkas:** menimpa; mengambil
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 16:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `لِيَأْخُذَ`
+  - Makna pada ayat: ia mengambil/menghukum
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 12:76:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A16%29)
 
 ## Pertanyaan terbuka
 
