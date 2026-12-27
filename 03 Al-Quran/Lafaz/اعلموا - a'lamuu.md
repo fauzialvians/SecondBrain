@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "اعْلَمُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ketahuilah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# اعْلَمُوا — a'lamuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اعْلَمُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ketahuilah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اعْلَمُوا  
+**Transliterasi:** a'lamuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]
+  - Bentuk ayat: `اعْلَمُوا`
+  - Makna pada ayat: ketahuilah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `اعْلَمُوا`
+  - Makna pada ayat: ketahuilah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

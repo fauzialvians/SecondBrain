@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "مَرْيَم"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "Maryam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَرْيَم — maryam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَرْيَم
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** Maryam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَرْيَم  
+**Transliterasi:** maryam  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 61:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 61:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]
+  - Bentuk ayat: `وَمَرْيَمَ`
+  - Makna pada ayat: dan Maryam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative feminine proper noun → Maryam ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative feminine proper noun → Maryam ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 66:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
+  - Sumber: [QAC 57:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A9%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

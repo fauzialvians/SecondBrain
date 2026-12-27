@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "عَمَّا"
+root: null
+part_of_speech: "harf jar + isim maushul (QAC POS P+REL)"
+meaning: "dari apa yang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَمَّا — 'ammaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَمَّا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">harf jar + isim maushul (QAC POS P+REL)</span>
+> **Arti ringkas:** dari apa yang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَمَّا  
+**Transliterasi:** 'ammaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS P; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Token diperlakukan sebagai bentuk fused عَنْ (harf jar) + مَا (partikel mashdari/subordinating), bukan satu lema leksikal; makna gabungannya memang 'dari apa'. Kurasi semantik: QAC secara eksplisit memecah token menjadi P dan SUB. Karena itu makna tetap 'dari apa', tetapi label POS harus mencerminkan dua unsur fungsi, bukan hanya harf jar. Keputusan struktural: Canonical عَمَّا dipertahankan sebagai satu host fused P+REL; clitics kosong dan tidak ada imbuhan eksternal yang dipisah. Kurasi semantik: عَمَّا adalah host fused dari preposisi dan relative pronoun menurut QAC, bukan harf jar tunggal. Makna gabungannya 'dari apa yang'; POS perlu mencerminkan P+REL. Kata fungsi gramatikal sehingga akar tidak applicable.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; SUB – subordinating conjunction ; حرف جر ; حرف مصدري
+  - Morfologi QAC: `P – preposition ; SUB – subordinating conjunction ; حرف جر ; حرف مصدري`
+  - Sumber: [QAC 59:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A18%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa yang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 52:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

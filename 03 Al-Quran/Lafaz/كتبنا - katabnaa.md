@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "كَتَبْنَا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami mewajibkan; Kami menetapkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَتَبْنَا — katabnaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَتَبْنَا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami mewajibkan; Kami menetapkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَتَبْنَا  
+**Transliterasi:** katabnaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical كَتَبْنَا mempertahankan نَا subjek, mengecualikan objek هَا. Kurasi semantik: Makna generated 'Kami mewajibkannya' membawa objek pronomina هَا ('-nya'). Host كَتَبْنَا berarti 'Kami mewajibkan/menetapkan'; gloss 'Kami mewajibkannya' minus objek menunjukkan makna host. Konteks 57:27 rahbaniyyah yang tidak Kami wajibkan atas mereka.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]
+  - Bentuk ayat: `كَتَبْنَاهَا`
+  - Makna pada ayat: Kami mewajibkannya
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 57:27:22](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A22%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

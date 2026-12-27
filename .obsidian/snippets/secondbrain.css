@@ -1,0 +1,403 @@
+/* Second Brain dashboard refinements layered over Nebula. */
+body {
+  --radius-s: 7px;
+  --radius-m: 11px;
+  --radius-l: 15px;
+}
+
+.markdown-source-view,
+.markdown-preview-view {
+  --file-line-width: 860px;
+}
+
+/* Keep note text in a centered reading column; preserve left-aligned prose. */
+.markdown-preview-view .markdown-preview-sizer {
+  margin-inline: auto;
+}
+
+.markdown-source-view.mod-cm6 .cm-sizer {
+  margin-inline: auto;
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header {
+  text-align: center;
+}
+
+/* Give main vault folders quick visual markers without changing file names. */
+.nav-folder-title .nav-folder-title-content::before {
+  display: inline-block;
+  margin-inline-end: 0.45em;
+}
+
+.nav-folder-title[data-path="01 Inbox"] .nav-folder-title-content::before { content: "📥"; }
+.nav-folder-title[data-path="02 Kendali"] .nav-folder-title-content::before { content: "🎯"; }
+.nav-folder-title[data-path="03 Al-Quran"] .nav-folder-title-content::before { content: "☾"; }
+.nav-folder-title[data-path="04 Ilmu"] .nav-folder-title-content::before { content: "🧠"; }
+.nav-folder-title[data-path="05 Sumber"] .nav-folder-title-content::before { content: "📚"; }
+.nav-folder-title[data-path="06 Harian"] .nav-folder-title-content::before { content: "🗓️"; }
+.nav-folder-title[data-path="07 Review"] .nav-folder-title-content::before { content: "📊"; }
+.nav-folder-title[data-path="90 Arsip"] .nav-folder-title-content::before { content: "🗄️"; }
+.nav-folder-title[data-path="Templates"] .nav-folder-title-content::before { content: "🧩"; }
+.nav-folder-title[data-path="02 Kendali/Proyek"] .nav-folder-title-content::before { content: "🛠️"; }
+.nav-folder-title[data-path="02 Kendali/Tasks"] .nav-folder-title-content::before { content: "✅"; }
+.nav-folder-title[data-path="03 Al-Quran/Akar Kata"] .nav-folder-title-content::before { content: "🔤"; }
+.nav-folder-title[data-path="03 Al-Quran/Akar Kata/Referensi"] .nav-folder-title-content::before { content: "📚"; }
+.nav-folder-title[data-path="03 Al-Quran/Ayat"] .nav-folder-title-content::before { content: "🪶"; }
+.nav-folder-title[data-path="03 Al-Quran/Kaidah"] .nav-folder-title-content::before { content: "📐"; }
+.nav-folder-title[data-path="03 Al-Quran/Lafaz"] .nav-folder-title-content::before { content: "🗣️"; }
+.nav-folder-title[data-path="03 Al-Quran/Surah"] .nav-folder-title-content::before { content: "📖"; }
+.nav-folder-title[data-path="03 Al-Quran/Tadabbur"] .nav-folder-title-content::before { content: "🌱"; }
+.nav-folder-title[data-path="03 Al-Quran/Tafsir"] .nav-folder-title-content::before { content: "📜"; }
+.nav-folder-title[data-path="03 Al-Quran/Ayat/096 Al-Alaq"] .nav-folder-title-content::before { content: "🌙"; }
+.nav-folder-title[data-path="04 Ilmu/Konsep"] .nav-folder-title-content::before { content: "💡"; }
+.nav-folder-title[data-path="05 Sumber/Al-Quran"] .nav-folder-title-content::before { content: "📖"; }
+.nav-folder-title[data-path="05 Sumber/Files"] .nav-folder-title-content::before { content: "📎"; }
+
+.secondbrain-home h1 {
+  margin-bottom: 0.35em;
+  font-size: 2.1em;
+  letter-spacing: -0.035em;
+  text-align: center;
+}
+
+.secondbrain-home {
+  --file-line-width: 100%;
+}
+
+.secondbrain-home .bases-embed {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
+/* Enlarge Arabic script in note text without touching Latin text. The face only
+   covers Arabic code points, so every other script falls through to the theme
+   font. `size-adjust` is the single knob for Arabic size; it stacks with the
+   1.35em of `.arabic-text` and surah paragraphs below. */
+@font-face {
+  font-family: "SecondBrain Arabic";
+  src: local("Geeza Pro"), local("GeezaPro"), local("Geeza Pro Regular");
+  font-weight: 100 500;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC;
+  size-adjust: 120%;
+}
+
+@font-face {
+  font-family: "SecondBrain Arabic";
+  src: local("Geeza Pro Bold"), local("GeezaPro-Bold");
+  font-weight: 600 900;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC;
+  size-adjust: 120%;
+}
+
+/* Graph labels: the core graph draws labels on a canvas with a hardcoded font
+   list that CSS selectors cannot reach. "Microsoft YaHei Light" is the one name
+   in that list that nothing else in the app uses, so claiming it for Arabic code
+   points enlarges only the Arabic part of graph labels. This relies on Obsidian
+   internals: if a later version drops the name, labels fall back to their
+   default size. `size-adjust` is the knob. */
+@font-face {
+  font-family: "Microsoft YaHei Light";
+  src: local("Geeza Pro"), local("GeezaPro"), local("Geeza Pro Regular");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC;
+  size-adjust: 115%;
+}
+
+body {
+  --font-text: "SecondBrain Arabic", var(--font-text-override), var(--font-text-theme), var(--font-default);
+  --font-monospace: "SecondBrain Arabic", var(--font-monospace-override), var(--font-monospace-theme), var(--font-monospace-default);
+}
+
+.markdown-preview-view .arabic-text,
+.markdown-source-view .arabic-text {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: 1.35em;
+  line-height: 1.9;
+}
+
+.markdown-preview-view .arabic-text *,
+.markdown-source-view .arabic-text * {
+  direction: rtl;
+}
+
+/* Basmalah and continuous mushaf-style surah paragraphs. */
+.quran-surah p:has(.arabic-text):not(:has(.verse-marker)),
+.quran-surah .cm-line:has(.arabic-text):not(:has(.verse-marker)) {
+  direction: rtl;
+  unicode-bidi: isolate;
+  text-align: right;
+}
+
+.quran-surah p:has(.verse-marker),
+.quran-surah .cm-line:has(.verse-marker) {
+  direction: rtl;
+  unicode-bidi: isolate;
+  text-align: right;
+  font-size: 1.35em;
+  line-height: 1.9;
+}
+
+.quran-surah p:has(.verse-marker) a.internal-link,
+.quran-surah .cm-line:has(.verse-marker) a.internal-link,
+.quran-surah .cm-line:has(.verse-marker) .cm-underline {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: inherit;
+  line-height: inherit;
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+.quran-surah .verse-marker {
+  direction: rtl;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+.markdown-preview-view .arabic-text a,
+.markdown-source-view .arabic-text a,
+.markdown-rendered .arabic-text a,
+.quran-surah ol li a.internal-link {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: 1.35em;
+  line-height: 1.9;
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+.quran-surah .HyperMD-list-line .cm-underline,
+.quran-surah .cm-list-1 .cm-underline {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: 1.35em;
+  line-height: 1.9;
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+.pos-fiil,
+.pos-isim,
+.pos-harf,
+.pos-jar,
+.pos-belum {
+  display: inline-block;
+  padding: 0.04em 0.45em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.86em;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.pos-fiil {
+  color: var(--color-green, #237a46);
+}
+
+.pos-isim {
+  color: var(--color-blue, #276fbf);
+}
+
+.pos-harf,
+.pos-jar {
+  color: var(--color-orange, #b35c00);
+}
+
+.pos-belum {
+  color: var(--color-base-60, #6f6f6f);
+}
+
+.secondbrain-home h2 {
+  margin-top: 1.8em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: 1.15em;
+}
+
+.secondbrain-home .callout {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-l);
+  box-shadow: 0 4px 16px rgb(20 32 50 / 8%);
+}
+
+.secondbrain-home .callout-title {
+  font-weight: 650;
+}
+
+/* ============================================================
+   Mushaf reading layout — halaman surah seperti halaman Quran.
+   Hanya Reading View (.markdown-preview-view); editor tidak berubah.
+   Font "Amiri Quran" disediakan snippet amiri-quran-font.css.
+   ============================================================ */
+
+/* Paragraf ayat berangkai: teks justify memenuhi kolom, kolom tersempit
+   di tengah seperti halaman mushaf. */
+.quran-surah p:has(.verse-marker) {
+  font-family: "Amiri Quran", "SecondBrain Arabic", "Geeza Pro", serif;
+  font-size: 1.9em;
+  line-height: 2.3;
+  text-align: justify;
+  max-width: 22em;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.6em 0.4em;
+}
+
+/* Wikilink ayat tidak boleh terlihat seperti link: warna mewarisi teks,
+   tanpa garis bawah. Tetap bisa diklik; hover hanya bayangan halus. */
+.quran-surah p:has(.verse-marker) a.internal-link {
+  color: var(--text-normal);
+  text-decoration: none;
+  font-size: inherit;
+  line-height: inherit;
+  border-radius: 0.2em;
+  transition: background-color 120ms ease;
+}
+.quran-surah p:has(.verse-marker) a.internal-link:hover {
+  background-color: var(--background-modifier-hover);
+  text-decoration: none;
+}
+
+/* Penanda nomor ayat: emas mushaf, sedikit menonjol dari teks. */
+.quran-surah p:has(.verse-marker) .verse-marker {
+  color: #c9a227;
+  padding: 0 0.15em;
+  white-space: nowrap;
+}
+
+/* Basmalah pembuka: di tengah, sedikit lebih kecil dari teks ayat. */
+.quran-surah p:has(.arabic-text):not(:has(.verse-marker)) {
+  font-family: "Amiri Quran", "SecondBrain Arabic", "Geeza Pro", serif;
+  text-align: center;
+  font-size: 1.7em;
+  line-height: 2;
+  margin-top: 0.6em;
+}
+
+/* Live Preview (mode source): paragraf ayat = .cm-line, bukan <p>.
+   Widget inline HTML bisa tidak mempertahankan kelas .verse-marker;
+   bila hilang, font dan justify tetap berlaku. */
+.quran-surah .cm-line:has(.verse-marker),
+.quran-surah .cm-line:has(.arabic-text) {
+  font-family: "Amiri Quran", "SecondBrain Arabic", "Geeza Pro", serif;
+  font-size: 1.9em;
+  line-height: 2.3;
+}
+
+/* Link ayat di live preview: sembunyikan warna/garis link. */
+.quran-surah .cm-line:has(.verse-marker) .cm-underline,
+.quran-surah .cm-line:has(.verse-marker) .cm-hmd-internal-link,
+.quran-surah .cm-line:has(.verse-marker) a {
+  color: var(--text-normal);
+  text-decoration: none;
+}
+
+/* justify ala mushaf juga di live preview */
+.quran-surah .cm-line:has(.verse-marker) {
+  text-align: justify;
+}
+
+/* Penanda ayat emas bila kelasnya bertahan di widget. */
+.quran-surah .cm-line .verse-marker {
+  color: #c9a227;
+  padding: 0 0.15em;
+}
+
+/* Basmalah di live preview: tengah seperti di reading view. */
+.quran-surah .cm-line:has(.arabic-text):not(:has(.verse-marker)) {
+  text-align: center;
+}
+
+/* ============================================================
+   Blok warna hafalan (gaya mushaf blok warna).
+   Font memakai Amiri Quran polos; varian colored pernah dicoba
+   dan dikembalikan atas permintaan user.
+   ============================================================ */
+
+/* Blok warna per ayat: wikilink ayat berselang-seling dengan span
+   penanda di dalam paragraf. Kelas rotasi dipasang plugin
+   mushaf-verse-blocks karena nth-of-type mustahil di live preview. */
+/* Blok pekat (tidak transparan): pastel solid ala halaman mushaf.
+   Karena blok jadi terang, tinta Arab di dalamnya digelapkan —
+   persis mushaf cetak: kertas pastel, tinta gelap. */
+.quran-surah .sb-v0,
+.quran-surah .sb-v1,
+.quran-surah .sb-v2,
+.quran-surah .sb-v3,
+.quran-surah .sb-v4 {
+  border-radius: 0.18em;
+  padding: 0.02em 0.12em;
+}
+/* !important diperlukan: aturan warna link mushaf punya spesifisitas lebih tinggi. */
+.quran-surah .sb-v0, .quran-surah .sb-v0 *,
+.quran-surah .sb-v1, .quran-surah .sb-v1 *,
+.quran-surah .sb-v2, .quran-surah .sb-v2 *,
+.quran-surah .sb-v3, .quran-surah .sb-v3 *,
+.quran-surah .sb-v4, .quran-surah .sb-v4 * { color: #2e2a1f !important; }
+.quran-surah .sb-v0 { background-color: #bfe3c8; }
+.quran-surah .sb-v1 { background-color: #f2cfae; }
+.quran-surah .sb-v2 { background-color: #dcc9ec; }
+.quran-surah .sb-v3 { background-color: #e0dfb9; }
+.quran-surah .sb-v4 { background-color: #f2e6b8; }
+
+/* Chip penanda menempel pada blok ayatnya: tarik margin ke arah ayat
+   (inline-start dalam konteks RTL) sehingga tidak ada celah spasi. */
+.quran-surah .verse-marker.sb-v0,
+.quran-surah .verse-marker.sb-v1,
+.quran-surah .verse-marker.sb-v2,
+.quran-surah .verse-marker.sb-v3,
+.quran-surah .verse-marker.sb-v4 {
+  margin-inline-start: -0.47em;
+  position: relative;
+  z-index: 1;
+}
+
+/* sb-mushaf-lineheight: font Amiri Quran punya metrik garis bawaan yang
+   tinggi (~2.5x font-size), sehingga latar blok setinggi ~76px pada font 30px.
+   Pitch baris harus melebihi itu supaya blok antarbaris tidak bertabrakan. */
+.quran-surah .cm-line:has(.verse-marker) {
+  line-height: 2.8;
+  padding-top: 0.35em;
+  padding-bottom: 0.35em;
+}
+
+/* reading-view-pitch: pitch baris mushaf di reading view disamakan dengan
+   live preview supaya blok tidak bertabrakan di kedua mode */
+.markdown-preview-view.quran-surah p:has(.verse-marker),
+.quran-surah p:has(.verse-marker) {
+  line-height: 2.8;
+}
+
+/* seam-squaring: sisi yang bertemu antara ayat dan chip penandanya dibuat
+   siku supaya sambungan benar-benar rapat tanpa takik gelap. Dalam RTL:
+   ayat berakhir di sisi kiri (inline-end), chip menempel dari kanan. */
+.quran-surah .verse-marker.sb-v0,
+.quran-surah .verse-marker.sb-v1,
+.quran-surah .verse-marker.sb-v2,
+.quran-surah .verse-marker.sb-v3,
+.quran-surah .verse-marker.sb-v4 {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.quran-surah .sb-v0:not(.verse-marker),
+.quran-surah .sb-v1:not(.verse-marker),
+.quran-surah .sb-v2:not(.verse-marker),
+.quran-surah .sb-v3:not(.verse-marker),
+.quran-surah .sb-v4:not(.verse-marker) {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}

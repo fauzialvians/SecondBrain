@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "مُهِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/هون|هون]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "menghinakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُهِين — muhiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُهِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/هون|هون]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** menghinakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُهِين  
+**Transliterasi:** muhiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/هون|هون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: menghinakan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 58:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A5%3A18%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: hina
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 58:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A16%3A10%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/هون|هون]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

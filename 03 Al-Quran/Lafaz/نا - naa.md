@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "نَا"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "kami"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَا — naa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** kami
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَا  
+**Transliterasi:** naa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Prefiks لَ pada لَنَا dibuang; نَا dipertahankan sebagai pronomina orang pertama jamak. Kurasi semantik: QAC menandai لَ sebagai preposisi dan نَا sebagai PRON orang pertama jamak. Makna bagi/untuk berasal dari لَ, bukan dari pronomina host.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 59:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 66:8:37](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A37%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `لَنَا ۖ`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 66:8:40](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A40%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

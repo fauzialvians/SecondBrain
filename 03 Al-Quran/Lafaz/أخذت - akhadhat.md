@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "أَخَذَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia menyambar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَخَذَتْ — akhadhat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَخَذَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia menyambar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَخَذَتْ  
+**Transliterasi:** akhadhat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical tetap أَخَذَتْ. فَ dan هُمُ di luar canonical. Kurasi semantik: Fa istinafiyah dan object pronoun -hum dibuang. Host perfect feminin tunggal dalam konteks ini predikatnya petir, sehingga makna kontekstualnya menyambar, bukan mempertahankan maka atau objek mereka.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]
+  - Bentuk ayat: `فَأَخَذَتْهُمُ`
+  - Makna pada ayat: maka menyambar
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 51:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A44%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أخذ|أخذ]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

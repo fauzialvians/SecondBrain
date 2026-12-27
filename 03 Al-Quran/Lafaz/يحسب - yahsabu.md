@@ -1,0 +1,85 @@
+---
+type: quran-lexeme
+lemma: "يَحْسَبُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia mengira"
+occurrences:
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]"
+  - "[[03 Al-Quran/Ayat/104 Al-Humazah/يحسب أن ماله - 104-3#Teks ayat|Al-Humazah 104:3]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان ألن - 75-3#Teks ayat|Al-Qiyamah 75:3]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان أن - 75-36#Teks ayat|Al-Qiyamah 75:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَحْسَبُ — yahsabu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَحْسَبُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia mengira
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَحْسَبُ  
+**Transliterasi:** yahsabu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]
+  - Bentuk ayat: `أَيَحْسَبُ`
+  - Makna pada ayat: apakah (manusia) menyangka
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 90:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]
+  - Bentuk ayat: `أَيَحْسَبُ`
+  - Makna pada ayat: apakah ia menyangka
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 90:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/104 Al-Humazah/يحسب أن ماله - 104-3#Teks ayat|Al-Humazah 104:3]]
+  - Bentuk ayat: `يَحْسَبُ`
+  - Makna pada ayat: dia mengira
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 104:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان ألن - 75-3#Teks ayat|Al-Qiyamah 75:3]]
+  - Bentuk ayat: `أَيَحْسَبُ`
+  - Makna pada ayat: apakah mengira
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 75:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان أن - 75-36#Teks ayat|Al-Qiyamah 75:36]]
+  - Bentuk ayat: `أَيَحْسَبُ`
+  - Makna pada ayat: apakah mengira
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 75:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A36%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

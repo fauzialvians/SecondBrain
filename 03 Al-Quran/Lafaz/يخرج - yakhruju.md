@@ -1,0 +1,65 @@
+---
+type: quran-lexeme
+lemma: "يَخْرُجُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خرج|خرج]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia keluar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/يخرج من بين - 86-7#Teks ayat|At-Tariq 86:7]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يخرج منهما اللؤلؤ - 55-22#Teks ayat|Ar-Rahman 55:22]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَخْرُجُ — yakhruju
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَخْرُجُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خرج|خرج]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia keluar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَخْرُجُ  
+**Transliterasi:** yakhruju  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خرج|خرج]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/يخرج من بين - 86-7#Teks ayat|At-Tariq 86:7]]
+  - Bentuk ayat: `يَخْرُجُ`
+  - Makna pada ayat: ia keluar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 86:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يخرج منهما اللؤلؤ - 55-22#Teks ayat|Ar-Rahman 55:22]]
+  - Bentuk ayat: `يَخْرُجُ`
+  - Makna pada ayat: keluar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 55:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `يَخْرُجُ`
+  - Makna pada ayat: yang keluar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 57:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خرج|خرج]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

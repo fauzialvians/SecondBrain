@@ -1,0 +1,130 @@
+---
+type: quran-lexeme
+lemma: "جَهَنَّم"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "Jahanam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إن جهنم كانت - 78-21#Teks ayat|An-Naba 78:21]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وللذين كفروا بربهم - 67-6#Teks ayat|Al-Mulk 67:6]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأما القاسطون فكانوا - 72-15#Teks ayat|Al-Jinn 72:15]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يوم يدعون إلى - 52-13#Teks ayat|At-Tur 52:13]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَهَنَّم — jahannam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَهَنَّم
+> **Akar:** tidak berlaku (nomina khusus)
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** Jahanam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَهَنَّم  
+**Transliterasi:** jahannam  
+**Akar:** tidak berlaku (nomina khusus)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk nomina khusus; QAC menandai POS PN dan tidak memberi ROOT.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إن جهنم كانت - 78-21#Teks ayat|An-Naba 78:21]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: Jahanam
+  - Fungsi gramatikal: PN – accusative proper noun → Hell ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Hell ; اسم علم منصوب`
+  - Sumber: [QAC 78:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 85:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]
+  - Bentuk ayat: `بِجَهَنَّمَ ۚ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Hell ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Hell ; جار ومجرور`
+  - Sumber: [QAC 89:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 98:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وللذين كفروا بربهم - 67-6#Teks ayat|Al-Mulk 67:6]]
+  - Bentuk ayat: `جَهَنَّمَ ۖ`
+  - Makna pada ayat: neraka jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 67:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأما القاسطون فكانوا - 72-15#Teks ayat|Al-Jinn 72:15]]
+  - Bentuk ayat: `لِجَهَنَّمَ`
+  - Makna pada ayat: untuk neraka Jahannam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Hell ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Hell ; جار ومجرور`
+  - Sumber: [QAC 72:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: Jahannam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 72:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 58:8:35](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A35%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]
+  - Bentuk ayat: `جَهَنَّمُ ۖ`
+  - Makna pada ayat: neraka Jahannam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 66:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم يدعون إلى - 52-13#Teks ayat|At-Tur 52:13]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 52:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 55:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A43%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

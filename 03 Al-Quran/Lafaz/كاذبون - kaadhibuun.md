@@ -1,0 +1,73 @@
+---
+type: quran-lexeme
+lemma: "كَاذِبُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang pendusta"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَاذِبُون — kaadhibuun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَاذِبُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang pendusta
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَاذِبُون  
+**Transliterasi:** kaadhibuun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]
+  - Bentuk ayat: `الْكَاذِبُونَ`
+  - Makna pada ayat: orang-orang pendusta
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 58:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: benar-benar pendusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 59:11:28](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A28%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: benar-benar pendusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 63:1:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A1%3A17%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

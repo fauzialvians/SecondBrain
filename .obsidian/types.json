@@ -1,0 +1,10 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "source": "multitext",
+    "lexemes": "multitext",
+    "occurrences": "multitext"
+  }
+}

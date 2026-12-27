@@ -1,0 +1,93 @@
+---
+type: quran-lexeme
+lemma: "مُلْك"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kerajaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/الذي له ملك - 85-9#Teks ayat|Al-Buruj 85:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-5#Teks ayat|Al-Hadid 57:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُلْك — mulk
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُلْك
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kerajaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُلْك  
+**Transliterasi:** mulk  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/الذي له ملك - 85-9#Teks ayat|Al-Buruj 85:9]]
+  - Bentuk ayat: `مُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 85:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]
+  - Bentuk ayat: `الْمُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 67:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]
+  - Bentuk ayat: `وَمُلْكًا`
+  - Makna pada ayat: dan kerajaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 76:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]
+  - Bentuk ayat: `الْمُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 64:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]
+  - Bentuk ayat: `مُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-5#Teks ayat|Al-Hadid 57:5]]
+  - Bentuk ayat: `مُلْكُ`
+  - Makna pada ayat: kerjaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A5%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

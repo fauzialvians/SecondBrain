@@ -1,0 +1,766 @@
+---
+type: quran-lexeme
+lemma: "إِلَىٰ"
+root: null
+part_of_speech: "harf jar"
+meaning: "kepada"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/إن إلى ربك - 96-8#Teks ayat|Al-‘Alaq 96:8]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/ذلك اليوم الحق - 78-39#Teks ayat|An-Naba 78:39]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/اذهب إلى فرعون - 79-17#Teks ayat|An-Nazi'at 79:17]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وأهديك إلى ربك - 79-19#Teks ayat|An-Nazi'at 79:19]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/إلى ربك منتهاها - 79-44#Teks ayat|An-Nazi'at 79:44]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/يا أيها الإنسان إنك - 84-6#Teks ayat|Al-Inshiqaq 84:6]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وينقلب إلى أهله - 84-9#Teks ayat|Al-Inshiqaq 84:9]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الجبال كيف - 88-19#Teks ayat|Al-Ghashiyah 88:19]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الأرض كيف - 88-20#Teks ayat|Al-Ghashiyah 88:20]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/إن إلينا إيابهم - 88-25#Teks ayat|Al-Ghashiyah 88:25]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ارجعي إلى ربك - 89-28#Teks ayat|Al-Fajr 89:28]]"
+  - "[[03 Al-Quran/Ayat/094 Ash-Sharh/وإلى ربك فارغب - 94-8#Teks ayat|Ash-Sharh 94:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم أيمان - 68-39#Teks ayat|Al-Qalam 68:39]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم يخرجون من - 70-43#Teks ayat|Al-Ma'arij 70:43]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/واذكر اسم ربك - 73-8#Teks ayat|Al-Muzzammil 73:8]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربها ناظرة - 75-23#Teks ayat|Al-Qiyamah 75:23]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-30#Teks ayat|Al-Qiyamah 75:30]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم ذهب إلى - 75-33#Teks ayat|Al-Qiyamah 75:33]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إلى قدر معلوم - 77-22#Teks ayat|Al-Mursalat 77:22]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ما - 77-29#Teks ayat|Al-Mursalat 77:29]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/وإن فاتكم شيء - 60-11#Teks ayat|Al-Mumtahanah 60:11]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32#Teks ayat|Adh-Dhariyat 51:32]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يوم يدعون إلى - 52-13#Teks ayat|At-Tur 52:13]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأن إلى ربك - 53-42#Teks ayat|An-Najm 53:42]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-5#Teks ayat|Al-Hadid 57:5]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِلَى — ila
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِلَى
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf jar</span>
+> **Arti ringkas:** kepada
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِلَى  
+**Transliterasi:** ila  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku untuk partikel atau fungsi gramatikal ini; akar tidak ditetapkan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/إن إلى ربك - 96-8#Teks ayat|Al-‘Alaq 96:8]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition حرف جر
+  - Morfologi QAC: `P – preposition حرف جر`
+  - Sumber: [QAC 96:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/ذلك اليوم الحق - 78-39#Teks ayat|An-Naba 78:39]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 78:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/اذهب إلى فرعون - 79-17#Teks ayat|An-Nazi'at 79:17]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 79:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada (untuk)
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 79:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وأهديك إلى ربك - 79-19#Teks ayat|An-Nazi'at 79:19]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 79:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/إلى ربك منتهاها - 79-44#Teks ayat|An-Nazi'at 79:44]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 79:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 80:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 83:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/يا أيها الإنسان إنك - 84-6#Teks ayat|Al-Inshiqaq 84:6]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 84:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وينقلب إلى أهله - 84-9#Teks ayat|Al-Inshiqaq 84:9]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 84:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 88:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]
+  - Bentuk ayat: `وَإِلَى`
+  - Makna pada ayat: dan kepada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 88:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الجبال كيف - 88-19#Teks ayat|Al-Ghashiyah 88:19]]
+  - Bentuk ayat: `وَإِلَى`
+  - Makna pada ayat: dan kepada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 88:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الأرض كيف - 88-20#Teks ayat|Al-Ghashiyah 88:20]]
+  - Bentuk ayat: `وَإِلَى`
+  - Makna pada ayat: dan kepada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 88:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/إن إلينا إيابهم - 88-25#Teks ayat|Al-Ghashiyah 88:25]]
+  - Bentuk ayat: `إِلَيْنَا`
+  - Makna pada ayat: kepada Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 88:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ارجعي إلى ربك - 89-28#Teks ayat|Al-Fajr 89:28]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 89:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/094 Ash-Sharh/وإلى ربك فارغب - 94-8#Teks ayat|Ash-Sharh 94:8]]
+  - Bentuk ayat: `وَإِلَىٰ`
+  - Makna pada ayat: dan hanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 94:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]
+  - Bentuk ayat: `إِلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 67:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]
+  - Bentuk ayat: `وَإِلَيْهِ`
+  - Makna pada ayat: dan kepada-Nya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 67:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 67:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]
+  - Bentuk ayat: `وَإِلَيْهِ`
+  - Makna pada ayat: dan kepada-Nya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 67:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 68:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم أيمان - 68-39#Teks ayat|Al-Qalam 68:39]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 68:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada/untuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 68:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada/untuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 68:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 70:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/يوم يخرجون من - 70-43#Teks ayat|Al-Ma'arij 70:43]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 70:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 71:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 71:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 72:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/واذكر اسم ربك - 73-8#Teks ayat|Al-Muzzammil 73:8]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 73:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]
+  - Bentuk ayat: `إِلَيْكُمْ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 73:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 73:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 73:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 75:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربها ناظرة - 75-23#Teks ayat|Al-Qiyamah 75:23]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 75:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-30#Teks ayat|Al-Qiyamah 75:30]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 75:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم ذهب إلى - 75-33#Teks ayat|Al-Qiyamah 75:33]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 75:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 76:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/إلى قدر معلوم - 77-22#Teks ayat|Al-Mursalat 77:22]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada/sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 77:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ما - 77-29#Teks ayat|Al-Mursalat 77:29]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 77:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ظل - 77-30#Teks ayat|Al-Mursalat 77:30]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 77:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 58:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 58:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 58:9:18](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A9%3A18%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 58:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `إِلَيْهِمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 59:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 59:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `إِلَيْهِم`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `إِلَيْهِم`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:1:34](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A34%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]
+  - Bentuk ayat: `إِلَيْكُمْ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `وَإِلَيْكَ`
+  - Makna pada ayat: dan kepada Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 60:4:49](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A49%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `وَإِلَيْكَ`
+  - Makna pada ayat: dan kepada Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 60:4:51](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A51%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `إِلَيْهِمْ ۚ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A17%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 60:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A17%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/وإن فاتكم شيء - 60-11#Teks ayat|Al-Mumtahanah 60:11]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 60:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `إِلَيْكُمْ ۖ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 61:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `إِلَيْكُم`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 61:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 61:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 61:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A15%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 62:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada/untuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 62:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `إِلَيْهَا`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 62:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: ke
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 63:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 63:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]
+  - Bentuk ayat: `وَإِلَيْهِ`
+  - Makna pada ayat: dan kepada-Nya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 64:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]
+  - Bentuk ayat: `إِلَيْكُمْ ۚ`
+  - Makna pada ayat: kepada kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 65:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `إِلَيْكُمْ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 65:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 65:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 66:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 66:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 66:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32#Teks ayat|Adh-Dhariyat 51:32]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 51:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 51:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 51:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم يدعون إلى - 52-13#Teks ayat|At-Tur 52:13]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 52:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 53:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأن إلى ربك - 53-42#Teks ayat|An-Najm 53:42]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 53:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 54:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 54:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 56:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 56:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-5#Teks ayat|Al-Hadid 57:5]]
+  - Bentuk ayat: `وَإِلَى`
+  - Makna pada ayat: dan kepada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 57:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: atas/kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 57:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 57:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

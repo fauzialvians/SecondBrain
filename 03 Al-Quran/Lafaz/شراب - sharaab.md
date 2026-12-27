@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "شَرَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "minuman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَرَاب — sharaab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَرَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** minuman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَرَاب  
+**Transliterasi:** sharaab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]
+  - Bentuk ayat: `شَرَابًا`
+  - Makna pada ayat: minuman
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]
+  - Bentuk ayat: `شَرَابًا`
+  - Makna pada ayat: minuman
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 76:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A21%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

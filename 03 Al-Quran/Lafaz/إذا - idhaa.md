@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "إِذًا"
+root: null
+part_of_speech: "partikel jawaban (QAC POS ANS)"
+meaning: "kalau/jika demikian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِذًا — idhaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِذًا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">partikel jawaban (QAC POS ANS)</span>
+> **Arti ringkas:** kalau/jika demikian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِذًا  
+**Transliterasi:** idhaa  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk partikel jawaban ini; QAC menandai POS ANS dan tidak memberi ROOT.
+- Keputusan canonical: QAC POS ANS; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: kalau/jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 79:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A12%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

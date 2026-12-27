@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "يَتَوَكَّلِ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "bertawakal"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَتَوَكَّلِ — yatawakkali
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَتَوَكَّلِ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** bertawakal
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَتَوَكَّلِ  
+**Transliterasi:** yatawakkali  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Prefiks fa resumption dan lam imperative pada dua kemunculan dibuang; host fiil form V يَتَوَكَّل dipertahankan. Kurasi semantik: Makna inti verba memang bertawakal; nuansa maka/hendaklah pada gloss berasal dari fa dan lam perintah, bukan dari host verba.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: bertawakal
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 58:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: maka hendaklah bertawakkal
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 64:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `يَتَوَكَّلْ`
+  - Makna pada ayat: bertawakkal
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 65:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,130 @@
+---
+type: quran-lexeme
+lemma: "هِيَ"
+root: null
+part_of_speech: "pronomina"
+meaning: "ia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/سلام هي حتى - 97-5#Teks ayat|Al-Qadr 97:5]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإنما هي زجرة - 79-13#Teks ayat|An-Nazi'at 79:13]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإن الجحيم هي - 79-39#Teks ayat|An-Nazi'at 79:39]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# هِيَ — hiya
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** هِيَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina</span>
+> **Arti ringkas:** ia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** هِيَ  
+**Transliterasi:** hiya  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/سلام هي حتى - 97-5#Teks ayat|Al-Qadr 97:5]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/malam itu
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun → Night of Decree; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun → Night of Decree; ضمير منفصل`
+  - Sumber: [QAC 97:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإنما هي زجرة - 79-13#Teks ayat|An-Nazi'at 79:13]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/pengembalian
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 79:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإن الجحيم هي - 79-39#Teks ayat|An-Nazi'at 79:39]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/neraka
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 79:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 79:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]
+  - Bentuk ayat: `وَهِيَ`
+  - Makna pada ayat: dan ia
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person feminine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 67:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/bumi
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 67:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]
+  - Bentuk ayat: `فَهِيَ`
+  - Makna pada ayat: maka ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person feminine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person feminine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 69:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/adalah
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 73:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 74:31:54](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A54%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 53:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/itu
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 57:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

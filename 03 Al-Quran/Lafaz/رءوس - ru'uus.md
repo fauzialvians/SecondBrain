@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "رُءُوس"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رأس|رأس]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kepala-kepala"
+occurrences:
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# رُءُوس — ru'uus
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رُءُوس
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأس|رأس]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kepala-kepala
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رُءُوس  
+**Transliterasi:** ru'uus  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأس|رأس]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Possessive pronoun هُمْ dibuang; host isim plural رُءُوس dipertahankan. Kurasi semantik: 'Mereka' pada makna lama berasal dari -hum, bukan isim host. Inti nominal adalah bentuk plural kepala.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]
+  - Bentuk ayat: `رُءُوسَهُمْ`
+  - Makna pada ayat: kepala mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 63:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A5%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رأس|رأس]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

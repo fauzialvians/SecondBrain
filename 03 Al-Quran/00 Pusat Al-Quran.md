@@ -1,0 +1,41 @@
+# Pusat Al-Qur’an
+
+> [!info]- Cara pakai
+> 1. Pilih 1–3 ayat dari halaman surah.
+> 2. Isi **Baca → Pahami → Refleksi → Tindakan** pada halaman ayat.
+> 3. Tulis hal yang belum pasti di **Pertanyaan terbuka**, bukan di pemahaman bersumber.
+> 4. Kajian lafaz atau akar hanya saat ada pertanyaan kata.
+> 5. Format lengkap ada di [[02 Kendali/Panduan Format]].
+
+## Peta
+
+### Juz 30
+
+- [[03 Al-Quran/Surah/078 An-Naba|78 An-Naba]] · [[03 Al-Quran/Surah/079 An-Naziat|79 An-Nazi'at]] · [[03 Al-Quran/Surah/080 Abasa|80 'Abasa]] · [[03 Al-Quran/Surah/081 At-Takwir|81 At-Takwir]] · [[03 Al-Quran/Surah/082 Al-Infitar|82 Al-Infitar]] · [[03 Al-Quran/Surah/083 Al-Mutaffifin|83 Al-Mutaffifin]] · [[03 Al-Quran/Surah/084 Al-Inshiqaq|84 Al-Inshiqaq]] · [[03 Al-Quran/Surah/085 Al-Buruj|85 Al-Buruj]] · [[03 Al-Quran/Surah/086 At-Tariq|86 At-Tariq]] · [[03 Al-Quran/Surah/087 Al-Ala|87 Al-A'la]]
+- [[03 Al-Quran/Surah/088 Al-Ghashiyah|88 Al-Ghashiyah]] · [[03 Al-Quran/Surah/089 Al-Fajr|89 Al-Fajr]] · [[03 Al-Quran/Surah/090 Al-Balad|90 Al-Balad]] · [[03 Al-Quran/Surah/091 Ash-Shams|91 Ash-Shams]] · [[03 Al-Quran/Surah/092 Al-Layl|92 Al-Layl]] · [[03 Al-Quran/Surah/093 Ad-Duhaa|93 Ad-Duhaa]] · [[03 Al-Quran/Surah/094 Ash-Sharh|94 Ash-Sharh]] · [[03 Al-Quran/Surah/095 At-Tin|95 At-Tin]] · [[03 Al-Quran/Surah/096 Al-Alaq|96 Al-'Alaq]] · [[03 Al-Quran/Surah/097 Al-Qadr|97 Al-Qadr]]
+- [[03 Al-Quran/Surah/098 Al-Bayyinah|98 Al-Bayyinah]] · [[03 Al-Quran/Surah/099 Az-Zalzalah|99 Az-Zalzalah]] · [[03 Al-Quran/Surah/100 Al-Adiyat|100 Al-'Adiyat]] · [[03 Al-Quran/Surah/101 Al-Qariah|101 Al-Qari'ah]] · [[03 Al-Quran/Surah/102 At-Takathur|102 At-Takathur]] · [[03 Al-Quran/Surah/103 Al-Asr|103 Al-'Asr]] · [[03 Al-Quran/Surah/104 Al-Humazah|104 Al-Humazah]] · [[03 Al-Quran/Surah/105 Al-Fil|105 Al-Fil]] · [[03 Al-Quran/Surah/106 Quraysh|106 Quraysh]] · [[03 Al-Quran/Surah/107 Al-Maun|107 Al-Ma'un]]
+- [[03 Al-Quran/Surah/108 Al-Kawthar|108 Al-Kawthar]] · [[03 Al-Quran/Surah/109 Al-Kafirun|109 Al-Kafirun]] · [[03 Al-Quran/Surah/110 An-Nasr|110 An-Nasr]] · [[03 Al-Quran/Surah/111 Al-Masad|111 Al-Masad]] · [[03 Al-Quran/Surah/112 Al-Ikhlas|112 Al-Ikhlas]] · [[03 Al-Quran/Surah/113 Al-Falaq|113 Al-Falaq]] · [[03 Al-Quran/Surah/114 An-Nas|114 An-Nas]]
+
+### Alat kajian
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ باسم ربك - 96-1|Al-‘Alaq 96:1]]
+- [[03 Al-Quran/Lafaz/اقرأ - iqra|Lafaz اقْرَأْ]]
+- [[03 Al-Quran/Akar Kata/قرأ|Akar ق ر أ]]
+- [[03 Al-Quran/Akar Kata/Indeks Akar Qur’ani|Indeks akar Qur’ani lengkap]]
+- [[03 Al-Quran/Kaidah/Kaidah Bahasa|Kaidah bahasa]]
+- [[03 Al-Quran/Tafsir/Tafsir|Catatan tafsir]]
+- [[03 Al-Quran/Tadabbur/Tadabbur|Tadabbur pribadi]]
+- [[05 Sumber/Al-Quran/Sumber Al-Quran|Sumber Al-Qur’an]]
+
+## Prinsip isi
+
+- Teks ayat dan nomor ayat mengikuti sumber teks yang dicatat.
+- Terjemahan, tafsir, dan morfologi memakai sumber yang jelas.
+- Refleksi pribadi bukan tafsir atau hukum.
+- Halaman surah boleh memuat teks lengkap surah; halaman ayat dibuat hanya saat ayat mulai dipelajari.
+
+## Berhubung dengan ilmu lain
+
+- [[02 Kendali/Goal Aktif|Goal aktif]]
+- [[04 Ilmu/Ilmu dan Konsep|Ilmu dan konsep]]
+- [[02 Kendali/Proyek/Proyek Aktif|Proyek]]

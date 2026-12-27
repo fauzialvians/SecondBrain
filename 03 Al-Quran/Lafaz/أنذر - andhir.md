@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "أَنذِرْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "berilah peringatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/قم فأنذر - 74-2#Teks ayat|Al-Muddaththir 74:2]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنذِرْ — andhir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنذِرْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** berilah peringatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنذِرْ  
+**Transliterasi:** andhir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `أَنذِرْ`
+  - Makna pada ayat: berilah peringatan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 71:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/قم فأنذر - 74-2#Teks ayat|Al-Muddaththir 74:2]]
+  - Bentuk ayat: `فَأَنذِرْ`
+  - Makna pada ayat: lalu berilah peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء عاطفة ; فعل أمر
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء عاطفة ; فعل أمر`
+  - Sumber: [QAC 74:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A2%3A2%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

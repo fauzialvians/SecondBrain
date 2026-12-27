@@ -1,0 +1,144 @@
+---
+type: quran-lexeme
+lemma: "تَعْلَمُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "fiil mudhari orang kedua jamak maskulin"
+meaning: "kalian mengetahui"
+occurrences:
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/كلا سوف تعلمون - 102-3#Teks ayat|At-Takathur 102:3]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/كلا لو تعلمون - 102-5#Teks ayat|At-Takathur 102:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وإنه لقسم لو - 56-76#Teks ayat|Al-Waqi'ah 56:76]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَعْلَمُونَ — talamuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَعْلَمُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari orang kedua jamak maskulin</span>
+> **Arti ringkas:** kalian mengetahui
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَعْلَمُونَ  
+**Transliterasi:** talamuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `تَعْلَمُونَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]].
+- Catatan bentuk/makna: واو dan نون pada ـونَ penanda subjek jamak dalam konjugasi fiil, sehingga dipertahankan dalam bentuk catatan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/كلا سوف تعلمون - 102-3#Teks ayat|At-Takathur 102:3]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: kalian akan mengetahui
+  - Fungsi gramatikal: fiil mudhari orang kedua jamak maskulin; masa depan karena سوف
+  - Imbuhan: `ونَ` (penanda subjek orang kedua jamak maskulin; bagian konjugasi)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil|Pronoun muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb; PRON – subject pronoun; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 102:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: kalian akan mengetahui
+  - Fungsi gramatikal: fiil mudhari orang kedua jamak maskulin; masa depan karena سوف
+  - Imbuhan: `ونَ` (penanda subjek orang kedua jamak maskulin; bagian konjugasi)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil|Pronoun muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb; PRON – subject pronoun; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 102:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/كلا لو تعلمون - 102-5#Teks ayat|At-Takathur 102:5]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: kalian mengetahui
+  - Fungsi gramatikal: fiil mudhari orang kedua jamak maskulin dalam klausa syarat
+  - Imbuhan: `ونَ` (penanda subjek orang kedua jamak maskulin; bagian konjugasi)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil|Pronoun muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb; PRON – subject pronoun; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 102:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `فَسَتَعْلَمُونَ`
+  - Makna pada ayat: maka kelak kamu akan mengetahui
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 67:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]
+  - Bentuk ayat: `فَسَتَعْلَمُونَ`
+  - Makna pada ayat: maka kelak kamu akan mengetahuinya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 67:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 71:4:18](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A18%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `تَّعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 61:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 61:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A11%3A15%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 62:9:21](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A9%3A21%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 56:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وإنه لقسم لو - 56-76#Teks ayat|Al-Waqi'ah 56:76]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 56:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A76%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

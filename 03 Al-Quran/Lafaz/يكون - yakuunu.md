@@ -1,0 +1,74 @@
+---
+type: quran-lexeme
+lemma: "يَكُونُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كون|كون]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "adalah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/يوم يكون الناس - 101-4#Teks ayat|Al-Qari'ah 101:4]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَكُونُ — yakuunu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَكُونُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** adalah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَكُونُ  
+**Transliterasi:** yakuunu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/يوم يكون الناس - 101-4#Teks ayat|Al-Qari'ah 101:4]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 101:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `سَيَكُونُ`
+  - Makna pada ayat: akan ada
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 73:20:33](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A33%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 58:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 57:20:24](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A24%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

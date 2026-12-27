@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "يُنَبَّأْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "diberitakan dia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُنَبَّأْ — yunabba'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُنَبَّأْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** diberitakan dia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُنَبَّأْ  
+**Transliterasi:** yunabba'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]
+  - Bentuk ayat: `يُنَبَّأْ`
+  - Makna pada ayat: diberitakan dia
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
+  - Sumber: [QAC 53:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A36%3A3%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

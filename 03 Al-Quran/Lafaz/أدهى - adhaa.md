@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "أَدْهَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دهي|دهي]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "lebih buruk/dahsyat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَدْهَىٰ — adhaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَدْهَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دهي|دهي]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** lebih buruk/dahsyat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَدْهَىٰ  
+**Transliterasi:** adhaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دهي|دهي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]
+  - Bentuk ayat: `أَدْهَىٰ`
+  - Makna pada ayat: lebih buruk/dahsyat
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 54:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A46%3A5%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دهي|دهي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

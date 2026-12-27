@@ -1,0 +1,149 @@
+---
+type: quran-lexeme
+lemma: "كَأَنَّ"
+root: null
+part_of_speech: "partikel nashib (QAC POS ACC)"
+meaning: "seakan-akan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم يخرجون من - 70-43#Teks ayat|Al-Ma'arij 70:43]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كأنهم حمر مستنفرة - 74-50#Teks ayat|Al-Muddaththir 74:50]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كأنه جمالت صفر - 77-33#Teks ayat|Al-Mursalat 77:33]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/۞ ويطوف عليهم غلمان - 52-24#Teks ayat|At-Tur 52:24]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/تنزع الناس كأنهم - 54-20#Teks ayat|Al-Qamar 54:20]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/كأنهن الياقوت والمرجان - 55-58#Teks ayat|Ar-Rahman 55:58]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَأَنَّ — ka'anna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَأَنَّ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel nashib (QAC POS ACC)</span>
+> **Arti ringkas:** seakan-akan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَأَنَّ  
+**Transliterasi:** ka'anna  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ACC; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 79:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 69:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/يوم يخرجون من - 70-43#Teks ayat|Al-Ma'arij 70:43]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 70:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كأنهم حمر مستنفرة - 74-50#Teks ayat|Al-Muddaththir 74:50]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 74:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/كأنه جمالت صفر - 77-33#Teks ayat|Al-Mursalat 77:33]]
+  - Bentuk ayat: `كَأَنَّهُ`
+  - Makna pada ayat: seolah-olah ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والهاء ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 77:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]
+  - Bentuk ayat: `كَأَنَّهُم`
+  - Makna pada ayat: seakan-akan
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 61:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 63:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/۞ ويطوف عليهم غلمان - 52-24#Teks ayat|At-Tur 52:24]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 52:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 54:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/تنزع الناس كأنهم - 54-20#Teks ayat|Al-Qamar 54:20]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 54:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/كأنهن الياقوت والمرجان - 55-58#Teks ayat|Ar-Rahman 55:58]]
+  - Bentuk ayat: `كَأَنَّهُنَّ`
+  - Makna pada ayat: seakan-akan mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine plural object pronoun ; حرف نصب من اخوات «ان» و«هن» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine plural object pronoun ; حرف نصب من اخوات «ان» و«هن» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 55:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A58%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

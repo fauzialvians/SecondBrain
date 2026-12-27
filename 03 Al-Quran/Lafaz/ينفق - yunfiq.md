@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "يُنفِقْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نفق|نفق]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia memberi nafkah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُنفِقْ — yunfiq
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُنفِقْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفق|نفق]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia memberi nafkah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُنفِقْ  
+**Transliterasi:** yunfiq  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفق|نفق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: لِ/لْ imperative particle dan فَ RSLT dibuang; host fiil bentuk IV jussive orang ketiga tunggal. Kurasi semantik: QAC menyebut lām sebagai imperative particle, bukan preposisi tujuan. Karena lām berada di luar host, makna lama 'agar memberi nafkah' tidak dipertahankan; inti fiil adalah memberi nafkah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `لِيُنفِقْ`
+  - Makna pada ayat: agar memberi nafkah
+  - Fungsi gramatikal: IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `لِ` (segmen QAC IMPV)
+  - Morfologi QAC: `IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 65:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `فَلْيُنفِقْ`
+  - Makna pada ayat: maka hendaknya memberi nafkah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 65:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نفق|نفق]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

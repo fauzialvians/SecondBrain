@@ -1,0 +1,72 @@
+---
+type: quran-lexeme
+lemma: "يُنَبِّئُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia memberitahukan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُنَبِّئُ — yunabbi'u
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُنَبِّئُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia memberitahukan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُنَبِّئُ  
+**Transliterasi:** yunabbi'u  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: فَ penghubung dan objek terikat هُم/كُم dibuang; host hanya fiil bentuk II orang ketiga tunggal. Kurasi semantik: Makna lama memindahkan objek '-hum' ('mereka') ke host. QAC menandai هُم/كُم sebagai object pronoun, sedangkan inti fiil نبّأ adalah memberitahukan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]
+  - Bentuk ayat: `فَيُنَبِّئُهُم`
+  - Makna pada ayat: lalu Dia memberi tahu mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 58:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `يُنَبِّئُهُم`
+  - Makna pada ayat: Dia memberitahukan kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 58:7:38](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A38%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]
+  - Bentuk ayat: `فَيُنَبِّئُكُم`
+  - Makna pada ayat: lalu Dia menerangkan kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 62:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A8%3A15%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نبأ|نبأ]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

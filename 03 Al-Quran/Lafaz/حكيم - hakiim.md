@@ -1,0 +1,143 @@
+---
+type: quran-lexeme
+lemma: "حَكِيم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Maha Bijaksana"
+occurrences:
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/سبح لله ما - 59-1#Teks ayat|Al-Hashr 59:1]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/سبح لله ما - 61-1#Teks ayat|As-Saf 61:1]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَكِيم — hakiim
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَكِيم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Maha Bijaksana
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَكِيم  
+**Transliterasi:** hakiim  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]
+  - Bentuk ayat: `حَكِيمًا`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 76:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/سبح لله ما - 59-1#Teks ayat|Al-Hashr 59:1]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 59:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 59:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A24%3A17%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 60:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 60:10:55](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A55%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/سبح لله ما - 61-1#Teks ayat|As-Saf 61:1]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 61:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 62:1:12](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A1%3A12%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 62:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 64:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 66:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A1%3A9%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

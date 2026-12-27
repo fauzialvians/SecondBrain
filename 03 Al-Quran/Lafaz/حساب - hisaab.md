@@ -1,0 +1,107 @@
+---
+type: quran-lexeme
+lemma: "حِسَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "perhitungan/cukup"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنهم كانوا لا - 78-27#Teks ayat|An-Naba 78:27]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/جزاء من ربك - 78-36#Teks ayat|An-Naba 78:36]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يحاسب حسابا - 84-8#Teks ayat|Al-Inshiqaq 84:8]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/ثم إن علينا - 88-26#Teks ayat|Al-Ghashiyah 88:26]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إني ظننت أني - 69-20#Teks ayat|Al-Haqqah 69:20]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولم أدر ما - 69-26#Teks ayat|Al-Haqqah 69:26]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# حِسَاب — hisaab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حِسَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** perhitungan/cukup
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حِسَاب  
+**Transliterasi:** hisaab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنهم كانوا لا - 78-27#Teks ayat|An-Naba 78:27]]
+  - Bentuk ayat: `حِسَابًا`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 78:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/جزاء من ربك - 78-36#Teks ayat|An-Naba 78:36]]
+  - Bentuk ayat: `حِسَابًا`
+  - Makna pada ayat: perhitungan/cukup
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form III) verbal noun ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form III) verbal noun ; صفة منصوبة`
+  - Sumber: [QAC 78:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يحاسب حسابا - 84-8#Teks ayat|Al-Inshiqaq 84:8]]
+  - Bentuk ayat: `حِسَابًا`
+  - Makna pada ayat: perhitungan/pemeriksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 84:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/ثم إن علينا - 88-26#Teks ayat|Al-Ghashiyah 88:26]]
+  - Bentuk ayat: `حِسَابَهُم`
+  - Makna pada ayat: perhitungan mereka
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 88:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/إني ظننت أني - 69-20#Teks ayat|Al-Haqqah 69:20]]
+  - Bentuk ayat: `حِسَابِيَهْ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَهْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولم أدر ما - 69-26#Teks ayat|Al-Haqqah 69:26]]
+  - Bentuk ayat: `حِسَابِيَهْ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – nominative masculine (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَهْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]
+  - Bentuk ayat: `حِسَابًا`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 65:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حسب|حسب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

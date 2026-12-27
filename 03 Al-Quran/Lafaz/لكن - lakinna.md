@@ -1,0 +1,87 @@
+---
+type: quran-lexeme
+lemma: "لَٰكِنَّ"
+root: null
+part_of_speech: "partikel nashib (QAC POS ACC)"
+meaning: "akan tetapi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَٰكِنَّ — lakinna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَٰكِنَّ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel nashib (QAC POS ACC)</span>
+> **Arti ringkas:** akan tetapi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَٰكِنَّ  
+**Transliterasi:** lakinna  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ACC; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Prefiks wa resumption dibuang; host partikel لَٰكِنَّ dipertahankan. Kurasi semantik: QAC menyebut لَٰكِنَّ partikel accusative dari kelompok إن dan semua konteksnya berfungsi adversatif; makna akan tetapi sudah tepat tanpa makna wa.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 59:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A6%3A14%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 63:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 63:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 52:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `وَلَٰكِنَّكُمْ`
+  - Makna pada ayat: tetapi kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 57:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

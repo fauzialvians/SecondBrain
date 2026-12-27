@@ -1,0 +1,73 @@
+---
+type: quran-lexeme
+lemma: "قَدَّمَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قدم|قدم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mendahului/diperbuat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/علمت نفس ما - 82-5#Teks ayat|Al-Infitar 82:5]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/يا أيها الذين آمنوا - 59-18#Teks ayat|Al-Hashr 59:18]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَدَّمَتْ — qaddamat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَدَّمَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدم|قدم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mendahului/diperbuat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَدَّمَتْ  
+**Transliterasi:** qaddamat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدم|قدم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]
+  - Bentuk ayat: `قَدَّمَتْ`
+  - Makna pada ayat: mendahului/diperbuat
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 78:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/علمت نفس ما - 82-5#Teks ayat|Al-Infitar 82:5]]
+  - Bentuk ayat: `قَدَّمَتْ`
+  - Makna pada ayat: diusahakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 82:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/يا أيها الذين آمنوا - 59-18#Teks ayat|Al-Hashr 59:18]]
+  - Bentuk ayat: `قَدَّمَتْ`
+  - Makna pada ayat: yang ia telah perbuat
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 59:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]
+  - Bentuk ayat: `قَدَّمَتْ`
+  - Makna pada ayat: mendahulukan/memperbuat
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 62:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A7%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قدم|قدم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

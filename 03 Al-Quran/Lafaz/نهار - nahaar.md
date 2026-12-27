@@ -1,0 +1,113 @@
+---
+type: quran-lexeme
+lemma: "نَهَار"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نهر|نهر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "siang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا النهار معاشا - 78-11#Teks ayat|An-Naba 78:11]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والنهار إذا جلاها - 91-3#Teks ayat|Ash-Shams 91:3]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/والنهار إذا تجلى - 92-2#Teks ayat|Al-Layl 92:2]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال رب إني - 71-5#Teks ayat|Nuh 71:5]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن لك في - 73-7#Teks ayat|Al-Muzzammil 73:7]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَهَار — nahaar
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَهَار
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نهر|نهر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** siang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَهَار  
+**Transliterasi:** nahaar  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نهر|نهر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وجعلنا النهار معاشا - 78-11#Teks ayat|An-Naba 78:11]]
+  - Bentuk ayat: `النَّهَارَ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 78:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والنهار إذا جلاها - 91-3#Teks ayat|Ash-Shams 91:3]]
+  - Bentuk ayat: `وَالنَّهَارِ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 91:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/والنهار إذا تجلى - 92-2#Teks ayat|Al-Layl 92:2]]
+  - Bentuk ayat: `وَالنَّهَارِ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 92:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال رب إني - 71-5#Teks ayat|Nuh 71:5]]
+  - Bentuk ayat: `وَنَهَارًا`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
+  - Sumber: [QAC 71:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن لك في - 73-7#Teks ayat|Al-Muzzammil 73:7]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang hari
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 73:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `وَالنَّهَارَ ۚ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 73:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A19%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `النَّهَارَ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نهر|نهر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

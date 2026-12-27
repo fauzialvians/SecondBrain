@@ -1,0 +1,65 @@
+---
+type: quran-lexeme
+lemma: "أَعْبُدُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عبد]]"
+part_of_speech: "fiil mudhari orang pertama tunggal"
+meaning: "aku menyembah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لا أعبد ما - 109-2#Teks ayat|Al-Kafirun 109:2]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعْبُدُ — abudu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعْبُدُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari orang pertama tunggal</span>
+> **Arti ringkas:** aku menyembah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعْبُدُ  
+**Transliterasi:** abudu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `أَعْبُدُ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/لا أعبد ما - 109-2#Teks ayat|Al-Kafirun 109:2]]
+  - Bentuk ayat: `أَعْبُدُ`
+  - Makna pada ayat: aku menyembah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 109:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]
+  - Bentuk ayat: `أَعْبُدُ`
+  - Makna pada ayat: aku sembah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 109:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]
+  - Bentuk ayat: `أَعْبُدُ`
+  - Makna pada ayat: aku sembah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 109:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A5%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

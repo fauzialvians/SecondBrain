@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "سِجِّيل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سجل]]"
+part_of_speech: "isim"
+meaning: "tanah keras terbakar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ترميهم بحجارة من - 105-4#Teks ayat|Al-Fil 105:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# سِجِّيل — sijjiil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سِجِّيل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سجل|سجل]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** tanah keras terbakar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سِجِّيل  
+**Transliterasi:** sijjiil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سجل|سجل]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/سجل|سجل]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ترميهم بحجارة من - 105-4#Teks ayat|Al-Fil 105:4]]
+  - Bentuk ayat: `سِجِّيلٍ`
+  - Makna pada ayat: tanah keras/terbakar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay; اسم مجرور`
+  - Sumber: [QAC 105:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A4%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سجل|سجل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

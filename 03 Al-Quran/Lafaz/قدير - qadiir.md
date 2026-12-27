@@ -1,0 +1,107 @@
+---
+type: quran-lexeme
+lemma: "قَدِير"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Maha Kuasa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَدِير — qadiir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَدِير
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Maha Kuasa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَدِير  
+**Transliterasi:** qadiir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 67:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 59:6:25](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A6%3A25%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]
+  - Bentuk ayat: `قَدِيرٌ ۚ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 60:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 64:1:17](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A1%3A17%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 65:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A18%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 66:8:45](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A45%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: berkuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A2%3A11%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

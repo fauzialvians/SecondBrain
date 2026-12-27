@@ -1,0 +1,63 @@
+---
+type: quran-lexeme
+lemma: "رَءُوف"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رأف|رأف]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Maha Penyantun"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَءُوف — ra'uuf
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَءُوف
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأف|رأف]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Maha Penyantun
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَءُوف  
+**Transliterasi:** ra'uuf  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأف|رأف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]
+  - Bentuk ayat: `رَءُوفٌ`
+  - Makna pada ayat: Maha Penyantun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 59:10:22](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A22%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]
+  - Bentuk ayat: `لَرَءُوفٌ`
+  - Makna pada ayat: benar-benar Maha Penyantun
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 57:9:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A9%3A16%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رأف|رأف]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

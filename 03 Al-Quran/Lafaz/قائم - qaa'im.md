@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "قَائِم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "berdiri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَائِم — qaa'im
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَائِم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** berdiri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَائِم  
+**Transliterasi:** qaa'im  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `قَائِمًا ۚ`
+  - Makna pada ayat: berdiri
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 62:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A9%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

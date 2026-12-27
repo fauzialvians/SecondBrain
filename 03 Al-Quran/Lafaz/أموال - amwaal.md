@@ -1,0 +1,121 @@
+---
+type: quran-lexeme
+lemma: "أَمْوَال"
+root: "[[03 Al-Quran/Akar Kata/Referensi/مول|مول]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "harta"
+occurrences:
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين في أموالهم - 70-24#Teks ayat|Al-Ma'arij 70:24]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمْوَال — amwaal
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمْوَال
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مول|مول]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** harta
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمْوَال  
+**Transliterasi:** amwaal  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/مول|مول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Suffix pronomina هِمْ dan prefiks preposisi بِ dibuang serta tanwin/case ending tidak masuk makna; host أَمْوَال (jamak dari مال) bermakna 'harta'.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/والذين في أموالهم - 70-24#Teks ayat|Al-Ma'arij 70:24]]
+  - Bentuk ayat: `أَمْوَالِهِمْ`
+  - Makna pada ayat: harta mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 70:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]
+  - Bentuk ayat: `بِأَمْوَالٍ`
+  - Makna pada ayat: dengan harta
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 71:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]
+  - Bentuk ayat: `أَمْوَالُهُمْ`
+  - Makna pada ayat: harta benda mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 58:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]
+  - Bentuk ayat: `وَأَمْوَالِهِمْ`
+  - Makna pada ayat: dan harta mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]
+  - Bentuk ayat: `بِأَمْوَالِكُمْ`
+  - Makna pada ayat: dengan harta kamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]
+  - Bentuk ayat: `أَمْوَالُكُمْ`
+  - Makna pada ayat: harta-hartamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 63:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]
+  - Bentuk ayat: `أَمْوَالُكُمْ`
+  - Makna pada ayat: hartamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 64:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `الْأَمْوَالِ`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 57:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/مول|مول]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

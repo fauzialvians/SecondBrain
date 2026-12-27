@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "شُرَكَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شرك|شرك]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "sekutu-sekutu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]"
+cssclasses:
+  - arabic-note
+---
+
+# شُرَكَاء — shurakaa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شُرَكَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرك|شرك]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** sekutu-sekutu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شُرَكَاء  
+**Transliterasi:** shurakaa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرك|شرك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Prefiks preposisi بِ dan pronomina هِمْ dibuang. Host jamak شُرَكَائ berarti sekutu-sekutu.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]
+  - Bentuk ayat: `شُرَكَاءُ`
+  - Makna pada ayat: sekutu-sekutu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 68:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]
+  - Bentuk ayat: `بِشُرَكَائِهِمْ`
+  - Makna pada ayat: dengan sekutu-sekutu mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A41%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شرك|شرك]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

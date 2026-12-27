@@ -1,0 +1,120 @@
+---
+type: quran-lexeme
+lemma: "حَدِيث"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حدث|حدث]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "cerita"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/هل أتاك حديث - 79-15#Teks ayat|An-Nazi'at 79:15]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/هل أتاك حديث - 85-17#Teks ayat|Al-Buruj 85:17]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/هل أتاك حديث - 88-1#Teks ayat|Al-Ghashiyah 88:1]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فبأي حديث بعده - 77-50#Teks ayat|Al-Mursalat 77:50]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أفمن هذا الحديث - 53-59#Teks ayat|An-Najm 53:59]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَدِيث — hadiith
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَدِيث
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حدث|حدث]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** cerita
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَدِيث  
+**Transliterasi:** hadiith  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حدث|حدث]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/هل أتاك حديث - 79-15#Teks ayat|An-Nazi'at 79:15]]
+  - Bentuk ayat: `حَدِيثُ`
+  - Makna pada ayat: cerita
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 79:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/هل أتاك حديث - 85-17#Teks ayat|Al-Buruj 85:17]]
+  - Bentuk ayat: `حَدِيثُ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 85:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/هل أتاك حديث - 88-1#Teks ayat|Al-Ghashiyah 88:1]]
+  - Bentuk ayat: `حَدِيثُ`
+  - Makna pada ayat: cerita/berita
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 88:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]
+  - Bentuk ayat: `الْحَدِيثِ ۖ`
+  - Makna pada ayat: cerita/perkataan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 68:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/فبأي حديث بعده - 77-50#Teks ayat|Al-Mursalat 77:50]]
+  - Bentuk ayat: `حَدِيثٍ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 77:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]
+  - Bentuk ayat: `حَدِيثًا`
+  - Makna pada ayat: pembicaraan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 66:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]
+  - Bentuk ayat: `بِحَدِيثٍ`
+  - Makna pada ayat: dengan perkataan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 52:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أفمن هذا الحديث - 53-59#Teks ayat|An-Najm 53:59]]
+  - Bentuk ayat: `الْحَدِيثِ`
+  - Makna pada ayat: pemberitaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 53:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]
+  - Bentuk ayat: `الْحَدِيثِ`
+  - Makna pada ayat: pembicaraan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 56:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A81%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حدث|حدث]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

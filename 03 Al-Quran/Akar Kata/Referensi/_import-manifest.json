@@ -1,0 +1,16 @@
+{
+  "source": "kwanite/quran-roots-dictionary",
+  "release_format": "quran-roots-public-v1",
+  "generated_at_utc": "2026-09-09T14:29:47.659036+00:00",
+  "root_count": 1642,
+  "source_root_file_checksums_verified": 1642,
+  "quran_example_count": 9178,
+  "local_notes_path": "03 Al-Quran/Akar Kata/Referensi",
+  "id_aliases_added": 1642,
+  "master_id_index": "03 Al-Quran/Akar Kata/Referensi/Indeks ID Akar.md",
+  "reference_anchor_example": {
+    "id": "1362",
+    "arabic": "سمو",
+    "url": "https://kwanite.github.io/quran-roots-dictionary/#1362"
+  }
+}

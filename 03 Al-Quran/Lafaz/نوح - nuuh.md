@@ -1,0 +1,91 @@
+---
+type: quran-lexeme
+lemma: "نُوح"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "Nuh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقال نوح رب - 71-26#Teks ayat|Nuh 71:26]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46#Teks ayat|Adh-Dhariyat 51:46]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وقوم نوح من - 53-52#Teks ayat|An-Najm 53:52]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# نُوح — nuuh
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نُوح
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** Nuh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نُوح  
+**Transliterasi:** nuuh  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]
+  - Bentuk ayat: `نُوحٌ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع`
+  - Sumber: [QAC 71:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقال نوح رب - 71-26#Teks ayat|Nuh 71:26]]
+  - Bentuk ayat: `نُوحٌ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Nuh ; اسم علم مرفوع`
+  - Sumber: [QAC 71:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 66:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46#Teks ayat|Adh-Dhariyat 51:46]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 51:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وقوم نوح من - 53-52#Teks ayat|An-Najm 53:52]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 53:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]
+  - Bentuk ayat: `نُوحٍ`
+  - Makna pada ayat: Nuh
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Nuh ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Nuh ; اسم علم مجرور`
+  - Sumber: [QAC 54:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A9%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

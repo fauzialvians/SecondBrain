@@ -1,0 +1,148 @@
+---
+type: quran-lexeme
+lemma: "شَدِيد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "keras/kuat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن بطش ربك - 85-12#Teks ayat|Al-Buruj 85:12]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لمسنا السماء - 72-8#Teks ayat|Al-Jinn 72:8]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/علمه شديد القوى - 53-5#Teks ayat|An-Najm 53:5]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَدِيد — shadiid
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَدِيد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** keras/kuat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَدِيد  
+**Transliterasi:** shadiid  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن بطش ربك - 85-12#Teks ayat|Al-Buruj 85:12]]
+  - Bentuk ayat: `لَشَدِيدٌ`
+  - Makna pada ayat: benar-benar/sangat keras
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 85:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]
+  - Bentuk ayat: `لَشَدِيدٌ`
+  - Makna pada ayat: sungguh sangat
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 100:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لمسنا السماء - 72-8#Teks ayat|Al-Jinn 72:8]]
+  - Bentuk ayat: `شَدِيدًا`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 72:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]
+  - Bentuk ayat: `شَدِيدًا ۖ`
+  - Makna pada ayat: sangat keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 58:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]
+  - Bentuk ayat: `شَدِيدُ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 59:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]
+  - Bentuk ayat: `شَدِيدُ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 59:7:36](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A36%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]
+  - Bentuk ayat: `شَدِيدٌ ۚ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 59:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A14%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]
+  - Bentuk ayat: `شَدِيدًا`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 65:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `شَدِيدًا ۖ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 65:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/علمه شديد القوى - 53-5#Teks ayat|An-Najm 53:5]]
+  - Bentuk ayat: `شَدِيدُ`
+  - Makna pada ayat: sangat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 53:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `شَدِيدٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:20:29](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A29%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `شَدِيدٌ`
+  - Makna pada ayat: yang sangat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شدد|شدد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

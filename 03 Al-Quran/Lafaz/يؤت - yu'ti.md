@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "يُؤْتِ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "memberi/menganugerahkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يا أيها الذين آمنوا - 57-28#Teks ayat|Al-Hadid 57:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُؤْتِ — yu'ti
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُؤْتِ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** memberi/menganugerahkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُؤْتِ  
+**Transliterasi:** yu'ti  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical يُؤْتِ mengecualikan pronomina objek كُمْ. Kurasi semantik: يُؤْتِ form IV berarti memberi/menganugerahkan. Pronomina objek كُمْ ('kepada kamu') adalah clitic terikat di luar canonical; subjek Dia tidak perlu dimasukkan sebagai makna leksikal.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يا أيها الذين آمنوا - 57-28#Teks ayat|Al-Hadid 57:28]]
+  - Bentuk ayat: `يُؤْتِكُمْ`
+  - Makna pada ayat: Dia akan memberikan kepada kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 57:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A28%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

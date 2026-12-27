@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "انقَلَبُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قلب|قلب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "(orang-orang berdosa) kembali"
+occurrences:
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]"
+cssclasses:
+  - arabic-note
+---
+
+# انقَلَبُوا — anqalabuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** انقَلَبُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قلب|قلب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** (orang-orang berdosa) kembali
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** انقَلَبُوا  
+**Transliterasi:** anqalabuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قلب|قلب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]
+  - Bentuk ayat: `انقَلَبُوا`
+  - Makna pada ayat: (orang-orang berdosa) kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 83:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A31%3A2%29)
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]
+  - Bentuk ayat: `انقَلَبُوا`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 83:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A31%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قلب|قلب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

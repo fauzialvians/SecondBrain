@@ -1,0 +1,91 @@
+---
+type: quran-lexeme
+lemma: "عَدُوّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "musuh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يا أيها الذين آمنوا - 64-14#Teks ayat|At-Taghabun 64:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَدُوّ — 'aduww
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَدُوّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** musuh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَدُوّ  
+**Transliterasi:** 'aduww  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `عَدُوِّي`
+  - Makna pada ayat: musuh-Ku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 60:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `وَعَدُوَّكُمْ`
+  - Makna pada ayat: dan musuhmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 60:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]
+  - Bentuk ayat: `عَدُوِّهِمْ`
+  - Makna pada ayat: musuh-musuh mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:14:33](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A33%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `الْعَدُوُّ`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 63:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يا أيها الذين آمنوا - 64-14#Teks ayat|At-Taghabun 64:14]]
+  - Bentuk ayat: `عَدُوًّا`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 64:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A14%3A8%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

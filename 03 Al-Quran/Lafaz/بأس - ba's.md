@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "بَأْس"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kekuatan/permusuhan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَأْس — ba's
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَأْس
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kekuatan/permusuhan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَأْس  
+**Transliterasi:** ba's  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Pronomina pemilik هُم dikecualikan; host nomina بَأْس tetap. Kurasi semantik: Makna inti بَأْس di konteks ini adalah kekuatan/permusuhan; kepemilikan 'mereka' berasal dari هُم. Bimas secara eksplisit memilih 'permusuhan'. Root didukung root_file بأس.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]
+  - Bentuk ayat: `بَأْسُهُم`
+  - Makna pada ayat: kekuatan/permungsuhan mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `بَأْسٌ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A15%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

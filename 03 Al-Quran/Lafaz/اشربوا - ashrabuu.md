@@ -1,0 +1,69 @@
+---
+type: quran-lexeme
+lemma: "اشْرَبُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "minumlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا واشربوا هنيئا - 77-43#Teks ayat|Al-Mursalat 77:43]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# اشْرَبُوا — ashrabuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اشْرَبُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** minumlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اشْرَبُوا  
+**Transliterasi:** ashrabuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Waw penghubung dibuang; وا adalah konjugasi imperative plural dan tetap menjadi bagian host. Karena QAC menyebut imperative, makna ringkasnya berbentuk perintah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]
+  - Bentuk ayat: `وَاشْرَبُوا`
+  - Makna pada ayat: dan minumlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 69:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا واشربوا هنيئا - 77-43#Teks ayat|Al-Mursalat 77:43]]
+  - Bentuk ayat: `وَاشْرَبُوا`
+  - Makna pada ayat: dan minumlah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 77:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]
+  - Bentuk ayat: `وَاشْرَبُوا`
+  - Makna pada ayat: dan minumlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 52:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A19%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شرب|شرب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

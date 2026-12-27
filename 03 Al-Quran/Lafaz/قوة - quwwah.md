@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "قُوَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kekuatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/فما له من - 86-10#Teks ayat|At-Tariq 86:10]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]"
+cssclasses:
+  - arabic-note
+---
+
+# قُوَّة — quwwah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قُوَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kekuatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قُوَّة  
+**Transliterasi:** quwwah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]
+  - Bentuk ayat: `قُوَّةٍ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 81:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/فما له من - 86-10#Teks ayat|At-Tariq 86:10]]
+  - Bentuk ayat: `قُوَّةٍ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 86:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]
+  - Bentuk ayat: `الْقُوَّةِ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 51:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A58%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

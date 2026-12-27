@@ -1,0 +1,229 @@
+---
+type: quran-lexeme
+lemma: "خَلَقَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]"
+part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
+meaning: "dia menciptakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ باسم ربك - 96-1#Teks ayat|Al-‘Alaq 96:1]]"
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/خلق الإنسان - 96-2#Teks ayat|Al-‘Alaq 96:2]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/من شر ما - 113-2#Teks ayat|Al-Falaq 113:2]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/من أي شيء - 80-18#Teks ayat|'Abasa 80:18]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/من نطفة خلقه - 80-19#Teks ayat|'Abasa 80:19]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/الذي خلقك فسواك - 82-7#Teks ayat|Al-Infitar 82:7]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/الذي خلق فسوى - 87-2#Teks ayat|Al-A'la 87:2]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق سبع - 67-3#Teks ayat|Al-Mulk 67:3]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ألا يعلم من - 67-14#Teks ayat|Al-Mulk 67:14]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقد خلقكم أطوارا - 71-14#Teks ayat|Nuh 71:14]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/هو الذي خلقكم - 64-2#Teks ayat|At-Taghabun 64:2]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان - 55-3#Teks ayat|Ar-Rahman 55:3]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان من - 55-14#Teks ayat|Ar-Rahman 55:14]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وخلق الجان من - 55-15#Teks ayat|Ar-Rahman 55:15]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَلَقَ — khalaqa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَلَقَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia menciptakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَلَقَ  
+**Transliterasi:** khalaqa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `خَلَقَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/اقرأ باسم ربك - 96-1#Teks ayat|Al-‘Alaq 96:1]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb فعل ماض`
+  - Sumber: [QAC 96:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/خلق الإنسان - 96-2#Teks ayat|Al-‘Alaq 96:2]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb فعل ماض`
+  - Sumber: [QAC 96:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/من شر ما - 113-2#Teks ayat|Al-Falaq 113:2]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia ciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ;  فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ;  فعل ماض`
+  - Sumber: [QAC 113:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/من أي شيء - 80-18#Teks ayat|'Abasa 80:18]]
+  - Bentuk ayat: `خَلَقَهُ`
+  - Makna pada ayat: Dia menciptakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 80:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/من نطفة خلقه - 80-19#Teks ayat|'Abasa 80:19]]
+  - Bentuk ayat: `خَلَقَهُ`
+  - Makna pada ayat: Dia menciptakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 80:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/الذي خلقك فسواك - 82-7#Teks ayat|Al-Infitar 82:7]]
+  - Bentuk ayat: `خَلَقَكَ`
+  - Makna pada ayat: telah menciptakan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 82:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/الذي خلق فسوى - 87-2#Teks ayat|Al-A'la 87:2]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 87:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: ciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 92:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – implicit subject pronoun → Allah ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – implicit subject pronoun → Allah ; فعل ماض`
+  - Sumber: [QAC 67:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق سبع - 67-3#Teks ayat|Al-Mulk 67:3]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – implicit subject pronoun → Allah ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – implicit subject pronoun → Allah ; فعل ماض`
+  - Sumber: [QAC 67:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ألا يعلم من - 67-14#Teks ayat|Al-Mulk 67:14]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia ciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 67:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقد خلقكم أطوارا - 71-14#Teks ayat|Nuh 71:14]]
+  - Bentuk ayat: `خَلَقَكُمْ`
+  - Makna pada ayat: menciptakan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 71:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: telah menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 71:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]
+  - Bentuk ayat: `فَخَلَقَ`
+  - Makna pada ayat: lalu Dia ciptakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 75:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/هو الذي خلقكم - 64-2#Teks ayat|At-Taghabun 64:2]]
+  - Bentuk ayat: `خَلَقَكُمْ`
+  - Makna pada ayat: menciptakan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 64:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 64:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 65:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 53:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان - 55-3#Teks ayat|Ar-Rahman 55:3]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia telah menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 55:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/خلق الإنسان من - 55-14#Teks ayat|Ar-Rahman 55:14]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: Dia menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 55:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/وخلق الجان من - 55-15#Teks ayat|Ar-Rahman 55:15]]
+  - Bentuk ayat: `وَخَلَقَ`
+  - Makna pada ayat: dan Dia menciptakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 55:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 57:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

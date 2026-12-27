@@ -1,0 +1,103 @@
+---
+type: quran-lexeme
+lemma: "دُنْيَا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "dunia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وآثر الحياة الدنيا - 79-38#Teks ayat|An-Nazi'at 79:38]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# دُنْيَا — dunyaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دُنْيَا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** dunia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دُنْيَا  
+**Transliterasi:** dunyaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وآثر الحياة الدنيا - 79-38#Teks ayat|An-Nazi'at 79:38]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 79:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 87:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia/yang dekat
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 67:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 59:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 53:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A29%3A11%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:20:36](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A36%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,304 @@
+---
+type: quran-lexeme
+lemma: "أَمْ"
+root: null
+part_of_speech: "harf penghubung (QAC POS CONJ)"
+meaning: "atau"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم كتاب - 68-37#Teks ayat|Al-Qalam 68:37]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم أيمان - 68-39#Teks ayat|Al-Qalam 68:39]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم تسألهم أجرا - 68-46#Teks ayat|Al-Qalam 68:46]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم تأمرهم أحلامهم - 52-32#Teks ayat|At-Tur 52:32]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا من - 52-35#Teks ayat|At-Tur 52:35]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم تسألهم أجرا - 52-40#Teks ayat|At-Tur 52:40]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يريدون كيدا - 52-42#Teks ayat|At-Tur 52:42]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أم للإنسان ما - 53-24#Teks ayat|An-Najm 53:24]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أم يقولون نحن - 54-44#Teks ayat|Al-Qamar 54:44]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمْ — am
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf penghubung (QAC POS CONJ)</span>
+> **Arti ringkas:** atau
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمْ  
+**Transliterasi:** am  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS CONJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 67:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم كتاب - 68-37#Teks ayat|Al-Qalam 68:37]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 68:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم أيمان - 68-39#Teks ayat|Al-Qalam 68:39]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 68:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 68:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم تسألهم أجرا - 68-46#Teks ayat|Al-Qalam 68:46]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 68:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 68:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 72:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 72:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 63:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم تأمرهم أحلامهم - 52-32#Teks ayat|At-Tur 52:32]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم تأمرهم أحلامهم - 52-32#Teks ayat|At-Tur 52:32]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا من - 52-35#Teks ayat|At-Tur 52:35]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا من - 52-35#Teks ayat|At-Tur 52:35]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم له البنات - 52-39#Teks ayat|At-Tur 52:39]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم تسألهم أجرا - 52-40#Teks ayat|At-Tur 52:40]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يريدون كيدا - 52-42#Teks ayat|At-Tur 52:42]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أم للإنسان ما - 53-24#Teks ayat|An-Najm 53:24]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 53:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah/apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 53:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 54:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أم يقولون نحن - 54-44#Teks ayat|Al-Qamar 54:44]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 54:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 56:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 56:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 56:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 56:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A72%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,74 @@
+---
+type: quran-lexeme
+lemma: "تُطِعْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]"
+part_of_speech: "fiil mudhari jussive bentuk IV orang kedua tunggal maskulin"
+meaning: "kamu mematuhi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/كلا لا تطعه - 96-19#Teks ayat|Al-‘Alaq 96:19]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فلا تطع المكذبين - 68-8#Teks ayat|Al-Qalam 68:8]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُطِعْ — tuti
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُطِعْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari jussive bentuk IV orang kedua tunggal maskulin</span>
+> **Arti ringkas:** kamu mematuhi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُطِعْ  
+**Transliterasi:** tuti  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `تُطِعْ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/كلا لا تطعه - 96-19#Teks ayat|Al-‘Alaq 96:19]]
+  - Bentuk ayat: `تُطِعْهُ`
+  - Makna pada ayat: kamu patuh kepadanya
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood; PRON – 3rd person masculine singular object pronoun فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronoun objek orang ketiga tunggal maskulin)
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood; PRON – 3rd person masculine singular object pronoun فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 96:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فلا تطع المكذبين - 68-8#Teks ayat|Al-Qalam 68:8]]
+  - Bentuk ayat: `تُطِعِ`
+  - Makna pada ayat: kamu taati
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 68:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]
+  - Bentuk ayat: `تُطِعْ`
+  - Makna pada ayat: kamu taati
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 68:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]
+  - Bentuk ayat: `تُطِعْ`
+  - Makna pada ayat: kamu ikuti
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 76:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A24%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,121 @@
+{
+  "collapse-filter": true,
+  "search": "path:\"03 Al-Quran/Lafaz\" OR path:\"03 Al-Quran/Akar Kata\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"03 Al-Quran/Surah\"",
+      "color": {
+        "a": 1,
+        "rgb": 16020150
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran/Ayat\"",
+      "color": {
+        "a": 1,
+        "rgb": 5220592
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran/Lafaz\"",
+      "color": {
+        "a": 1,
+        "rgb": 6278010
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran/Akar Kata/Referensi\"",
+      "color": {
+        "a": 1,
+        "rgb": 7035542
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran/Akar Kata\"",
+      "color": {
+        "a": 1,
+        "rgb": 11898111
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran/Kaidah\"",
+      "color": {
+        "a": 1,
+        "rgb": 16739166
+      }
+    },
+    {
+      "query": "path:\"03 Al-Quran\"",
+      "color": {
+        "a": 1,
+        "rgb": 13936428
+      }
+    },
+    {
+      "query": "path:\"04 Ilmu\"",
+      "color": {
+        "a": 1,
+        "rgb": 6078125
+      }
+    },
+    {
+      "query": "path:\"05 Sumber\"",
+      "color": {
+        "a": 1,
+        "rgb": 7243640
+      }
+    },
+    {
+      "query": "path:\"02 Kendali\"",
+      "color": {
+        "a": 1,
+        "rgb": 9148348
+      }
+    },
+    {
+      "query": "path:\"06 Harian\"",
+      "color": {
+        "a": 1,
+        "rgb": 10193779
+      }
+    },
+    {
+      "query": "path:\"01 Inbox\"",
+      "color": {
+        "a": 1,
+        "rgb": 14124628
+      }
+    },
+    {
+      "query": "path:\"07 Review\"",
+      "color": {
+        "a": 1,
+        "rgb": 14124628
+      }
+    },
+    {
+      "query": "path:\"90 Arsip\"",
+      "color": {
+        "a": 1,
+        "rgb": 10193779
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 1.40469112078223,
+  "lineSizeMultiplier": 0.553637031594416,
+  "collapse-forces": false,
+  "centerStrength": 1,
+  "repelStrength": 12,
+  "linkStrength": 0,
+  "linkDistance": 120,
+  "scale": 0.5707031869752316,
+  "close": false
+}

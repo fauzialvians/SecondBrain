@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "آبَاؤ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bapak-bapak; para leluhur/nenek moyang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]"
+cssclasses:
+  - arabic-note
+---
+
+# آبَاؤ — aabaa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** آبَاؤ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bapak-bapak; para leluhur/nenek moyang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** آبَاؤ  
+**Transliterasi:** aabaa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical آبَاؤ membuang wa penghubung, hamzah tanya, wa suplemental, dan pronomina posesif كُم/نَا. Kurasi semantik: Jamak آبَاؤ dalam dua kemunculan merujuk bapak-bapak atau leluhur; pilihan 'nenek moyang' pada Bimas adalah pemadanan kontekstual untuk bentuk jamak yang sama. Partikel wa/hamzah tanya dan pronomina كُم/نَا berada di luar canonical.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `وَآبَاؤُكُم`
+  - Makna pada ayat: dan bapak-bapakmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]
+  - Bentuk ayat: `أَوَآبَاؤُنَا`
+  - Makna pada ayat: nenek moyang kita?
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 56:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A48%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أبو|أبو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

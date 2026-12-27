@@ -1,0 +1,73 @@
+---
+type: quran-lexeme
+lemma: "عَمَل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perbuatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَمَل — 'amal
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَمَل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perbuatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَمَل  
+**Transliterasi:** 'amal  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]
+  - Bentuk ayat: `عَمَلًا ۚ`
+  - Makna pada ayat: perbuatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 67:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `وَعَمَلِهِ`
+  - Makna pada ayat: dan perbuatannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A20%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]
+  - Bentuk ayat: `عَمَلِهِم`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 52:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A21%3A12%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

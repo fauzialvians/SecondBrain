@@ -1,0 +1,69 @@
+---
+type: quran-lexeme
+lemma: "أَمَرَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]"
+part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
+meaning: "dia menyuruh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أو أمر بالتقوى - 96-12#Teks ayat|Al-‘Alaq 96:12]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/كلا لما يقض - 80-23#Teks ayat|'Abasa 80:23]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمَرَ — amara
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمَرَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia menyuruh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمَرَ  
+**Transliterasi:** amara  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `أَمَرَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أو أمر بالتقوى - 96-12#Teks ayat|Al-‘Alaq 96:12]]
+  - Bentuk ayat: `أَمَرَ`
+  - Makna pada ayat: dia menyuruh
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb فعل ماض`
+  - Sumber: [QAC 96:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/كلا لما يقض - 80-23#Teks ayat|'Abasa 80:23]]
+  - Bentuk ayat: `أَمَرَهُ`
+  - Makna pada ayat: Dia perintahkan kepadanya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 80:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]
+  - Bentuk ayat: `أَمَرَهُمْ`
+  - Makna pada ayat: diperintahkanNya kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 66:6:19](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أمر|أمر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

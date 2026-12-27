@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "عَهْد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عهد|عهد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "janji"
+occurrences:
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَهْد — 'ahd
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَهْد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عهد|عهد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** janji
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَهْد  
+**Transliterasi:** 'ahd  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عهد|عهد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Waw penghubung dan pronomina kepemilikan هِمْ dibuang; host nomina tunggal berarti janji, ikatan, atau kesepakatan. Bentuk ringkas janji sudah cukup.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]
+  - Bentuk ayat: `وَعَهْدِهِمْ`
+  - Makna pada ayat: dan janji mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 70:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A32%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عهد|عهد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

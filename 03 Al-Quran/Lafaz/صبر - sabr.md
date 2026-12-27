@@ -1,0 +1,66 @@
+---
+type: quran-lexeme
+lemma: "صَبْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]"
+part_of_speech: "isim"
+meaning: "kesabaran"
+occurrences:
+  - "[[03 Al-Quran/Ayat/103 Al-Asr/إلا الذين آمنوا - 103-3#Teks ayat|Al-Asr 103:3]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَبْر — sabr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَبْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** kesabaran
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَبْر  
+**Transliterasi:** sabr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/103 Al-Asr/إلا الذين آمنوا - 103-3#Teks ayat|Al-Asr 103:3]]
+  - Bentuk ayat: `بِالصَّبْرِ`
+  - Makna pada ayat: dengan kesabaran
+  - Fungsi gramatikal: P – prefixed preposition bi; N – genitive masculine noun; جار ومجرور
+  - Morfologi QAC: `P – prefixed preposition bi; N – genitive masculine noun; جار ومجرور`
+  - Sumber: [QAC 103:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%28103%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]
+  - Bentuk ayat: `بِالصَّبْرِ`
+  - Makna pada ayat: dengan kesabaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 90:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: kesabaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 70:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A5%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "خَاوِيَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خوي|خوي]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "lapuk/tumbang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَاوِيَة — khaawiyah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَاوِيَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خوي|خوي]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** lapuk/tumbang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَاوِيَة  
+**Transliterasi:** khaawiyah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خوي|خوي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]
+  - Bentuk ayat: `خَاوِيَةٍ`
+  - Makna pada ayat: lapuk/tumbang
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite active participle ; صفة مجرورة`
+  - Sumber: [QAC 69:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A7%3A15%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خوي|خوي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "مَاذَا"
+root: null
+part_of_speech: "partikel tanya (QAC POS INTG)"
+meaning: "apakah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَاذَا — maadhaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَاذَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
+> **Arti ringkas:** apakah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَاذَا  
+**Transliterasi:** maadhaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INTG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 74:31:34](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A34%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

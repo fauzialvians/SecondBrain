@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "نُزُل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "hidangan atau jamuan yang disediakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
+cssclasses:
+  - arabic-note
+---
+
+# نُزُل — nuzul
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نُزُل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** hidangan atau jamuan yang disediakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نُزُل  
+**Transliterasi:** nuzul  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical tetap نُزُل. هُمْ dan فَ dicatat sebagai clitic luar. Kurasi semantik: Possessive -hum pada 56:56 dan fa istinafiyah pada 56:93 bukan makna host. Evidence Bimas memakai hidangan/jamuan; referensi root yang dirujuk shard juga menempatkan نُزُل sebagai provision/hospitality.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]
+  - Bentuk ayat: `نُزُلُهُمْ`
+  - Makna pada ayat: pemberian/hidangan mereka
+  - Fungsi gramatikal: N – nominative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 56:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]
+  - Bentuk ayat: `فَنُزُلٌ`
+  - Makna pada ayat: maka hidangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 56:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A93%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

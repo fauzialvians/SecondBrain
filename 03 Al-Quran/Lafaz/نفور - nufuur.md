@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "نُفُور"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نفر|نفر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penjauhan diri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# نُفُور — nufuur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نُفُور
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفر|نفر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penjauhan diri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نُفُور  
+**Transliterasi:** nufuur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفر|نفر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Waw penghubung dibuang; host adalah verbal noun نُفُور. Root reference memberi makna aversion, recoil, atau turning away, yang dalam konteks ayat berarti menjauh dari kebenaran.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]
+  - Bentuk ayat: `وَنُفُورٍ`
+  - Makna pada ayat: dan lari/berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 67:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A21%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نفر|نفر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

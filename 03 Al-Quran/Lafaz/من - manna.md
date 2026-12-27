@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "مَنَّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/منن|منن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia memberi karunia/menganugerahkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَنَّ — manna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَنَّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/منن|منن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia memberi karunia/menganugerahkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَنَّ  
+**Transliterasi:** manna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/منن|منن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical مَنَّ mengecualikan فَ resumption; tidak ada pronomina terikat yang perlu dipisah. Kurasi semantik: مَنَّ adalah fiil madhi orang ketiga tunggal bermakna memberi karunia atau menganugerahkan. “Maka” berasal dari فَ resumption; tidak ada pronomina objek terikat pada token dalam shard.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]
+  - Bentuk ayat: `فَمَنَّ`
+  - Makna pada ayat: maka memberi karunia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 52:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A27%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/منن|منن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

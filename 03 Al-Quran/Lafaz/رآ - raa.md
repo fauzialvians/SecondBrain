@@ -1,0 +1,71 @@
+---
+type: quran-lexeme
+lemma: "رَآ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رأي|رأي]]"
+part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
+meaning: "dia melihat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أن رآه استغنى - 96-7#Teks ayat|Al-‘Alaq 96:7]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ولقد رآه نزلة - 53-13#Teks ayat|An-Najm 53:13]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَّآ — raa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَّآ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأي|رأي]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia melihat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَّآ  
+**Transliterasi:** raa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رأي|رأي]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `رَّآ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Lema kutipan QAC adalah رَءَا; pada bentuk ini hamzah melebur sehingga ditulis رَأَى/رَآ.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/رأي|رأي]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أن رآه استغنى - 96-7#Teks ayat|Al-‘Alaq 96:7]]
+  - Bentuk ayat: `رَّآهُ`
+  - Makna pada ayat: ia melihatnya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb; PRON – 3rd person masculine singular object pronoun فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronoun objek orang ketiga tunggal maskulin)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb; PRON – 3rd person masculine singular object pronoun فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 96:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]
+  - Bentuk ayat: `رَآهُ`
+  - Makna pada ayat: dia telah melihat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 81:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ولقد رآه نزلة - 53-13#Teks ayat|An-Najm 53:13]]
+  - Bentuk ayat: `رَآهُ`
+  - Makna pada ayat: dia telah melihatnya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 53:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A13%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رأي|رأي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

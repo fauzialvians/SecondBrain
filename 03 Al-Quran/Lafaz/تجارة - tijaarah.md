@@ -1,0 +1,70 @@
+---
+type: quran-lexeme
+lemma: "تِجَارَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/تجر|تجر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perdagangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# تِجَارَة — tijaarah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تِجَارَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/تجر|تجر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perdagangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تِجَارَة  
+**Transliterasi:** tijaarah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/تجر|تجر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]
+  - Bentuk ayat: `تِجَارَةٍ`
+  - Makna pada ayat: perdagangan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 61:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `تِجَارَةً`
+  - Makna pada ayat: perniagaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 62:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `التِّجَارَةِ ۚ`
+  - Makna pada ayat: perniagaan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 62:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A18%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/تجر|تجر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

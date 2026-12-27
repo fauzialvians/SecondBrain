@@ -1,0 +1,196 @@
+---
+type: quran-lexeme
+lemma: "إِذْ"
+root: null
+part_of_speech: "zharf waktu (QAC POS T)"
+meaning: "ketika/tatkala"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إذ هم عليها - 85-6#Teks ayat|Al-Buruj 85:6]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/إذ انبعث أشقاها - 91-12#Teks ayat|Ash-Shams 91:12]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/والليل إذ أدبر - 74-33#Teks ayat|Al-Muddaththir 74:33]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إذ يغشى السدرة - 53-16#Teks ayat|An-Najm 53:16]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِذْ — idh
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِذْ
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-isim">zharf waktu (QAC POS T)</span>
+> **Arti ringkas:** ketika/tatkala
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِذْ  
+**Transliterasi:** idh  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: QAC tidak memberi ROOT untuk zarf waktu ini; jangan dikaitkan ke root أذن karena root itu berkaitan dengan telinga/mendengar/izin, bukan fungsi temporal إِذْ.
+- Keputusan canonical: QAC POS T; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 79:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إذ هم عليها - 85-6#Teks ayat|Al-Buruj 85:6]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 85:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/إذ انبعث أشقاها - 91-12#Teks ayat|Ash-Shams 91:12]]
+  - Bentuk ayat: `إِذِ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 91:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 68:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 68:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/والليل إذ أدبر - 74-33#Teks ayat|Al-Muddaththir 74:33]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 74:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]
+  - Bentuk ayat: `فَإِذْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 58:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 59:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 60:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 61:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 61:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 66:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 66:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 51:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 51:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 51:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إذ يغشى السدرة - 53-16#Teks ayat|An-Najm 53:16]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 53:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 53:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 53:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

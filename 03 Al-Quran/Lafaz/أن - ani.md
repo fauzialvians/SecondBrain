@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "أَنِ"
+root: null
+part_of_speech: "belum diverifikasi (QAC POS INT)"
+meaning: "sesungguhnya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن اغدوا على - 68-22#Teks ayat|Al-Qalam 68:22]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن لا يدخلنها - 68-24#Teks ayat|Al-Qalam 68:24]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنِ — ani
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنِ
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-belum">belum diverifikasi (QAC POS INT)</span>
+> **Arti ringkas:** sesungguhnya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنِ  
+**Transliterasi:** ani  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INT; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أن اغدوا على - 68-22#Teks ayat|Al-Qalam 68:22]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 68:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أن لا يدخلنها - 68-24#Teks ayat|Al-Qalam 68:24]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 68:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A24%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,125 @@
+---
+type: quran-lexeme
+lemma: "نَذِير"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "seorang pemberi peringatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال يا قوم إني - 71-2#Teks ayat|Nuh 71:2]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/نذيرا للبشر - 74-36#Teks ayat|Al-Muddaththir 74:36]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَذِير — nadhiir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَذِير
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** seorang pemberi peringatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَذِير  
+**Transliterasi:** nadhiir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 67:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 67:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `نَذِيرِ`
+  - Makna pada ayat: peringatan-Ku
+  - Fungsi gramatikal: N – nominative noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 67:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 67:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال يا قوم إني - 71-2#Teks ayat|Nuh 71:2]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 71:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/نذيرا للبشر - 74-36#Teks ayat|Al-Muddaththir 74:36]]
+  - Bentuk ayat: `نَذِيرًا`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 74:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 51:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: seorang pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 51:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 53:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A56%3A2%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

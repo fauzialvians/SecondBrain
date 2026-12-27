@@ -1,0 +1,8 @@
+{
+  "showRibbon": true,
+  "cssTheme": "Nebula",
+  "enabledCssSnippets": [
+    "secondbrain",
+    "amiri-quran-font"
+  ]
+}

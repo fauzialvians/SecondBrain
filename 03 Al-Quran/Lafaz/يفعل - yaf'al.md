@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "يَفْعَلْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "berbuat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَفْعَلْ — yaf'al
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَفْعَلْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** berbuat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَفْعَلْ  
+**Transliterasi:** yaf'al  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `يَفْعَلْهُ`
+  - Makna pada ayat: melakukannya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 60:1:43](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A43%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]
+  - Bentuk ayat: `يَفْعَلْ`
+  - Makna pada ayat: berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 63:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A9%3A13%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

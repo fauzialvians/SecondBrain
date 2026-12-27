@@ -1,0 +1,113 @@
+---
+type: quran-lexeme
+lemma: "رَحْمَٰن"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Yang Maha Pengasih"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/رب السماوات والأرض - 78-37#Teks ayat|An-Naba 78:37]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق سبع - 67-3#Teks ayat|Al-Mulk 67:3]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الرحمن - 55-1#Teks ayat|Ar-Rahman 55:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَحْمَٰن — rahman
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَحْمَٰن
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Yang Maha Pengasih
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَحْمَٰن  
+**Transliterasi:** rahman  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/رب السماوات والأرض - 78-37#Teks ayat|An-Naba 78:37]]
+  - Bentuk ayat: `الرَّحْمَٰنِ ۖ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 78:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 78:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق سبع - 67-3#Teks ayat|Al-Mulk 67:3]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun → Allah ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun → Allah ; اسم مجرور`
+  - Sumber: [QAC 67:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]
+  - Bentuk ayat: `الرَّحْمَٰنُ ۚ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 67:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]
+  - Bentuk ayat: `الرَّحْمَٰنِ ۚ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 67:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 67:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 59:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/الرحمن - 55-1#Teks ayat|Ar-Rahman 55:1]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Yang Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 55:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A1%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

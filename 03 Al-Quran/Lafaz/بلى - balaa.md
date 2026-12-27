@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "بَلَىٰ"
+root: null
+part_of_speech: "partikel jawaban (QAC POS ANS)"
+meaning: "penegas jawaban yang menyanggah/mengoreksi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/بلى إن ربه - 84-15#Teks ayat|Al-Inshiqaq 84:15]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَلَىٰ — balaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَلَىٰ
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">partikel jawaban (QAC POS ANS)</span>
+> **Arti ringkas:** penegas jawaban yang menyanggah/mengoreksi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَلَىٰ  
+**Transliterasi:** balaa  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Kurasi makna: بَلَى adalah partikel jawaban/penegasan korektif; Bimas 84:15 merender “Tidak demikian”. QAC tidak memberi ROOT, dan bentuk ini tidak boleh dikaitkan ke root بلو yang berarti ujian/keusangan.
+- Keputusan canonical: QAC POS ANS; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/بلى إن ربه - 84-15#Teks ayat|Al-Inshiqaq 84:15]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: tidak demikian/bahkan sebaliknya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 84:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 67:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: yang benar/bahkan
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 75:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: bahkan/tidak demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 64:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 57:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

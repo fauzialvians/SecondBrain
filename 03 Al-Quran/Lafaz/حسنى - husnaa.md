@@ -1,0 +1,86 @@
+---
+type: quran-lexeme
+lemma: "حُسْنَى"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang terbaik"
+occurrences:
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وصدق بالحسنى - 92-6#Teks ayat|Al-Layl 92:6]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وكذب بالحسنى - 92-9#Teks ayat|Al-Layl 92:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# حُسْنَىٰ — husnaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حُسْنَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang terbaik
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حُسْنَىٰ  
+**Transliterasi:** husnaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas dikurasi sebagai makna inti lema; imbuhan konjungsi, preposisi, taukid, dan pronomina objek/kepemilikan pada token tidak disertakan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وصدق بالحسنى - 92-6#Teks ayat|Al-Layl 92:6]]
+  - Bentuk ayat: `بِالْحُسْنَىٰ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 92:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وكذب بالحسنى - 92-9#Teks ayat|Al-Layl 92:9]]
+  - Bentuk ayat: `بِالْحُسْنَىٰ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 92:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]
+  - Bentuk ayat: `الْحُسْنَىٰ ۚ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 59:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]
+  - Bentuk ayat: `بِالْحُسْنَى`
+  - Makna pada ayat: denganyang lebih baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 53:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `الْحُسْنَىٰ ۚ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 57:10:33](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A33%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

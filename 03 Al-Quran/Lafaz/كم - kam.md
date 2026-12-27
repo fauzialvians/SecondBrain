@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "كَم"
+root: null
+part_of_speech: "partikel tanya (QAC POS INTG)"
+meaning: "berapa/betapa banyak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَم — kam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَم
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
+> **Arti ringkas:** berapa/betapa banyak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَم  
+**Transliterasi:** kam  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INTG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical كَم; clitic وَ dikeluarkan. Kurasi semantik: كَم partikel/isma' istifham bermakna 'berapa banyak' (di sini berfungsi penegasan jumlah besar, 'betapa banyak'). 'dan' pada gloss berasal dari clitic wa penghubung. Kata fungsi gramatikal, root tidak applicable.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]
+  - Bentuk ayat: `۞ وَكَم`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 53:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

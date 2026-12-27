@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "تُؤْمِنُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu beriman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُؤْمِنُوا — tu'minuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُؤْمِنُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu beriman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُؤْمِنُوا  
+**Transliterasi:** tu'minuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `لِتُؤْمِنُوا`
+  - Makna pada ayat: supaya kamu beriman
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 58:4:18](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A18%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `تُؤْمِنُوا`
+  - Makna pada ayat: kamu beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 60:1:22](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A22%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `تُؤْمِنُوا`
+  - Makna pada ayat: kamu beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 60:4:30](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A30%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]
+  - Bentuk ayat: `لِتُؤْمِنُوا`
+  - Makna pada ayat: agar kamu beriman
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A8%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

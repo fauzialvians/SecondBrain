@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "عِدَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bilangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# عِدَّة — 'iddah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عِدَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bilangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عِدَّة  
+**Transliterasi:** 'iddah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Pronomina pemilik هُمْ dibuang. عِدَّة berarti bilangan atau jumlah yang dihitung.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `عِدَّتَهُمْ`
+  - Makna pada ayat: bilangan mereka
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 74:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `لِعِدَّتِهِنَّ`
+  - Makna pada ayat: bagi iddah mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; جار ومجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; جار ومجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 65:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `الْعِدَّةَ ۖ`
+  - Makna pada ayat: iddah itu
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 65:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]
+  - Bentuk ayat: `فَعِدَّتُهُنَّ`
+  - Makna pada ayat: maka iddah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; N – nominative feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC RSLT), `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 65:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

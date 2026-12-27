@@ -1,0 +1,89 @@
+---
+type: quran-lexeme
+lemma: "كَذَّبَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "telah mendustakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/كذبت ثمود بطغواها - 91-11#Teks ayat|Ash-Shams 91:11]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/كذبت ثمود وعاد - 69-4#Teks ayat|Al-Haqqah 69:4]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت ثمود بالنذر - 54-23#Teks ayat|Al-Qamar 54:23]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت قوم لوط - 54-33#Teks ayat|Al-Qamar 54:33]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَذَّبَتْ — kadhdhabat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَذَّبَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** telah mendustakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَذَّبَتْ  
+**Transliterasi:** kadhdhabat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/كذبت ثمود بطغواها - 91-11#Teks ayat|Ash-Shams 91:11]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 91:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/كذبت ثمود وعاد - 69-4#Teks ayat|Al-Haqqah 69:4]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 69:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]
+  - Bentuk ayat: `۞ كَذَّبَتْ`
+  - Makna pada ayat: mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت ثمود بالنذر - 54-23#Teks ayat|Al-Qamar 54:23]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت قوم لوط - 54-33#Teks ayat|Al-Qamar 54:33]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A33%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

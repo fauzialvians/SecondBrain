@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "حَسْرَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حسر|حسر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "penyesalan mendalam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحسرة على - 69-50#Teks ayat|Al-Haqqah 69:50]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَسْرَة — hasrah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَسْرَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسر|حسر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** penyesalan mendalam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَسْرَة  
+**Transliterasi:** hasrah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسر|حسر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Lam taukid dibuang; host adalah isim حَسْرَة. Root reference menjelaskan dukacita atau penyesalan intens atas sesuatu yang hilang atau terlewat.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحسرة على - 69-50#Teks ayat|Al-Haqqah 69:50]]
+  - Bentuk ayat: `لَحَسْرَةٌ`
+  - Makna pada ayat: benar-benar penyesalan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative feminine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 69:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A50%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حسر|حسر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

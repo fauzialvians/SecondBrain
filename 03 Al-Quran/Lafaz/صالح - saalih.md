@@ -1,0 +1,71 @@
+---
+type: quran-lexeme
+lemma: "صَالِح"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صلح|صلح]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kebaikan/saleh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَالِح — saalih
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَالِح
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلح|صلح]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kebaikan/saleh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَالِح  
+**Transliterasi:** saalih  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلح|صلح]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: kebaikan/saleh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 64:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 65:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A20%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]
+  - Bentuk ayat: `وَصَالِحُ`
+  - Makna pada ayat: dan orang baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 66:4:16](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A4%3A16%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صلح|صلح]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

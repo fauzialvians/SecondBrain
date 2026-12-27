@@ -1,0 +1,112 @@
+---
+type: quran-lexeme
+lemma: "طَعَام"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طعم|طعم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "makanan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/ليس لهم طعام - 88-6#Teks ayat|Al-Ghashiyah 88:6]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ولا تحاضون على - 89-18#Teks ayat|Al-Fajr 89:18]]"
+  - "[[03 Al-Quran/Ayat/107 Al-Maun/ولا يحض على - 107-3#Teks ayat|Al-Ma'un 107:3]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا يحض على - 69-34#Teks ayat|Al-Haqqah 69:34]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا طعام إلا - 69-36#Teks ayat|Al-Haqqah 69:36]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# طَعَام — ta'aam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** طَعَام
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طعم|طعم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** makanan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** طَعَام  
+**Transliterasi:** ta'aam  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طعم|طعم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]
+  - Bentuk ayat: `طَعَامِهِ`
+  - Makna pada ayat: makanannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 80:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/ليس لهم طعام - 88-6#Teks ayat|Al-Ghashiyah 88:6]]
+  - Bentuk ayat: `طَعَامٌ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 88:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ولا تحاضون على - 89-18#Teks ayat|Al-Fajr 89:18]]
+  - Bentuk ayat: `طَعَامِ`
+  - Makna pada ayat: memberi makan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 89:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/107 Al-Maun/ولا يحض على - 107-3#Teks ayat|Al-Ma'un 107:3]]
+  - Bentuk ayat: `طَعَامِ`
+  - Makna pada ayat: memberi makan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 107:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا يحض على - 69-34#Teks ayat|Al-Haqqah 69:34]]
+  - Bentuk ayat: `طَعَامِ`
+  - Makna pada ayat: memberi makan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 69:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا طعام إلا - 69-36#Teks ayat|Al-Haqqah 69:36]]
+  - Bentuk ayat: `طَعَامٌ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 69:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]
+  - Bentuk ayat: `وَطَعَامًا`
+  - Makna pada ayat: dan makanan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 73:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]
+  - Bentuk ayat: `الطَّعَامَ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 76:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A8%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طعم|طعم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

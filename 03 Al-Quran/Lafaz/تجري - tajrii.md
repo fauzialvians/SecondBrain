@@ -1,0 +1,113 @@
+---
+type: quran-lexeme
+lemma: "تَجْرِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جري|جري]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mengalir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَجْرِي — tajrii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَجْرِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جري|جري]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mengalir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَجْرِي  
+**Transliterasi:** tajrii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جري|جري]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 85:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 98:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 58:22:32](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A32%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 61:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 64:9:18](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A18%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 65:11:23](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A23%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 66:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A17%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: berlayar
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 54:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 57:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جري|جري]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

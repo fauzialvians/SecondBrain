@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "فِتْنَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "fitnah/cobaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# فِتْنَة — fitnah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فِتْنَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** fitnah/cobaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فِتْنَة  
+**Transliterasi:** fitnah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 74:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: percobaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 60:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]
+  - Bentuk ayat: `فِتْنَةٌ ۚ`
+  - Makna pada ayat: fitnah/ujian
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 64:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: fitnah/cobaan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 54:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A27%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فتن|فتن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

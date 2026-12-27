@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "إِيَّاكُمْ"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "kamu sekalian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِيَّاكُمْ — iyyaakum
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِيَّاكُمْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** kamu sekalian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِيَّاكُمْ  
+**Transliterasi:** iyyaakum  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: وَ penghubung dibuang; host pronomina lepas إِيَّاكُمْ dipertahankan. Kurasi semantik: QAC menandai إِيَّاكُمْ sebagai personal pronoun orang kedua jamak; 'dan' pada makna lama berasal dari prefixed wa.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `وَإِيَّاكُمْ ۙ`
+  - Makna pada ayat: dan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 60:1:20](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A20%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

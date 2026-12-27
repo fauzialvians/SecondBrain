@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "صَاحِب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "teman"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وما صاحبكم بمجنون - 81-22#Teks ayat|At-Takwir 81:22]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ما ضل صاحبكم - 53-2#Teks ayat|An-Najm 53:2]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فنادوا صاحبهم فتعاطى - 54-29#Teks ayat|Al-Qamar 54:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَاحِب — saahib
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَاحِب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** teman
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَاحِب  
+**Transliterasi:** saahib  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وما صاحبكم بمجنون - 81-22#Teks ayat|At-Takwir 81:22]]
+  - Bentuk ayat: `صَاحِبُكُم`
+  - Makna pada ayat: temanmu
+  - Fungsi gramatikal: N – nominative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 81:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]
+  - Bentuk ayat: `كَصَاحِبِ`
+  - Makna pada ayat: seperti teman/orang
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive noun ; جار ومجرور`
+  - Sumber: [QAC 68:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ما ضل صاحبكم - 53-2#Teks ayat|An-Najm 53:2]]
+  - Bentuk ayat: `صَاحِبُكُمْ`
+  - Makna pada ayat: kawanmu
+  - Fungsi gramatikal: N – nominative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فنادوا صاحبهم فتعاطى - 54-29#Teks ayat|Al-Qamar 54:29]]
+  - Bentuk ayat: `صَاحِبَهُمْ`
+  - Makna pada ayat: kawan mereka
+  - Fungsi gramatikal: N – accusative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A29%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

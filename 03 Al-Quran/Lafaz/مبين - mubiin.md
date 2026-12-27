@@ -1,0 +1,140 @@
+---
+type: quran-lexeme
+lemma: "مُبِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بين|بين]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "nyata/terang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال يا قوم إني - 71-2#Teks ayat|Nuh 71:2]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/وأطيعوا الله وأطيعوا - 64-12#Teks ayat|At-Taghabun 64:12]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُبِين — mubiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُبِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بين|بين]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** nyata/terang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُبِين  
+**Transliterasi:** mubiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بين|بين]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]
+  - Bentuk ayat: `الْمُبِينِ`
+  - Makna pada ayat: nyata/terang
+  - Fungsi gramatikal: ADJ – genitive masculine (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 81:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 67:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 67:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A29%3A13%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال يا قوم إني - 71-2#Teks ayat|Nuh 71:2]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: jelas/menjelaskan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 71:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 61:6:31](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A31%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 62:2:21](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A2%3A21%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/وأطيعوا الله وأطيعوا - 64-12#Teks ayat|At-Taghabun 64:12]]
+  - Bentuk ayat: `الْمُبِينُ`
+  - Makna pada ayat: terang/nyata
+  - Fungsi gramatikal: ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 64:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 51:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ففروا إلى الله - 51-50#Teks ayat|Adh-Dhariyat 51:50]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 51:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 51:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 52:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بين|بين]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

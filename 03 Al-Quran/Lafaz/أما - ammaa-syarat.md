@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "أَمَّا"
+root: null
+part_of_speech: "partikel syarat (QAC POS COND)"
+meaning: "adapun"
+occurrences:
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمَّا — ammaa-syarat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمَّا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel syarat (QAC POS COND)</span>
+> **Arti ringkas:** adapun
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمَّا  
+**Transliterasi:** ammaa-syarat  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS COND; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical أَمَّا sebagai host COND; prefiks فَ (REM) dan وَ (CONJ) dikecualikan. Kurasi semantik: Makna fungsi host أَمَّا adalah “adapun”; “maka/dan” pada gloss berasal dari prefiks فَ/وَ yang secara eksplisit berada di luar canonical.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 56:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 56:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 56:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A92%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "قَوِيّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "Maha Kuat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَوِيّ — qawiyy
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَوِيّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** Maha Kuat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَوِيّ  
+**Transliterasi:** qawiyy  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]
+  - Bentuk ayat: `قَوِيٌّ`
+  - Makna pada ayat: Maha Kuat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 58:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `قَوِيٌّ`
+  - Makna pada ayat: Maha Kuat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A27%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قوي|قوي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

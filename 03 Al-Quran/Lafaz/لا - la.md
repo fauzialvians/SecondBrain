@@ -1,0 +1,1481 @@
+---
+type: quran-lexeme
+lemma: "لَا"
+root: null
+part_of_speech: "harf nafi/nahy"
+meaning: "tidak/jangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/كلا لا تطعه - 96-19#Teks ayat|Al-‘Alaq 96:19]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لا أعبد ما - 109-2#Teks ayat|Al-Kafirun 109:2]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنهم كانوا لا - 78-27#Teks ayat|An-Naba 78:27]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/رب السماوات والأرض - 78-37#Teks ayat|An-Naba 78:37]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/فلا أقسم بالخنس - 81-15#Teks ayat|At-Takwir 81:15]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ألا يظن أولئك - 83-4#Teks ayat|Al-Mutaffifin 83:4]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فلا أقسم بالشفق - 84-16#Teks ayat|Al-Inshiqaq 84:16]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فما لهم لا - 84-20#Teks ayat|Al-Inshiqaq 84:20]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/فما له من - 86-10#Teks ayat|At-Tariq 86:10]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/سنقرئك فلا تنسى - 87-6#Teks ayat|Al-A'la 87:6]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا تسمع فيها - 88-11#Teks ayat|Al-Ghashiyah 88:11]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/كلا بل لا - 89-17#Teks ayat|Al-Fajr 89:17]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ولا تحاضون على - 89-18#Teks ayat|Al-Fajr 89:18]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ولا يوثق وثاقه - 89-26#Teks ayat|Al-Fajr 89:26]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/لا أقسم بهذا - 90-1#Teks ayat|Al-Balad 90:1]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/فلا اقتحم العقبة - 90-11#Teks ayat|Al-Balad 90:11]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/ولا يخاف عقباها - 91-15#Teks ayat|Ash-Shams 91:15]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/لا يصلاها إلا - 92-15#Teks ayat|Al-Layl 92:15]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/۞ أفلا يعلم إذا - 100-9#Teks ayat|Al-'Adiyat 100:9]]"
+  - "[[03 Al-Quran/Ayat/107 Al-Maun/ولا يحض على - 107-3#Teks ayat|Al-Ma'un 107:3]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/فأما اليتيم فلا - 93-9#Teks ayat|Ad-Duhaa 93:9]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما السائل فلا - 93-10#Teks ayat|Ad-Duhaa 93:10]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ألا يعلم من - 67-14#Teks ayat|Al-Mulk 67:14]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا يستثنون - 68-18#Teks ayat|Al-Qalam 68:18]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/يومئذ تعرضون لا - 69-18#Teks ayat|Al-Haqqah 69:18]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا يحض على - 69-34#Teks ayat|Al-Haqqah 69:34]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا طعام إلا - 69-36#Teks ayat|Al-Haqqah 69:36]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فلا أقسم بما - 69-38#Teks ayat|Al-Haqqah 69:38]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما لا تبصرون - 69-39#Teks ayat|Al-Haqqah 69:39]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا بقول كاهن - 69-42#Teks ayat|Al-Haqqah 69:42]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فلا أقسم برب - 70-40#Teks ayat|Al-Ma'arij 70:40]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ما لكم لا - 71-13#Teks ayat|Nuh 71:13]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه تعالى جد - 72-3#Teks ayat|Al-Jinn 72:3]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/عالم الغيب فلا - 72-26#Teks ayat|Al-Jinn 72:26]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لا تبقي ولا - 74-28#Teks ayat|Al-Muddaththir 74:28]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا بل لا - 74-53#Teks ayat|Al-Muddaththir 74:53]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا أقسم بيوم - 75-1#Teks ayat|Al-Qiyamah 75:1]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولا أقسم بالنفس - 75-2#Teks ayat|Al-Qiyamah 75:2]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا لا وزر - 75-11#Teks ayat|Al-Qiyamah 75:11]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فلا صدق ولا - 75-31#Teks ayat|Al-Qiyamah 75:31]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم لا - 77-35#Teks ayat|Al-Mursalat 77:35]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ولا يؤذن لهم - 77-36#Teks ayat|Al-Mursalat 77:36]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا قيل لهم - 77-48#Teks ayat|Al-Mursalat 77:48]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لن تنفعكم أرحامكم - 60-3#Teks ayat|Al-Mumtahanah 60:3]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-2#Teks ayat|As-Saf 61:2]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59#Teks ayat|Adh-Dhariyat 51:59]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فذكر فما أنت - 52-29#Teks ayat|At-Tur 52:29]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن الذين لا - 53-27#Teks ayat|An-Najm 53:27]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وتضحكون ولا تبكون - 53-60#Teks ayat|An-Najm 53:60]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/بينهما برزخ لا - 55-20#Teks ayat|Ar-Rahman 55:20]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يرسل عليكما شواظ - 55-35#Teks ayat|Ar-Rahman 55:35]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يصدعون عنها - 56-19#Teks ayat|Al-Waqi'ah 56:19]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا مقطوعة ولا - 56-33#Teks ayat|Al-Waqi'ah 56:33]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/۞ فلا أقسم بمواقع - 56-75#Teks ayat|Al-Waqi'ah 56:75]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يمسه إلا - 56-79#Teks ayat|Al-Waqi'ah 56:79]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَا — la
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf nafi/nahy</span>
+> **Arti ringkas:** tidak/jangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَا  
+**Transliterasi:** la  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena catatan host لَا sudah mencakup nafi/nahy termasuk PRO 96:19; POS PRO/NEG tetap dicatat per kemunculan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/كلا لا تطعه - 96-19#Teks ayat|Al-‘Alaq 96:19]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle حرف نهي`
+  - Sumber: [QAC 96:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/لا أعبد ما - 109-2#Teks ayat|Al-Kafirun 109:2]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle; حرف نفي
+  - Morfologi QAC: `NEG – negative particle; حرف نفي`
+  - Sumber: [QAC 109:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي`
+  - Sumber: [QAC 109:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan bukanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي`
+  - Sumber: [QAC 109:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan bukanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي`
+  - Sumber: [QAC 109:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 78:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 78:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنهم كانوا لا - 78-27#Teks ayat|An-Naba 78:27]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 78:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 78:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 78:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/رب السماوات والأرض - 78-37#Teks ayat|An-Naba 78:37]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 78:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 78:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/فلا أقسم بالخنس - 81-15#Teks ayat|At-Takwir 81:15]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 81:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 82:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ألا يظن أولئك - 83-4#Teks ayat|Al-Mutaffifin 83:4]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 83:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فلا أقسم بالشفق - 84-16#Teks ayat|Al-Inshiqaq 84:16]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 84:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فما لهم لا - 84-20#Teks ayat|Al-Inshiqaq 84:20]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 84:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 84:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/فما له من - 86-10#Teks ayat|At-Tariq 86:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 86:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/سنقرئك فلا تنسى - 87-6#Teks ayat|Al-A'la 87:6]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 87:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 87:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 87:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 88:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 88:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا تسمع فيها - 88-11#Teks ayat|Al-Ghashiyah 88:11]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 88:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]
+  - Bentuk ayat: `أَفَلَا`
+  - Makna pada ayat: maka apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 88:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/كلا بل لا - 89-17#Teks ayat|Al-Fajr 89:17]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 89:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ولا تحاضون على - 89-18#Teks ayat|Al-Fajr 89:18]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 89:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 89:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ولا يوثق وثاقه - 89-26#Teks ayat|Al-Fajr 89:26]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 89:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/لا أقسم بهذا - 90-1#Teks ayat|Al-Balad 90:1]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 90:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/فلا اقتحم العقبة - 90-11#Teks ayat|Al-Balad 90:11]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka/tetapi tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 90:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/ولا يخاف عقباها - 91-15#Teks ayat|Ash-Shams 91:15]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 91:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/لا يصلاها إلا - 92-15#Teks ayat|Al-Layl 92:15]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 92:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/فأما اليتيم فلا - 93-9#Teks ayat|Ad-Duhaa 93:9]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRO – prohibition particle ; الفاء عاطفة ; حرف نهي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRO – prohibition particle ; الفاء عاطفة ; حرف نهي`
+  - Sumber: [QAC 93:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما السائل فلا - 93-10#Teks ayat|Ad-Duhaa 93:10]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRO – prohibition particle ; الفاء عاطفة ; حرف نهي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRO – prohibition particle ; الفاء عاطفة ; حرف نهي`
+  - Sumber: [QAC 93:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/۞ أفلا يعلم إذا - 100-9#Teks ayat|Al-'Adiyat 100:9]]
+  - Bentuk ayat: `۞ أَفَلَا`
+  - Makna pada ayat: maka apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 100:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/107 Al-Maun/ولا يحض على - 107-3#Teks ayat|Al-Ma'un 107:3]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 107:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ألا يعلم من - 67-14#Teks ayat|Al-Mulk 67:14]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: apakah tidak/tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 67:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/ولا يستثنون - 68-18#Teks ayat|Al-Qalam 68:18]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 68:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 68:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 68:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/يومئذ تعرضون لا - 69-18#Teks ayat|Al-Haqqah 69:18]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 69:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 69:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا يحض على - 69-34#Teks ayat|Al-Haqqah 69:34]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 69:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا طعام إلا - 69-36#Teks ayat|Al-Haqqah 69:36]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 69:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 69:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فلا أقسم بما - 69-38#Teks ayat|Al-Haqqah 69:38]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 69:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وما لا تبصرون - 69-39#Teks ayat|Al-Haqqah 69:39]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 69:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا بقول كاهن - 69-42#Teks ayat|Al-Haqqah 69:42]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 69:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 70:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فلا أقسم برب - 70-40#Teks ayat|Al-Ma'arij 70:40]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 70:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 71:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A14%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ما لكم لا - 71-13#Teks ayat|Nuh 71:13]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 71:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan sekali-kali
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 71:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah sekali-kali
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 71:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 71:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 71:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 71:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنه تعالى جد - 72-3#Teks ayat|Al-Jinn 72:3]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 72:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 72:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي`
+  - Sumber: [QAC 72:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 72:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 72:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 72:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 72:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/عالم الغيب فلا - 72-26#Teks ayat|Al-Jinn 72:26]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 72:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 73:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/لا تبقي ولا - 74-28#Teks ayat|Al-Muddaththir 74:28]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 74:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/لا تبقي ولا - 74-28#Teks ayat|Al-Muddaththir 74:28]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 74:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 74:31:22](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A22%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا بل لا - 74-53#Teks ayat|Al-Muddaththir 74:53]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 74:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/لا أقسم بيوم - 75-1#Teks ayat|Al-Qiyamah 75:1]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: benar-benar
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 75:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ولا أقسم بالنفس - 75-2#Teks ayat|Al-Qiyamah 75:2]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan benar-benar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 75:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا لا وزر - 75-11#Teks ayat|Al-Qiyamah 75:11]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 75:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فلا صدق ولا - 75-31#Teks ayat|Al-Qiyamah 75:31]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka/karena tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 75:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فلا صدق ولا - 75-31#Teks ayat|Al-Qiyamah 75:31]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 75:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 76:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 76:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 76:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/متكئين فيها على - 76-13#Teks ayat|Al-Insan 76:13]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 76:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 77:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 77:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم لا - 77-35#Teks ayat|Al-Mursalat 77:35]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 77:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ولا يؤذن لهم - 77-36#Teks ayat|Al-Mursalat 77:36]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 77:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا قيل لهم - 77-48#Teks ayat|Al-Mursalat 77:48]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 77:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 58:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A20%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 58:7:25](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A25%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 58:7:29](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A29%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 58:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A14%3A13%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 58:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 59:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:7:18](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A18%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 59:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 59:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 59:11:17](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A17%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A13%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:14:22](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A22%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 59:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 59:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لن تنفعكم أرحامكم - 60-3#Teks ayat|Al-Mumtahanah 60:3]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 60:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 60:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A19%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:10:23](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A23%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 60:10:30](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A30%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 60:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:12:20](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A20%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:12:27](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A27%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-2#Teks ayat|As-Saf 61:2]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 61:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 61:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 61:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A20%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 61:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 62:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A20%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 62:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 63:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 63:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 63:7:19](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A7%3A19%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 63:8:16](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A16%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 63:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 64:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 65:1:34](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A34%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 65:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 65:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 66:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 66:8:22](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A22%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59#Teks ayat|Adh-Dhariyat 51:59]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 51:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 52:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فذكر فما أنت - 52-29#Teks ayat|At-Tur 52:29]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 52:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 52:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 52:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A47%3A9%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن الذين لا - 53-27#Teks ayat|An-Najm 53:27]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وتضحكون ولا تبكون - 53-60#Teks ayat|An-Najm 53:60]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 53:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/بينهما برزخ لا - 55-20#Teks ayat|Ar-Rahman 55:20]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 55:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 55:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يرسل عليكما شواظ - 55-35#Teks ayat|Ar-Rahman 55:35]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 55:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 55:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 55:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 55:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 55:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يصدعون عنها - 56-19#Teks ayat|Al-Waqi'ah 56:19]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يصدعون عنها - 56-19#Teks ayat|Al-Waqi'ah 56:19]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 56:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 56:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا مقطوعة ولا - 56-33#Teks ayat|Al-Waqi'ah 56:33]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا مقطوعة ولا - 56-33#Teks ayat|Al-Waqi'ah 56:33]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 56:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 56:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:61:8](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A61%3A8%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/۞ فلا أقسم بمواقع - 56-75#Teks ayat|Al-Waqi'ah 56:75]]
+  - Bentuk ayat: `۞ فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 56:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يمسه إلا - 56-79#Teks ayat|Al-Waqi'ah 56:79]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 56:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A85%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 57:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 57:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 57:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 57:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 57:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 57:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 57:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A23%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

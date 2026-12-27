@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "لَيْتَ"
+root: null
+part_of_speech: "partikel nashib (QAC POS ACC)"
+meaning: "alangkah baiknya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/يقول يا ليتني قدمت - 89-24#Teks ayat|Al-Fajr 89:24]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/يا ليتها كانت القاضية - 69-27#Teks ayat|Al-Haqqah 69:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَيْتَ — layta
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَيْتَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel nashib (QAC POS ACC)</span>
+> **Arti ringkas:** alangkah baiknya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَيْتَ  
+**Transliterasi:** layta  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas adalah makna inti partikel pengharapan لَيْتَ (harf nashb/tamanni menurut uraian QAC); partikel vocative `يَا` dan pronoun `نِي` (`aku`) pada token `يَا لَيْتَنِي` adalah imbuhan tingkat kemunculan dan tidak disertakan.
+- Tinjauan canonical: token `يَا لَيْتَنِي` adalah token multi-stem; segmentasi QAC memisahkan VOC `يَا` + ACC `لَيْتَ` + PRON `نِي`. Host canonical لَيْتَ adalah partikel nashib itu sendiri dan diterima; `يَا` adalah partikel vocative tersendiri.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ACC; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: alangkah baiknya aku dulu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 78:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/يقول يا ليتني قدمت - 89-24#Teks ayat|Al-Fajr 89:24]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: alangkah baiknya aku dulu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 89:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: Alangkah baiknya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 69:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/يا ليتها كانت القاضية - 69-27#Teks ayat|Al-Haqqah 69:27]]
+  - Bentuk ayat: `يَا لَيْتَهَا`
+  - Makna pada ayat: seandainya itu (kematian)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«ها» ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 69:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A27%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

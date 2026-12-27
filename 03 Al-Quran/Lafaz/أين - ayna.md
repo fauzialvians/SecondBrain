@@ -1,0 +1,72 @@
+---
+type: quran-lexeme
+lemma: "أَيْنَ"
+root: null
+part_of_speech: "partikel tanya (QAC POS INTG)"
+meaning: "kemana"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/فأين تذهبون - 81-26#Teks ayat|At-Takwir 81:26]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَيْنَ — ayna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَيْنَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
+> **Arti ringkas:** kemana
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَيْنَ  
+**Transliterasi:** ayna  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INTG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/فأين تذهبون - 81-26#Teks ayat|At-Takwir 81:26]]
+  - Bentuk ayat: `فَأَيْنَ`
+  - Makna pada ayat: maka kemana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 81:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana/kemana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 75:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 58:7:34](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A34%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 57:4:30](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A30%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

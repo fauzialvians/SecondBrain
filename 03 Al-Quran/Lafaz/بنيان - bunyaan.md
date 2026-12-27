@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "بُنْيَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بني|بني]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bangunan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# بُنْيَان — bunyaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بُنْيَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bangunan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بُنْيَان  
+**Transliterasi:** bunyaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]
+  - Bentuk ayat: `بُنْيَانٌ`
+  - Makna pada ayat: bangunan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 61:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A4%3A10%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بني|بني]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

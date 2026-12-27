@@ -1,0 +1,139 @@
+---
+type: quran-lexeme
+lemma: "مُؤْمِنِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang mu'min (beriman) laki-laki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/وهم على ما - 85-7#Teks ayat|Al-Buruj 85:7]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35#Teks ayat|Adh-Dhariyat 51:35]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55#Teks ayat|Adh-Dhariyat 51:55]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُؤْمِنِين — mu'miniin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُؤْمِنِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang mu'min (beriman) laki-laki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُؤْمِنِين  
+**Transliterasi:** mu'miniin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/وهم على ما - 85-7#Teks ayat|Al-Buruj 85:7]]
+  - Bentuk ayat: `بِالْمُؤْمِنِينَ`
+  - Makna pada ayat: terhadap orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 85:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mu'min (beriman) laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 85:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]
+  - Bentuk ayat: `وَلِلْمُؤْمِنِينَ`
+  - Makna pada ayat: dan bagi orang-orang laki-laki yang beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 71:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 59:2:37](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A37%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 61:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `وَلِلْمُؤْمِنِينَ`
+  - Makna pada ayat: dan bagi orang-orang yang beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 63:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۖ`
+  - Makna pada ayat: orang-orang mu'min
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 66:4:17](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A4%3A17%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35#Teks ayat|Adh-Dhariyat 51:35]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 51:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وذكر فإن الذكرى - 51-55#Teks ayat|Adh-Dhariyat 51:55]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 51:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 57:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A15%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 57:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أمن|أمن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

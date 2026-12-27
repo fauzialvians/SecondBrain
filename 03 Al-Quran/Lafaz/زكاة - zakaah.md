@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "زَكَاة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "zakat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+cssclasses:
+  - arabic-note
+---
+
+# زَكَاة — zakaah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زَكَاة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** zakat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زَكَاة  
+**Transliterasi:** zakaah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]
+  - Bentuk ayat: `الزَّكَاةَ ۚ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 98:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `الزَّكَاةَ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 73:20:56](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A56%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]
+  - Bentuk ayat: `الزَّكَاةَ`
+  - Makna pada ayat: zakat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 58:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

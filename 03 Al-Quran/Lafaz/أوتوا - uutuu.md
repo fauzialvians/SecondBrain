@@ -1,0 +1,94 @@
+---
+type: quran-lexeme
+lemma: "أُوتُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka diberi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُوتُوا — uutuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُوتُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka diberi
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُوتُوا  
+**Transliterasi:** uutuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: mereka diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 98:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: (mereka) diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 74:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: (mereka) diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 74:31:25](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A25%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: (mereka) diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 58:11:24](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A11%3A24%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: mereka diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 59:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `أُوتُوا`
+  - Makna pada ayat: (mereka) diberi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 57:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

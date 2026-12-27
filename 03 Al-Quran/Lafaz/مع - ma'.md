@@ -1,0 +1,185 @@
+---
+type: quran-lexeme
+lemma: "مَع"
+root: null
+part_of_speech: "zharf tempat (QAC POS LOC)"
+meaning: "beserta"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأن المساجد لله - 72-18#Teks ayat|Al-Jinn 72:18]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وكنا نخوض مع - 74-45#Teks ayat|Al-Muddaththir 74:45]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَع — ma'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَع
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-isim">zharf tempat (QAC POS LOC)</span>
+> **Arti ringkas:** beserta
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَع  
+**Transliterasi:** ma'  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS LOC; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `مَّعِيَ`
+  - Makna pada ayat: bersamaku
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 67:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأن المساجد لله - 72-18#Teks ayat|Al-Jinn 72:18]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 72:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `مَعَكَ ۚ`
+  - Makna pada ayat: bersama kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 73:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A15%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وكنا نخوض مع - 74-45#Teks ayat|Al-Muddaththir 74:45]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 74:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `مَعَهُمْ`
+  - Makna pada ayat: bersama mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 58:7:33](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A33%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `مَعَهُمْ`
+  - Makna pada ayat: bersama mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `مَعَهُ`
+  - Makna pada ayat: bersamanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 60:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `مَعَهُ ۖ`
+  - Makna pada ayat: bersama dia
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:8:28](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A28%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 66:10:26](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A26%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 51:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]
+  - Bentuk ayat: `مَعَكُم`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 52:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:4:29](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A29%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `مَّعَكُمْ ۖ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `مَعَهُمُ`
+  - Makna pada ayat: bersama mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,77 @@
+---
+type: quran-lexeme
+lemma: "فَوْز"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فوز|فوز]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "keberuntungan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَوْز — fawz
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَوْز
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فوز|فوز]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** keberuntungan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَوْز  
+**Transliterasi:** fawz  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فوز|فوز]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keberuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 85:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 61:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 64:9:26](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A26%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: kemenangan/keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A21%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فوز|فوز]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

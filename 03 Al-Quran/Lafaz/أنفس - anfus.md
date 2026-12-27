@@ -1,0 +1,151 @@
+---
+type: quran-lexeme
+lemma: "أَنفُس"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "diri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولا تكونوا كالذين - 59-19#Teks ayat|Al-Hashr 59:19]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنفُس — anfus
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنفُس
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** diri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنفُس  
+**Transliterasi:** anfus  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Preposisi لِ dan pronomina kepemilikan كُم dibuang; host jamak أَنفُس berarti diri atau pribadi. Makna kepemilikan kalian tidak masuk ke makna canonical.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `لِأَنفُسِكُم`
+  - Makna pada ayat: untuk dirimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 73:20:63](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A63%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 58:8:28](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A28%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:9:20](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A20%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ولا تكونوا كالذين - 59-19#Teks ayat|Al-Hashr 59:19]]
+  - Bentuk ayat: `أَنفُسَهُمْ ۚ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]
+  - Bentuk ayat: `وَأَنفُسِكُمْ ۚ`
+  - Makna pada ayat: dan jiwa kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]
+  - Bentuk ayat: `لِّأَنفُسِكُمْ ۗ`
+  - Makna pada ayat: bagi dirimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِّ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 64:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]
+  - Bentuk ayat: `أَنفُسَكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `الْأَنفُسُ ۖ`
+  - Makna pada ayat: hawa nafsu
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 53:23:20](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A20%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `أَنفُسَكُمْ ۖ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:32:27](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A27%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `أَنفُسَكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

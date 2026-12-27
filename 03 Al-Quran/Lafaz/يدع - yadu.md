@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "يَدْعُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
+part_of_speech: "fiil mudhari jussive orang ketiga tunggal maskulin"
+meaning: "dia memanggil"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/فليدع ناديه - 96-17#Teks ayat|Al-‘Alaq 96:17]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَدْعُ — yadu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَدْعُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari jussive orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia memanggil
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَدْعُ  
+**Transliterasi:** yadu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `يَدْعُ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/فليدع ناديه - 96-17#Teks ayat|Al-‘Alaq 96:17]]
+  - Bentuk ayat: `فَلْيَدْعُ`
+  - Makna pada ayat: maka hendaklah dia memanggil
+  - Fungsi gramatikal: REM – prefixed resumption particle; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood الفاء استئنافية; اللام لام الامر; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (fa istinaf/penyambung), `لْ` (lam perintah)
+  - Morfologi QAC: `REM – prefixed resumption particle; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood الفاء استئنافية; اللام لام الامر; فعل مضارع مجزوم`
+  - Sumber: [QAC 96:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]
+  - Bentuk ayat: `يَدْعُ`
+  - Makna pada ayat: seorang penyeru
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 54:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A6%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

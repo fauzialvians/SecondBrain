@@ -1,0 +1,377 @@
+---
+type: quran-lexeme
+lemma: "كُلّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كلل|كلل]]"
+part_of_speech: "isim"
+meaning: "setiap; segala"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وكل شيء أحصيناه - 78-29#Teks ayat|An-Naba 78:29]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما يكذب به - 83-12#Teks ayat|Al-Mutaffifin 83:12]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/الذي له ملك - 85-9#Teks ayat|Al-Buruj 85:9]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
+  - "[[03 Al-Quran/Ayat/104 Al-Humazah/ويل لكل همزة - 104-1#Teks ayat|Al-Humazah 104:1]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كل نفس بما - 74-38#Teks ayat|Al-Muddaththir 74:38]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ونبئهم أن الماء - 54-28#Teks ayat|Al-Qamar 54:28]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/كل من عليها - 55-26#Teks ayat|Ar-Rahman 55:26]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يسأله من في - 55-29#Teks ayat|Ar-Rahman 55:29]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهما من كل - 55-52#Teks ayat|Ar-Rahman 55:52]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# كُلّ — kull
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كُلّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كلل|كلل]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** setiap; segala
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كُلّ  
+**Transliterasi:** kull  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كلل|كلل]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/كلل|كلل]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun; اسم مجرور`
+  - Sumber: [QAC 97:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وكل شيء أحصيناه - 78-29#Teks ayat|An-Naba 78:29]]
+  - Bentuk ayat: `وَكُلَّ`
+  - Makna pada ayat: dan tiap-tiap/segala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 78:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: bagi setiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 80:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما يكذب به - 83-12#Teks ayat|Al-Mutaffifin 83:12]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 83:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/الذي له ملك - 85-9#Teks ayat|Al-Buruj 85:9]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 85:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 86:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/104 Al-Humazah/ويل لكل همزة - 104-1#Teks ayat|Al-Humazah 104:1]]
+  - Bentuk ayat: `لِّكُلِّ`
+  - Makna pada ayat: bagi setiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 104:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 67:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 67:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 68:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 70:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap/segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 72:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كل نفس بما - 74-38#Teks ayat|Al-Muddaththir 74:38]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 74:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 74:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap/segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 58:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 58:7:45](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A45%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 59:6:23](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A6%3A23%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]
+  - Bentuk ayat: `كُلِّهِ`
+  - Makna pada ayat: semuanya/seluruhnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 63:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 64:1:15](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A1%3A15%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 64:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: bagi segenap/tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 65:3:19](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A19%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 65:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 65:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A23%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 66:8:43](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A43%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 51:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/والذين آمنوا واتبعتهم - 52-21#Teks ayat|At-Tur 52:21]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 52:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]
+  - Bentuk ayat: `وَكُلُّ`
+  - Makna pada ayat: sedang tiap-tiap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 54:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ونبئهم أن الماء - 54-28#Teks ayat|Al-Qamar 54:28]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 54:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]
+  - Bentuk ayat: `كُلِّهَا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 54:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]
+  - Bentuk ayat: `وَكُلُّ`
+  - Makna pada ayat: dan setiap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 54:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]
+  - Bentuk ayat: `وَكُلُّ`
+  - Makna pada ayat: dan setiap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 54:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/كل من عليها - 55-26#Teks ayat|Ar-Rahman 55:26]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap/segala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 55:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يسأله من في - 55-29#Teks ayat|Ar-Rahman 55:29]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 55:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيهما من كل - 55-52#Teks ayat|Ar-Rahman 55:52]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap/segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 55:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala/semuanya
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A2%3A9%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala/semua
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 57:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `وَكُلًّا`
+  - Makna pada ayat: dan makanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 57:10:30](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A30%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap/segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A23%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كلل|كلل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

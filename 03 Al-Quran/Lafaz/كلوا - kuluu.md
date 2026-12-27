@@ -1,0 +1,89 @@
+---
+type: quran-lexeme
+lemma: "كُلُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "makanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا واشربوا هنيئا - 77-43#Teks ayat|Al-Mursalat 77:43]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا وتمتعوا قليلا - 77-46#Teks ayat|Al-Mursalat 77:46]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# كُلُوا — kuluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كُلُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** makanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كُلُوا  
+**Transliterasi:** kuluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]
+  - Bentuk ayat: `وَكُلُوا`
+  - Makna pada ayat: dan makanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 67:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]
+  - Bentuk ayat: `كُلُوا`
+  - Makna pada ayat: makanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 69:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا واشربوا هنيئا - 77-43#Teks ayat|Al-Mursalat 77:43]]
+  - Bentuk ayat: `كُلُوا`
+  - Makna pada ayat: makanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 77:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا وتمتعوا قليلا - 77-46#Teks ayat|Al-Mursalat 77:46]]
+  - Bentuk ayat: `كُلُوا`
+  - Makna pada ayat: makanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 77:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]
+  - Bentuk ayat: `كُلُوا`
+  - Makna pada ayat: makanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 52:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A19%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

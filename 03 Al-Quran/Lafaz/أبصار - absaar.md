@@ -1,0 +1,109 @@
+---
+type: quran-lexeme
+lemma: "أَبْصَار"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بصر|بصر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "pandangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/أبصارها خاشعة - 79-9#Teks ayat|An-Nazi'at 79:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَبْصَار — absaar
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَبْصَار
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بصر|بصر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** pandangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَبْصَار  
+**Transliterasi:** absaar  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بصر|بصر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas dikurasi sebagai makna inti canonical; makna konjungsi, preposisi, artikel, pronoun, atau taukid pada token dicatat per kemunculan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/أبصارها خاشعة - 79-9#Teks ayat|An-Nazi'at 79:9]]
+  - Bentuk ayat: `أَبْصَارُهَا`
+  - Makna pada ayat: pandangannya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 79:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]
+  - Bentuk ayat: `وَالْأَبْصَارَ`
+  - Makna pada ayat: dan penglihatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 67:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]
+  - Bentuk ayat: `أَبْصَارُهُمْ`
+  - Makna pada ayat: pandangan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]
+  - Bentuk ayat: `بِأَبْصَارِهِمْ`
+  - Makna pada ayat: dengan pandangan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]
+  - Bentuk ayat: `أَبْصَارُهُمْ`
+  - Makna pada ayat: pandangan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 70:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `الْأَبْصَارِ`
+  - Makna pada ayat: yang mempunyai pandangan!
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 59:2:40](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A40%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/خشعا أبصارهم يخرجون - 54-7#Teks ayat|Al-Qamar 54:7]]
+  - Bentuk ayat: `أَبْصَارُهُمْ`
+  - Makna pada ayat: pandangan-pandangan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A7%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بصر|بصر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

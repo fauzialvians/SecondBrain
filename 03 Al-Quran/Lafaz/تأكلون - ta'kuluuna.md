@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "تَأْكُلُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kalian memakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وتأكلون التراث أكلا - 89-19#Teks ayat|Al-Fajr 89:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَأْكُلُونَ — ta'kuluuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَأْكُلُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kalian memakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَأْكُلُونَ  
+**Transliterasi:** ta'kuluuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas menunjuk makna bentuk canonical, bukan gabungan imbuhan; gloss Quran.com dan segmentasi QAC menjadi bukti pemisahan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وتأكلون التراث أكلا - 89-19#Teks ayat|Al-Fajr 89:19]]
+  - Bentuk ayat: `وَتَأْكُلُونَ`
+  - Makna pada ayat: dan kamu memakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 89:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A19%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أكل|أكل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

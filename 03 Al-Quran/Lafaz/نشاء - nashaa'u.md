@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "نَشَاءُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami menghendaki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء لجعلناه - 56-65#Teks ayat|Al-Waqi'ah 56:65]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَشَاءُ — nashaa'u
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَشَاءُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami menghendaki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَشَاءُ  
+**Transliterasi:** nashaa'u  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء لجعلناه - 56-65#Teks ayat|Al-Waqi'ah 56:65]]
+  - Bentuk ayat: `نَشَاءُ`
+  - Makna pada ayat: Kami menghendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 56:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]
+  - Bentuk ayat: `نَشَاءُ`
+  - Makna pada ayat: Kami menghendaki
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 56:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A70%3A2%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شيأ|شيأ]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

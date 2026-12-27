@@ -1,0 +1,439 @@
+---
+type: quran-lexeme
+lemma: "ثُمَّ"
+root: null
+part_of_speech: "harf penghubung (QAC POS CONJ)"
+meaning: "kemudian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/ثم كلا سيعلمون - 78-5#Teks ayat|An-Naba 78:5]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/ثم أدبر يسعى - 79-22#Teks ayat|An-Nazi'at 79:22]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم السبيل يسره - 80-20#Teks ayat|'Abasa 80:20]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم أماته فأقبره - 80-21#Teks ayat|'Abasa 80:21]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم إذا شاء - 80-22#Teks ayat|'Abasa 80:22]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم شققنا الأرض - 80-26#Teks ayat|'Abasa 80:26]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم إنهم لصالو - 83-16#Teks ayat|Al-Mutaffifin 83:16]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم يقال هذا - 83-17#Teks ayat|Al-Mutaffifin 83:17]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/ثم إن علينا - 88-26#Teks ayat|Al-Ghashiyah 88:26]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/ثم رددناه أسفل - 95-5#Teks ayat|At-Tin 95:5]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم لترونها عين - 102-7#Teks ayat|At-Takathur 102:7]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ثم الجحيم صلوه - 69-31#Teks ayat|Al-Haqqah 69:31]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ثم في سلسلة - 69-32#Teks ayat|Al-Haqqah 69:32]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ثم لقطعنا منه - 69-46#Teks ayat|Al-Haqqah 69:46]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/ومن في الأرض - 70-14#Teks ayat|Al-Ma'arij 70:14]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ثم إني دعوتهم - 71-8#Teks ayat|Nuh 71:8]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ثم إني أعلنت - 71-9#Teks ayat|Nuh 71:9]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم يطمع أن - 74-15#Teks ayat|Al-Muddaththir 74:15]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم نظر - 74-21#Teks ayat|Al-Muddaththir 74:21]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم عبس وبسر - 74-22#Teks ayat|Al-Muddaththir 74:22]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم أدبر واستكبر - 74-23#Teks ayat|Al-Muddaththir 74:23]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم إن علينا - 75-19#Teks ayat|Al-Qiyamah 75:19]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم ذهب إلى - 75-33#Teks ayat|Al-Qiyamah 75:33]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم أولى لك - 75-35#Teks ayat|Al-Qiyamah 75:35]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ثم نتبعهم الآخرين - 77-17#Teks ayat|Al-Mursalat 77:17]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ثم دنا فتدلى - 53-8#Teks ayat|An-Najm 53:8]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ثم يجزاه الجزاء - 53-41#Teks ayat|An-Najm 53:41]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثم إنكم أيها - 56-51#Teks ayat|Al-Waqi'ah 56:51]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# ثُمَّ — tsumma
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ثُمَّ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf penghubung (QAC POS CONJ)</span>
+> **Arti ringkas:** kemudian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ثُمَّ  
+**Transliterasi:** tsumma  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS CONJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Path lama dipertahankan setelah audit reuse pasca-review; metadata POS/fungsi dicocokkan dengan inventaris.
+- Audit reuse pasca-review: catatan legacy `03 Al-Quran/Lafaz/ثم - tsumma.md` digabung karena canonical Arabic dan makna kemudian persis sama; perbedaan thumma/tsumma hanya konvensi transliterasi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: harf athf/penghubung
+  - Morfologi QAC: `CONJ – coordinating conjunction; حرف عطف`
+  - Sumber: [QAC 102:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم لترونها عين - 102-7#Teks ayat|At-Takathur 102:7]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: harf athf/penghubung
+  - Morfologi QAC: `CONJ – coordinating conjunction; حرف عطف`
+  - Sumber: [QAC 102:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: harf athf/penghubung
+  - Morfologi QAC: `CONJ – coordinating conjunction; حرف عطف`
+  - Sumber: [QAC 102:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/ثم كلا سيعلمون - 78-5#Teks ayat|An-Naba 78:5]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 78:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/ثم أدبر يسعى - 79-22#Teks ayat|An-Nazi'at 79:22]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 79:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم السبيل يسره - 80-20#Teks ayat|'Abasa 80:20]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 80:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم أماته فأقبره - 80-21#Teks ayat|'Abasa 80:21]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 80:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم إذا شاء - 80-22#Teks ayat|'Abasa 80:22]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 80:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم شققنا الأرض - 80-26#Teks ayat|'Abasa 80:26]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 80:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 82:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم إنهم لصالو - 83-16#Teks ayat|Al-Mutaffifin 83:16]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 83:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم يقال هذا - 83-17#Teks ayat|Al-Mutaffifin 83:17]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 83:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 85:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/ثم لا يموت - 87-13#Teks ayat|Al-A'la 87:13]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 87:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/ثم إن علينا - 88-26#Teks ayat|Al-Ghashiyah 88:26]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 88:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 90:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/ثم رددناه أسفل - 95-5#Teks ayat|At-Tin 95:5]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 95:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 67:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ثم الجحيم صلوه - 69-31#Teks ayat|Al-Haqqah 69:31]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 69:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ثم في سلسلة - 69-32#Teks ayat|Al-Haqqah 69:32]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 69:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ثم لقطعنا منه - 69-46#Teks ayat|Al-Haqqah 69:46]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 69:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/ومن في الأرض - 70-14#Teks ayat|Al-Ma'arij 70:14]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 70:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ثم إني دعوتهم - 71-8#Teks ayat|Nuh 71:8]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 71:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ثم إني أعلنت - 71-9#Teks ayat|Nuh 71:9]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 71:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 71:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم يطمع أن - 74-15#Teks ayat|Al-Muddaththir 74:15]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم نظر - 74-21#Teks ayat|Al-Muddaththir 74:21]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم عبس وبسر - 74-22#Teks ayat|Al-Muddaththir 74:22]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم أدبر واستكبر - 74-23#Teks ayat|Al-Muddaththir 74:23]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم إن علينا - 75-19#Teks ayat|Al-Qiyamah 75:19]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 75:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم ذهب إلى - 75-33#Teks ayat|Al-Qiyamah 75:33]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 75:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم أولى لك - 75-35#Teks ayat|Al-Qiyamah 75:35]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 75:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 75:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ثم نتبعهم الآخرين - 77-17#Teks ayat|Al-Mursalat 77:17]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 77:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:7:37](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A37%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 59:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A14%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 62:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 62:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kamudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 63:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 64:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ثم دنا فتدلى - 53-8#Teks ayat|An-Najm 53:8]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 53:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ثم يجزاه الجزاء - 53-41#Teks ayat|An-Najm 53:41]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 53:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ثم إنكم أيها - 56-51#Teks ayat|Al-Waqi'ah 56:51]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 56:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 57:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 57:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A19%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 57:20:23](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A23%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 57:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

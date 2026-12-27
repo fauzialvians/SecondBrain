@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "مَسَاكِن"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tempat-tempat tinggal"
+occurrences:
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَسَاكِن — masaakin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَسَاكِن
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tempat-tempat tinggal
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَسَاكِن  
+**Transliterasi:** masaakin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: وَ penghubung dibuang; host isim plural مَسَاكِن dipertahankan. Kurasi semantik: 'Dan' pada makna lama berasal dari prefixed wa. Gloss dan Bimas mendukung makna plural tempat tinggal.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `وَمَسَاكِنَ`
+  - Makna pada ayat: dan tempat-tempat tinggal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 61:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "زُبُر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/زبر|زبر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Kitab-Kitab terdahulu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]"
+cssclasses:
+  - arabic-note
+---
+
+# زُبُر — zubur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** زُبُر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زبر|زبر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Kitab-Kitab terdahulu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** زُبُر  
+**Transliterasi:** zubur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/زبر|زبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]
+  - Bentuk ayat: `الزُّبُرِ`
+  - Makna pada ayat: Kitab-Kitab terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 54:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]
+  - Bentuk ayat: `الزُّبُرِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 54:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A52%3A5%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/زبر|زبر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

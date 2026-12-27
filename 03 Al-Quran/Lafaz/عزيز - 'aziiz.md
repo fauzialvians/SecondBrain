@@ -1,0 +1,167 @@
+---
+type: quran-lexeme
+lemma: "عَزِيز"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "Maha Perkasa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/وما نقموا منهم - 85-8#Teks ayat|Al-Buruj 85:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/سبح لله ما - 59-1#Teks ayat|Al-Hashr 59:1]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/سبح لله ما - 61-1#Teks ayat|As-Saf 61:1]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَزِيز — 'aziiz
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَزِيز
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** Maha Perkasa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَزِيز  
+**Transliterasi:** 'aziiz  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/وما نقموا منهم - 85-8#Teks ayat|Al-Buruj 85:8]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 85:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 67:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 58:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/سبح لله ما - 59-1#Teks ayat|Al-Hashr 59:1]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 59:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 59:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الخالق - 59-24#Teks ayat|Al-Hashr 59:24]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 59:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 60:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/سبح لله ما - 61-1#Teks ayat|As-Saf 61:1]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 61:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 62:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 62:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/عالم الغيب والشهادة - 64-18#Teks ayat|At-Taghabun 64:18]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 64:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]
+  - Bentuk ayat: `عَزِيزٍ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 54:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 57:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:25:28](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A28%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عزز|عزز]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

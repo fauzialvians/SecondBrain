@@ -1,0 +1,77 @@
+---
+type: quran-lexeme
+lemma: "مَتَاع"
+root: "[[03 Al-Quran/Akar Kata/Referensi/متع|متع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kesenangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/متاعا لكم ولأنعامكم - 79-33#Teks ayat|An-Nazi'at 79:33]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَتَاع — mataa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَتَاع
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/متع|متع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kesenangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَتَاع  
+**Transliterasi:** mataa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/متع|متع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/متاعا لكم ولأنعامكم - 79-33#Teks ayat|An-Nazi'at 79:33]]
+  - Bentuk ayat: `مَتَاعًا`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 79:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]
+  - Bentuk ayat: `مَّتَاعًا`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 80:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]
+  - Bentuk ayat: `وَمَتَاعًا`
+  - Makna pada ayat: dan kesenangan/bahan yang berguna
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 56:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `مَتَاعُ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:20:38](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A38%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/متع|متع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

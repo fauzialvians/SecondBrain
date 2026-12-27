@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "اسْمَعُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سمع|سمع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dengarkanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# اسْمَعُوا — asma'uu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اسْمَعُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمع|سمع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dengarkanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اسْمَعُوا  
+**Transliterasi:** asma'uu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمع|سمع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: wa konjungsi dibuang; waw penanda subjek imperative plural dipertahankan. Kurasi semantik: Unsur 'dan' berasal dari wa. Host adalah imperative yang memerintahkan mendengarkan, sebagaimana gloss dan terjemahan Bimas.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]
+  - Bentuk ayat: `وَاسْمَعُوا`
+  - Makna pada ayat: dan dengarlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 64:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A16%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سمع|سمع]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

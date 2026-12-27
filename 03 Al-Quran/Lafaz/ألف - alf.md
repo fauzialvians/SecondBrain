@@ -1,0 +1,56 @@
+---
+type: quran-lexeme
+lemma: "أَلْف"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ألف|ألف]]"
+part_of_speech: "isim"
+meaning: "seribu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلْف — alf
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلْف
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ألف|ألف]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** seribu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلْف  
+**Transliterasi:** alf  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ألف|ألف]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/ألف|ألف]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]
+  - Bentuk ayat: `أَلْفِ`
+  - Makna pada ayat: seribu
+  - Fungsi gramatikal: N – genitive masculine noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun; اسم مجرور`
+  - Sumber: [QAC 97:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]
+  - Bentuk ayat: `أَلْفَ`
+  - Makna pada ayat: ribu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 70:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ألف|ألف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

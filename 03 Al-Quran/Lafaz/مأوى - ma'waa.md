@@ -1,0 +1,88 @@
+---
+type: quran-lexeme
+lemma: "مَأْوَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أوي|أوي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tempat tinggal"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإن الجحيم هي - 79-39#Teks ayat|An-Nazi'at 79:39]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَأْوَىٰ — ma'waa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَأْوَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أوي|أوي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tempat tinggal
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَأْوَىٰ  
+**Transliterasi:** ma'waa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أوي|أوي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإن الجحيم هي - 79-39#Teks ayat|An-Nazi'at 79:39]]
+  - Bentuk ayat: `الْمَأْوَىٰ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 79:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]
+  - Bentuk ayat: `الْمَأْوَىٰ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 79:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]
+  - Bentuk ayat: `وَمَأْوَاهُمْ`
+  - Makna pada ayat: dan tempat tinggal mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]
+  - Bentuk ayat: `الْمَأْوَىٰ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 53:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]
+  - Bentuk ayat: `مَأْوَاكُمُ`
+  - Makna pada ayat: tempat tinggal kamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A15%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أوي|أوي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

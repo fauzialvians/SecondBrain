@@ -1,0 +1,82 @@
+---
+type: quran-lexeme
+lemma: "تِلْكَ"
+root: null
+part_of_speech: "isim isyarah (QAC POS DEM)"
+meaning: "itu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/تلك إذا قسمة - 53-22#Teks ayat|An-Najm 53:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# تِلْكَ — tilka
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تِلْكَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">isim isyarah (QAC POS DEM)</span>
+> **Arti ringkas:** itu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تِلْكَ  
+**Transliterasi:** tilka  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS DEM; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 79:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itulah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – feminine singular demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 58:4:21](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A21%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 59:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A21%3A13%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 65:1:24](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A24%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/تلك إذا قسمة - 53-22#Teks ayat|An-Najm 53:22]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itu
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 53:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A22%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,71 @@
+---
+type: quran-lexeme
+lemma: "يَأْتِ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia datang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَأْتِ — ya'ti
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَأْتِ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia datang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَأْتِ  
+**Transliterasi:** ya'ti  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Objek كُمْ dibuang. Host adalah imperfect jussive orang ketiga tunggal dari أتى yang berarti datang.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]
+  - Bentuk ayat: `يَأْتِكُمْ`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 67:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]
+  - Bentuk ayat: `يَأْتِكُمْ`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 64:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]
+  - Bentuk ayat: `فَلْيَأْتِ`
+  - Makna pada ayat: maka hendaklah mendatangkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 52:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

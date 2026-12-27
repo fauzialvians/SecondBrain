@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "سَاعَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سوع|سوع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "waktu/kiamat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/اقتربت الساعة وانشق - 54-1#Teks ayat|Al-Qamar 54:1]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَاعَة — saa'ah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَاعَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سوع|سوع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** waktu/kiamat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَاعَة  
+**Transliterasi:** saa'ah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سوع|سوع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]
+  - Bentuk ayat: `السَّاعَةِ`
+  - Makna pada ayat: waktu/kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 79:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/اقتربت الساعة وانشق - 54-1#Teks ayat|Al-Qamar 54:1]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: saat itu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 54:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]
+  - Bentuk ayat: `السَّاعَةُ`
+  - Makna pada ayat: hari kiamat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 54:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]
+  - Bentuk ayat: `وَالسَّاعَةُ`
+  - Makna pada ayat: dan hari kiamat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 54:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A46%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سوع|سوع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

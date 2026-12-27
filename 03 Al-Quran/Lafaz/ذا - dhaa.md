@@ -1,0 +1,80 @@
+---
+type: quran-lexeme
+lemma: "ذَا"
+root: null
+part_of_speech: "nomina relasional kepemilikan (QAC POS N)"
+meaning: "pemilik/yang memiliki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/يتيما ذا مقربة - 90-15#Teks ayat|Al-Balad 90:15]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أو مسكينا ذا - 90-16#Teks ayat|Al-Balad 90:16]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذَا — dhaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذَا
+> **Akar:** tidak berlaku (nomina relasional)
+> **Kedudukan:** <span class="pos-isim">nomina relasional kepemilikan (QAC POS N)</span>
+> **Arti ringkas:** pemilik/yang memiliki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذَا  
+**Transliterasi:** dhaa  
+**Akar:** tidak berlaku (nomina relasional)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk nomina relasional kepemilikan; QAC tidak memberi ROOT, dan variasi case/gender dicatat per kemunculan.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/يتيما ذا مقربة - 90-15#Teks ayat|Al-Balad 90:15]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 90:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أو مسكينا ذا - 90-16#Teks ayat|Al-Balad 90:16]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 90:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 68:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: menyumbat/memiliki
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 73:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 57:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

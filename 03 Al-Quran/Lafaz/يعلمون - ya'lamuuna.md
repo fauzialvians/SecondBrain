@@ -1,0 +1,140 @@
+---
+type: quran-lexeme
+lemma: "يَعْلَمُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mengetahui"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/كلا سيعلمون - 78-4#Teks ayat|An-Naba 78:4]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/ثم كلا سيعلمون - 78-5#Teks ayat|An-Naba 78:5]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يعلمون ما تفعلون - 82-12#Teks ayat|Al-Infitar 82:12]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/كلا إنا خلقناهم - 70-39#Teks ayat|Al-Ma'arij 70:39]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/سيعلمون غدا من - 54-26#Teks ayat|Al-Qamar 54:26]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَعْلَمُونَ — ya'lamuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَعْلَمُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mengetahui
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَعْلَمُونَ  
+**Transliterasi:** ya'lamuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/كلا سيعلمون - 78-4#Teks ayat|An-Naba 78:4]]
+  - Bentuk ayat: `سَيَعْلَمُونَ`
+  - Makna pada ayat: kelak mereka akan mengetahui
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 78:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/ثم كلا سيعلمون - 78-5#Teks ayat|An-Naba 78:5]]
+  - Bentuk ayat: `سَيَعْلَمُونَ`
+  - Makna pada ayat: kelak mereka akan mengetahui
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 78:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يعلمون ما تفعلون - 82-12#Teks ayat|Al-Infitar 82:12]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 82:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 68:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 68:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/كلا إنا خلقناهم - 70-39#Teks ayat|Al-Ma'arij 70:39]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka ketahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 70:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]
+  - Bentuk ayat: `فَسَيَعْلَمُونَ`
+  - Makna pada ayat: maka mereka akan mengetahui
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC RSLT), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 72:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 58:14:19](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A14%3A19%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 63:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A17%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 52:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/سيعلمون غدا من - 54-26#Teks ayat|Al-Qamar 54:26]]
+  - Bentuk ayat: `سَيَعْلَمُونَ`
+  - Makna pada ayat: mereka akan mengetahui
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 54:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A26%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "لِسَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لسن|لسن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "lisan/lidah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/ولسانا وشفتين - 90-9#Teks ayat|Al-Balad 90:9]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# لِسَان — lisaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لِسَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لسن|لسن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** lisan/lidah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لِسَان  
+**Transliterasi:** lisaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لسن|لسن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/ولسانا وشفتين - 90-9#Teks ayat|Al-Balad 90:9]]
+  - Bentuk ayat: `وَلِسَانًا`
+  - Makna pada ayat: dan lisan/lidah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Tongue ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Tongue ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 90:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]
+  - Bentuk ayat: `لِسَانَكَ`
+  - Makna pada ayat: lisanmu/lidahmu
+  - Fungsi gramatikal: N – accusative masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 75:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A16%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لسن|لسن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

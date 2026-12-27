@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "تُسْأَلُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سأل]]"
+part_of_speech: "fiil mudhari pasif orang kedua jamak maskulin"
+meaning: "kalian akan ditanya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُسْأَلُونَ — tusaluuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُسْأَلُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari pasif orang kedua jamak maskulin</span>
+> **Arti ringkas:** kalian akan ditanya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُسْأَلُونَ  
+**Transliterasi:** tusaluuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `تُسْأَلُونَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]].
+- Catatan bentuk/makna: Nun penguat pada تُسْأَلُنَّ adalah imbuhan energetic per kemunculan; bentuk catatan memakai mudhari pasif 2MP inti تُسْأَلُونَ. Lam penguat di awal juga tidak masuk identitas catatan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]
+  - Bentuk ayat: `لَتُسْأَلُنَّ`
+  - Makna pada ayat: kalian benar-benar akan ditanya
+  - Fungsi gramatikal: fiil mudhari pasif energetic orang kedua jamak maskulin
+  - Imbuhan: `لَ` (lam penguat), `نَّ` (nun penguat/energetic)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid|Lam dan nun taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām; V – 2nd person masculine plural passive imperfect verb; EMPH – emphatic suffix nūn; اللام لام التوكيد; فعل مضارع مبني للمجهول والنون للتوكيد`
+  - Sumber: [QAC 102:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A8%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

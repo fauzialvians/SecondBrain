@@ -1,0 +1,131 @@
+---
+type: quran-lexeme
+lemma: "أَلِيم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ألم|ألم]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "pedih"
+occurrences:
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلِيم — aliim
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلِيم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ألم|ألم]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** pedih
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلِيم  
+**Transliterasi:** aliim  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ألم|ألم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 84:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 67:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A15%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 71:1:14](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A14%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]
+  - Bentuk ayat: `أَلِيمًا`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 73:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]
+  - Bentuk ayat: `أَلِيمًا`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 76:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 58:4:26](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A26%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 59:15:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A15%3A11%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 61:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 64:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]
+  - Bentuk ayat: `الْأَلِيمَ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 51:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A37%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ألم|ألم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

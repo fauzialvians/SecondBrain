@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "فَتْح"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فتح|فتح]]"
+part_of_speech: "isim"
+meaning: "kemenangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/110 An-Nasr/إذا جاء نصر - 110-1#Teks ayat|An-Nasr 110:1]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَتْح — fath
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَتْح
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتح|فتح]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** kemenangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَتْح  
+**Transliterasi:** fath  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فتح|فتح]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/فتح|فتح]].
+- Catatan bentuk/makna: Makna dasar pembukaan; dalam konteks surah berarti kemenangan (pembebasan Makkah).
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/110 An-Nasr/إذا جاء نصر - 110-1#Teks ayat|An-Nasr 110:1]]
+  - Bentuk ayat: `وَالْفَتْحُ`
+  - Makna pada ayat: dan kemenangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); N – nominative masculine noun; الواو عاطفة; اسم مرفوع
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); N – nominative masculine noun; الواو عاطفة; اسم مرفوع`
+  - Sumber: [QAC 110:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]
+  - Bentuk ayat: `وَفَتْحٌ`
+  - Makna pada ayat: dan kemenangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 61:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `الْفَتْحِ`
+  - Makna pada ayat: kemenangan/penaklukan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:10:19](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فتح|فتح]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

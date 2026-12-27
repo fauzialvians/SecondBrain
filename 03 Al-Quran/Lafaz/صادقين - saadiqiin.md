@@ -1,0 +1,84 @@
+---
+type: quran-lexeme
+lemma: "صَادِقِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang benar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ويقولون متى هذا - 67-25#Teks ayat|Al-Mulk 67:25]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ترجعونها إن كنتم - 56-87#Teks ayat|Al-Waqi'ah 56:87]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَادِقِين — saadiqiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَادِقِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang benar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَادِقِين  
+**Transliterasi:** saadiqiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ويقولون متى هذا - 67-25#Teks ayat|Al-Mulk 67:25]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 67:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 68:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 62:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A6%3A17%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 52:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ترجعونها إن كنتم - 56-87#Teks ayat|Al-Waqi'ah 56:87]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 56:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A87%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صدق|صدق]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

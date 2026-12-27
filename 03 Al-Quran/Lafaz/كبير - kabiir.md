@@ -1,0 +1,96 @@
+---
+type: quran-lexeme
+lemma: "كَبِير"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "besar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/إن الذين يخشون - 67-12#Teks ayat|Al-Mulk 67:12]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَبِير — kabiir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَبِير
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** besar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَبِير  
+**Transliterasi:** kabiir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]
+  - Bentuk ayat: `الْكَبِيرُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 85:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `كَبِيرٍ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 67:9:18](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A18%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/إن الذين يخشون - 67-12#Teks ayat|Al-Mulk 67:12]]
+  - Bentuk ayat: `كَبِيرٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 67:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 76:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]
+  - Bentuk ayat: `وَكَبِيرٍ`
+  - Makna pada ayat: dan yang besar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 54:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]
+  - Bentuk ayat: `كَبِيرٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A7%3A15%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

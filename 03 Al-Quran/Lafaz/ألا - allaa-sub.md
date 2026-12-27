@@ -1,0 +1,65 @@
+---
+type: quran-lexeme
+lemma: "أَلَّا"
+root: null
+part_of_speech: "partikel mashdari + partikel negatif (QAC POS SUB+NEG)"
+meaning: "bahwa tidak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلَّا — allaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلَّا
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-harf">partikel mashdari + partikel negatif (QAC POS SUB+NEG)</span>
+> **Arti ringkas:** bahwa tidak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلَّا  
+**Transliterasi:** allaa  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS SUB; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical أَلَّا dipertahankan sebagai satu host fused SUB+NEG; clitics kosong, tidak ada imbuhan eksternal yang dipisah. Kurasi semantik: أَلَّا adalah host fused yang QAC pecah menjadi subordinating conjunction dan negative particle; makna gabungan yang stabil adalah 'bahwa tidak'. Gloss 'kecuali' pada 57:10 adalah pemadanan konstruksi kalimat, sedang Bimas mempertahankan negasi ('mengapa kamu tidak'). Karena kata fungsi gramatikal, akar tidak applicable.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 53:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 57:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 57:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "مَتَىٰ"
+root: null
+part_of_speech: "partikel tanya (QAC POS INTG)"
+meaning: "kapan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ويقولون متى هذا - 67-25#Teks ayat|Al-Mulk 67:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَتَىٰ — mataa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَتَىٰ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
+> **Arti ringkas:** kapan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَتَىٰ  
+**Transliterasi:** mataa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INTG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ويقولون متى هذا - 67-25#Teks ayat|Al-Mulk 67:25]]
+  - Bentuk ayat: `مَتَىٰ`
+  - Makna pada ayat: kapan
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 67:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A25%3A2%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

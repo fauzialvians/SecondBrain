@@ -1,0 +1,103 @@
+---
+type: quran-lexeme
+lemma: "أَنزَلْنَا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]"
+part_of_speech: "fiil madhi bentuk IV orang pertama jamak"
+meaning: "kami menurunkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/إنا أنزلناه في - 97-1#Teks ayat|Al-Qadr 97:1]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وأنزلنا من المعصرات - 78-14#Teks ayat|An-Naba 78:14]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فآمنوا بالله ورسوله - 64-8#Teks ayat|At-Taghabun 64:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنزَلْنَا — anzalna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنزَلْنَا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi bentuk IV orang pertama jamak</span>
+> **Arti ringkas:** kami menurunkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنزَلْنَا  
+**Transliterasi:** anzalna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `أَنزَلْنَا` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/إنا أنزلناه في - 97-1#Teks ayat|Al-Qadr 97:1]]
+  - Bentuk ayat: `أَنزَلْنَاهُ`
+  - Makna pada ayat: Kami telah menurunkannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ;  PRON – subject pronoun → Allah ;  PRON – 3rd person masculine singular object pronoun → Quran ;  فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronoun objek orang ketiga tunggal maskulin)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ;  PRON – subject pronoun → Allah ;  PRON – 3rd person masculine singular object pronoun → Quran ;  فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 97:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وأنزلنا من المعصرات - 78-14#Teks ayat|An-Naba 78:14]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami turunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 78:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami menurunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَآ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 58:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 59:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فآمنوا بالله ورسوله - 64-8#Teks ayat|At-Taghabun 64:8]]
+  - Bentuk ayat: `أَنزَلْنَا ۚ`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 64:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami menurunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami turunkan/jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

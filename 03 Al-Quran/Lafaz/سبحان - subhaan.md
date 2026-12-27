@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "سُبْحَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سبح|سبح]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Maha Suci"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/قالوا سبحان ربنا - 68-29#Teks ayat|Al-Qalam 68:29]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# سُبْحَان — subhaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سُبْحَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبح|سبح]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Maha Suci
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سُبْحَان  
+**Transliterasi:** subhaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبح|سبح]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/قالوا سبحان ربنا - 68-29#Teks ayat|Al-Qalam 68:29]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 68:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 59:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]
+  - Bentuk ayat: `سُبْحَانَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سبح|سبح]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

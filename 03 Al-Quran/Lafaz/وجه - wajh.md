@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "وَجْه"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "keridhaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/إلا ابتغاء وجه - 92-20#Teks ayat|Al-Layl 92:20]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# وَجْه — wajh
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وَجْه
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** keridhaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وَجْه  
+**Transliterasi:** wajh  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/إلا ابتغاء وجه - 92-20#Teks ayat|Al-Layl 92:20]]
+  - Bentuk ayat: `وَجْهِ`
+  - Makna pada ayat: keridhaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 92:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]
+  - Bentuk ayat: `وَجْهِهِ`
+  - Makna pada ayat: mukanya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 67:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنما نطعمكم لوجه - 76-9#Teks ayat|Al-Insan 76:9]]
+  - Bentuk ayat: `لِوَجْهِ`
+  - Makna pada ayat: karena mengharap keridhaan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 76:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]
+  - Bentuk ayat: `وَجْهُ`
+  - Makna pada ayat: wajah/zat
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 55:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A27%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

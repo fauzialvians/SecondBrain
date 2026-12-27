@@ -1,0 +1,83 @@
+---
+type: quran-lexeme
+lemma: "عَبْد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]"
+part_of_speech: "isim"
+meaning: "hamba"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/عبدا إذا صلى - 96-10#Teks ayat|Al-‘Alaq 96:10]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه لما قام - 72-19#Teks ayat|Al-Jinn 72:19]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَبْد — abd
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَبْد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** hamba
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+**Lafaz:** عَبْد  
+**Transliterasi:** abd  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]  
+
+## Analisis bersumber
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/عبدا إذا صلى - 96-10#Teks ayat|Al-‘Alaq 96:10]]
+  - Bentuk ayat: `عَبْدًا`
+  - Makna pada ayat: hamba
+  - Fungsi gramatikal: N – accusative masculine indefinite noun اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun اسم منصوب`
+  - Sumber: [QAC 96:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنه لما قام - 72-19#Teks ayat|Al-Jinn 72:19]]
+  - Bentuk ayat: `عَبْدُ`
+  - Makna pada ayat: hamba
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 72:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأوحى إلى عبده - 53-10#Teks ayat|An-Najm 53:10]]
+  - Bentuk ayat: `عَبْدِهِ`
+  - Makna pada ayat: hamba-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]
+  - Bentuk ayat: `عَبْدَنَا`
+  - Makna pada ayat: hamba Kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]
+  - Bentuk ayat: `عَبْدِهِ`
+  - Makna pada ayat: hamba-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A9%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عبد|عبد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

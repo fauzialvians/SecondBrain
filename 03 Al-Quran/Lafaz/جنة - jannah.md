@@ -1,0 +1,157 @@
+---
+type: quran-lexeme
+lemma: "جَنَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "sorga"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/في جنة عالية - 88-10#Teks ayat|Al-Ghashiyah 88:10]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وادخلي جنتي - 89-30#Teks ayat|Al-Fajr 89:30]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/في جنة عالية - 69-22#Teks ayat|Al-Haqqah 69:22]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وجزاهم بما صبروا - 76-12#Teks ayat|Al-Insan 76:12]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَنَّة — jannah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَنَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** sorga
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَنَّة  
+**Transliterasi:** jannah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإن الجنة هي - 79-41#Teks ayat|An-Nazi'at 79:41]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 79:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]
+  - Bentuk ayat: `الْجَنَّةُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative feminine proper noun → Paradise ; اسم علم مرفوع`
+  - Sumber: [QAC 81:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/في جنة عالية - 88-10#Teks ayat|Al-Ghashiyah 88:10]]
+  - Bentuk ayat: `جَنَّةٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 88:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وادخلي جنتي - 89-30#Teks ayat|Al-Fajr 89:30]]
+  - Bentuk ayat: `جَنَّتِي`
+  - Makna pada ayat: surga-Ku
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 89:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 68:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/في جنة عالية - 69-22#Teks ayat|Al-Haqqah 69:22]]
+  - Bentuk ayat: `جَنَّةٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Paradise ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Paradise ; اسم مجرور`
+  - Sumber: [QAC 69:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]
+  - Bentuk ayat: `جَنَّةَ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – accusative feminine noun → Paradise ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun → Paradise ; اسم منصوب`
+  - Sumber: [QAC 70:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وجزاهم بما صبروا - 76-12#Teks ayat|Al-Insan 76:12]]
+  - Bentuk ayat: `جَنَّةً`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – accusative feminine indefinite noun → Paradise ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun → Paradise ; اسم منصوب`
+  - Sumber: [QAC 76:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `الْجَنَّةِ ۚ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 59:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 59:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `الْجَنَّةِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 66:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A16%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]
+  - Bentuk ayat: `جَنَّةُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine noun → Paradise ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Paradise ; اسم مرفوع`
+  - Sumber: [QAC 53:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `وَجَنَّةٍ`
+  - Makna pada ayat: dan surga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 57:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

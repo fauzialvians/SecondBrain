@@ -1,0 +1,47 @@
+---
+type: quran-lexeme
+lemma: "أَمِ"
+root: null
+part_of_speech: "harf penghubung (QAC POS CONJ)"
+meaning: "atau"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمِ — ami
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمِ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf penghubung (QAC POS CONJ)</span>
+> **Arti ringkas:** atau
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمِ  
+**Transliterasi:** ami  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS CONJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]
+  - Bentuk ayat: `أَمِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 79:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A27%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "يَنظُرُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نظر|نظر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "melihat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَنظُرُ — yanzuru
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَنظُرُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نظر|نظر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** melihat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَنظُرُ  
+**Transliterasi:** yanzuru  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نظر|نظر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena perbedaan hanya vokal liaison/jussive pada bentuk mudhari yang sama; bukan identitas lexeme.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]
+  - Bentuk ayat: `يَنظُرُ`
+  - Makna pada ayat: melihat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 78:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]
+  - Bentuk ayat: `فَلْيَنظُرِ`
+  - Makna pada ayat: maka hendaklah ia memperhatikan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 80:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]
+  - Bentuk ayat: `فَلْيَنظُرِ`
+  - Makna pada ayat: maka hendaklah memperhatikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 86:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A5%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نظر|نظر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "لَوْلَا"
+root: null
+part_of_speech: "partikel syarat (QAC POS COND)"
+meaning: "kalau tidak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَوْلَا — lawlaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَوْلَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel syarat (QAC POS COND)</span>
+> **Arti ringkas:** kalau tidak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَوْلَا  
+**Transliterasi:** lawlaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS COND; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]
+  - Bentuk ayat: `لَّوْلَا`
+  - Makna pada ayat: kalau tidak
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 68:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan jika tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 59:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

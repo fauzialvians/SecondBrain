@@ -1,0 +1,89 @@
+---
+type: quran-lexeme
+lemma: "ئِن"
+root: null
+part_of_speech: "partikel syarat (QAC POS COND)"
+meaning: "jika"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# ئِن — 'in
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ئِن
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel syarat (QAC POS COND)</span>
+> **Arti ringkas:** jika
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ئِن  
+**Transliterasi:** 'in  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS COND; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: لَ lam taukid dan وَ waw penghubung (bila ada) dikecualikan; host hanya partikel syarat ئِن. Kurasi semantik: QAC menandai ئِن sebagai COND, sedangkan 'sungguh' berasal dari lam taukid dan 'dan' dari waw; makna inti partikel syarat adalah 'jika'.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `لَئِنْ`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 59:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `لَئِنْ`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 59:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan sungguh jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 59:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan sungguh jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 59:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]
+  - Bentuk ayat: `لَئِن`
+  - Makna pada ayat: sungguh jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 63:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

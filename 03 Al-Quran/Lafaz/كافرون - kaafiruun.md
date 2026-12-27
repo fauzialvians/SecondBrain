@@ -1,0 +1,85 @@
+---
+type: quran-lexeme
+lemma: "كَافِرُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]"
+part_of_speech: "isim"
+meaning: "orang-orang kafir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/قل يا أيها الكافرون - 109-1#Teks ayat|Al-Kafirun 109:1]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَافِرُونَ — kaafiruun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَافِرُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** orang-orang kafir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَافِرُونَ  
+**Transliterasi:** kaafiruun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]].
+- Catatan bentuk/makna: Bentuk lemma jamak; tunggalnya kaafir.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/قل يا أيها الكافرون - 109-1#Teks ayat|Al-Kafirun 109:1]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle; اسم مرفوع`
+  - Sumber: [QAC 109:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 67:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `وَالْكَافِرُونَ`
+  - Makna pada ayat: dan orang-orang kafir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 74:31:33](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A33%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 61:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: Orang-orang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 54:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A8%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كفر|كفر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

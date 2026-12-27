@@ -1,0 +1,81 @@
+---
+type: quran-lexeme
+lemma: "أَنَا"
+root: null
+part_of_speech: "pronomina"
+meaning: "aku"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فقال أنا ربكم - 79-24#Teks ayat|An-Nazi'at 79:24]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنَا — anaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina</span>
+> **Arti ringkas:** aku
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنَا  
+**Transliterasi:** anaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنا عابد - 109-4#Teks ayat|Al-Kafirun 109:4]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun; ضمير منفصل`
+  - Sumber: [QAC 109:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فقال أنا ربكم - 79-24#Teks ayat|An-Nazi'at 79:24]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 79:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 67:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: Aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 58:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan Aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 60:1:36](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A36%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

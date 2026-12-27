@@ -1,0 +1,125 @@
+---
+type: quran-lexeme
+lemma: "وُجُوه"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "wajah-wajah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/وجوه يومئذ مسفرة - 80-38#Teks ayat|'Abasa 80:38]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ووجوه يومئذ عليها - 80-40#Teks ayat|'Abasa 80:40]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/تعرف في وجوههم - 83-24#Teks ayat|Al-Mutaffifin 83:24]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ خاشعة - 88-2#Teks ayat|Al-Ghashiyah 88:2]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ ناعمة - 88-8#Teks ayat|Al-Ghashiyah 88:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/فلما رأوه زلفة - 67-27#Teks ayat|Al-Mulk 67:27]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وجوه يومئذ ناضرة - 75-22#Teks ayat|Al-Qiyamah 75:22]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ووجوه يومئذ باسرة - 75-24#Teks ayat|Al-Qiyamah 75:24]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/يوم يسحبون في - 54-48#Teks ayat|Al-Qamar 54:48]]"
+cssclasses:
+  - arabic-note
+---
+
+# وُجُوه — wujuuh
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وُجُوه
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** wajah-wajah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وُجُوه  
+**Transliterasi:** wujuuh  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/وجوه يومئذ مسفرة - 80-38#Teks ayat|'Abasa 80:38]]
+  - Bentuk ayat: `وُجُوهٌ`
+  - Makna pada ayat: wajah-wajah
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 80:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ووجوه يومئذ عليها - 80-40#Teks ayat|'Abasa 80:40]]
+  - Bentuk ayat: `وَوُجُوهٌ`
+  - Makna pada ayat: dan wajah-wajah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 80:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/تعرف في وجوههم - 83-24#Teks ayat|Al-Mutaffifin 83:24]]
+  - Bentuk ayat: `وُجُوهِهِمْ`
+  - Makna pada ayat: wajah mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 83:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ خاشعة - 88-2#Teks ayat|Al-Ghashiyah 88:2]]
+  - Bentuk ayat: `وُجُوهٌ`
+  - Makna pada ayat: wajah
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 88:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ ناعمة - 88-8#Teks ayat|Al-Ghashiyah 88:8]]
+  - Bentuk ayat: `وُجُوهٌ`
+  - Makna pada ayat: wajah-wajah
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 88:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/فلما رأوه زلفة - 67-27#Teks ayat|Al-Mulk 67:27]]
+  - Bentuk ayat: `وُجُوهُ`
+  - Makna pada ayat: muka-muka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 67:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/وجوه يومئذ ناضرة - 75-22#Teks ayat|Al-Qiyamah 75:22]]
+  - Bentuk ayat: `وُجُوهٌ`
+  - Makna pada ayat: wajah-wajah
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 75:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ووجوه يومئذ باسرة - 75-24#Teks ayat|Al-Qiyamah 75:24]]
+  - Bentuk ayat: `وَوُجُوهٌ`
+  - Makna pada ayat: dan wajah-wajah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 75:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/يوم يسحبون في - 54-48#Teks ayat|Al-Qamar 54:48]]
+  - Bentuk ayat: `وُجُوهِهِمْ`
+  - Makna pada ayat: muka-muka mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A48%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وجه|وجه]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

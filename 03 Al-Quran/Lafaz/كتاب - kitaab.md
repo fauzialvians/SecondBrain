@@ -1,0 +1,277 @@
+---
+type: quran-lexeme
+lemma: "كِتَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "suatu kitab"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وكل شيء أحصيناه - 78-29#Teks ayat|An-Naba 78:29]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-7#Teks ayat|Al-Mutaffifin 83:7]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كتاب مرقوم - 83-9#Teks ayat|Al-Mutaffifin 83:9]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-18#Teks ayat|Al-Mutaffifin 83:18]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كتاب مرقوم - 83-20#Teks ayat|Al-Mutaffifin 83:20]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم كتاب - 68-37#Teks ayat|Al-Qalam 68:37]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وكتاب مسطور - 52-2#Teks ayat|At-Tur 52:2]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في كتاب مكنون - 56-78#Teks ayat|Al-Waqi'ah 56:78]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# كِتَاب — kitaab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كِتَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** suatu kitab
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كِتَاب  
+**Transliterasi:** kitaab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وكل شيء أحصيناه - 78-29#Teks ayat|An-Naba 78:29]]
+  - Bentuk ayat: `كِتَابًا`
+  - Makna pada ayat: suatu kitab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-7#Teks ayat|Al-Mutaffifin 83:7]]
+  - Bentuk ayat: `كِتَابَ`
+  - Makna pada ayat: catatan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 83:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كتاب مرقوم - 83-9#Teks ayat|Al-Mutaffifin 83:9]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: kitab/catatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 83:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-18#Teks ayat|Al-Mutaffifin 83:18]]
+  - Bentuk ayat: `كِتَابَ`
+  - Makna pada ayat: kitab/catatan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 83:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كتاب مرقوم - 83-20#Teks ayat|Al-Mutaffifin 83:20]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: catatan/kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 83:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]
+  - Bentuk ayat: `كِتَابَهُ`
+  - Makna pada ayat: kitabnya/catatannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 84:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]
+  - Bentuk ayat: `كِتَابَهُ`
+  - Makna pada ayat: kitabnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 84:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 98:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 98:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 98:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم كتاب - 68-37#Teks ayat|Al-Qalam 68:37]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 68:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]
+  - Bentuk ayat: `كِتَابَهُ`
+  - Makna pada ayat: kitabnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]
+  - Bentuk ayat: `كِتَابِيَهْ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَهْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]
+  - Bentuk ayat: `كِتَابَهُ`
+  - Makna pada ayat: kitabnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 74:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A17%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 74:31:26](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A26%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 59:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 59:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 62:2:13](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A2%3A13%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وكتاب مسطور - 52-2#Teks ayat|At-Tur 52:2]]
+  - Bentuk ayat: `وَكِتَابٍ`
+  - Makna pada ayat: dan kitab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 52:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/في كتاب مكنون - 56-78#Teks ayat|Al-Waqi'ah 56:78]]
+  - Bentuk ayat: `كِتَابٍ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 56:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:16:18](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A18%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]
+  - Bentuk ayat: `كِتَابٍ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 57:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]
+  - Bentuk ayat: `وَالْكِتَابَ ۖ`
+  - Makna pada ayat: dan Al Kitab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 57:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

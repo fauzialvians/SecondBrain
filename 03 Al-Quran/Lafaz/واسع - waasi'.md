@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "وَاسِع"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "Maha Luas"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# وَاسِع — waasi'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وَاسِع
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** Maha Luas
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وَاسِع  
+**Transliterasi:** waasi'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `وَاسِعُ`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 53:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A10%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,86 @@
+---
+type: quran-lexeme
+lemma: "أُنثَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perempuan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ألكم الذكر وله - 53-21#Teks ayat|An-Najm 53:21]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن الذين لا - 53-27#Teks ayat|An-Najm 53:27]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُنثَىٰ — unthaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُنثَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perempuan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُنثَىٰ  
+**Transliterasi:** unthaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas dikurasi sebagai makna inti lema; imbuhan konjungsi, preposisi, taukid, dan pronomina objek/kepemilikan pada token tidak disertakan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]
+  - Bentuk ayat: `وَالْأُنثَىٰ`
+  - Makna pada ayat: dan perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 92:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]
+  - Bentuk ayat: `وَالْأُنثَىٰ`
+  - Makna pada ayat: dan perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 75:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ألكم الذكر وله - 53-21#Teks ayat|An-Najm 53:21]]
+  - Bentuk ayat: `الْأُنثَىٰ`
+  - Makna pada ayat: perempuan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 53:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن الذين لا - 53-27#Teks ayat|An-Najm 53:27]]
+  - Bentuk ayat: `الْأُنثَىٰ`
+  - Makna pada ayat: perempuan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 53:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]
+  - Bentuk ayat: `وَالْأُنثَىٰ`
+  - Makna pada ayat: dan perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 53:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A45%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,135 @@
+---
+type: quran-lexeme
+lemma: "ذَات"
+root: null
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang ada"
+occurrences:
+  - "[[03 Al-Quran/Ayat/111 Al-Masad/سيصلى نارا ذات - 111-3#Teks ayat|Al-Masad 111:3]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/والسماء ذات البروج - 85-1#Teks ayat|Al-Buruj 85:1]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/النار ذات الوقود - 85-5#Teks ayat|Al-Buruj 85:5]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/والسماء ذات الرجع - 86-11#Teks ayat|At-Tariq 86:11]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/والأرض ذات الصدع - 86-12#Teks ayat|At-Tariq 86:12]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/إرم ذات العماد - 89-7#Teks ayat|Al-Fajr 89:7]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وحملناه على ذات - 54-13#Teks ayat|Al-Qamar 54:13]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيها فاكهة والنخل - 55-11#Teks ayat|Ar-Rahman 55:11]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذَات — dzaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذَات
+> **Akar:** tidak berlaku (nomina relasional)
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang ada
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذَات  
+**Transliterasi:** dzaat  
+**Akar:** tidak berlaku (nomina relasional)  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `ذَات` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lafaz ini.
+- Catatan bentuk/makna: kata feminin dari ذُو; dalam kerangka vault/QAC status akarnya tidak berlaku karena QAC tidak memberi ROOT untuk nomina relasional ini.
+- Keputusan canonical: Catatan lintas juz dipertahankan; bentuk dan makna dikurasi ulang terhadap segmentasi QAC. Kurasi semantik: Preposisi بِ dibuang; dalam idafah ذَاتِ الصُّدُورِ host ذَات menyatakan sesuatu yang ada di dalam dada. Bimas memadankannya secara idiomatis sebagai isi hati.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/111 Al-Masad/سيصلى نارا ذات - 111-3#Teks ayat|Al-Masad 111:3]]
+  - Bentuk ayat: `ذَاتَ`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: isim feminin; manshub/akusatif
+  - Kaidah: [[03 Al-Quran/Kaidah/Idafa|Idafa]]
+  - Morfologi QAC: `N – accusative feminine singular noun ;  اسم منصوب`
+  - Sumber: [QAC 111:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%28111%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/والسماء ذات البروج - 85-1#Teks ayat|Al-Buruj 85:1]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 85:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/النار ذات الوقود - 85-5#Teks ayat|Al-Buruj 85:5]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 85:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/والسماء ذات الرجع - 86-11#Teks ayat|At-Tariq 86:11]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: mempunyai/mengandung
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 86:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/والأرض ذات الصدع - 86-12#Teks ayat|At-Tariq 86:12]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 86:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/إرم ذات العماد - 89-7#Teks ayat|Al-Fajr 89:7]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 89:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 67:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 64:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وحملناه على ذات - 54-13#Teks ayat|Al-Qamar 54:13]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 54:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيها فاكهة والنخل - 55-11#Teks ayat|Ar-Rahman 55:11]]
+  - Bentuk ayat: `ذَاتُ`
+  - Makna pada ayat: yang mempunyai
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 55:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 57:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

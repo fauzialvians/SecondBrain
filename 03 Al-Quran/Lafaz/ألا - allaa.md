@@ -1,0 +1,56 @@
+---
+type: quran-lexeme
+lemma: "أَلَّا"
+root: null
+part_of_speech: "partikel tafsir + partikel larangan (QAC POS INT+PRO)"
+meaning: "agar tidak/supaya jangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/وما عليك ألا - 80-7#Teks ayat|'Abasa 80:7]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ألا تطغوا في - 55-8#Teks ayat|Ar-Rahman 55:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَلَّا — allaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَلَّا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">partikel tafsir + partikel larangan (QAC POS INT+PRO)</span>
+> **Arti ringkas:** agar tidak/supaya jangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَلَّا  
+**Transliterasi:** allaa  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan host: أَلَّا dipertahankan sebagai compound tetap karena QAC memuat dua segmen inti SUB أَنْ dan NEG لَا; tidak ada imbuhan non-inti yang harus dipisah.
+- Keputusan canonical: QAC POS SUB; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical أَلَّا tetap satu token fused INT+PRO; tidak ada clitic eksternal pada segmen QAC. Kurasi semantik: أَلَّا pada 55:8 adalah gabungan partikel tafsir dan partikel larangan; gloss “supaya jangan” dan Bimas “agar kamu tidak” menunjukkan makna larangan/tujuan negatif, bukan sekadar “bahwa tidak”. POS dikoreksi mengikuti dua segmen QAC INT+PRO.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/وما عليك ألا - 80-7#Teks ayat|'Abasa 80:7]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 80:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/ألا تطغوا في - 55-8#Teks ayat|Ar-Rahman 55:8]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: supaya jangan
+  - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
+  - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
+  - Sumber: [QAC 55:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A8%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

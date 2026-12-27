@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "حِكْمَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "hikmah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/حكمة بالغة فما - 54-5#Teks ayat|Al-Qamar 54:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# حِكْمَة — hikmah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حِكْمَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** hikmah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حِكْمَة  
+**Transliterasi:** hikmah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: وَ penghubung dan الْ artikel dibuang; host isim حِكْمَة dipertahankan. Kurasi semantik: 'Dan' berasal dari wa dan artikel definit bukan bagian host. Inti nominal adalah hikmah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/هو الذي بعث - 62-2#Teks ayat|Al-Jumu'ah 62:2]]
+  - Bentuk ayat: `وَالْحِكْمَةَ`
+  - Makna pada ayat: dan hikmah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 62:2:14](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A2%3A14%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/حكمة بالغة فما - 54-5#Teks ayat|Al-Qamar 54:5]]
+  - Bentuk ayat: `حِكْمَةٌ`
+  - Makna pada ayat: itulah suatu hikmat
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 54:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A5%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حكم|حكم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

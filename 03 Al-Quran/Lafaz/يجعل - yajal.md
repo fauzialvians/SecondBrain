@@ -1,0 +1,66 @@
+---
+type: quran-lexeme
+lemma: "يَجْعَل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]"
+part_of_speech: "fiil mudhari jussive orang ketiga tunggal maskulin"
+meaning: "dia menjadikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم يجعل كيدهم - 105-2#Teks ayat|Al-Fil 105:2]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَجْعَلْ — yajal
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَجْعَلْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari jussive orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia menjadikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَجْعَلْ  
+**Transliterasi:** yajal  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `يَجْعَلْ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ألم يجعل كيدهم - 105-2#Teks ayat|Al-Fil 105:2]]
+  - Bentuk ayat: `يَجْعَلْ`
+  - Makna pada ayat: Dia jadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 105:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]
+  - Bentuk ayat: `وَيَجْعَل`
+  - Makna pada ayat: dan dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 71:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]
+  - Bentuk ayat: `وَيَجْعَل`
+  - Makna pada ayat: dan Dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 71:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A12%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

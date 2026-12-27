@@ -1,0 +1,200 @@
+---
+type: quran-lexeme
+lemma: "بَلْ"
+root: null
+part_of_speech: "partikel retoris (QAC POS RET)"
+meaning: "tetap/bahkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/كلا بل تكذبون - 82-9#Teks ayat|Al-Infitar 82:9]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا بل ران - 83-14#Teks ayat|Al-Mutaffifin 83:14]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/بل الذين كفروا - 84-22#Teks ayat|Al-Inshiqaq 84:22]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/بل الذين كفروا - 85-19#Teks ayat|Al-Buruj 85:19]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/كلا بل لا - 89-17#Teks ayat|Al-Fajr 89:17]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/بل هو قرآن - 85-21#Teks ayat|Al-Buruj 85:21]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/بل نحن محرومون - 68-27#Teks ayat|Al-Qalam 68:27]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا بل لا - 74-53#Teks ayat|Al-Muddaththir 74:53]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بل يريد الإنسان - 75-5#Teks ayat|Al-Qiyamah 75:5]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بل الإنسان على - 75-14#Teks ayat|Al-Qiyamah 75:14]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا بل تحبون - 75-20#Teks ayat|Al-Qiyamah 75:20]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/أتواصوا به بل - 51-53#Teks ayat|Adh-Dhariyat 51:53]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بل نحن محرومون - 56-67#Teks ayat|Al-Waqi'ah 56:67]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَلْ — bal
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَلْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel retoris (QAC POS RET)</span>
+> **Arti ringkas:** tetap/bahkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَلْ  
+**Transliterasi:** bal  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS RET; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena bal pada 85:21 adalah idrab transisi dengan makna sama; perbedaan CONJ/RET dicatat per kemunculan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/كلا بل تكذبون - 82-9#Teks ayat|Al-Infitar 82:9]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetap/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 82:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا بل ران - 83-14#Teks ayat|Al-Mutaffifin 83:14]]
+  - Bentuk ayat: `بَلْ ۜ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 83:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/بل الذين كفروا - 84-22#Teks ayat|Al-Inshiqaq 84:22]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: tetapi/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 84:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/بل الذين كفروا - 85-19#Teks ayat|Al-Buruj 85:19]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 85:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/بل هو قرآن - 85-21#Teks ayat|Al-Buruj 85:21]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 85:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 87:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/كلا بل لا - 89-17#Teks ayat|Al-Fajr 89:17]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: tetapi/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 89:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 67:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/بل نحن محرومون - 68-27#Teks ayat|Al-Qalam 68:27]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 68:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 74:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا بل لا - 74-53#Teks ayat|Al-Muddaththir 74:53]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 74:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/بل يريد الإنسان - 75-5#Teks ayat|Al-Qiyamah 75:5]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 75:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/بل الإنسان على - 75-14#Teks ayat|Al-Qiyamah 75:14]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 75:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا بل تحبون - 75-20#Teks ayat|Al-Qiyamah 75:20]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 75:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/أتواصوا به بل - 51-53#Teks ayat|Adh-Dhariyat 51:53]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 51:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يقولون تقوله - 52-33#Teks ayat|At-Tur 52:33]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 52:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم خلقوا السماوات - 52-36#Teks ayat|At-Tur 52:36]]
+  - Bentuk ayat: `بَل`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 52:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetapi/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 54:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/بل الساعة موعدهم - 54-46#Teks ayat|Al-Qamar 54:46]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 54:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/بل نحن محرومون - 56-67#Teks ayat|Al-Waqi'ah 56:67]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 56:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A67%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

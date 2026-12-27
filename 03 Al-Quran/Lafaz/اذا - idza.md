@@ -1,0 +1,829 @@
+---
+type: quran-lexeme
+lemma: "إِذَا"
+root: null
+part_of_speech: "zarf zaman"
+meaning: "apabila/ketika"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/عبدا إذا صلى - 96-10#Teks ayat|Al-‘Alaq 96:10]]"
+  - "[[03 Al-Quran/Ayat/110 An-Nasr/إذا جاء نصر - 110-1#Teks ayat|An-Nasr 110:1]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر غاسق - 113-3#Teks ayat|Al-Falaq 113:3]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر حاسد - 113-5#Teks ayat|Al-Falaq 113:5]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/أإذا كنا عظاما - 79-11#Teks ayat|An-Nazi'at 79:11]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فإذا جاءت الطامة - 79-34#Teks ayat|An-Nazi'at 79:34]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم إذا شاء - 80-22#Teks ayat|'Abasa 80:22]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/فإذا جاءت الصاخة - 80-33#Teks ayat|'Abasa 80:33]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/إذا الشمس كورت - 81-1#Teks ayat|At-Takwir 81:1]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا النجوم انكدرت - 81-2#Teks ayat|At-Takwir 81:2]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجبال سيرت - 81-3#Teks ayat|At-Takwir 81:3]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا العشار عطلت - 81-4#Teks ayat|At-Takwir 81:4]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الوحوش حشرت - 81-5#Teks ayat|At-Takwir 81:5]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا البحار سجرت - 81-6#Teks ayat|At-Takwir 81:6]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا النفوس زوجت - 81-7#Teks ayat|At-Takwir 81:7]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الموءودة سئلت - 81-8#Teks ayat|At-Takwir 81:8]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الصحف نشرت - 81-10#Teks ayat|At-Takwir 81:10]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا السماء كشطت - 81-11#Teks ayat|At-Takwir 81:11]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجحيم سعرت - 81-12#Teks ayat|At-Takwir 81:12]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/والليل إذا عسعس - 81-17#Teks ayat|At-Takwir 81:17]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/والصبح إذا تنفس - 81-18#Teks ayat|At-Takwir 81:18]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/إذا السماء انفطرت - 82-1#Teks ayat|Al-Infitar 82:1]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا الكواكب انتثرت - 82-2#Teks ayat|Al-Infitar 82:2]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا البحار فجرت - 82-3#Teks ayat|Al-Infitar 82:3]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا القبور بعثرت - 82-4#Teks ayat|Al-Infitar 82:4]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين إذا اكتالوا - 83-2#Teks ayat|Al-Mutaffifin 83:2]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا كالوهم أو - 83-3#Teks ayat|Al-Mutaffifin 83:3]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/إذا تتلى عليه - 83-13#Teks ayat|Al-Mutaffifin 83:13]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا مروا بهم - 83-30#Teks ayat|Al-Mutaffifin 83:30]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا رأوهم قالوا - 83-32#Teks ayat|Al-Mutaffifin 83:32]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إذا السماء انشقت - 84-1#Teks ayat|Al-Inshiqaq 84:1]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا الأرض مدت - 84-3#Teks ayat|Al-Inshiqaq 84:3]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/والقمر إذا اتسق - 84-18#Teks ayat|Al-Inshiqaq 84:18]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/والليل إذا يسر - 89-4#Teks ayat|Al-Fajr 89:4]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/كلا إذا دكت - 89-21#Teks ayat|Al-Fajr 89:21]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والقمر إذا تلاها - 91-2#Teks ayat|Ash-Shams 91:2]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والنهار إذا جلاها - 91-3#Teks ayat|Ash-Shams 91:3]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والليل إذا يغشاها - 91-4#Teks ayat|Ash-Shams 91:4]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/والليل إذا يغشى - 92-1#Teks ayat|Al-Layl 92:1]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/والنهار إذا تجلى - 92-2#Teks ayat|Al-Layl 92:2]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما يغني عنه - 92-11#Teks ayat|Al-Layl 92:11]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/والليل إذا سجى - 93-2#Teks ayat|Ad-Duhaa 93:2]]"
+  - "[[03 Al-Quran/Ayat/094 Ash-Sharh/فإذا فرغت فانصب - 94-7#Teks ayat|Ash-Sharh 94:7]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/إذا زلزلت الأرض - 99-1#Teks ayat|Az-Zalzalah 99:1]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/۞ أفلا يعلم إذا - 100-9#Teks ayat|Al-'Adiyat 100:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إذا تتلى عليه - 68-15#Teks ayat|Al-Qalam 68:15]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فإذا نفخ في - 69-13#Teks ayat|Al-Haqqah 69:13]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فإذا نقر في - 74-8#Teks ayat|Al-Muddaththir 74:8]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/والصبح إذا أسفر - 74-34#Teks ayat|Al-Muddaththir 74:34]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا برق البصر - 75-7#Teks ayat|Al-Qiyamah 75:7]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا قرأناه فاتبع - 75-18#Teks ayat|Al-Qiyamah 75:18]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا إذا بلغت - 75-26#Teks ayat|Al-Qiyamah 75:26]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/۞ ويطوف عليهم ولدان - 76-19#Teks ayat|Al-Insan 76:19]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فإذا النجوم طمست - 77-8#Teks ayat|Al-Mursalat 77:8]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا السماء فرجت - 77-9#Teks ayat|Al-Mursalat 77:9]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا الجبال نسفت - 77-10#Teks ayat|Al-Mursalat 77:10]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا الرسل أقتت - 77-11#Teks ayat|Al-Mursalat 77:11]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا قيل لهم - 77-48#Teks ayat|Al-Mursalat 77:48]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/فإذا قضيت الصلاة - 62-10#Teks ayat|Al-Jumu'ah 62:10]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ولن يؤخر الله - 63-11#Teks ayat|Al-Munafiqun 63:11]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/والنجم إذا هوى - 53-1#Teks ayat|An-Najm 53:1]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/من نطفة إذا - 53-46#Teks ayat|An-Najm 53:46]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إذا وقعت الواقعة - 56-1#Teks ayat|Al-Waqi'ah 56:1]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إذا رجت الأرض - 56-4#Teks ayat|Al-Waqi'ah 56:4]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إذا بلغت - 56-83#Teks ayat|Al-Waqi'ah 56:83]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِذَا — idza
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِذَا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">zarf zaman</span>
+> **Arti ringkas:** apabila/ketika
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِذَا  
+**Transliterasi:** idza  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena partikel sama إذا; SUR vs zarf zaman adalah fungsi kontekstual yang dicatat per kemunculan.
+
+- Catatan bentuk/makna: catatan ini hanya menampung إِذَا sebagai zarf waktu (QAC POS T); kemunculan حرف فجاءة 79:14 dipisah ke [[03 Al-Quran/Lafaz/اذا - idza-sur|إذا - idza-sur]] karena QAC menandai POS SUR.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/عبدا إذا صلى - 96-10#Teks ayat|Al-‘Alaq 96:10]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ظرف زمان
+  - Morfologi QAC: `T – time adverb ظرف زمان`
+  - Sumber: [QAC 96:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/110 An-Nasr/إذا جاء نصر - 110-1#Teks ayat|An-Nasr 110:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb; ظرف زمان
+  - Morfologi QAC: `T – time adverb; ظرف زمان`
+  - Sumber: [QAC 110:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر غاسق - 113-3#Teks ayat|Al-Falaq 113:3]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb; ظرف زمان
+  - Morfologi QAC: `T – time adverb; ظرف زمان`
+  - Sumber: [QAC 113:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر حاسد - 113-5#Teks ayat|Al-Falaq 113:5]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb; ظرف زمان
+  - Morfologi QAC: `T – time adverb; ظرف زمان`
+  - Sumber: [QAC 113:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/أإذا كنا عظاما - 79-11#Teks ayat|An-Nazi'at 79:11]]
+  - Bentuk ayat: `أَإِذَا`
+  - Makna pada ayat: apakah apabila
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; T – time adverb ; الهمزة همزة استفهام ; ظرف زمان`
+  - Sumber: [QAC 79:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فإذا هم بالساهرة - 79-14#Teks ayat|An-Nazi'at 79:14]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 79:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم إذا شاء - 80-22#Teks ayat|'Abasa 80:22]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 80:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/فإذا جاءت الصاخة - 80-33#Teks ayat|'Abasa 80:33]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 80:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/إذا الشمس كورت - 81-1#Teks ayat|At-Takwir 81:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 81:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا النجوم انكدرت - 81-2#Teks ayat|At-Takwir 81:2]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجبال سيرت - 81-3#Teks ayat|At-Takwir 81:3]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا العشار عطلت - 81-4#Teks ayat|At-Takwir 81:4]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الوحوش حشرت - 81-5#Teks ayat|At-Takwir 81:5]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا البحار سجرت - 81-6#Teks ayat|At-Takwir 81:6]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا النفوس زوجت - 81-7#Teks ayat|At-Takwir 81:7]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الموءودة سئلت - 81-8#Teks ayat|At-Takwir 81:8]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الصحف نشرت - 81-10#Teks ayat|At-Takwir 81:10]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا السماء كشطت - 81-11#Teks ayat|At-Takwir 81:11]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجحيم سعرت - 81-12#Teks ayat|At-Takwir 81:12]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الجنة أزلفت - 81-13#Teks ayat|At-Takwir 81:13]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 81:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/والليل إذا عسعس - 81-17#Teks ayat|At-Takwir 81:17]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 81:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/والصبح إذا تنفس - 81-18#Teks ayat|At-Takwir 81:18]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 81:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/إذا السماء انفطرت - 82-1#Teks ayat|Al-Infitar 82:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 82:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وإذا الكواكب انتثرت - 82-2#Teks ayat|Al-Infitar 82:2]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 82:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وإذا البحار فجرت - 82-3#Teks ayat|Al-Infitar 82:3]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 82:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وإذا القبور بعثرت - 82-4#Teks ayat|Al-Infitar 82:4]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 82:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين إذا اكتالوا - 83-2#Teks ayat|Al-Mutaffifin 83:2]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 83:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا كالوهم أو - 83-3#Teks ayat|Al-Mutaffifin 83:3]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 83:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/إذا تتلى عليه - 83-13#Teks ayat|Al-Mutaffifin 83:13]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 83:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا مروا بهم - 83-30#Teks ayat|Al-Mutaffifin 83:30]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 83:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 83:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا رأوهم قالوا - 83-32#Teks ayat|Al-Mutaffifin 83:32]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 83:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إذا السماء انشقت - 84-1#Teks ayat|Al-Inshiqaq 84:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 84:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا الأرض مدت - 84-3#Teks ayat|Al-Inshiqaq 84:3]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 84:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/والقمر إذا اتسق - 84-18#Teks ayat|Al-Inshiqaq 84:18]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 84:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 84:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/والليل إذا يسر - 89-4#Teks ayat|Al-Fajr 89:4]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/كلا إذا دكت - 89-21#Teks ayat|Al-Fajr 89:21]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والقمر إذا تلاها - 91-2#Teks ayat|Ash-Shams 91:2]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 91:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والنهار إذا جلاها - 91-3#Teks ayat|Ash-Shams 91:3]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 91:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والليل إذا يغشاها - 91-4#Teks ayat|Ash-Shams 91:4]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 91:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/والليل إذا يغشى - 92-1#Teks ayat|Al-Layl 92:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 92:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/والنهار إذا تجلى - 92-2#Teks ayat|Al-Layl 92:2]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 92:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما يغني عنه - 92-11#Teks ayat|Al-Layl 92:11]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 92:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/والليل إذا سجى - 93-2#Teks ayat|Ad-Duhaa 93:2]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 93:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/094 Ash-Sharh/فإذا فرغت فانصب - 94-7#Teks ayat|Ash-Sharh 94:7]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 94:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/إذا زلزلت الأرض - 99-1#Teks ayat|Az-Zalzalah 99:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 99:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/۞ أفلا يعلم إذا - 100-9#Teks ayat|Al-'Adiyat 100:9]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 100:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 67:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إذا تتلى عليه - 68-15#Teks ayat|Al-Qalam 68:15]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 68:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فإذا نفخ في - 69-13#Teks ayat|Al-Haqqah 69:13]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 69:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 70:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 70:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 71:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila/tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 72:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فإذا نقر في - 74-8#Teks ayat|Al-Muddaththir 74:8]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 74:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/والصبح إذا أسفر - 74-34#Teks ayat|Al-Muddaththir 74:34]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 74:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا برق البصر - 75-7#Teks ayat|Al-Qiyamah 75:7]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 75:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا قرأناه فاتبع - 75-18#Teks ayat|Al-Qiyamah 75:18]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 75:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا إذا بلغت - 75-26#Teks ayat|Al-Qiyamah 75:26]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/۞ ويطوف عليهم ولدان - 76-19#Teks ayat|Al-Insan 76:19]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 76:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 76:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 76:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/فإذا النجوم طمست - 77-8#Teks ayat|Al-Mursalat 77:8]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 77:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا السماء فرجت - 77-9#Teks ayat|Al-Mursalat 77:9]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 77:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا الجبال نسفت - 77-10#Teks ayat|Al-Mursalat 77:10]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 77:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا الرسل أقتت - 77-11#Teks ayat|Al-Mursalat 77:11]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 77:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا قيل لهم - 77-48#Teks ayat|Al-Mursalat 77:48]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 77:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 58:8:18](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A18%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 58:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 58:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 58:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 58:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 60:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 60:10:35](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A35%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 60:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 62:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/فإذا قضيت الصلاة - 62-10#Teks ayat|Al-Jumu'ah 62:10]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 62:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 62:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila/tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 63:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `۞ وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 63:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 63:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/ولن يؤخر الله - 63-11#Teks ayat|Al-Munafiqun 63:11]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 63:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 65:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 65:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/والنجم إذا هوى - 53-1#Teks ayat|An-Najm 53:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 53:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/من نطفة إذا - 53-46#Teks ayat|An-Najm 53:46]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 53:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 55:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/إذا وقعت الواقعة - 56-1#Teks ayat|Al-Waqi'ah 56:1]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 56:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/إذا رجت الأرض - 56-4#Teks ayat|Al-Waqi'ah 56:4]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 56:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إذا بلغت - 56-83#Teks ayat|Al-Waqi'ah 56:83]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 56:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A83%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

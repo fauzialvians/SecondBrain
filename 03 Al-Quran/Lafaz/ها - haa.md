@@ -1,0 +1,104 @@
+---
+type: quran-lexeme
+lemma: "هَا"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "nya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/تظن أن يفعل - 75-25#Teks ayat|Al-Qiyamah 75:25]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/هذه النار التي - 52-14#Teks ayat|At-Tur 52:14]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ليس لها من - 53-58#Teks ayat|An-Najm 53:58]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# هَا — haa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** هَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** nya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** هَا  
+**Transliterasi:** haa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Preposisi لَ atau بِ pada setiap token dibuang; host QAC adalah pronomina feminin tunggal orang ketiga. Karena pronomina terikat, padanan ringkas Indonesianya adalah nya.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/إذا ألقوا فيها - 67-7#Teks ayat|Al-Mulk 67:7]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 67:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/تظن أن يفعل - 75-25#Teks ayat|Al-Qiyamah 75:25]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 75:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 76:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/هذه النار التي - 52-14#Teks ayat|At-Tur 52:14]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 52:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 53:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ليس لها من - 53-58#Teks ayat|An-Najm 53:58]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 53:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/هذه جهنم التي - 55-43#Teks ayat|Ar-Rahman 55:43]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya/padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 55:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A43%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

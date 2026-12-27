@@ -1,0 +1,479 @@
+---
+type: quran-lexeme
+lemma: "قَدْ"
+root: null
+part_of_speech: "partikel penegas (QAC POS CERT)"
+meaning: "sungguh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/لقد خلقنا الإنسان - 90-4#Teks ayat|Al-Balad 90:4]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/قد أفلح من - 91-9#Teks ayat|Ash-Shams 91:9]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/وقد خاب من - 91-10#Teks ayat|Ash-Shams 91:10]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/لقد خلقنا الإنسان - 95-4#Teks ayat|At-Tin 95:4]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقد خلقكم أطوارا - 71-14#Teks ayat|Nuh 71:14]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقد أضلوا كثيرا - 71-24#Teks ayat|Nuh 71:24]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ولقد رآه نزلة - 53-13#Teks ayat|An-Najm 53:13]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/لقد رأى من - 53-18#Teks ayat|An-Najm 53:18]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاءهم من - 54-4#Teks ayat|Al-Qamar 54:4]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد تركناها آية - 54-15#Teks ayat|Al-Qamar 54:15]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-17#Teks ayat|Al-Qamar 54:17]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-22#Teks ayat|Al-Qamar 54:22]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-32#Teks ayat|Al-Qamar 54:32]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد أنذرهم بطشتنا - 54-36#Teks ayat|Al-Qamar 54:36]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد أهلكنا أشياعكم - 54-51#Teks ayat|Al-Qamar 54:51]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَدْ — qad
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَدْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel penegas (QAC POS CERT)</span>
+> **Arti ringkas:** sungguh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَدْ  
+**Transliterasi:** qad  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS CERT; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ولقد رآه بالأفق - 81-23#Teks ayat|At-Takwir 81:23]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 81:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 87:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/لقد خلقنا الإنسان - 90-4#Teks ayat|Al-Balad 90:4]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 90:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/قد أفلح من - 91-9#Teks ayat|Ash-Shams 91:9]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 91:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/وقد خاب من - 91-10#Teks ayat|Ash-Shams 91:10]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 91:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/لقد خلقنا الإنسان - 95-4#Teks ayat|At-Tin 95:4]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 95:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 67:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 67:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 67:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 68:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقد خلقكم أطوارا - 71-14#Teks ayat|Nuh 71:14]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 71:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقد أضلوا كثيرا - 71-24#Teks ayat|Nuh 71:24]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 71:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 72:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 58:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 58:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 60:1:12](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A12%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 60:1:45](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A45%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 60:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 60:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 60:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `وَقَد`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 61:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 65:1:31](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A31%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 65:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 65:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 65:11:30](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A30%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/الله الذي خلق - 65-12#Teks ayat|At-Talaq 65:12]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh/benar-benar
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 65:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 66:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 66:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ولقد رآه نزلة - 53-13#Teks ayat|An-Najm 53:13]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 53:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/لقد رأى من - 53-18#Teks ayat|An-Najm 53:18]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 53:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 53:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A21%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاءهم من - 54-4#Teks ayat|Al-Qamar 54:4]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: Dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 54:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد تركناها آية - 54-15#Teks ayat|Al-Qamar 54:15]]
+  - Bentuk ayat: `وَلَقَد`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-17#Teks ayat|Al-Qamar 54:17]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-22#Teks ayat|Al-Qamar 54:22]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-32#Teks ayat|Al-Qamar 54:32]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد أنذرهم بطشتنا - 54-36#Teks ayat|Al-Qamar 54:36]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد أهلكنا أشياعكم - 54-51#Teks ayat|Al-Qamar 54:51]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 54:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A51%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 56:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 57:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 57:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 57:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 57:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A26%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

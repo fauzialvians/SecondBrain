@@ -1,0 +1,75 @@
+---
+type: quran-lexeme
+lemma: "يَعْمَلْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia mengerjakan/beramal"
+occurrences:
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَعْمَلْ — ya'mal
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَعْمَلْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia mengerjakan/beramal
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَعْمَلْ  
+**Transliterasi:** ya'mal  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]
+  - Bentuk ayat: `يَعْمَلْ`
+  - Makna pada ayat: dia mengerjakan/beramal
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 99:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]
+  - Bentuk ayat: `يَعْمَلْ`
+  - Makna pada ayat: dia mengerjakan/beramal
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 99:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `وَيَعْمَلْ`
+  - Makna pada ayat: dan berbuat/beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 64:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `وَيَعْمَلْ`
+  - Makna pada ayat: dan berbuat/beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 65:11:19](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

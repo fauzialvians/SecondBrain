@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "مُصِيبَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صوب|صوب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "musibah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُصِيبَة — musiibah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُصِيبَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صوب|صوب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** musibah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُصِيبَة  
+**Transliterasi:** musiibah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صوب|صوب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]
+  - Bentuk ayat: `مُّصِيبَةٍ`
+  - Makna pada ayat: musibah
+  - Fungsi gramatikal: N – genitive feminine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 64:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]
+  - Bentuk ayat: `مُّصِيبَةٍ`
+  - Makna pada ayat: bencana
+  - Fungsi gramatikal: N – genitive feminine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 57:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صوب|صوب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

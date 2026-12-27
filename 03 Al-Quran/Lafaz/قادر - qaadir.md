@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "قَادِر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "berkuasa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/إنه على رجعه - 86-8#Teks ayat|At-Tariq 86:8]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَادِر — qaadir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَادِر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** berkuasa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَادِر  
+**Transliterasi:** qaadir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas adalah makna inti lema hasil kurasi gloss Quran.com per kemunculan; penegasan `benar-benar` berasal dari lam taukid `لَ` yang merupakan imbuhan tingkat kemunculan dan tidak disertakan.
+- Tinjauan canonical: lam taukid pada kemunculan 86:8 (`لَقَادِرٌ`) adalah imbuhan tingkat kemunculan dan tidak masuk identitas canonical; bentuk قَادِر diterima.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/إنه على رجعه - 86-8#Teks ayat|At-Tariq 86:8]]
+  - Bentuk ayat: `لَقَادِرٌ`
+  - Makna pada ayat: benar-benar berkuasa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 86:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]
+  - Bentuk ayat: `بِقَادِرٍ`
+  - Makna pada ayat: berkuasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 75:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A40%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قدر|قدر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

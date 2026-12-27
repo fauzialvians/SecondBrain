@@ -1,0 +1,104 @@
+---
+type: quran-lexeme
+lemma: "عَالَمِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علم|علم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "semesta alam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وما تشاءون إلا - 81-29#Teks ayat|At-Takwir 81:29]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/يوم يقوم الناس - 83-6#Teks ayat|Al-Mutaffifin 83:6]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وما هو إلا - 68-52#Teks ayat|Al-Qalam 68:52]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/تنزيل من رب - 69-43#Teks ayat|Al-Haqqah 69:43]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/تنزيل من رب - 56-80#Teks ayat|Al-Waqi'ah 56:80]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَالَمِين — 'aalamiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَالَمِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** semesta alam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَالَمِين  
+**Transliterasi:** 'aalamiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 81:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وما تشاءون إلا - 81-29#Teks ayat|At-Takwir 81:29]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 81:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/يوم يقوم الناس - 83-6#Teks ayat|Al-Mutaffifin 83:6]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 83:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وما هو إلا - 68-52#Teks ayat|Al-Qalam 68:52]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi alam semesta
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 68:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/تنزيل من رب - 69-43#Teks ayat|Al-Haqqah 69:43]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 69:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: Alam semesta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 59:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A17%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/تنزيل من رب - 56-80#Teks ayat|Al-Waqi'ah 56:80]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A80%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علم|علم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

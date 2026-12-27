@@ -1,0 +1,77 @@
+---
+type: quran-lexeme
+lemma: "ذَكَر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "laki-laki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ألكم الذكر وله - 53-21#Teks ayat|An-Najm 53:21]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذَكَر — dhakar
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذَكَر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** laki-laki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذَكَر  
+**Transliterasi:** dhakar  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما خلق الذكر - 92-3#Teks ayat|Al-Layl 92:3]]
+  - Bentuk ayat: `الذَّكَرَ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 92:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]
+  - Bentuk ayat: `الذَّكَرَ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 75:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ألكم الذكر وله - 53-21#Teks ayat|An-Najm 53:21]]
+  - Bentuk ayat: `الذَّكَرُ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 53:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأنه خلق الزوجين - 53-45#Teks ayat|An-Najm 53:45]]
+  - Bentuk ayat: `الذَّكَرَ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 53:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A45%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

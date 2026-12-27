@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "رَحِمَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia memberi rahmat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَحِمَ — rahima
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَحِمَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia memberi rahmat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَحِمَ  
+**Transliterasi:** rahima  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Objek نَا dibuang; host adalah verba perfek orang ketiga maskulin tunggal. رَحِمَ berarti menunjukkan rahmat atau kepedulian penuh belas kasih.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `رَحِمَنَا`
+  - Makna pada ayat: Dia memberi rahmat kami
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 67:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

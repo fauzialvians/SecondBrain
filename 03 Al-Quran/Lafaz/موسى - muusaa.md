@@ -1,0 +1,81 @@
+---
+type: quran-lexeme
+lemma: "مُوسَىٰ"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "Musa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/هل أتاك حديث - 79-15#Teks ayat|An-Nazi'at 79:15]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/صحف إبراهيم وموسى - 87-19#Teks ayat|Al-A'la 87:19]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُوسَىٰ — muusaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُوسَىٰ
+> **Akar:** tidak berlaku (nomina khusus)
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** Musa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُوسَىٰ  
+**Transliterasi:** muusaa  
+**Akar:** tidak berlaku (nomina khusus)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk nomina khusus; QAC menandai POS PN dan tidak memberi ROOT.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/هل أتاك حديث - 79-15#Teks ayat|An-Nazi'at 79:15]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 79:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/صحف إبراهيم وموسى - 87-19#Teks ayat|Al-A'la 87:19]]
+  - Bentuk ayat: `وَمُوسَىٰ`
+  - Makna pada ayat: dan Musa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Musa ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 87:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 61:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 51:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 53:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A36%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "سَعَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "keluasan/kemampuan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَعَة — sa'ah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَعَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** keluasan/kemampuan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَعَة  
+**Transliterasi:** sa'ah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `سَعَةٍ`
+  - Makna pada ayat: keluasan/kemampuan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 65:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `سَعَتِهِ ۖ`
+  - Makna pada ayat: kemampuan
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 65:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A5%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وسع|وسع]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

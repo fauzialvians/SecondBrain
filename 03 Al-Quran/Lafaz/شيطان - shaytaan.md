@@ -1,0 +1,93 @@
+---
+type: quran-lexeme
+lemma: "شَيْطَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شطن|شطن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "syaitan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وما هو بقول - 81-25#Teks ayat|At-Takwir 81:25]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَيْطَان — shaytaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَيْطَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شطن|شطن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** syaitan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَيْطَان  
+**Transliterasi:** shaytaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شطن|شطن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وما هو بقول - 81-25#Teks ayat|At-Takwir 81:25]]
+  - Bentuk ayat: `شَيْطَانٍ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Satan ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Satan ; اسم مجرور`
+  - Sumber: [QAC 81:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]
+  - Bentuk ayat: `الشَّيْطَانِ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 58:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 58:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]
+  - Bentuk ayat: `الشَّيْطَانِ ۚ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 58:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]
+  - Bentuk ayat: `الشَّيْطَانِ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 58:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]
+  - Bentuk ayat: `الشَّيْطَانِ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 59:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A16%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شطن|شطن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

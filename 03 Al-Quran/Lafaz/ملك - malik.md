@@ -1,0 +1,66 @@
+---
+type: quran-lexeme
+lemma: "مَلِك"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]"
+part_of_speech: "isim"
+meaning: "raja"
+occurrences:
+  - "[[03 Al-Quran/Ayat/114 An-Nas/ملك الناس - 114-2#Teks ayat|An-Nas 114:2]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَلِك — malik
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَلِك
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** raja
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَلِك  
+**Transliterasi:** malik  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/114 An-Nas/ملك الناس - 114-2#Teks ayat|An-Nas 114:2]]
+  - Bentuk ayat: `مَلِكِ`
+  - Makna pada ayat: Rajanya
+  - Fungsi gramatikal: N – genitive masculine singular noun → King; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun → King; اسم مجرور`
+  - Sumber: [QAC 114:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: Raja
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective → King ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective → King ; صفة مرفوعة`
+  - Sumber: [QAC 59:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يسبح لله ما - 62-1#Teks ayat|Al-Jumu'ah 62:1]]
+  - Bentuk ayat: `الْمَلِكِ`
+  - Makna pada ayat: Raja
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective → King ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective → King ; صفة مجرورة`
+  - Sumber: [QAC 62:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A1%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

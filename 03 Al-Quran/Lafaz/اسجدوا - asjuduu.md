@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "اسْجُدُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "bersujudlah (kalian)"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فاسجدوا لله واعبدوا ۩ - 53-62#Teks ayat|An-Najm 53:62]]"
+cssclasses:
+  - arabic-note
+---
+
+# اسْجُدُوا — asjuduu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اسْجُدُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** bersujudlah (kalian)
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اسْجُدُوا  
+**Transliterasi:** asjuduu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical اسْجُدُوا mempertahankan penanda konjugasi وا dan membuang fa REM. Kurasi semantik: اسْجُدُوا fiil imperatif 2mpl berarti bersujudlah. fa isti'nafiyah ('maka') adalah clitic REM, sedangkan وا penanda subjek/konjugasi tetap bagian bentuk host.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فاسجدوا لله واعبدوا ۩ - 53-62#Teks ayat|An-Najm 53:62]]
+  - Bentuk ayat: `فَاسْجُدُوا`
+  - Makna pada ayat: maka bersujudlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 53:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A62%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

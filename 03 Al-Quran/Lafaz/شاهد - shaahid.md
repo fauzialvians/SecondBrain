@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "شَاهِد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang menyaksikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/وشاهد ومشهود - 85-3#Teks ayat|Al-Buruj 85:3]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَاهِد — shaahid
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَاهِد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang menyaksikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَاهِد  
+**Transliterasi:** shaahid  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/وشاهد ومشهود - 85-3#Teks ayat|Al-Buruj 85:3]]
+  - Bentuk ayat: `وَشَاهِدٍ`
+  - Makna pada ayat: Demi yang menyaksikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 85:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا أرسلنا إليكم - 73-15#Teks ayat|Al-Muzzammil 73:15]]
+  - Bentuk ayat: `شَاهِدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite active participle ; صفة منصوبة`
+  - Sumber: [QAC 73:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A15%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

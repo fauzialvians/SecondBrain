@@ -1,0 +1,284 @@
+---
+type: quran-lexeme
+lemma: "سَمَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "langit"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وفتحت السماء فكانت - 78-19#Teks ayat|An-Naba 78:19]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا السماء كشطت - 81-11#Teks ayat|At-Takwir 81:11]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/إذا السماء انفطرت - 82-1#Teks ayat|Al-Infitar 82:1]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إذا السماء انشقت - 84-1#Teks ayat|Al-Inshiqaq 84:1]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/والسماء ذات البروج - 85-1#Teks ayat|Al-Buruj 85:1]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/والسماء والطارق - 86-1#Teks ayat|At-Tariq 86:1]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/والسماء ذات الرجع - 86-11#Teks ayat|At-Tariq 86:11]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والسماء وما بناها - 91-5#Teks ayat|Ash-Shams 91:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم تكون السماء - 70-8#Teks ayat|Al-Ma'arij 70:8]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/يرسل السماء عليكم - 71-11#Teks ayat|Nuh 71:11]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لمسنا السماء - 72-8#Teks ayat|Al-Jinn 72:8]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا السماء فرجت - 77-9#Teks ayat|Al-Mursalat 77:9]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء بنيناها بأيد - 51-47#Teks ayat|Adh-Dhariyat 51:47]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يوم تمور السماء - 52-9#Teks ayat|At-Tur 52:9]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وإن يروا كسفا - 52-44#Teks ayat|At-Tur 52:44]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ففتحنا أبواب السماء - 54-11#Teks ayat|Al-Qamar 54:11]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والسماء رفعها ووضع - 55-7#Teks ayat|Ar-Rahman 55:7]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَمَاء — samaa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَمَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** langit
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَمَاء  
+**Transliterasi:** samaa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وفتحت السماء فكانت - 78-19#Teks ayat|An-Naba 78:19]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 78:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]
+  - Bentuk ayat: `السَّمَاءُ ۚ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 79:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا السماء كشطت - 81-11#Teks ayat|At-Takwir 81:11]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 81:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/إذا السماء انفطرت - 82-1#Teks ayat|Al-Infitar 82:1]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 82:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إذا السماء انشقت - 84-1#Teks ayat|Al-Inshiqaq 84:1]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 84:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/والسماء ذات البروج - 85-1#Teks ayat|Al-Buruj 85:1]]
+  - Bentuk ayat: `وَالسَّمَاءِ`
+  - Makna pada ayat: demi langit
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 85:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/والسماء والطارق - 86-1#Teks ayat|At-Tariq 86:1]]
+  - Bentuk ayat: `وَالسَّمَاءِ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 86:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/والسماء ذات الرجع - 86-11#Teks ayat|At-Tariq 86:11]]
+  - Bentuk ayat: `وَالسَّمَاءِ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 86:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 88:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والسماء وما بناها - 91-5#Teks ayat|Ash-Shams 91:5]]
+  - Bentuk ayat: `وَالسَّمَاءِ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 91:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 67:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 67:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 67:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 69:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/يوم تكون السماء - 70-8#Teks ayat|Al-Ma'arij 70:8]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 70:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/يرسل السماء عليكم - 71-11#Teks ayat|Nuh 71:11]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit (hujan)
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 71:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لمسنا السماء - 72-8#Teks ayat|Al-Jinn 72:8]]
+  - Bentuk ayat: `السَّمَاءَ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 72:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 73:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا السماء فرجت - 77-9#Teks ayat|Al-Mursalat 77:9]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 77:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء بنيناها بأيد - 51-47#Teks ayat|Adh-Dhariyat 51:47]]
+  - Bentuk ayat: `وَالسَّمَاءَ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 51:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم تمور السماء - 52-9#Teks ayat|At-Tur 52:9]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 52:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وإن يروا كسفا - 52-44#Teks ayat|At-Tur 52:44]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 52:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ففتحنا أبواب السماء - 54-11#Teks ayat|Al-Qamar 54:11]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 54:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/والسماء رفعها ووضع - 55-7#Teks ayat|Ar-Rahman 55:7]]
+  - Bentuk ayat: `وَالسَّمَاءَ`
+  - Makna pada ayat: dan langit
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 55:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فإذا انشقت السماء - 55-37#Teks ayat|Ar-Rahman 55:37]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 55:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 57:4:24](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A24%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 57:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

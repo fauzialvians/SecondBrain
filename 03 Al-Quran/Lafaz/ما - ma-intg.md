@@ -1,0 +1,418 @@
+---
+type: quran-lexeme
+lemma: "مَا"
+root: null
+part_of_speech: "nomina tanya (QAC POS INTG)"
+meaning: "apa; apakah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/وما أدراك ما - 97-2#Teks ayat|Al-Qadr 97:2]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/وما يدريك لعله - 80-3#Teks ayat|'Abasa 80:3]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/قتل الإنسان ما - 80-17#Teks ayat|'Abasa 80:17]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/وما أدراك ما - 82-17#Teks ayat|Al-Infitar 82:17]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-8#Teks ayat|Al-Mutaffifin 83:8]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-19#Teks ayat|Al-Mutaffifin 83:19]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فما لهم لا - 84-20#Teks ayat|Al-Inshiqaq 84:20]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/وما أدراك ما - 86-2#Teks ayat|At-Tariq 86:2]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/وما أدراك ما - 90-12#Teks ayat|Al-Balad 90:12]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/وقال الإنسان ما - 99-3#Teks ayat|Az-Zalzalah 99:3]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/ما القارعة - 101-2#Teks ayat|Al-Qari'ah 101:2]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-3#Teks ayat|Al-Qari'ah 101:3]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-10#Teks ayat|Al-Qari'ah 101:10]]"
+  - "[[03 Al-Quran/Ayat/104 Al-Humazah/وما أدراك ما - 104-5#Teks ayat|Al-Humazah 104:5]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/عم يتساءلون - 78-1#Teks ayat|An-Naba 78:1]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فيم أنت من - 79-43#Teks ayat|An-Nazi'at 79:43]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/ما لكم كيف - 68-36#Teks ayat|Al-Qalam 68:36]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ما الحاقة - 69-2#Teks ayat|Al-Haqqah 69:2]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما أدراك ما - 69-3#Teks ayat|Al-Haqqah 69:3]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمال الذين كفروا - 70-36#Teks ayat|Al-Ma'arij 70:36]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ما لكم لا - 71-13#Teks ayat|Nuh 71:13]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما أدراك ما - 74-27#Teks ayat|Al-Muddaththir 74:27]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ما سلككم في - 74-42#Teks ayat|Al-Muddaththir 74:42]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما لهم عن - 74-49#Teks ayat|Al-Muddaththir 74:49]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وما أدراك ما - 77-14#Teks ayat|Al-Mursalat 77:14]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأصحاب الميمنة ما - 56-8#Teks ayat|Al-Waqi'ah 56:8]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب المشأمة ما - 56-9#Teks ayat|Al-Waqi'ah 56:9]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب اليمين ما - 56-27#Teks ayat|Al-Waqi'ah 56:27]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَا — ma-intg
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">nomina tanya (QAC POS INTG)</span>
+> **Arti ringkas:** apa; apakah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَا  
+**Transliterasi:** ma-intg  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+- Catatan bentuk/makna: Kata tanya; dibedakan dari ما relatif.
+
+- Catatan bentuk/makna: مَا adalah isim tanya inti (QAC POS INTG); pasangan harf jar pada token gabungan seperti عَمَّ dan فِيمَ dicatat per kemunculan, bukan dijadikan lema mandiri.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/وما أدراك ما - 97-2#Teks ayat|Al-Qadr 97:2]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); INTG – interrogative noun; الواو عاطفة; اسم استفهام
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); INTG – interrogative noun; الواو عاطفة; اسم استفهام`
+  - Sumber: [QAC 97:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/وما أدراك ما - 97-2#Teks ayat|Al-Qadr 97:2]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun; اسم استفهام`
+  - Sumber: [QAC 97:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/وما يدريك لعله - 80-3#Teks ayat|'Abasa 80:3]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 80:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/قتل الإنسان ما - 80-17#Teks ayat|'Abasa 80:17]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 80:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وما أدراك ما - 82-17#Teks ayat|Al-Infitar 82:17]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 82:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وما أدراك ما - 82-17#Teks ayat|Al-Infitar 82:17]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 82:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 82:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 82:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-8#Teks ayat|Al-Mutaffifin 83:8]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 83:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-8#Teks ayat|Al-Mutaffifin 83:8]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 83:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-19#Teks ayat|Al-Mutaffifin 83:19]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 83:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أدراك ما - 83-19#Teks ayat|Al-Mutaffifin 83:19]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 83:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فما لهم لا - 84-20#Teks ayat|Al-Inshiqaq 84:20]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 84:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/وما أدراك ما - 86-2#Teks ayat|At-Tariq 86:2]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 86:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/وما أدراك ما - 86-2#Teks ayat|At-Tariq 86:2]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 86:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/وما أدراك ما - 90-12#Teks ayat|Al-Balad 90:12]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: da apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 90:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/وما أدراك ما - 90-12#Teks ayat|Al-Balad 90:12]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 90:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 95:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/وقال الإنسان ما - 99-3#Teks ayat|Az-Zalzalah 99:3]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 99:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/ما القارعة - 101-2#Teks ayat|Al-Qari'ah 101:2]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 101:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-3#Teks ayat|Al-Qari'ah 101:3]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 101:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-3#Teks ayat|Al-Qari'ah 101:3]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 101:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-10#Teks ayat|Al-Qari'ah 101:10]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 101:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وما أدراك ما - 101-10#Teks ayat|Al-Qari'ah 101:10]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 101:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/104 Al-Humazah/وما أدراك ما - 104-5#Teks ayat|Al-Humazah 104:5]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 104:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/104 Al-Humazah/وما أدراك ما - 104-5#Teks ayat|Al-Humazah 104:5]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 104:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/عم يتساءلون - 78-1#Teks ayat|An-Naba 78:1]]
+  - Bentuk ayat: `عَمَّ`
+  - Makna pada ayat: tentang apa
+  - Fungsi gramatikal: P – preposition ; INTG – interrogative noun ; حرف جر ; اسم استفهام
+  - Imbuhan: `عَ` (segmen QAC P; lema عَنْ)
+  - Morfologi QAC: `P – preposition ; INTG – interrogative noun ; حرف جر ; اسم استفهام`
+  - Sumber: [QAC 78:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فيم أنت من - 79-43#Teks ayat|An-Nazi'at 79:43]]
+  - Bentuk ayat: `فِيمَ`
+  - Makna pada ayat: dalam apa/mengapa
+  - Fungsi gramatikal: P – preposition ; INTG – interrogative noun ; حرف جر ; اسم استفهام
+  - Imbuhan: `فِي` (segmen QAC P)
+  - Morfologi QAC: `P – preposition ; INTG – interrogative noun ; حرف جر ; اسم استفهام`
+  - Sumber: [QAC 79:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/ما لكم كيف - 68-36#Teks ayat|Al-Qalam 68:36]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 68:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ما الحاقة - 69-2#Teks ayat|Al-Haqqah 69:2]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 69:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وما أدراك ما - 69-3#Teks ayat|Al-Haqqah 69:3]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 69:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وما أدراك ما - 69-3#Teks ayat|Al-Haqqah 69:3]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 69:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فمال الذين كفروا - 70-36#Teks ayat|Al-Ma'arij 70:36]]
+  - Bentuk ayat: `فَمَالِ`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; P – preposition ; الفاء استئنافية ; اسم استفهام و ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; P – preposition ; الفاء استئنافية ; اسم استفهام و ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 70:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ما لكم لا - 71-13#Teks ayat|Nuh 71:13]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 71:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما أدراك ما - 74-27#Teks ayat|Al-Muddaththir 74:27]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 74:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما أدراك ما - 74-27#Teks ayat|Al-Muddaththir 74:27]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 74:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ما سلككم في - 74-42#Teks ayat|Al-Muddaththir 74:42]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 74:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فما لهم عن - 74-49#Teks ayat|Al-Muddaththir 74:49]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 74:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وما أدراك ما - 77-14#Teks ayat|Al-Mursalat 77:14]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 77:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وما أدراك ما - 77-14#Teks ayat|Al-Mursalat 77:14]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 77:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فأصحاب الميمنة ما - 56-8#Teks ayat|Al-Waqi'ah 56:8]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 56:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب المشأمة ما - 56-9#Teks ayat|Al-Waqi'ah 56:9]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 56:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب اليمين ما - 56-27#Teks ayat|Al-Waqi'ah 56:27]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 56:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 56:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 57:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 57:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

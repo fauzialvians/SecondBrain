@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "يَسْتَطِيعُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mampu/kuasa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَسْتَطِيعُونَ — yastatii'uuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَسْتَطِيعُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mampu/kuasa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَسْتَطِيعُونَ  
+**Transliterasi:** yastatii'uuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka mampu/kuasa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 68:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A42%3A9%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طوع|طوع]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

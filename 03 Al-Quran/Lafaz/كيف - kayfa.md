@@ -1,0 +1,182 @@
+---
+type: quran-lexeme
+lemma: "كَيْفَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كيف|كيف]]"
+part_of_speech: "harf tanya"
+meaning: "bagaimana"
+occurrences:
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الجبال كيف - 88-19#Teks ayat|Al-Ghashiyah 88:19]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الأرض كيف - 88-20#Teks ayat|Al-Ghashiyah 88:20]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ألم تر كيف - 89-6#Teks ayat|Al-Fajr 89:6]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/ما لكم كيف - 68-36#Teks ayat|Al-Qalam 68:36]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فكيف تتقون إن - 73-17#Teks ayat|Al-Muzzammil 73:17]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقتل كيف قدر - 74-19#Teks ayat|Al-Muddaththir 74:19]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَيْفَ — kayfa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَيْفَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كيف|كيف]]
+> **Kedudukan:** <span class="pos-harf">harf tanya</span>
+> **Arti ringkas:** bagaimana
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَيْفَ  
+**Transliterasi:** kayfa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كيف|كيف]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/كيف|كيف]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun; اسم استفهام`
+  - Sumber: [QAC 105:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 88:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى السماء كيف - 88-18#Teks ayat|Al-Ghashiyah 88:18]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 88:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الجبال كيف - 88-19#Teks ayat|Al-Ghashiyah 88:19]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 88:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وإلى الأرض كيف - 88-20#Teks ayat|Al-Ghashiyah 88:20]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 88:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ألم تر كيف - 89-6#Teks ayat|Al-Fajr 89:6]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 89:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 67:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 67:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/ما لكم كيف - 68-36#Teks ayat|Al-Qalam 68:36]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 68:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 71:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/فكيف تتقون إن - 73-17#Teks ayat|Al-Muzzammil 73:17]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 73:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فقتل كيف قدر - 74-19#Teks ayat|Al-Muddaththir 74:19]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimanakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 74:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم قتل كيف - 74-20#Teks ayat|Al-Muddaththir 74:20]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimanakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 74:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka alangkah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 54:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana/alangkah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 54:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimanakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 54:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimanakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 54:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A30%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كيف|كيف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

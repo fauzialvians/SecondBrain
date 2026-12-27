@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "أَحْسَنَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "membaguskan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَحْسَنَ — ahsana
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَحْسَنَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** membaguskan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَحْسَنَ  
+**Transliterasi:** ahsana  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]
+  - Bentuk ayat: `فَأَحْسَنَ`
+  - Makna pada ayat: lalu Dia membaguskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 64:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `أَحْسَنَ`
+  - Makna pada ayat: membaguskan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 65:11:31](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A31%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,151 @@
+---
+type: quran-lexeme
+lemma: "بَعْد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بعد|بعد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "sesudah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/والأرض بعد ذلك - 79-30#Teks ayat|An-Nazi'at 79:30]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/عتل بعد ذلك - 68-13#Teks ayat|Al-Qalam 68:13]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فبأي حديث بعده - 77-50#Teks ayat|Al-Mursalat 77:50]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَعْد — ba'd
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَعْد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بعد|بعد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** sesudah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَعْد  
+**Transliterasi:** ba'd  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بعد|بعد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/والأرض بعد ذلك - 79-30#Teks ayat|An-Nazi'at 79:30]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 79:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]
+  - Bentuk ayat: `بَعْدُ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 95:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما تفرق الذين - 98-4#Teks ayat|Al-Bayyinah 98:4]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: setelah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 98:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/عتل بعد ذلك - 68-13#Teks ayat|Al-Qalam 68:13]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 68:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/فبأي حديث بعده - 77-50#Teks ayat|Al-Mursalat 77:50]]
+  - Bentuk ayat: `بَعْدَهُ`
+  - Makna pada ayat: sesudahnya (Al Qur'an)
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 77:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]
+  - Bentuk ayat: `بَعْدِهِمْ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `بَعْدِي`
+  - Makna pada ayat: sesudahku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:6:22](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A22%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 65:1:39](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A39%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 65:7:23](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A23%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 66:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A4%3A19%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 53:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `بَعْدُ`
+  - Makna pada ayat: setelah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 57:10:28](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A28%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 57:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A17%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بعد|بعد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

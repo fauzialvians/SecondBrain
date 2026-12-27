@@ -1,0 +1,134 @@
+---
+type: quran-lexeme
+lemma: "شَرّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شرر|شرر]]"
+part_of_speech: "isim"
+meaning: "kejahatan; keburukan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/من شر ما - 113-2#Teks ayat|Al-Falaq 113:2]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر غاسق - 113-3#Teks ayat|Al-Falaq 113:3]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر النفاثات - 113-4#Teks ayat|Al-Falaq 113:4]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر حاسد - 113-5#Teks ayat|Al-Falaq 113:5]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/من شر الوسواس - 114-4#Teks ayat|An-Nas 114:4]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/فوقاهم الله شر - 76-11#Teks ayat|Al-Insan 76:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَرّ — sharr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَرّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرر|شرر]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** kejahatan; keburukan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَرّ  
+**Transliterasi:** sharr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شرر|شرر]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/شرر|شرر]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/من شر ما - 113-2#Teks ayat|Al-Falaq 113:2]]
+  - Bentuk ayat: `شَرِّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 113:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر غاسق - 113-3#Teks ayat|Al-Falaq 113:3]]
+  - Bentuk ayat: `شَرِّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 113:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر النفاثات - 113-4#Teks ayat|Al-Falaq 113:4]]
+  - Bentuk ayat: `شَرِّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 113:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر حاسد - 113-5#Teks ayat|Al-Falaq 113:5]]
+  - Bentuk ayat: `شَرِّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 113:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/من شر الوسواس - 114-4#Teks ayat|An-Nas 114:4]]
+  - Bentuk ayat: `شَرِّ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 114:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين كفروا - 98-6#Teks ayat|Al-Bayyinah 98:6]]
+  - Bentuk ayat: `شَرُّ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 98:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]
+  - Bentuk ayat: `شَرًّا`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 99:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/إذا مسه الشر - 70-20#Teks ayat|Al-Ma'arij 70:20]]
+  - Bentuk ayat: `الشَّرُّ`
+  - Makna pada ayat: kejahatan/kesusahan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 70:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]
+  - Bentuk ayat: `أَشَرٌّ`
+  - Makna pada ayat: apakah keburukan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 72:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]
+  - Bentuk ayat: `شَرُّهُ`
+  - Makna pada ayat: bahayanya/azabnya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 76:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/فوقاهم الله شر - 76-11#Teks ayat|Al-Insan 76:11]]
+  - Bentuk ayat: `شَرَّ`
+  - Makna pada ayat: kejelekan/kesusahan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 76:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A11%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شرر|شرر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

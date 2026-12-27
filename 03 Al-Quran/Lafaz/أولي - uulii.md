@@ -1,0 +1,70 @@
+---
+type: quran-lexeme
+lemma: "أُولِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "mempunyai"
+occurrences:
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وذرني والمكذبين أولي - 73-11#Teks ayat|Al-Muzzammil 73:11]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُولِي — uulii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُولِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** mempunyai
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُولِي  
+**Transliterasi:** uulii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/وذرني والمكذبين أولي - 73-11#Teks ayat|Al-Muzzammil 73:11]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 73:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `يَا أُولِي`
+  - Makna pada ayat: wahai orang-orang
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 59:2:39](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A39%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `يَا أُولِي`
+  - Makna pada ayat: wahai orang-orang
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 65:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A8%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

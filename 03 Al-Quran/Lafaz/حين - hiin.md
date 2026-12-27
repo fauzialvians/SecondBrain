@@ -1,0 +1,70 @@
+---
+type: quran-lexeme
+lemma: "حِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حين|حين]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "waktu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
+cssclasses:
+  - arabic-note
+---
+
+# حِين — hiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حين|حين]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** waktu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حِين  
+**Transliterasi:** hiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حين|حين]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]
+  - Bentuk ayat: `حِينٌ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 76:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]
+  - Bentuk ayat: `حِينٍ`
+  - Makna pada ayat: suatu waktu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 51:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]
+  - Bentuk ayat: `حِينَ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A48%3A9%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حين|حين]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

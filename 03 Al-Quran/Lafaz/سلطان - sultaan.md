@@ -1,0 +1,91 @@
+---
+type: quran-lexeme
+lemma: "سُلْطَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kekuasaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/هلك عني سلطانيه - 69-29#Teks ayat|Al-Haqqah 69:29]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+cssclasses:
+  - arabic-note
+---
+
+# سُلْطَان — sultaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سُلْطَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kekuasaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سُلْطَان  
+**Transliterasi:** sultaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Pronomina kepemilikan يَهْ dibuang. Host nominal berarti kekuasaan, wewenang, atau dominasi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/هلك عني سلطانيه - 69-29#Teks ayat|Al-Haqqah 69:29]]
+  - Bentuk ayat: `سُلْطَانِيَهْ`
+  - Makna pada ayat: kekuasaanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَهْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 69:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي موسى إذ - 51-38#Teks ayat|Adh-Dhariyat 51:38]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan kekuasaan/mu'jizat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 51:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan kekuasaan/keterangan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 52:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `سُلْطَانٍ ۚ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 53:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan kekuasaan/kekuatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 55:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سلط|سلط]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "ذِلَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kehinaan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذِلَّة — dhillah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذِلَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kehinaan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذِلَّة  
+**Transliterasi:** dhillah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]
+  - Bentuk ayat: `ذِلَّةٌ ۖ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 68:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/خاشعة أبصارهم ترهقهم - 70-44#Teks ayat|Al-Ma'arij 70:44]]
+  - Bentuk ayat: `ذِلَّةٌ ۚ`
+  - Makna pada ayat: kerendahan/kehinaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 70:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A44%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

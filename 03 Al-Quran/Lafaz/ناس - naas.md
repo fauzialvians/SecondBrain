@@ -1,0 +1,186 @@
+---
+type: quran-lexeme
+lemma: "نَاس"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نوس|نوس]]"
+part_of_speech: "isim"
+meaning: "manusia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/110 An-Nasr/ورأيت الناس يدخلون - 110-2#Teks ayat|An-Nasr 110:2]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/ملك الناس - 114-2#Teks ayat|An-Nas 114:2]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/إله الناس - 114-3#Teks ayat|An-Nas 114:3]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/الذي يوسوس في - 114-5#Teks ayat|An-Nas 114:5]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/من الجنة والناس - 114-6#Teks ayat|An-Nas 114:6]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين إذا اكتالوا - 83-2#Teks ayat|Al-Mutaffifin 83:2]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/يوم يقوم الناس - 83-6#Teks ayat|Al-Mutaffifin 83:6]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/يوم يكون الناس - 101-4#Teks ayat|Al-Qari'ah 101:4]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/تنزع الناس كأنهم - 54-20#Teks ayat|Al-Qamar 54:20]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَاس — naas
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَاس
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نوس|نوس]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** manusia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَاس  
+**Transliterasi:** naas  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نوس|نوس]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/نوس|نوس]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/110 An-Nasr/ورأيت الناس يدخلون - 110-2#Teks ayat|An-Nasr 110:2]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun; اسم منصوب`
+  - Sumber: [QAC 110:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun; اسم مجرور`
+  - Sumber: [QAC 114:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/ملك الناس - 114-2#Teks ayat|An-Nas 114:2]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun; اسم مجرور`
+  - Sumber: [QAC 114:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/إله الناس - 114-3#Teks ayat|An-Nas 114:3]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun; اسم مجرور`
+  - Sumber: [QAC 114:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/الذي يوسوس في - 114-5#Teks ayat|An-Nas 114:5]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun; اسم مجرور`
+  - Sumber: [QAC 114:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/من الجنة والناس - 114-6#Teks ayat|An-Nas 114:6]]
+  - Bentuk ayat: `وَالنَّاسِ`
+  - Makna pada ayat: dan manusia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); N – genitive masculine plural noun; الواو عاطفة; اسم مجرور
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); N – genitive masculine plural noun; الواو عاطفة; اسم مجرور`
+  - Sumber: [QAC 114:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين إذا اكتالوا - 83-2#Teks ayat|Al-Mutaffifin 83:2]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia (orang lain)
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 83:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/يوم يقوم الناس - 83-6#Teks ayat|Al-Mutaffifin 83:6]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 83:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 99:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/يوم يكون الناس - 101-4#Teks ayat|Al-Qari'ah 101:4]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 101:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: untuk manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 59:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 62:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 66:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/تنزع الناس كأنهم - 54-20#Teks ayat|Al-Qamar 54:20]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 54:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 57:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 57:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 57:25:18](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A18%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نوس|نوس]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

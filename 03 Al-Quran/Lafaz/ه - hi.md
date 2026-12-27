@@ -1,0 +1,202 @@
+---
+type: quran-lexeme
+lemma: "هِ"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "dia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/فلما رأوه زلفة - 67-27#Teks ayat|Al-Mulk 67:27]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فليس له اليوم - 69-35#Teks ayat|Al-Haqqah 69:35]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/للكافرين ليس له - 70-2#Teks ayat|Al-Ma'arij 70:2]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وجعلت له مالا - 74-12#Teks ayat|Al-Muddaththir 74:12]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ومهدت له تمهيدا - 74-14#Teks ayat|Al-Muddaththir 74:14]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ما - 77-29#Teks ayat|Al-Mursalat 77:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# هِ — hi
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** هِ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** dia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** هِ  
+**Transliterasi:** hi  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Prefiks بِ atau لَ dibuang karena keduanya huruf jar, sedangkan host adalah pronomina orang ketiga maskulin tunggal. Variasi هِ/هُ hanya penyesuaian bentuk terikat; makna pronominalnya tetap dia.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 67:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/فلما رأوه زلفة - 67-27#Teks ayat|Al-Mulk 67:27]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 67:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 67:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فليس له اليوم - 69-35#Teks ayat|Al-Haqqah 69:35]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 69:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/للكافرين ليس له - 70-2#Teks ayat|Al-Ma'arij 70:2]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 70:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengan-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 72:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]
+  - Bentuk ayat: `بِهِ ۚ`
+  - Makna pada ayat: karenanya/hari itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 73:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وجعلت له مالا - 74-12#Teks ayat|Al-Muddaththir 74:12]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 74:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ومهدت له تمهيدا - 74-14#Teks ayat|Al-Muddaththir 74:14]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 74:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 75:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 75:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepada-Nya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 76:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/انطلقوا إلى ما - 77-29#Teks ayat|Al-Mursalat 77:29]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 77:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A29%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

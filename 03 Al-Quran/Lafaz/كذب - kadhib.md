@@ -1,0 +1,71 @@
+---
+type: quran-lexeme
+lemma: "كَذِب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "dusta"
+occurrences:
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَذِب — kadhib
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَذِب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** dusta
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَذِب  
+**Transliterasi:** kadhib  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]
+  - Bentuk ayat: `كَذِبًا`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 72:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]
+  - Bentuk ayat: `الْكَذِبِ`
+  - Makna pada ayat: kebohongan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 58:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A14%3A17%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 61:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A7%3A7%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,219 @@
+---
+type: quran-lexeme
+lemma: "قُلْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قول|قول]]"
+part_of_speech: "fiil amar orang kedua tunggal maskulin"
+meaning: "katakanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/قل يا أيها الكافرون - 109-1#Teks ayat|Al-Kafirun 109:1]]"
+  - "[[03 Al-Quran/Ayat/112 Al-Ikhlas/قل هو الله - 112-1#Teks ayat|Al-Ikhlas 112:1]]"
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/قل أعوذ برب - 113-1#Teks ayat|Al-Falaq 113:1]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لن - 72-22#Teks ayat|Al-Jinn 72:22]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
+cssclasses:
+  - arabic-note
+---
+
+# قُلْ — qul
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قُلْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]
+> **Kedudukan:** <span class="pos-fiil">fiil amar orang kedua tunggal maskulin</span>
+> **Arti ringkas:** katakanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قُلْ  
+**Transliterasi:** qul  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `قُلْ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Lema kutipan QAC adalah قَالَ; waw lemahnya terealisasi sebagai vokal u pada bentuk amar قُلْ.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/قول|قول]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/قل يا أيها الكافرون - 109-1#Teks ayat|Al-Kafirun 109:1]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ;  فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ;  فعل أمر`
+  - Sumber: [QAC 109:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/112 Al-Ikhlas/قل هو الله - 112-1#Teks ayat|Al-Ikhlas 112:1]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ;  فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ;  فعل أمر`
+  - Sumber: [QAC 112:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28112%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/قل أعوذ برب - 113-1#Teks ayat|Al-Falaq 113:1]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ;  فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ;  فعل أمر`
+  - Sumber: [QAC 113:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ;  فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ;  فعل أمر`
+  - Sumber: [QAC 114:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]
+  - Bentuk ayat: `فَقُلْ`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; الفاء عاطفة ; فعل أمر
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; الفاء عاطفة ; فعل أمر`
+  - Sumber: [QAC 79:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الرحمن - 67-29#Teks ayat|Al-Mulk 67:29]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-30#Teks ayat|Al-Mulk 67:30]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 67:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 72:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إنما أدعو - 72-20#Teks ayat|Al-Jinn 72:20]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 72:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 72:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لن - 72-22#Teks ayat|Al-Jinn 72:22]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 72:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 72:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 62:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 62:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 62:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 64:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 52:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 56:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A49%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قول|قول]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

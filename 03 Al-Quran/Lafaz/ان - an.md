@@ -1,0 +1,513 @@
+---
+type: quran-lexeme
+lemma: "أَن"
+root: null
+part_of_speech: "harf mashdari/konjungsi subordinatif"
+meaning: "penanda nominalisasi/subordinasi klausa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أن رآه استغنى - 96-7#Teks ayat|Al-‘Alaq 96:7]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/أن جاءه الأعمى - 80-2#Teks ayat|'Abasa 80:2]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/لمن شاء منكم - 81-28#Teks ayat|At-Takwir 81:28]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وما تشاءون إلا - 81-29#Teks ayat|At-Takwir 81:29]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/وما نقموا منهم - 85-8#Teks ayat|Al-Buruj 85:8]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/أن اعبدوا الله - 71-3#Teks ayat|Nuh 71:3]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنهم ظنوا كما - 72-7#Teks ayat|Al-Jinn 72:7]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-12#Teks ayat|Al-Jinn 72:12]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم يطمع أن - 74-15#Teks ayat|Al-Muddaththir 74:15]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لمن شاء منكم - 74-37#Teks ayat|Al-Muddaththir 74:37]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما يذكرون إلا - 74-56#Teks ayat|Al-Muddaththir 74:56]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/تظن أن يفعل - 75-25#Teks ayat|Al-Qiyamah 75:25]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان أن - 75-36#Teks ayat|Al-Qiyamah 75:36]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57#Teks ayat|Adh-Dhariyat 51:57]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأن ليس للإنسان - 53-39#Teks ayat|An-Najm 53:39]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنْ — an
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنْ
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">harf mashdari/konjungsi subordinatif</span>
+> **Arti ringkas:** penanda nominalisasi/subordinasi klausa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنْ  
+**Transliterasi:** an  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Arti ringkas menyatakan fungsi, bukan terjemahan leksikal tunggal: أَنْ adalah penanda nominalisasi/subordinasi klausa; render Indonesia bergantung konstruksi.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku untuk partikel atau fungsi gramatikal ini; akar tidak ditetapkan.
+
+- Kurasi 96:7: i'rab menetapkan أَنْ sebagai حرف مصدريّ لا عمل له; Qurtubi memahami konstruksi ayat sebagai sebab (“لأن رأى نفسه استغنى”), sedangkan Bimas memilih render kontekstual “ketika”. Catatan memakai “karena” pada kemunculan 96:7 untuk menangkap penjelasan sebab tanpa mengubah fungsi mashdari.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أن رآه استغنى - 96-7#Teks ayat|Al-‘Alaq 96:7]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction حرف مصدري`
+  - Sumber: [QAC 96:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 79:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/أن جاءه الأعمى - 80-2#Teks ayat|'Abasa 80:2]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 80:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/لمن شاء منكم - 81-28#Teks ayat|At-Takwir 81:28]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 81:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وما تشاءون إلا - 81-29#Teks ayat|At-Takwir 81:29]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 81:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 84:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/وما نقموا منهم - 85-8#Teks ayat|Al-Buruj 85:8]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 85:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لن - 90-5#Teks ayat|Al-Balad 90:5]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 90:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 90:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أأمنتم من في - 67-16#Teks ayat|Al-Mulk 67:16]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 67:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 67:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 68:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 68:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/لولا أن تداركه - 68-49#Teks ayat|Al-Qalam 68:49]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 68:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/أيطمع كل امرئ - 70-38#Teks ayat|Al-Ma'arij 70:38]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 70:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 70:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 71:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 71:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/أن اعبدوا الله - 71-3#Teks ayat|Nuh 71:3]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: hendaklah
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 71:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-5#Teks ayat|Al-Jinn 72:5]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 72:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنهم ظنوا كما - 72-7#Teks ayat|Al-Jinn 72:7]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 72:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا ظننا أن - 72-12#Teks ayat|Al-Jinn 72:12]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 72:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 72:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 73:20:21](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A21%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 73:20:32](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A32%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ثم يطمع أن - 74-15#Teks ayat|Al-Muddaththir 74:15]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa/supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 74:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/لمن شاء منكم - 74-37#Teks ayat|Al-Muddaththir 74:37]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 74:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 74:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما يذكرون إلا - 74-56#Teks ayat|Al-Muddaththir 74:56]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 74:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 75:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/تظن أن يفعل - 75-25#Teks ayat|Al-Qiyamah 75:25]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 75:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/أيحسب الإنسان أن - 75-36#Teks ayat|Al-Qiyamah 75:36]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 75:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/أليس ذلك بقادر - 75-40#Teks ayat|Al-Qiyamah 75:40]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 75:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 76:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 58:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 58:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 58:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 59:2:15](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A15%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 59:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:1:21](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A21%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A15%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:10:33](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A33%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 60:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 61:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 63:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/زعم الذين كفروا - 64-7#Teks ayat|At-Taghabun 64:7]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 64:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 65:1:20](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A20%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 65:4:18](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A18%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 66:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 66:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57#Teks ayat|Adh-Dhariyat 51:57]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 51:57:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A57%3A8%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 53:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأن ليس للإنسان - 53-39#Teks ayat|An-Najm 53:39]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan bahwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري`
+  - Sumber: [QAC 53:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 55:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/على أن نبدل - 56-61#Teks ayat|Al-Waqi'ah 56:61]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 56:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 57:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 57:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A15%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

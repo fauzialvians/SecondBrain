@@ -1,0 +1,190 @@
+---
+type: quran-lexeme
+lemma: "جَنَّات"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "surga"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وجنات ألفافا - 78-16#Teks ayat|An-Naba 78:16]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إن للمتقين عند - 68-34#Teks ayat|Al-Qalam 68:34]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/أولئك في جنات - 70-35#Teks ayat|Al-Ma'arij 70:35]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/في جنات يتساءلون - 74-40#Teks ayat|Al-Muddaththir 74:40]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/إن المتقين في - 52-17#Teks ayat|At-Tur 52:17]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/إن المتقين في - 54-54#Teks ayat|Al-Qamar 54:54]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في جنات النعيم - 56-12#Teks ayat|Al-Waqi'ah 56:12]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَنَّات — jannaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَنَّات
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** surga
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَنَّات  
+**Transliterasi:** jannaat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وجنات ألفافا - 78-16#Teks ayat|An-Naba 78:16]]
+  - Bentuk ayat: `وَجَنَّاتٍ`
+  - Makna pada ayat: dan kebun-kebun/surga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 78:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين آمنوا - 85-11#Teks ayat|Al-Buruj 85:11]]
+  - Bentuk ayat: `جَنَّاتٌ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 85:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
+  - Sumber: [QAC 98:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إن للمتقين عند - 68-34#Teks ayat|Al-Qalam 68:34]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 68:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/أولئك في جنات - 70-35#Teks ayat|Al-Ma'arij 70:35]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 70:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: kebun-kebun
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 71:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/في جنات يتساءلون - 74-40#Teks ayat|Al-Muddaththir 74:40]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 74:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 58:22:31](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A31%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 61:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – genitive feminine plural noun → Garden of Eden ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun → Garden of Eden ; اسم مجرور`
+  - Sumber: [QAC 61:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 64:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 65:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A22%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga-surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 66:8:16](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A8%3A16%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/إن المتقين في - 52-17#Teks ayat|At-Tur 52:17]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 52:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/إن المتقين في - 54-54#Teks ayat|Al-Qamar 54:54]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga/kebun-kebun
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 54:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/في جنات النعيم - 56-12#Teks ayat|Al-Waqi'ah 56:12]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: surga/taman
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]
+  - Bentuk ayat: `جَنَّاتٌ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

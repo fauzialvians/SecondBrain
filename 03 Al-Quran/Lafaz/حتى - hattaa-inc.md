@@ -1,0 +1,66 @@
+---
+type: quran-lexeme
+lemma: "حَتَّىٰ"
+root: null
+part_of_speech: "harf ibtida'"
+meaning: "hingga"
+occurrences:
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/حتى زرتم المقابر - 102-2#Teks ayat|At-Takathur 102:2]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/حتى أتانا اليقين - 74-47#Teks ayat|Al-Muddaththir 74:47]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَتَّى — hattaa-inc
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَتَّى
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf ibtida'</span>
+> **Arti ringkas:** hingga
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَتَّى  
+**Transliterasi:** hattaa-inc  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `حَتَّى` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lafaz ini.
+- Catatan bentuk/makna: Dibedakan dari حَتَّى sebagai harf jar pada catatan lain karena QAC menandai bentuk pada 102:2 sebagai inceptive particle (INC).
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/حتى زرتم المقابر - 102-2#Teks ayat|At-Takathur 102:2]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: hingga/sampai
+  - Fungsi gramatikal: harf penanda batas atau awal (QAC: inceptive particle)
+  - Morfologi QAC: `INC – inceptive particle; حرف ابتداء`
+  - Sumber: [QAC 102:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/حتى إذا رأوا - 72-24#Teks ayat|Al-Jinn 72:24]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 72:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/حتى أتانا اليقين - 74-47#Teks ayat|Al-Muddaththir 74:47]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 74:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A47%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

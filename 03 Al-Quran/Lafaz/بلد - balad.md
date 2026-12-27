@@ -1,0 +1,66 @@
+---
+type: quran-lexeme
+lemma: "بَلَد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بلد|بلد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "negeri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/لا أقسم بهذا - 90-1#Teks ayat|Al-Balad 90:1]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/وأنت حل بهذا - 90-2#Teks ayat|Al-Balad 90:2]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/وهذا البلد الأمين - 95-3#Teks ayat|At-Tin 95:3]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَلَد — balad
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَلَد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بلد|بلد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** negeri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَلَد  
+**Transliterasi:** balad  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بلد|بلد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/لا أقسم بهذا - 90-1#Teks ayat|Al-Balad 90:1]]
+  - Bentuk ayat: `الْبَلَدِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 90:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A1%3A4%29)
+- [[03 Al-Quran/Ayat/090 Al-Balad/وأنت حل بهذا - 90-2#Teks ayat|Al-Balad 90:2]]
+  - Bentuk ayat: `الْبَلَدِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 90:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A2%3A4%29)
+- [[03 Al-Quran/Ayat/095 At-Tin/وهذا البلد الأمين - 95-3#Teks ayat|At-Tin 95:3]]
+  - Bentuk ayat: `الْبَلَدِ`
+  - Makna pada ayat: negri
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 95:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A3%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بلد|بلد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

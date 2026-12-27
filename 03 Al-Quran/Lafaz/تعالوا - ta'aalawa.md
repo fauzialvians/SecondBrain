@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "تَعَالَوْا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/علو|علو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "marilah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَعَالَوْا — ta'aalawa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَعَالَوْا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/علو|علو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** marilah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَعَالَوْا  
+**Transliterasi:** ta'aalawa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/علو|علو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]
+  - Bentuk ayat: `تَعَالَوْا`
+  - Makna pada ayat: marilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 63:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A5%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/علو|علو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,171 @@
+---
+type: quran-lexeme
+lemma: "نَحْنُ"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "kami"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/بل نحن محرومون - 68-27#Teks ayat|Al-Qalam 68:27]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا نحن نزلنا - 76-23#Teks ayat|Al-Insan 76:23]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أم يقولون نحن - 54-44#Teks ayat|Al-Qamar 54:44]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن قدرنا بينكم - 56-60#Teks ayat|Al-Waqi'ah 56:60]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بل نحن محرومون - 56-67#Teks ayat|Al-Waqi'ah 56:67]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَحْنُ — nahnu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَحْنُ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** kami
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَحْنُ  
+**Transliterasi:** nahnu  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/بل نحن محرومون - 68-27#Teks ayat|Al-Qalam 68:27]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 68:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 70:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنا نحن نزلنا - 76-23#Teks ayat|Al-Insan 76:23]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 76:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]
+  - Bentuk ayat: `نَّحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 76:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 61:14:19](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A19%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أم يقولون نحن - 54-44#Teks ayat|Al-Qamar 54:44]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 54:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن قدرنا بينكم - 56-60#Teks ayat|Al-Waqi'ah 56:60]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن قدرنا بينكم - 56-60#Teks ayat|Al-Waqi'ah 56:60]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A64%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/بل نحن محرومون - 56-67#Teks ayat|Al-Waqi'ah 56:67]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan Kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 56:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A85%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

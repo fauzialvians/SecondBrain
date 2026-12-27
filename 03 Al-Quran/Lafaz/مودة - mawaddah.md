@@ -1,0 +1,70 @@
+---
+type: quran-lexeme
+lemma: "مَوَدَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ودد|ودد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kasih sayang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَوَدَّة — mawaddah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَوَدَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ودد|ودد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kasih sayang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَوَدَّة  
+**Transliterasi:** mawaddah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ودد|ودد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `بِالْمَوَدَّةِ`
+  - Makna pada ayat: dengan kasih sayang
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 60:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `بِالْمَوَدَّةِ`
+  - Makna pada ayat: dengan kasih sayang
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 60:1:35](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A35%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/۞ عسى الله أن - 60-7#Teks ayat|Al-Mumtahanah 60:7]]
+  - Bentuk ayat: `مَّوَدَّةً ۚ`
+  - Makna pada ayat: kasih sayang
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 60:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A7%3A10%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ودد|ودد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

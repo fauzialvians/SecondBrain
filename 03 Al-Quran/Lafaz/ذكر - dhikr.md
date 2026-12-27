@@ -1,0 +1,192 @@
+---
+type: quran-lexeme
+lemma: "ذِكْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "peringatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]"
+  - "[[03 Al-Quran/Ayat/094 Ash-Sharh/ورفعنا لك ذكرك - 94-4#Teks ayat|Ash-Sharh 94:4]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وما هو إلا - 68-52#Teks ayat|Al-Qalam 68:52]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فالملقيات ذكرا - 77-5#Teks ayat|Al-Mursalat 77:5]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-17#Teks ayat|Al-Qamar 54:17]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-22#Teks ayat|Al-Qamar 54:22]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-32#Teks ayat|Al-Qamar 54:32]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذِكْر — dhikr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذِكْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** peringatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذِكْر  
+**Transliterasi:** dhikr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 81:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/094 Ash-Sharh/ورفعنا لك ذكرك - 94-4#Teks ayat|Ash-Sharh 94:4]]
+  - Bentuk ayat: `ذِكْرَكَ`
+  - Makna pada ayat: sebutanmu
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 94:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وإن يكاد الذين - 68-51#Teks ayat|Al-Qalam 68:51]]
+  - Bentuk ayat: `الذِّكْرَ`
+  - Makna pada ayat: peringatan/Al Qur'an
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 68:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وما هو إلا - 68-52#Teks ayat|Al-Qalam 68:52]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: peringatan/pelajaran
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 68:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 72:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/فالملقيات ذكرا - 77-5#Teks ayat|Al-Mursalat 77:5]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: peringatan/pengajaran
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 77:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/استحوذ عليهم الشيطان - 58-19#Teks ayat|Al-Mujadila 58:19]]
+  - Bentuk ayat: `ذِكْرَ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 58:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 62:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 63:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: pikiran/Al Qur'an
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 65:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]
+  - Bentuk ayat: `ذِكْرِنَا`
+  - Makna pada ayat: mengingat Kami
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-17#Teks ayat|Al-Qamar 54:17]]
+  - Bentuk ayat: `لِلذِّكْرِ`
+  - Makna pada ayat: untuk peringatan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 54:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-22#Teks ayat|Al-Qamar 54:22]]
+  - Bentuk ayat: `لِلذِّكْرِ`
+  - Makna pada ayat: untuk peringatan/pelajaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 54:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]
+  - Bentuk ayat: `الذِّكْرُ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 54:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-32#Teks ayat|Al-Qamar 54:32]]
+  - Bentuk ayat: `لِلذِّكْرِ`
+  - Makna pada ayat: untuk peringatan/pelajaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 54:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد يسرنا القرآن - 54-40#Teks ayat|Al-Qamar 54:40]]
+  - Bentuk ayat: `لِلذِّكْرِ`
+  - Makna pada ayat: untuk peringatan/pelajaran
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 54:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `لِذِكْرِ`
+  - Makna pada ayat: untuk mengingat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 57:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

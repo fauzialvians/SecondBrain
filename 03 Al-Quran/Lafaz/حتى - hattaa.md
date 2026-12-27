@@ -1,0 +1,112 @@
+---
+type: quran-lexeme
+lemma: "حَتَّىٰ"
+root: null
+part_of_speech: "harf jar"
+meaning: "hingga"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/سلام هي حتى - 97-5#Teks ayat|Al-Qadr 97:5]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فذرهم يخوضوا ويلعبوا - 70-42#Teks ayat|Al-Ma'arij 70:42]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فذرهم حتى يلاقوا - 52-45#Teks ayat|At-Tur 52:45]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَتَّى — hattaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَتَّى
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf jar</span>
+> **Arti ringkas:** hingga
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَتَّى  
+**Transliterasi:** hattaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/سلام هي حتى - 97-5#Teks ayat|Al-Qadr 97:5]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: hingga
+  - Fungsi gramatikal: P – preposition; حرف جر
+  - Morfologi QAC: `P – preposition; حرف جر`
+  - Sumber: [QAC 97:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 98:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فذرهم يخوضوا ويلعبوا - 70-42#Teks ayat|Al-Ma'arij 70:42]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 70:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: hingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 60:4:29](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A29%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 63:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 65:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A6%3A17%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي ثمود إذ - 51-43#Teks ayat|Adh-Dhariyat 51:43]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 51:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فذرهم حتى يلاقوا - 52-45#Teks ayat|At-Tur 52:45]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 52:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 57:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

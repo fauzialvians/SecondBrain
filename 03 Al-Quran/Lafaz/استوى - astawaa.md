@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "اسْتَوَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سوي|سوي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia menuju"
+occurrences:
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ذو مرة فاستوى - 53-6#Teks ayat|An-Najm 53:6]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# اسْتَوَىٰ — astawaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اسْتَوَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سوي|سوي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia menuju
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اسْتَوَىٰ  
+**Transliterasi:** astawaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سوي|سوي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ذو مرة فاستوى - 53-6#Teks ayat|An-Najm 53:6]]
+  - Bentuk ayat: `فَاسْتَوَىٰ`
+  - Makna pada ayat: lalu dia cukup sempurna
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 53:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]
+  - Bentuk ayat: `اسْتَوَىٰ`
+  - Makna pada ayat: Dia menuju
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 57:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A10%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سوي|سوي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

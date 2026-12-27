@@ -1,0 +1,96 @@
+---
+type: quran-lexeme
+lemma: "قَرِيب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "dekat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/ونراه قريبا - 70-7#Teks ayat|Al-Ma'arij 70:7]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَرِيب — qariib
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَرِيب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** dekat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَرِيب  
+**Transliterasi:** qariib  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]
+  - Bentuk ayat: `قَرِيبًا`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 78:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/ونراه قريبا - 70-7#Teks ayat|Al-Ma'arij 70:7]]
+  - Bentuk ayat: `قَرِيبًا`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 70:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]
+  - Bentuk ayat: `أَقَرِيبٌ`
+  - Makna pada ayat: apakah dekat
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 72:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]
+  - Bentuk ayat: `قَرِيبًا ۖ`
+  - Makna pada ayat: dekat/belum lama
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 59:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وأخرى تحبونها نصر - 61-13#Teks ayat|As-Saf 61:13]]
+  - Bentuk ayat: `قَرِيبٌ ۗ`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 61:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]
+  - Bentuk ayat: `قَرِيبٍ`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 63:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

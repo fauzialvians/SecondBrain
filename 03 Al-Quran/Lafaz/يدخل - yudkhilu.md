@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "يُدْخِلُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia memasukkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُدْخِلُ — yudkhilu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُدْخِلُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia memasukkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُدْخِلُ  
+**Transliterasi:** yudkhilu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]
+  - Bentuk ayat: `يُدْخِلُ`
+  - Makna pada ayat: Dia memasukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 76:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `وَيُدْخِلُهُمْ`
+  - Makna pada ayat: dan Dia memasukkan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 58:22:30](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A30%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

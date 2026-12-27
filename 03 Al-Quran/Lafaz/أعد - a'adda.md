@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "أَعَدَّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia sediakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعَدَّ — a'adda
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعَدَّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia sediakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعَدَّ  
+**Transliterasi:** a'adda  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]
+  - Bentuk ayat: `أَعَدَّ`
+  - Makna pada ayat: Dia sediakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]
+  - Bentuk ayat: `أَعَدَّ`
+  - Makna pada ayat: menyediakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 58:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `أَعَدَّ`
+  - Makna pada ayat: menyediakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 65:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عدد|عدد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "فَعَلُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mengerjakan/memperbuat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَعَلُوا — fa'aluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَعَلُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mengerjakan/memperbuat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَعَلُوا  
+**Transliterasi:** fa'aluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Canonical فَعَلُوا mempertahankan و penanda subjek jamak dan mengecualikan pronomina objek هُ. Kurasi semantik: فَعَلُوا adalah fiil orang ketiga jamak bermakna mengerjakan/memperbuat. و penanda subjek jamak tetap pada host; هُ “-nya” adalah pronomina objek di luar canonical.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]
+  - Bentuk ayat: `فَعَلُوهُ`
+  - Makna pada ayat: telah mereka kerjakannya
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 54:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A52%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فعل|فعل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

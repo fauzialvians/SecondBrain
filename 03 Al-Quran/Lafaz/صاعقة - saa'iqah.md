@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "صَاعِقَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صعق|صعق]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "petir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَاعِقَة — saa'iqah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَاعِقَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صعق|صعق]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** petir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَاعِقَة  
+**Transliterasi:** saa'iqah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صعق|صعق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فعتوا عن أمر - 51-44#Teks ayat|Adh-Dhariyat 51:44]]
+  - Bentuk ayat: `الصَّاعِقَةُ`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – nominative feminine singular noun → Lightning ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun → Lightning ; اسم مرفوع`
+  - Sumber: [QAC 51:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A44%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صعق|صعق]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

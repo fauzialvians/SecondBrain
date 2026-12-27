@@ -1,0 +1,124 @@
+---
+type: quran-lexeme
+lemma: "ظَالِمِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang zalim"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/قالوا سبحان ربنا - 68-29#Teks ayat|Al-Qalam 68:29]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وقد أضلوا كثيرا - 71-24#Teks ayat|Nuh 71:24]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/فكان عاقبتهما أنهما - 59-17#Teks ayat|Al-Hashr 59:17]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# ظَالِمِين — zaalimiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ظَالِمِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang zalim
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ظَالِمِين  
+**Transliterasi:** zaalimiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/قالوا سبحان ربنا - 68-29#Teks ayat|Al-Qalam 68:29]]
+  - Bentuk ayat: `ظَالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 68:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وقد أضلوا كثيرا - 71-24#Teks ayat|Nuh 71:24]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 71:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 71:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]
+  - Bentuk ayat: `وَالظَّالِمِينَ`
+  - Makna pada ayat: dan orang-orang zalim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 76:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/فكان عاقبتهما أنهما - 59-17#Teks ayat|Al-Hashr 59:17]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang zalim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 59:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 61:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A7%3A16%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 62:5:23](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A23%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]
+  - Bentuk ayat: `بِالظَّالِمِينَ`
+  - Makna pada ayat: pada orang-orang yang zalim
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 62:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 66:11:24](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A24%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

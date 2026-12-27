@@ -1,0 +1,71 @@
+---
+type: quran-lexeme
+lemma: "تَذَكَّرُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu ingat mengambil pelajaran"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولا بقول كاهن - 69-42#Teks ayat|Al-Haqqah 69:42]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَذَكَّرُونَ — tadhakkaruuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَذَكَّرُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu ingat mengambil pelajaran
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَذَكَّرُونَ  
+**Transliterasi:** tadhakkaruuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولا بقول كاهن - 69-42#Teks ayat|Al-Haqqah 69:42]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu ingat mengambil pelajaran
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 69:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu ingat
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 51:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]
+  - Bentuk ayat: `تَذَكَّرُونَ`
+  - Makna pada ayat: kamu ingat/mengambil pelajaran
+  - Fungsi gramatikal: V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 56:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A62%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ذكر|ذكر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

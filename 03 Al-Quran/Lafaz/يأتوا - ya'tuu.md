@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "يَأْتُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mendatangkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَأْتُوا — ya'tuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَأْتُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mendatangkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَأْتُوا  
+**Transliterasi:** ya'tuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Fa isti'naf dan lām perintah dibuang; واو jamak adalah konjugasi subjek mereka. Dengan komplement بِ dalam ayat, أتى berarti mendatangkan atau membawa, bukan hanya datang.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم لهم شركاء - 68-41#Teks ayat|Al-Qalam 68:41]]
+  - Bentuk ayat: `فَلْيَأْتُوا`
+  - Makna pada ayat: maka hendaklah mereka mendatangkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 68:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]
+  - Bentuk ayat: `فَلْيَأْتُوا`
+  - Makna pada ayat: maka hendaklah mereka mendatangkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 52:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A34%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

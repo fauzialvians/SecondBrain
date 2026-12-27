@@ -1,0 +1,246 @@
+---
+type: quran-lexeme
+lemma: "أَوْ"
+root: null
+part_of_speech: "harf athaf"
+meaning: "atau"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أو أمر بالتقوى - 96-12#Teks ayat|Al-‘Alaq 96:12]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/أو يذكر فتنفعه - 80-4#Teks ayat|'Abasa 80:4]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا كالوهم أو - 83-3#Teks ayat|Al-Mutaffifin 83:3]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أو إطعام في - 90-14#Teks ayat|Al-Balad 90:14]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أو مسكينا ذا - 90-16#Teks ayat|Al-Balad 90:16]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وقالوا لو كنا - 67-10#Teks ayat|Al-Mulk 67:10]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/إلا على أزواجهم - 70-30#Teks ayat|Al-Ma'arij 70:30]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/نصفه أو انقص - 73-3#Teks ayat|Al-Muzzammil 73:3]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/أو زد عليه - 73-4#Teks ayat|Al-Muzzammil 73:4]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لمن شاء منكم - 74-37#Teks ayat|Al-Muddaththir 74:37]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/عذرا أو نذرا - 77-6#Teks ayat|Al-Mursalat 77:6]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فكان قاب قوسين - 53-9#Teks ayat|An-Najm 53:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَوْ — aw
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَوْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf athaf</span>
+> **Arti ringkas:** atau
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَوْ  
+**Transliterasi:** aw  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku untuk partikel atau fungsi gramatikal ini; akar tidak ditetapkan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أو أمر بالتقوى - 96-12#Teks ayat|Al-‘Alaq 96:12]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction حرف عطف`
+  - Sumber: [QAC 96:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 79:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/أو يذكر فتنفعه - 80-4#Teks ayat|'Abasa 80:4]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 80:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا كالوهم أو - 83-3#Teks ayat|Al-Mutaffifin 83:3]]
+  - Bentuk ayat: `أَو`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 83:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أو إطعام في - 90-14#Teks ayat|Al-Balad 90:14]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 90:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أو مسكينا ذا - 90-16#Teks ayat|Al-Balad 90:16]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 90:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وقالوا لو كنا - 67-10#Teks ayat|Al-Mulk 67:10]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 67:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]
+  - Bentuk ayat: `أَوِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 67:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 67:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/إلا على أزواجهم - 70-30#Teks ayat|Al-Ma'arij 70:30]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 70:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/نصفه أو انقص - 73-3#Teks ayat|Al-Muzzammil 73:3]]
+  - Bentuk ayat: `أَوِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 73:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/أو زد عليه - 73-4#Teks ayat|Al-Muzzammil 73:4]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 73:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/لمن شاء منكم - 74-37#Teks ayat|Al-Muddaththir 74:37]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 74:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 76:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/عذرا أو نذرا - 77-6#Teks ayat|Al-Mursalat 77:6]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 77:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:22:16](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A16%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A18%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 58:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A20%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 59:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 59:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 62:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 65:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 51:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 51:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 52:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فكان قاب قوسين - 53-9#Teks ayat|An-Najm 53:9]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 53:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A9%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

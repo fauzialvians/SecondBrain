@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "اتَّبِعْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/تبع|تبع]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ikutilah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا قرأناه فاتبع - 75-18#Teks ayat|Al-Qiyamah 75:18]]"
+cssclasses:
+  - arabic-note
+---
+
+# اتَّبِعْ — attabi'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اتَّبِعْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/تبع|تبع]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ikutilah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اتَّبِعْ  
+**Transliterasi:** attabi'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/تبع|تبع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Fa resultative dibuang karena partikel jawab/pengiring; host adalah imperatif orang kedua tunggal Form VIII. اِتَّبَعَ berarti mengikuti atau mematuhi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فإذا قرأناه فاتبع - 75-18#Teks ayat|Al-Qiyamah 75:18]]
+  - Bentuk ayat: `فَاتَّبِعْ`
+  - Makna pada ayat: maka ikutilah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 75:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A18%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/تبع|تبع]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

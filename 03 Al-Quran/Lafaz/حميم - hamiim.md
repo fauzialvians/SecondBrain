@@ -1,0 +1,113 @@
+---
+type: quran-lexeme
+lemma: "حَمِيم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حمم|حمم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "air yang mendidih"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إلا حميما وغساقا - 78-25#Teks ayat|An-Naba 78:25]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فليس له اليوم - 69-35#Teks ayat|Al-Haqqah 69:35]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يطوفون بينها وبين - 55-44#Teks ayat|Ar-Rahman 55:44]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/في سموم وحميم - 56-42#Teks ayat|Al-Waqi'ah 56:42]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون عليه من - 56-54#Teks ayat|Al-Waqi'ah 56:54]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَمِيم — hamiim
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَمِيم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمم|حمم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** air yang mendidih
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَمِيم  
+**Transliterasi:** hamiim  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمم|حمم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إلا حميما وغساقا - 78-25#Teks ayat|An-Naba 78:25]]
+  - Bentuk ayat: `حَمِيمًا`
+  - Makna pada ayat: air yang mendidih
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فليس له اليوم - 69-35#Teks ayat|Al-Haqqah 69:35]]
+  - Bentuk ayat: `حَمِيمٌ`
+  - Makna pada ayat: seorang teman
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 69:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]
+  - Bentuk ayat: `حَمِيمٌ`
+  - Makna pada ayat: teman akrab
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 70:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/ولا يسأل حميم - 70-10#Teks ayat|Al-Ma'arij 70:10]]
+  - Bentuk ayat: `حَمِيمًا`
+  - Makna pada ayat: teman akrab
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 70:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/يطوفون بينها وبين - 55-44#Teks ayat|Ar-Rahman 55:44]]
+  - Bentuk ayat: `حَمِيمٍ`
+  - Makna pada ayat: air mendidih
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 55:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/في سموم وحميم - 56-42#Teks ayat|Al-Waqi'ah 56:42]]
+  - Bentuk ayat: `وَحَمِيمٍ`
+  - Makna pada ayat: dan air yang sangat mendidih
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 56:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فشاربون عليه من - 56-54#Teks ayat|Al-Waqi'ah 56:54]]
+  - Bentuk ayat: `الْحَمِيمِ`
+  - Makna pada ayat: air panas yang mendidih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 56:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]
+  - Bentuk ayat: `حَمِيمٍ`
+  - Makna pada ayat: air panas mendidih
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 56:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A93%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حمم|حمم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

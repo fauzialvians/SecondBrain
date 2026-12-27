@@ -1,0 +1,204 @@
+---
+type: quran-lexeme
+lemma: "دِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دين|دين]]"
+part_of_speech: "isim"
+meaning: "agama"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لكم دينكم ولي - 109-6#Teks ayat|Al-Kafirun 109:6]]"
+  - "[[03 Al-Quran/Ayat/110 An-Nasr/ورأيت الناس يدخلون - 110-2#Teks ayat|An-Nasr 110:2]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/كلا بل تكذبون - 82-9#Teks ayat|Al-Infitar 82:9]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يصلونها يوم الدين - 82-15#Teks ayat|Al-Infitar 82:15]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/وما أدراك ما - 82-17#Teks ayat|Al-Infitar 82:17]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين يكذبون بيوم - 83-11#Teks ayat|Al-Mutaffifin 83:11]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]"
+  - "[[03 Al-Quran/Ayat/107 Al-Maun/أرأيت الذي يكذب - 107-1#Teks ayat|Al-Ma'un 107:1]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين يصدقون بيوم - 70-26#Teks ayat|Al-Ma'arij 70:26]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وكنا نكذب بيوم - 74-46#Teks ayat|Al-Muddaththir 74:46]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]"
+cssclasses:
+  - arabic-note
+---
+
+# دِين — diin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دين|دين]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** agama
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دِين  
+**Transliterasi:** diin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دين|دين]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/دين|دين]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/لكم دينكم ولي - 109-6#Teks ayat|Al-Kafirun 109:6]]
+  - Bentuk ayat: `دِينُكُمْ`
+  - Makna pada ayat: agamamu
+  - Fungsi gramatikal: N – nominative masculine noun; PRON – 2nd person masculine plural possessive pronoun; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Morfologi QAC: `N – nominative masculine noun; PRON – 2nd person masculine plural possessive pronoun; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 109:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/لكم دينكم ولي - 109-6#Teks ayat|Al-Kafirun 109:6]]
+  - Bentuk ayat: `دِينِ`
+  - Makna pada ayat: agamaku
+  - Fungsi gramatikal: N – nominative masculine noun; PRON – 1st person singular possessive pronoun; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Morfologi QAC: `N – nominative masculine noun; PRON – 1st person singular possessive pronoun; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 109:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/110 An-Nasr/ورأيت الناس يدخلون - 110-2#Teks ayat|An-Nasr 110:2]]
+  - Bentuk ayat: `دِينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive noun; اسم مجرور
+  - Morfologi QAC: `N – genitive noun; اسم مجرور`
+  - Sumber: [QAC 110:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/كلا بل تكذبون - 82-9#Teks ayat|Al-Infitar 82:9]]
+  - Bentuk ayat: `بِالدِّينِ`
+  - Makna pada ayat: pada hari pembalasan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 82:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يصلونها يوم الدين - 82-15#Teks ayat|Al-Infitar 82:15]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 82:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/وما أدراك ما - 82-17#Teks ayat|Al-Infitar 82:17]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 82:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/ثم ما أدراك - 82-18#Teks ayat|Al-Infitar 82:18]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 82:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/الذين يكذبون بيوم - 83-11#Teks ayat|Al-Mutaffifin 83:11]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 83:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/فما يكذبك بعد - 95-7#Teks ayat|At-Tin 95:7]]
+  - Bentuk ayat: `بِالدِّينِ`
+  - Makna pada ayat: hari pembalasan/agama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 95:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 98:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]
+  - Bentuk ayat: `دِينُ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 98:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/107 Al-Maun/أرأيت الذي يكذب - 107-1#Teks ayat|Al-Ma'un 107:1]]
+  - Bentuk ayat: `بِالدِّينِ`
+  - Makna pada ayat: dengan agama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 107:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/والذين يصدقون بيوم - 70-26#Teks ayat|Al-Ma'arij 70:26]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 70:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وكنا نكذب بيوم - 74-46#Teks ayat|Al-Muddaththir 74:46]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 74:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 60:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 60:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]
+  - Bentuk ayat: `وَدِينِ`
+  - Makna pada ayat: dan agama
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 61:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/هو الذي أرسل - 61-9#Teks ayat|As-Saf 61:9]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 61:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 56:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A56%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دين|دين]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

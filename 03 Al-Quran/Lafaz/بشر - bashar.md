@@ -1,0 +1,100 @@
+---
+type: quran-lexeme
+lemma: "بَشَر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بشر|بشر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "manusia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/إن هذا إلا - 74-25#Teks ayat|Al-Muddaththir 74:25]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لواحة للبشر - 74-29#Teks ayat|Al-Muddaththir 74:29]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/نذيرا للبشر - 74-36#Teks ayat|Al-Muddaththir 74:36]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَشَر — bashar
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَشَر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بشر|بشر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** manusia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَشَر  
+**Transliterasi:** bashar  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بشر|بشر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/إن هذا إلا - 74-25#Teks ayat|Al-Muddaththir 74:25]]
+  - Bentuk ayat: `الْبَشَرِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 74:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/لواحة للبشر - 74-29#Teks ayat|Al-Muddaththir 74:29]]
+  - Bentuk ayat: `لِّلْبَشَرِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 74:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `لِلْبَشَرِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 74:31:57](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A57%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/نذيرا للبشر - 74-36#Teks ayat|Al-Muddaththir 74:36]]
+  - Bentuk ayat: `لِّلْبَشَرِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 74:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ذلك بأنه كانت - 64-6#Teks ayat|At-Taghabun 64:6]]
+  - Bentuk ayat: `أَبَشَرٌ`
+  - Makna pada ayat: apakah manusia
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
+  - Sumber: [QAC 64:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]
+  - Bentuk ayat: `أَبَشَرًا`
+  - Makna pada ayat: apakah sesorang manusia
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – accusative masculine indefinite noun ; الهمزة همزة استفهام ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – accusative masculine indefinite noun ; الهمزة همزة استفهام ; اسم منصوب`
+  - Sumber: [QAC 54:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A24%3A2%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بشر|بشر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

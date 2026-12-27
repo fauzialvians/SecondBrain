@@ -1,0 +1,81 @@
+---
+type: quran-lexeme
+lemma: "سِحْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "sihir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقال إن هذا - 74-24#Teks ayat|Al-Muddaththir 74:24]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]"
+cssclasses:
+  - arabic-note
+---
+
+# سِحْر — sihr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سِحْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** sihir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سِحْر  
+**Transliterasi:** sihr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فقال إن هذا - 74-24#Teks ayat|Al-Muddaththir 74:24]]
+  - Bentuk ayat: `سِحْرٌ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 74:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `سِحْرٌ`
+  - Makna pada ayat: sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 61:6:30](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A30%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]
+  - Bentuk ayat: `أَفَسِحْرٌ`
+  - Makna pada ayat: maka apakah sihir
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم مرفوع
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine indefinite noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم مرفوع`
+  - Sumber: [QAC 52:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]
+  - Bentuk ayat: `سِحْرٌ`
+  - Makna pada ayat: (Ini adalah) sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 54:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A2%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

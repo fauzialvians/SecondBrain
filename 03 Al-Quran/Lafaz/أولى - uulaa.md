@@ -1,0 +1,74 @@
+---
+type: quran-lexeme
+lemma: "أُولَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "terdahulu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فأخذه الله نكال - 79-25#Teks ayat|An-Nazi'at 79:25]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/إن هذا لفي - 87-18#Teks ayat|Al-A'la 87:18]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وإن لنا للآخرة - 92-13#Teks ayat|Al-Layl 92:13]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وللآخرة خير لك - 93-4#Teks ayat|Ad-Duhaa 93:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُولَىٰ — uulaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُولَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** terdahulu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُولَىٰ  
+**Transliterasi:** uulaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فأخذه الله نكال - 79-25#Teks ayat|An-Nazi'at 79:25]]
+  - Bentuk ayat: `وَالْأُولَىٰ`
+  - Makna pada ayat: dan dunia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 79:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A25%3A5%29)
+- [[03 Al-Quran/Ayat/087 Al-Ala/إن هذا لفي - 87-18#Teks ayat|Al-A'la 87:18]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: ADJ – genitive feminine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
+  - Sumber: [QAC 87:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A18%3A5%29)
+- [[03 Al-Quran/Ayat/092 Al-Layl/وإن لنا للآخرة - 92-13#Teks ayat|Al-Layl 92:13]]
+  - Bentuk ayat: `وَالْأُولَىٰ`
+  - Makna pada ayat: dan dunia itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 92:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A13%3A4%29)
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/وللآخرة خير لك - 93-4#Teks ayat|Ad-Duhaa 93:4]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: permulaan/dunia
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 93:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A4%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

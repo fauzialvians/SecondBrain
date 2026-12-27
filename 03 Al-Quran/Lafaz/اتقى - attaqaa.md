@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "اتَّقَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia bertaqwa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# اتَّقَىٰ — attaqaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اتَّقَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia bertaqwa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اتَّقَىٰ  
+**Transliterasi:** attaqaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas dikurasi sebagai makna inti lema; imbuhan konjungsi, preposisi, taukid, dan pronomina objek/kepemilikan pada token tidak disertakan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]
+  - Bentuk ayat: `وَاتَّقَىٰ`
+  - Makna pada ayat: dan bertaqwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 92:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `اتَّقَىٰ`
+  - Makna pada ayat: yang bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 53:32:31](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A31%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وقي|وقي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

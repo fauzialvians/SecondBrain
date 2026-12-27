@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "مَسَاكِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang miskin"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَسَاكِين — masaakiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَسَاكِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang miskin
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَسَاكِين  
+**Transliterasi:** masaakiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: wa konjungsi dan artikel al- dibuang; host adalah nomina jamak مَسَاكِين. Kurasi semantik: Unsur 'dan' berasal dari wa, sedangkan artikel tidak dileksikalkan. Makna nomina inti adalah orang-orang miskin.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]
+  - Bentuk ayat: `وَالْمَسَاكِينِ`
+  - Makna pada ayat: dan orang-orang miskin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 59:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سكن|سكن]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

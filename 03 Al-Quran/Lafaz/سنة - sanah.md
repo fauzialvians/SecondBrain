@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "سَنَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سنو|سنو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tahun"
+occurrences:
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَنَة — sanah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَنَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سنو|سنو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tahun
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَنَة  
+**Transliterasi:** sanah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سنو|سنو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]
+  - Bentuk ayat: `سَنَةٍ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 70:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A11%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سنو|سنو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

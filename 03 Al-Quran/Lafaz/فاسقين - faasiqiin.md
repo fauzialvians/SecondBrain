@@ -1,0 +1,79 @@
+---
+type: quran-lexeme
+lemma: "فَاسِقِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فسق|فسق]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "orang-orang yang fasik"
+occurrences:
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46#Teks ayat|Adh-Dhariyat 51:46]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَاسِقِين — faasiqiin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَاسِقِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فسق|فسق]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** orang-orang yang fasik
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَاسِقِين  
+**Transliterasi:** faasiqiin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فسق|فسق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang fasik
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 59:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال موسى - 61-5#Teks ayat|As-Saf 61:5]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 61:5:23](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A5%3A23%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 63:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A6%3A18%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وقوم نوح من - 51-46#Teks ayat|Adh-Dhariyat 51:46]]
+  - Bentuk ayat: `فَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 51:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A46%3A8%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فسق|فسق]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

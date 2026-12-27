@@ -1,0 +1,134 @@
+---
+type: quran-lexeme
+lemma: "إِنْ"
+root: null
+part_of_speech: "partikel negatif (QAC POS NEG)"
+meaning: "tidak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فقال إن هذا - 74-24#Teks ayat|Al-Muddaththir 74:24]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/إن هذا إلا - 74-25#Teks ayat|Al-Muddaththir 74:25]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هو إلا - 53-4#Teks ayat|An-Najm 53:4]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِنْ — in
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِنْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel negatif (QAC POS NEG)</span>
+> **Arti ringkas:** tidak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِنْ  
+**Transliterasi:** in  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan “tidak” berdasarkan POS QAC `NEG`; gloss token Quran.com pada 81:27 (“sesungguhnya”) tidak dipakai karena terjemahan Kemenag menunjukkan konstruksi negatif “tidak lain, kecuali”.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS NEG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/إن هو إلا - 81-27#Teks ayat|At-Takwir 81:27]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 81:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 86:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 67:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-20#Teks ayat|Al-Mulk 67:20]]
+  - Bentuk ayat: `إِنِ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 67:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إن أدري - 72-25#Teks ayat|Al-Jinn 72:25]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 72:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فقال إن هذا - 74-24#Teks ayat|Al-Muddaththir 74:24]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 74:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/إن هذا إلا - 74-25#Teks ayat|Al-Muddaththir 74:25]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 74:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A2%3A9%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هو إلا - 53-4#Teks ayat|An-Najm 53:4]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:23:14](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A14%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

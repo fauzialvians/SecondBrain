@@ -1,0 +1,114 @@
+---
+type: quran-lexeme
+lemma: "كَذَّبُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka mendustakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وكذبوا بآياتنا كذابا - 78-28#Teks ayat|An-Naba 78:28]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/فكذبوه فعقروها فدمدم - 91-14#Teks ayat|Ash-Shams 91:14]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/والذين كفروا وكذبوا - 64-10#Teks ayat|At-Taghabun 64:10]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَذَّبُوا — kadhdhabuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَذَّبُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka mendustakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَذَّبُوا  
+**Transliterasi:** kadhdhabuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas adalah makna inti lema hasil kurasi gloss Quran.com per kemunculan; kontribusi imbuhan non-inti (konjungsi, huruf jar prefiks, lam taukid, pronoun objek/kepemilikan, partikel vocative) tidak disertakan. Subjek `mereka` dipertahankan karena waw jamak adalah konjugasi inti fiil; pronoun objek `هُ` pada 91:14 dicatat per kemunculan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وكذبوا بآياتنا كذابا - 78-28#Teks ayat|An-Naba 78:28]]
+  - Bentuk ayat: `وَكَذَّبُوا`
+  - Makna pada ayat: dan mereka mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 78:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/فكذبوه فعقروها فدمدم - 91-14#Teks ayat|Ash-Shams 91:14]]
+  - Bentuk ayat: `فَكَذَّبُوهُ`
+  - Makna pada ayat: dan mendustakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 91:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: (mereka) mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 62:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/والذين كفروا وكذبوا - 64-10#Teks ayat|At-Taghabun 64:10]]
+  - Bentuk ayat: `وَكَذَّبُوا`
+  - Makna pada ayat: dan mereka mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 64:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/وكذبوا واتبعوا أهواءهم - 54-3#Teks ayat|Al-Qamar 54:3]]
+  - Bentuk ayat: `وَكَذَّبُوا`
+  - Makna pada ayat: Dan mereka mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 54:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/۞ كذبت قبلهم قوم - 54-9#Teks ayat|Al-Qamar 54:9]]
+  - Bentuk ayat: `فَكَذَّبُوا`
+  - Makna pada ayat: mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 54:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: mereka telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 54:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]
+  - Bentuk ayat: `وَكَذَّبُوا`
+  - Makna pada ayat: dan mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 57:19:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كذب|كذب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

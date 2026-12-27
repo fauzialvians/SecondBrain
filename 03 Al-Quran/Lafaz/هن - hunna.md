@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "هُنَّ"
+root: null
+part_of_speech: "pronomina (QAC POS PRON)"
+meaning: "mereka (istri-istri)"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# هُنَّ — hunna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** هُنَّ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina (QAC POS PRON)</span>
+> **Arti ringkas:** mereka (istri-istri)
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** هُنَّ  
+**Transliterasi:** hunna  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PRON; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka (istri-istri)
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 58:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka (wanita beriman)
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 60:10:20](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A20%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `لَهُنَّ ۖ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:10:26](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A26%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi/untuk mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 60:12:33](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A12%3A33%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

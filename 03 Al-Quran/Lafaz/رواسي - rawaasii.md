@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "رَوَاسِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رسو|رسو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "gunung-gunung"
+occurrences:
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وجعلنا فيها رواسي - 77-27#Teks ayat|Al-Mursalat 77:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَوَاسِي — rawaasii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَوَاسِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رسو|رسو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** gunung-gunung
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَوَاسِي  
+**Transliterasi:** rawaasii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رسو|رسو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/وجعلنا فيها رواسي - 77-27#Teks ayat|Al-Mursalat 77:27]]
+  - Bentuk ayat: `رَوَاسِيَ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 77:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A27%3A3%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رسو|رسو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

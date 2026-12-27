@@ -1,0 +1,104 @@
+---
+type: quran-lexeme
+lemma: "أَوَّلِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang dahulu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/إذا تتلى عليه - 83-13#Teks ayat|Al-Mutaffifin 83:13]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إذا تتلى عليه - 68-15#Teks ayat|Al-Qalam 68:15]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم الفصل - 77-38#Teks ayat|Al-Mursalat 77:38]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-13#Teks ayat|Al-Waqi'ah 56:13]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-39#Teks ayat|Al-Waqi'ah 56:39]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَوَّلِين — awwaliin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَوَّلِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang dahulu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَوَّلِين  
+**Transliterasi:** awwaliin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/إذا تتلى عليه - 83-13#Teks ayat|Al-Mutaffifin 83:13]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 83:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إذا تتلى عليه - 68-15#Teks ayat|Al-Qalam 68:15]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 68:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang yang dahulu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 77:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم الفصل - 77-38#Teks ayat|Al-Mursalat 77:38]]
+  - Bentuk ayat: `وَالْأَوَّلِينَ`
+  - Makna pada ayat: dan orang-orang terdahulu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 77:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-13#Teks ayat|Al-Waqi'ah 56:13]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang pertama/dahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-39#Teks ayat|Al-Waqi'ah 56:39]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang pertama/terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 56:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A49%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

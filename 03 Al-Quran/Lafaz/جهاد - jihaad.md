@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "جِهَاد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جهد|جهد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "berjihad/berjuang/bekerja keras"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# جِهَاد — jihaad
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جِهَاد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جهد|جهد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** berjihad/berjuang/bekerja keras
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جِهَاد  
+**Transliterasi:** jihaad  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جهد|جهد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `جِهَادًا`
+  - Makna pada ayat: berjihad/berjuang/bekerja keras
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 60:1:28](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A28%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جهد|جهد]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

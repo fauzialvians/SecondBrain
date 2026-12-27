@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "نُشِرَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نشر|نشر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "disebarkan/dibuka"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/وإذا الصحف نشرت - 81-10#Teks ayat|At-Takwir 81:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# نُشِرَتْ — nushirat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نُشِرَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نشر|نشر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** disebarkan/dibuka
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نُشِرَتْ  
+**Transliterasi:** nushirat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نشر|نشر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/وإذا الصحف نشرت - 81-10#Teks ayat|At-Takwir 81:10]]
+  - Bentuk ayat: `نُشِرَتْ`
+  - Makna pada ayat: disebarkan/dibuka
+  - Fungsi gramatikal: V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 81:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A10%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نشر|نشر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

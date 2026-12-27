@@ -1,0 +1,200 @@
+---
+type: quran-lexeme
+lemma: "وَيْل"
+root: null
+part_of_speech: "isim seruan/ancaman (QAC POS N)"
+meaning: "celaka"
+occurrences:
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل للمطففين - 83-1#Teks ayat|Al-Mutaffifin 83:1]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل يومئذ للمكذبين - 83-10#Teks ayat|Al-Mutaffifin 83:10]]"
+  - "[[03 Al-Quran/Ayat/104 Al-Humazah/ويل لكل همزة - 104-1#Teks ayat|Al-Humazah 104:1]]"
+  - "[[03 Al-Quran/Ayat/107 Al-Maun/فويل للمصلين - 107-4#Teks ayat|Al-Ma'un 107:4]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/قالوا يا ويلنا إنا - 68-31#Teks ayat|Al-Qalam 68:31]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-15#Teks ayat|Al-Mursalat 77:15]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-19#Teks ayat|Al-Mursalat 77:19]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-24#Teks ayat|Al-Mursalat 77:24]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-28#Teks ayat|Al-Mursalat 77:28]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-34#Teks ayat|Al-Mursalat 77:34]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-37#Teks ayat|Al-Mursalat 77:37]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-40#Teks ayat|Al-Mursalat 77:40]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-45#Teks ayat|Al-Mursalat 77:45]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-47#Teks ayat|Al-Mursalat 77:47]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60#Teks ayat|Adh-Dhariyat 51:60]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# وَيْل — wayl
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وَيْل
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-isim">isim seruan/ancaman (QAC POS N)</span>
+> **Arti ringkas:** celaka
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وَيْل  
+**Transliterasi:** wayl  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar tetap belum diverifikasi: QAC tidak memberi ROOT, dan referensi akar lokal yang tersedia tidak memuat bukti penghubung yang sah; tidak ada akar yang ditetapkan tanpa evidence.
+- Waw pada awal وَيْل adalah bagian integral kata, bukan partikel penghubung; hanya kemunculan 107:4 yang memiliki prefiks فَ.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+- Rujukan klasik tambahan: al-Mufradat menjelaskan وَيْل sebagai قُبْح/ungkapan ancaman atau penyesalan, dan al-Shihah menyebutnya كلمة عذاب. Evidence ini mendukung makna “celaka/ancaman azab”, tetapi status akar vault tetap terbuka karena QAC dan root packet lokal tidak memberi ROOT.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل للمطففين - 83-1#Teks ayat|Al-Mutaffifin 83:1]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: celakalah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 83:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل يومئذ للمكذبين - 83-10#Teks ayat|Al-Mutaffifin 83:10]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: celakalah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 83:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/104 Al-Humazah/ويل لكل همزة - 104-1#Teks ayat|Al-Humazah 104:1]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: celakalah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 104:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/107 Al-Maun/فويل للمصلين - 107-4#Teks ayat|Al-Ma'un 107:4]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka celakalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 107:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/قالوا يا ويلنا إنا - 68-31#Teks ayat|Al-Qalam 68:31]]
+  - Bentuk ayat: `يَا وَيْلَنَا`
+  - Makna pada ayat: betapa celakanya kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-15#Teks ayat|Al-Mursalat 77:15]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-19#Teks ayat|Al-Mursalat 77:19]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-24#Teks ayat|Al-Mursalat 77:24]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-28#Teks ayat|Al-Mursalat 77:28]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-34#Teks ayat|Al-Mursalat 77:34]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-37#Teks ayat|Al-Mursalat 77:37]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-40#Teks ayat|Al-Mursalat 77:40]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-45#Teks ayat|Al-Mursalat 77:45]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-47#Teks ayat|Al-Mursalat 77:47]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]
+  - Bentuk ayat: `وَيْلٌ`
+  - Makna pada ayat: kecelakaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 77:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60#Teks ayat|Adh-Dhariyat 51:60]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka kecelakaanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 51:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]
+  - Bentuk ayat: `فَوَيْلٌ`
+  - Makna pada ayat: maka kecelakaanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 52:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A11%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

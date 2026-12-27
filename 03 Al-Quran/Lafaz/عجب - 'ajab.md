@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "عَجَب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عجب|عجب]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "menakjubkan/mengagungkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَجَب — 'ajab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَجَب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عجب|عجب]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** menakjubkan/mengagungkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَجَب  
+**Transliterasi:** 'ajab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عجب|عجب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]
+  - Bentuk ayat: `عَجَبًا`
+  - Makna pada ayat: menakjubkan/mengagungkan
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 72:1:13](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A1%3A13%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عجب|عجب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

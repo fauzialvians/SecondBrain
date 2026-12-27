@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "ضَرّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ضرر|ضرر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "mudarat/bahaya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
+cssclasses:
+  - arabic-note
+---
+
+# ضَرّ — darr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ضَرّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضرر|ضرر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** mudarat/bahaya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ضَرّ  
+**Transliterasi:** darr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضرر|ضرر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]
+  - Bentuk ayat: `ضَرًّا`
+  - Makna pada ayat: mudarat/bahaya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 72:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A21%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ضرر|ضرر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

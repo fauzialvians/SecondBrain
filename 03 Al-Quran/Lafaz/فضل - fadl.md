@@ -1,0 +1,125 @@
+---
+type: quran-lexeme
+lemma: "فَضْل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "karunia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/فإذا قضيت الصلاة - 62-10#Teks ayat|Al-Jumu'ah 62:10]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَضْل — fadl
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَضْل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** karunia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَضْل  
+**Transliterasi:** fadl  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `فَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 73:20:42](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A42%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]
+  - Bentuk ayat: `فَضْلًا`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 59:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 62:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]
+  - Bentuk ayat: `الْفَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 62:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/فإذا قضيت الصلاة - 62-10#Teks ayat|Al-Jumu'ah 62:10]]
+  - Bentuk ayat: `فَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 62:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `الْفَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:21:24](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A24%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `فَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `الْفَضْلَ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A13%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `الْفَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:29:21](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A21%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فضل|فضل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

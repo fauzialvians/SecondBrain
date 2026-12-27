@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "لَغْو"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "sia-sia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَغْو — laghw
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَغْو
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** sia-sia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَغْو  
+**Transliterasi:** laghw  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]
+  - Bentuk ayat: `لَغْوًا`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]
+  - Bentuk ayat: `لَغْوٌ`
+  - Makna pada ayat: sesuatu yang sia-sia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 52:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا يسمعون فيها - 56-25#Teks ayat|Al-Waqi'ah 56:25]]
+  - Bentuk ayat: `لَغْوًا`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 56:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A25%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

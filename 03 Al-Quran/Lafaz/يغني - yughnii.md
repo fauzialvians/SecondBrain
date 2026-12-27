@@ -1,0 +1,91 @@
+---
+type: quran-lexeme
+lemma: "يُغْنِي"
+root: "[[03 Al-Quran/Akar Kata/Referensi/غني|غني]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mencukupi/menghilangkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما يغني عنه - 92-11#Teks ayat|Al-Layl 92:11]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# يُغْنِي — yughnii
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يُغْنِي
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/غني|غني]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mencukupi/menghilangkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يُغْنِي  
+**Transliterasi:** yughnii  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/غني|غني]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]
+  - Bentuk ayat: `يُغْنِيهِ`
+  - Makna pada ayat: menyibukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 80:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/لا يسمن ولا - 88-7#Teks ayat|Al-Ghashiyah 88:7]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: mencukupi/menghilangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 88:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما يغني عنه - 92-11#Teks ayat|Al-Layl 92:11]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: mencukupi/berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 92:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/لا ظليل ولا - 77-31#Teks ayat|Al-Mursalat 77:31]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna/menolak
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 77:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/يوم لا يغني - 52-46#Teks ayat|At-Tur 52:46]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 52:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وما لهم به - 53-28#Teks ayat|An-Najm 53:28]]
+  - Bentuk ayat: `يُغْنِي`
+  - Makna pada ayat: berguna
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 53:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A28%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/غني|غني]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,139 @@
+---
+type: quran-lexeme
+lemma: "جَعَلَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]"
+part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
+meaning: "dia menjadikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/فجعلهم كعصف مأكول - 105-5#Teks ayat|Al-Fil 105:5]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/فجعله غثاء أحوى - 87-5#Teks ayat|Al-A'la 87:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاجتباه ربه فجعله - 68-50#Teks ayat|Al-Qalam 68:50]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/وجعل القمر فيهن - 71-16#Teks ayat|Nuh 71:16]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/والله جعل لكم - 71-19#Teks ayat|Nuh 71:19]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَعَلَ — jaala
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَعَلَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia menjadikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَعَلَ  
+**Transliterasi:** jaala  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `جَعَلَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/فجعلهم كعصف مأكول - 105-5#Teks ayat|Al-Fil 105:5]]
+  - Bentuk ayat: `فَجَعَلَهُمْ`
+  - Makna pada ayat: lalu Dia menjadikan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ;  V – 3rd person masculine singular perfect verb ;  PRON – 3rd person masculine plural object pronoun ;  الفاء عاطفة ;  فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (fa penghubung), `هُمْ` (pronoun objek orang ketiga jamak maskulin)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ;  V – 3rd person masculine singular perfect verb ;  PRON – 3rd person masculine plural object pronoun ;  الفاء عاطفة ;  فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 105:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/فجعله غثاء أحوى - 87-5#Teks ayat|Al-A'la 87:5]]
+  - Bentuk ayat: `فَجَعَلَهُ`
+  - Makna pada ayat: lalu Dia jadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 87:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 67:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 67:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فاجتباه ربه فجعله - 68-50#Teks ayat|Al-Qalam 68:50]]
+  - Bentuk ayat: `فَجَعَلَهُ`
+  - Makna pada ayat: maka Dia menjadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 68:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وجعل القمر فيهن - 71-16#Teks ayat|Nuh 71:16]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia telah menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 71:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/وجعل القمر فيهن - 71-16#Teks ayat|Nuh 71:16]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia telah menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 71:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/والله جعل لكم - 71-19#Teks ayat|Nuh 71:19]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 71:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/فجعل منه الزوجين - 75-39#Teks ayat|Al-Qiyamah 75:39]]
+  - Bentuk ayat: `فَجَعَلَ`
+  - Makna pada ayat: maka/lalu Dia jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 75:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 65:3:17](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A17%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]
+  - Bentuk ayat: `جَعَلَكُم`
+  - Makna pada ayat: Dia jadikan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 57:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A7%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

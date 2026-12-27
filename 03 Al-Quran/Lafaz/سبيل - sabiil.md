@@ -1,0 +1,174 @@
+---
+type: quran-lexeme
+lemma: "سَبِيل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سبل|سبل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "jalan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/ثم السبيل يسره - 80-20#Teks ayat|'Abasa 80:20]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إن ربك هو - 68-7#Teks ayat|Al-Qalam 68:7]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ذلك مبلغهم من - 53-30#Teks ayat|An-Najm 53:30]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَبِيل — sabiil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَبِيل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبل|سبل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** jalan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَبِيل  
+**Transliterasi:** sabiil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبل|سبل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/ثم السبيل يسره - 80-20#Teks ayat|'Abasa 80:20]]
+  - Bentuk ayat: `السَّبِيلَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 80:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إن ربك هو - 68-7#Teks ayat|Al-Qalam 68:7]]
+  - Bentuk ayat: `سَبِيلِهِ`
+  - Makna pada ayat: jalan-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]
+  - Bentuk ayat: `سَبِيلًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 73:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 73:20:47](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A47%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]
+  - Bentuk ayat: `السَّبِيلَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 76:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]
+  - Bentuk ayat: `سَبِيلًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 76:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 58:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]
+  - Bentuk ayat: `السَّبِيلِ`
+  - Makna pada ayat: dalam perjalanan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 59:7:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A16%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `سَبِيلِي`
+  - Makna pada ayat: jalan-Ku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 60:1:30](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A30%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `السَّبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 60:1:48](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A48%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]
+  - Bentuk ayat: `سَبِيلِهِ`
+  - Makna pada ayat: jalan-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 61:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/اتخذوا أيمانهم جنة - 63-2#Teks ayat|Al-Munafiqun 63:2]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 63:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ذلك مبلغهم من - 53-30#Teks ayat|An-Najm 53:30]]
+  - Bentuk ayat: `سَبِيلِهِ`
+  - Makna pada ayat: jalan-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]
+  - Bentuk ayat: `سَبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سبل|سبل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

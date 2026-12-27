@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "أَعْدَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "musuh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعْدَاء — a'daa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعْدَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** musuh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعْدَاء  
+**Transliterasi:** a'daa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]
+  - Bentuk ayat: `أَعْدَاءً`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 60:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A2%3A5%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

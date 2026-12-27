@@ -1,0 +1,106 @@
+---
+type: quran-lexeme
+lemma: "صُدُور"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صدر|صدر]]"
+part_of_speech: "isim jamak"
+meaning: "dada-dada"
+occurrences:
+  - "[[03 Al-Quran/Ayat/114 An-Nas/الذي يوسوس في - 114-5#Teks ayat|An-Nas 114:5]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وحصل ما في - 100-10#Teks ayat|Al-'Adiyat 100:10]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# صُدُور — suduur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صُدُور
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدر|صدر]]
+> **Kedudukan:** <span class="pos-isim">isim jamak</span>
+> **Arti ringkas:** dada-dada
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صُدُور  
+**Transliterasi:** suduur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صدر|صدر]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `صُدُور` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Bentuk tunggal/citation QAC adalah صَدْر; catatan ini memakai bentuk jamak yang muncul pada ayat.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/صدر|صدر]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/114 An-Nas/الذي يوسوس في - 114-5#Teks ayat|An-Nas 114:5]]
+  - Bentuk ayat: `صُدُورِ`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – genitive masculine plural noun ;  اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ;  اسم مجرور`
+  - Sumber: [QAC 114:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/وحصل ما في - 100-10#Teks ayat|Al-'Adiyat 100:10]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 100:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وأسروا قولكم أو - 67-13#Teks ayat|Al-Mulk 67:13]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 67:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `صُدُورِهِمْ`
+  - Makna pada ayat: dada mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]
+  - Bentuk ayat: `صُدُورِهِم`
+  - Makna pada ayat: dada mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 64:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A4%3A14%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 57:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صدر|صدر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

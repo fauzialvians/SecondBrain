@@ -1,0 +1,161 @@
+---
+type: quran-lexeme
+lemma: "ذُو"
+root: null
+part_of_speech: "nomina relasional kepemilikan (QAC POS N)"
+meaning: "pemilik/yang memiliki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/ذو العرش المجيد - 85-15#Teks ayat|Al-Buruj 85:15]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/هل في ذلك - 89-5#Teks ayat|Al-Fajr 89:5]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وفرعون ذي الأوتاد - 89-10#Teks ayat|Al-Fajr 89:10]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أو إطعام في - 90-14#Teks ayat|Al-Balad 90:14]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/ذو مرة فاستوى - 53-6#Teks ayat|An-Najm 53:6]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# ذُو — dhuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ذُو
+> **Akar:** tidak berlaku (nomina relasional)
+> **Kedudukan:** <span class="pos-isim">nomina relasional kepemilikan (QAC POS N)</span>
+> **Arti ringkas:** pemilik/yang memiliki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ذُو  
+**Transliterasi:** dhuu  
+**Akar:** tidak berlaku (nomina relasional)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk nomina relasional kepemilikan; QAC tidak memberi ROOT, dan variasi case/gender dicatat per kemunculan.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena ذي bentuk genitif dari nomina relasional ذو; QAC lemma ذو; case ending bukan identitas canonical.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 81:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 81:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/ذو العرش المجيد - 85-15#Teks ayat|Al-Buruj 85:15]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: Pemilik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 85:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/هل في ذلك - 89-5#Teks ayat|Al-Fajr 89:5]]
+  - Bentuk ayat: `لِّذِي`
+  - Makna pada ayat: bagi yang memiliki
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 89:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وفرعون ذي الأوتاد - 89-10#Teks ayat|Al-Fajr 89:10]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 89:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أو إطعام في - 90-14#Teks ayat|Al-Balad 90:14]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: yang memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 90:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: memiliki/mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 62:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]
+  - Bentuk ayat: `ذَوَيْ`
+  - Makna pada ayat: dua orang mempunyai
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 65:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 65:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 51:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A58%3A5%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/ذو مرة فاستوى - 53-6#Teks ayat|An-Najm 53:6]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 53:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 55:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 55:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 57:21:23](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A23%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 57:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A20%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

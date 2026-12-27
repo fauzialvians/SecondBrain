@@ -1,0 +1,220 @@
+---
+type: quran-lexeme
+lemma: "أَمَّا"
+root: null
+part_of_speech: "partikel pemerinci (QAC POS EXL)"
+meaning: "adapun"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فأما من طغى - 79-37#Teks ayat|An-Nazi'at 79:37]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/أما من استغنى - 80-5#Teks ayat|'Abasa 80:5]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/وأما من جاءك - 80-8#Teks ayat|'Abasa 80:8]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وأما من بخل - 92-8#Teks ayat|Al-Layl 92:8]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/فأما اليتيم فلا - 93-9#Teks ayat|Ad-Duhaa 93:9]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما السائل فلا - 93-10#Teks ayat|Ad-Duhaa 93:10]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما بنعمة ربك - 93-11#Teks ayat|Ad-Duhaa 93:11]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فأما ثمود فأهلكوا - 69-5#Teks ayat|Al-Haqqah 69:5]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما عاد فأهلكوا - 69-6#Teks ayat|Al-Haqqah 69:6]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأما القاسطون فكانوا - 72-15#Teks ayat|Al-Jinn 72:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمَّا — ammaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمَّا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">partikel pemerinci (QAC POS EXL)</span>
+> **Arti ringkas:** adapun
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمَّا  
+**Transliterasi:** ammaa  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk partikel pemerinci ini; QAC menandai POS EXL dan tidak memberi ROOT.
+- Keputusan canonical: QAC POS EXL; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Prefiks فَ (REM/istinafiyah) dan وَ (CONJ) dibuang sebagai clitic penghubung; host أَمَّا adalah harf tafsil (partikel penjelas/penyebut rincian) sehingga maknanya 'adapun' tanpa 'maka/dan'.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فأما من طغى - 79-37#Teks ayat|An-Nazi'at 79:37]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 79:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 79:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/أما من استغنى - 80-5#Teks ayat|'Abasa 80:5]]
+  - Bentuk ayat: `أَمَّا`
+  - Makna pada ayat: adapun
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 80:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/وأما من جاءك - 80-8#Teks ayat|'Abasa 80:8]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 80:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 84:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الواو استئنافية ; حرف تفصيل
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الواو استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 84:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 89:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun/tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 89:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 92:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وأما من بخل - 92-8#Teks ayat|Al-Layl 92:8]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 92:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/فأما اليتيم فلا - 93-9#Teks ayat|Ad-Duhaa 93:9]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 93:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما السائل فلا - 93-10#Teks ayat|Ad-Duhaa 93:10]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 93:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/وأما بنعمة ربك - 93-11#Teks ayat|Ad-Duhaa 93:11]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 93:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 101:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 101:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فأما ثمود فأهلكوا - 69-5#Teks ayat|Al-Haqqah 69:5]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 69:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما عاد فأهلكوا - 69-6#Teks ayat|Al-Haqqah 69:6]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 69:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 69:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 69:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأما القاسطون فكانوا - 72-15#Teks ayat|Al-Jinn 72:15]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الواو استئنافية ; حرف تفصيل
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الواو استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 72:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A15%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

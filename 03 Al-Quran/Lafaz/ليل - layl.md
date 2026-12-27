@@ -1,0 +1,210 @@
+---
+type: quran-lexeme
+lemma: "لَيْل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ليل|ليل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "malam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا الليل لباسا - 78-10#Teks ayat|An-Naba 78:10]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وأغطش ليلها وأخرج - 79-29#Teks ayat|An-Nazi'at 79:29]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/والليل إذا عسعس - 81-17#Teks ayat|At-Takwir 81:17]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/والليل وما وسق - 84-17#Teks ayat|Al-Inshiqaq 84:17]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/والليل إذا يسر - 89-4#Teks ayat|Al-Fajr 89:4]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/والليل إذا يغشاها - 91-4#Teks ayat|Ash-Shams 91:4]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/والليل إذا يغشى - 92-1#Teks ayat|Al-Layl 92:1]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/والليل إذا سجى - 93-2#Teks ayat|Ad-Duhaa 93:2]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال رب إني - 71-5#Teks ayat|Nuh 71:5]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/قم الليل إلا - 73-2#Teks ayat|Al-Muzzammil 73:2]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/والليل إذ أدبر - 74-33#Teks ayat|Al-Muddaththir 74:33]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/ومن الليل فسبحه - 52-49#Teks ayat|At-Tur 52:49]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَيْل — layl
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَيْل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ليل|ليل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** malam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَيْل  
+**Transliterasi:** layl  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ليل|ليل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وجعلنا الليل لباسا - 78-10#Teks ayat|An-Naba 78:10]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 78:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وأغطش ليلها وأخرج - 79-29#Teks ayat|An-Nazi'at 79:29]]
+  - Bentuk ayat: `لَيْلَهَا`
+  - Makna pada ayat: malamnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 79:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/والليل إذا عسعس - 81-17#Teks ayat|At-Takwir 81:17]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 81:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/والليل وما وسق - 84-17#Teks ayat|Al-Inshiqaq 84:17]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 84:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/والليل إذا يسر - 89-4#Teks ayat|Al-Fajr 89:4]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 89:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/والليل إذا يغشاها - 91-4#Teks ayat|Ash-Shams 91:4]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 91:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/والليل إذا يغشى - 92-1#Teks ayat|Al-Layl 92:1]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: demi malam
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 92:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/والليل إذا سجى - 93-2#Teks ayat|Ad-Duhaa 93:2]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 93:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال رب إني - 71-5#Teks ayat|Nuh 71:5]]
+  - Bentuk ayat: `لَيْلًا`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 71:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/قم الليل إلا - 73-2#Teks ayat|Al-Muzzammil 73:2]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 73:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 73:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 73:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 73:20:18](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A18%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/والليل إذ أدبر - 74-33#Teks ayat|Al-Muddaththir 74:33]]
+  - Bentuk ayat: `وَاللَّيْلِ`
+  - Makna pada ayat: dan malam
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 74:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: sebagian malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 76:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/ومن الليل فاسجد - 76-26#Teks ayat|Al-Insan 76:26]]
+  - Bentuk ayat: `لَيْلًا`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 76:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/ومن الليل فسبحه - 52-49#Teks ayat|At-Tur 52:49]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 52:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 57:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]
+  - Bentuk ayat: `اللَّيْلِ ۚ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 57:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A6%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ليل|ليل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,105 @@
+---
+type: quran-lexeme
+lemma: "حَيَاة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kehidupan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وآثر الحياة الدنيا - 79-38#Teks ayat|An-Nazi'at 79:38]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/يقول يا ليتني قدمت - 89-24#Teks ayat|Al-Fajr 89:24]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# حَيَاة — hayaah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حَيَاة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kehidupan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حَيَاة  
+**Transliterasi:** hayaah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+- Integrasi canonical: kemunculan dari catatan keliru/terpisah dipindahkan ke host ini karena قase ending/pragma bukan identitas canonical; QAC lemma dan root sama, host حياة sudah ada.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وآثر الحياة الدنيا - 79-38#Teks ayat|An-Nazi'at 79:38]]
+  - Bentuk ayat: `الْحَيَاةَ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 79:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/بل تؤثرون الحياة - 87-16#Teks ayat|Al-A'la 87:16]]
+  - Bentuk ayat: `الْحَيَاةَ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 87:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/يقول يا ليتني قدمت - 89-24#Teks ayat|Al-Fajr 89:24]]
+  - Bentuk ayat: `لِحَيَاتِي`
+  - Makna pada ayat: untuk hidupku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 89:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/الذي خلق الموت - 67-2#Teks ayat|Al-Mulk 67:2]]
+  - Bentuk ayat: `وَالْحَيَاةَ`
+  - Makna pada ayat: dan kehidupan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 67:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]
+  - Bentuk ayat: `الْحَيَاةَ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 53:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `الْحَيَاةُ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `الْحَيَاةُ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:20:35](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A35%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حيي|حيي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

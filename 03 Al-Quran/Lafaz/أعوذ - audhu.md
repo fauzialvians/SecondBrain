@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "أَعُوذُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عوذ]]"
+part_of_speech: "fiil mudhari orang pertama tunggal"
+meaning: "aku berlindung"
+occurrences:
+  - "[[03 Al-Quran/Ayat/113 Al-Falaq/قل أعوذ برب - 113-1#Teks ayat|Al-Falaq 113:1]]"
+  - "[[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعُوذُ — audhu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعُوذُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عوذ|عوذ]]
+> **Kedudukan:** <span class="pos-fiil">fiil mudhari orang pertama tunggal</span>
+> **Arti ringkas:** aku berlindung
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعُوذُ  
+**Transliterasi:** audhu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عوذ|عوذ]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `أَعُوذُ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Lema kutipan QAC adalah عُذْ; bentuk kamus Form I yang lazim adalah عَاذَ.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/عوذ|عوذ]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/113 Al-Falaq/قل أعوذ برب - 113-1#Teks ayat|Al-Falaq 113:1]]
+  - Bentuk ayat: `أَعُوذُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 113:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/114 An-Nas/قل أعوذ برب - 114-1#Teks ayat|An-Nas 114:1]]
+  - Bentuk ayat: `أَعُوذُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 114:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A1%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عوذ|عوذ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

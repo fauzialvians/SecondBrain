@@ -1,0 +1,104 @@
+---
+type: quran-lexeme
+lemma: "سَوْفَ"
+root: null
+part_of_speech: "harf istiqbal"
+meaning: "kelak/akan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/كلا سوف تعلمون - 102-3#Teks ayat|At-Takathur 102:3]]"
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يحاسب حسابا - 84-8#Teks ayat|Al-Inshiqaq 84:8]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يدعو ثبورا - 84-11#Teks ayat|Al-Inshiqaq 84:11]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/ولسوف يرضى - 92-21#Teks ayat|Al-Layl 92:21]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ولسوف يعطيك ربك - 93-5#Teks ayat|Ad-Duhaa 93:5]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأن سعيه سوف - 53-40#Teks ayat|An-Najm 53:40]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَوْفَ — sawfa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَوْفَ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf istiqbal</span>
+> **Arti ringkas:** kelak/akan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَوْفَ  
+**Transliterasi:** sawfa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `سَوْفَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lafaz ini.
+- Catatan bentuk/makna: Harf penanda masa depan; fatha akhir bagian bentuk mabni, bukan case ending isim.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/كلا سوف تعلمون - 102-3#Teks ayat|At-Takathur 102:3]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak
+  - Fungsi gramatikal: harf penanda masa depan
+  - Morfologi QAC: `FUT – future particle; حرف استقبال`
+  - Sumber: [QAC 102:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم كلا سوف - 102-4#Teks ayat|At-Takathur 102:4]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak
+  - Fungsi gramatikal: harf penanda masa depan
+  - Morfologi QAC: `FUT – future particle; حرف استقبال`
+  - Sumber: [QAC 102:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يحاسب حسابا - 84-8#Teks ayat|Al-Inshiqaq 84:8]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka nanti
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 84:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فسوف يدعو ثبورا - 84-11#Teks ayat|Al-Inshiqaq 84:11]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka nanti
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 84:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/ولسوف يرضى - 92-21#Teks ayat|Al-Layl 92:21]]
+  - Bentuk ayat: `وَلَسَوْفَ`
+  - Makna pada ayat: dan kelak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; FUT – future particle ; الواو عاطفة ; اللام لام التوكيد ; حرف استقبال
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; FUT – future particle ; الواو عاطفة ; اللام لام التوكيد ; حرف استقبال`
+  - Sumber: [QAC 92:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/ولسوف يعطيك ربك - 93-5#Teks ayat|Ad-Duhaa 93:5]]
+  - Bentuk ayat: `وَلَسَوْفَ`
+  - Makna pada ayat: dan sungguh kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; FUT – future particle ; الواو استئنافية ; اللام لام التوكيد ; حرف استقبال
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; FUT – future particle ; الواو استئنافية ; اللام لام التوكيد ; حرف استقبال`
+  - Sumber: [QAC 93:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأن سعيه سوف - 53-40#Teks ayat|An-Najm 53:40]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak
+  - Fungsi gramatikal: FUT – future particle ; حرف استقبال
+  - Morfologi QAC: `FUT – future particle ; حرف استقبال`
+  - Sumber: [QAC 53:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A40%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

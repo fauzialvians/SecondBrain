@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "أَنَّىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أني|أني]]"
+part_of_speech: "partikel tanya (QAC POS INTG)"
+meaning: "bagaimana"
+occurrences:
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنَّىٰ — annaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنَّىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أني|أني]]
+> **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
+> **Arti ringkas:** bagaimana
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنَّىٰ  
+**Transliterasi:** annaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أني|أني]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas menunjuk makna bentuk canonical, bukan gabungan imbuhan; gloss Quran.com dan segmentasi QAC menjadi bukti pemisahan.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS INTG; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]
+  - Bentuk ayat: `وَأَنَّىٰ`
+  - Makna pada ayat: dan bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 89:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 63:4:21](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A21%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أني|أني]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

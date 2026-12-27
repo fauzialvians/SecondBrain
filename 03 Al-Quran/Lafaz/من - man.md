@@ -1,0 +1,396 @@
+---
+type: quran-lexeme
+lemma: "مَن"
+root: null
+part_of_speech: "partikel syarat (QAC POS COND)"
+meaning: "siapa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/ذلك اليوم الحق - 78-39#Teks ayat|An-Naba 78:39]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فأما من طغى - 79-37#Teks ayat|An-Nazi'at 79:37]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/أما من استغنى - 80-5#Teks ayat|'Abasa 80:5]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/وأما من جاءك - 80-8#Teks ayat|'Abasa 80:8]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/فمن شاء ذكره - 80-12#Teks ayat|'Abasa 80:12]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وأما من بخل - 92-8#Teks ayat|Al-Layl 92:8]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]"
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمن ابتغى وراء - 70-31#Teks ayat|Al-Ma'arij 70:31]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا منا المسلمون - 72-14#Teks ayat|Al-Jinn 72:14]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فمن شاء ذكره - 74-55#Teks ayat|Al-Muddaththir 74:55]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَن — man
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَن
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel syarat (QAC POS COND)</span>
+> **Arti ringkas:** siapa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَن  
+**Transliterasi:** man  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS COND; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/ذلك اليوم الحق - 78-39#Teks ayat|An-Naba 78:39]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 78:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فأما من طغى - 79-37#Teks ayat|An-Nazi'at 79:37]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 79:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 79:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/أما من استغنى - 80-5#Teks ayat|'Abasa 80:5]]
+  - Bentuk ayat: `مَنِ`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 80:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/وأما من جاءك - 80-8#Teks ayat|'Abasa 80:8]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 80:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/فمن شاء ذكره - 80-12#Teks ayat|'Abasa 80:12]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 80:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فأما من أوتي - 84-7#Teks ayat|Al-Inshiqaq 84:7]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 84:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/وأما من أوتي - 84-10#Teks ayat|Al-Inshiqaq 84:10]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 84:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 92:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وأما من بخل - 92-8#Teks ayat|Al-Layl 92:8]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 92:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 99:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/ومن يعمل مثقال - 99-8#Teks ayat|Az-Zalzalah 99:8]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 99:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 101:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 101:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 69:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang yang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 69:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فمن ابتغى وراء - 70-31#Teks ayat|Al-Ma'arij 70:31]]
+  - Bentuk ayat: `فَمَنِ`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 70:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 72:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 72:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنا منا المسلمون - 72-14#Teks ayat|Al-Jinn 72:14]]
+  - Bentuk ayat: `فَمَنْ`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 72:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 72:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/إلا بلاغا من - 72-23#Teks ayat|Al-Jinn 72:23]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 72:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/إن هذه تذكرة - 73-19#Teks ayat|Al-Muzzammil 73:19]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 73:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فمن شاء ذكره - 74-55#Teks ayat|Al-Muddaththir 74:55]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 74:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن هذه تذكرة - 76-29#Teks ayat|Al-Insan 76:29]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 76:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 59:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 59:9:25](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A25%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 60:1:42](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A42%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 60:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 60:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 63:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 64:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 64:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 64:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:1:27](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A27%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:2:25](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A25%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:4:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A21%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 65:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 65:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A11%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

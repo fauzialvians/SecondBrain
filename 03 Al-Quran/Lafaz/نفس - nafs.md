@@ -1,0 +1,199 @@
+---
+type: quran-lexeme
+lemma: "نَفْس"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "jiwa/diri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]"
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/علمت نفس ما - 81-14#Teks ayat|At-Takwir 81:14]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/علمت نفس ما - 82-5#Teks ayat|Al-Infitar 82:5]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]"
+  - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/يا أيتها النفس المطمئنة - 89-27#Teks ayat|Al-Fajr 89:27]]"
+  - "[[03 Al-Quran/Ayat/091 Ash-Shams/ونفس وما سواها - 91-7#Teks ayat|Ash-Shams 91:7]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كل نفس بما - 74-38#Teks ayat|Al-Muddaththir 74:38]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولا أقسم بالنفس - 75-2#Teks ayat|Al-Qiyamah 75:2]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بل الإنسان على - 75-14#Teks ayat|Al-Qiyamah 75:14]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/يا أيها الذين آمنوا - 59-18#Teks ayat|Al-Hashr 59:18]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ولن يؤخر الله - 63-11#Teks ayat|Al-Munafiqun 63:11]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَفْس — nafs
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَفْس
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** jiwa/diri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَفْس  
+**Transliterasi:** nafs  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]
+  - Bentuk ayat: `النَّفْسَ`
+  - Makna pada ayat: jiwa/diri
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 79:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/علمت نفس ما - 81-14#Teks ayat|At-Takwir 81:14]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: diri/jiwa
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 81:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/علمت نفس ما - 82-5#Teks ayat|Al-Infitar 82:5]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: jiwa
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 82:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 82:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]
+  - Bentuk ayat: `لِّنَفْسٍ`
+  - Makna pada ayat: bagi diri/seseorang
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 82:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: jiwa/diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 86:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2886%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/يا أيتها النفس المطمئنة - 89-27#Teks ayat|Al-Fajr 89:27]]
+  - Bentuk ayat: `النَّفْسُ`
+  - Makna pada ayat: jiwa/diri
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 89:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/091 Ash-Shams/ونفس وما سواها - 91-7#Teks ayat|Ash-Shams 91:7]]
+  - Bentuk ayat: `وَنَفْسٍ`
+  - Makna pada ayat: dan manusia/jiwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 91:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2891%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كل نفس بما - 74-38#Teks ayat|Al-Muddaththir 74:38]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: jiwa/diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 74:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ولا أقسم بالنفس - 75-2#Teks ayat|Al-Qiyamah 75:2]]
+  - Bentuk ayat: `بِالنَّفْسِ`
+  - Makna pada ayat: dengan jiwa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 75:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/بل الإنسان على - 75-14#Teks ayat|Al-Qiyamah 75:14]]
+  - Bentuk ayat: `نَفْسِهِ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 75:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `نَفْسِهِ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:9:28](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A28%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/يا أيها الذين آمنوا - 59-18#Teks ayat|Al-Hashr 59:18]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: jiwa/diri/seseorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 59:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/ولن يؤخر الله - 63-11#Teks ayat|Al-Munafiqun 63:11]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 63:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]
+  - Bentuk ayat: `نَفْسِهِ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 64:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]
+  - Bentuk ayat: `نَفْسَهُ ۚ`
+  - Makna pada ayat: dirinya sendiri
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 65:1:33](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A33%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 65:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نفس|نفس]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

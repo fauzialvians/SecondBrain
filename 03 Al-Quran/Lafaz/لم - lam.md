@@ -1,0 +1,519 @@
+---
+type: quran-lexeme
+lemma: "لَمْ"
+root: null
+part_of_speech: "harf nafi"
+meaning: "tidak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/علم الإنسان - 96-5#Teks ayat|Al-‘Alaq 96:5]]"
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/ألم يعلم بأن - 96-14#Teks ayat|Al-‘Alaq 96:14]]"
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/كلا لئن لم - 96-15#Teks ayat|Al-‘Alaq 96:15]]"
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]"
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم يجعل كيدهم - 105-2#Teks ayat|Al-Fil 105:2]]"
+  - "[[03 Al-Quran/Ayat/112 Al-Ikhlas/لم يلد ولم - 112-3#Teks ayat|Al-Ikhlas 112:3]]"
+  - "[[03 Al-Quran/Ayat/112 Al-Ikhlas/ولم يكن له - 112-4#Teks ayat|Al-Ikhlas 112:4]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/ألم نجعل الأرض - 78-6#Teks ayat|An-Naba 78:6]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/ألم تر كيف - 89-6#Teks ayat|Al-Fajr 89:6]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/التي لم يخلق - 89-8#Teks ayat|Al-Fajr 89:8]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/ألم نجعل له - 90-8#Teks ayat|Al-Balad 90:8]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ألم يجدك يتيما - 93-6#Teks ayat|Ad-Duhaa 93:6]]"
+  - "[[03 Al-Quran/Ayat/094 Ash-Sharh/ألم نشرح لك - 94-1#Teks ayat|Ash-Sharh 94:1]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ولم أدر ما - 69-26#Teks ayat|Al-Haqqah 69:26]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/مما خطيئاتهم أغرقوا - 71-25#Teks ayat|Nuh 71:25]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/قالوا لم نك - 74-43#Teks ayat|Al-Muddaththir 74:43]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ولم نك نطعم - 74-44#Teks ayat|Al-Muddaththir 74:44]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ألم يك نطفة - 75-37#Teks ayat|Al-Qiyamah 75:37]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نخلقكم من - 77-20#Teks ayat|Al-Mursalat 77:20]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نجعل الأرض - 77-25#Teks ayat|Al-Mursalat 77:25]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَمْ — lam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَمْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">harf nafi</span>
+> **Arti ringkas:** tidak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَمْ  
+**Transliterasi:** lam  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/علم الإنسان - 96-5#Teks ayat|Al-‘Alaq 96:5]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle حرف نفي
+  - Morfologi QAC: `NEG – negative particle حرف نفي`
+  - Sumber: [QAC 96:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/ألم يعلم بأن - 96-14#Teks ayat|Al-‘Alaq 96:14]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak/tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle الهمزة همزة استفهام; حرف نفي
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle الهمزة همزة استفهام; حرف نفي`
+  - Sumber: [QAC 96:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/كلا لئن لم - 96-15#Teks ayat|Al-‘Alaq 96:15]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle حرف نفي
+  - Morfologi QAC: `NEG – negative particle حرف نفي`
+  - Sumber: [QAC 96:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif; NEG – negative particle; الهمزة همزة استفهام; حرف نفي
+  - Morfologi QAC: `INTG – prefixed interrogative alif; NEG – negative particle; الهمزة همزة استفهام; حرف نفي`
+  - Sumber: [QAC 105:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ألم يجعل كيدهم - 105-2#Teks ayat|Al-Fil 105:2]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif; NEG – negative particle; الهمزة همزة استفهام; حرف نفي
+  - Morfologi QAC: `INTG – prefixed interrogative alif; NEG – negative particle; الهمزة همزة استفهام; حرف نفي`
+  - Sumber: [QAC 105:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/112 Al-Ikhlas/لم يلد ولم - 112-3#Teks ayat|Al-Ikhlas 112:3]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle; حرف نفي
+  - Morfologi QAC: `NEG – negative particle; حرف نفي`
+  - Sumber: [QAC 112:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28112%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/112 Al-Ikhlas/لم يلد ولم - 112-3#Teks ayat|Al-Ikhlas 112:3]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي`
+  - Sumber: [QAC 112:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%28112%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/112 Al-Ikhlas/ولم يكن له - 112-4#Teks ayat|Al-Ikhlas 112:4]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); NEG – negative particle; الواو عاطفة; حرف نفي`
+  - Sumber: [QAC 112:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%28112%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/ألم نجعل الأرض - 78-6#Teks ayat|An-Naba 78:6]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah/bukanlah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 78:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/كأنهم يوم يرونها - 79-46#Teks ayat|An-Nazi'at 79:46]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 79:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 85:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/ألم تر كيف - 89-6#Teks ayat|Al-Fajr 89:6]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 89:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/التي لم يخلق - 89-8#Teks ayat|Al-Fajr 89:8]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak/belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 89:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أيحسب أن لم - 90-7#Teks ayat|Al-Balad 90:7]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 90:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/ألم نجعل له - 90-8#Teks ayat|Al-Balad 90:8]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 90:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/ألم يجدك يتيما - 93-6#Teks ayat|Ad-Duhaa 93:6]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak/bukanlah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 93:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/094 Ash-Sharh/ألم نشرح لك - 94-1#Teks ayat|Ash-Sharh 94:1]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak/bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 94:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2894%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/لم يكن الذين - 98-1#Teks ayat|Al-Bayyinah 98:1]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 98:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 67:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/أولم يروا إلى - 67-19#Teks ayat|Al-Mulk 67:19]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: ataukah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 67:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 68:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 69:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/ولم أدر ما - 69-26#Teks ayat|Al-Haqqah 69:26]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 69:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]
+  - Bentuk ayat: `فَلَمْ`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 71:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/ألم تروا كيف - 71-15#Teks ayat|Nuh 71:15]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 71:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/قال نوح رب - 71-21#Teks ayat|Nuh 71:21]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 71:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/مما خطيئاتهم أغرقوا - 71-25#Teks ayat|Nuh 71:25]]
+  - Bentuk ayat: `فَلَمْ`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 71:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/قالوا لم نك - 74-43#Teks ayat|Al-Muddaththir 74:43]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 74:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/ولم نك نطعم - 74-44#Teks ayat|Al-Muddaththir 74:44]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 74:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ألم يك نطفة - 75-37#Teks ayat|Al-Qiyamah 75:37]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 75:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/هل أتى على - 76-1#Teks ayat|Al-Insan 76:1]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 76:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah/bukanlah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 77:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نخلقكم من - 77-20#Teks ayat|Al-Mursalat 77:20]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah/bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 77:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نجعل الأرض - 77-25#Teks ayat|Al-Mursalat 77:25]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidakkah/bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 77:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 58:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 58:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:8:22](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A22%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 58:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/۞ ألم تر إلى - 58-14#Teks ayat|Al-Mujadila 58:14]]
+  - Bentuk ayat: `۞ أَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 58:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 59:2:27](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A27%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `۞ أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 59:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 60:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 60:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 62:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 63:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak/belum
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 64:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 65:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]
+  - Bentuk ayat: `فَلَمْ`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 66:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A17%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]
+  - Bentuk ayat: `وَلَمْ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 53:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 53:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 55:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak/belum
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 55:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A74%3A1%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 57:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]
+  - Bentuk ayat: `۞ أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 57:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A16%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

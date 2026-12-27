@@ -1,0 +1,444 @@
+---
+type: quran-lexeme
+lemma: "عَذَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "azab"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/فذوقوا فلن نزيدكم - 78-30#Teks ayat|An-Naba 78:30]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيعذبه الله العذاب - 88-24#Teks ayat|Al-Ghashiyah 88:24]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فصب عليهم ربك - 89-13#Teks ayat|Al-Fajr 89:13]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وللذين كفروا بربهم - 67-6#Teks ayat|Al-Mulk 67:6]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/سأل سائل بعذاب - 70-1#Teks ayat|Al-Ma'arij 70:1]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم من - 70-27#Teks ayat|Al-Ma'arij 70:27]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/إن عذاب ربهم - 70-28#Teks ayat|Al-Ma'arij 70:28]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/إن عذاب ربك - 52-7#Teks ayat|At-Tur 52:7]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فذوقوا عذابي ونذر - 54-39#Teks ayat|Al-Qamar 54:39]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَذَاب — 'adhaab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَذَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** azab
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَذَاب  
+**Transliterasi:** 'adhaab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/فذوقوا فلن نزيدكم - 78-30#Teks ayat|An-Naba 78:30]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 84:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: siksa/azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 85:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/إن الذين فتنوا - 85-10#Teks ayat|Al-Buruj 85:10]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: siksa/azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 85:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A10%3A13%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيعذبه الله العذاب - 88-24#Teks ayat|Al-Ghashiyah 88:24]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab/siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 88:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فصب عليهم ربك - 89-13#Teks ayat|Al-Fajr 89:13]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 89:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]
+  - Bentuk ayat: `عَذَابَهُ`
+  - Makna pada ayat: siksa-Nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 89:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 67:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وللذين كفروا بربهم - 67-6#Teks ayat|Al-Mulk 67:6]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 67:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 67:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]
+  - Bentuk ayat: `الْعَذَابُ ۖ`
+  - Makna pada ayat: siksaan/azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 68:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]
+  - Bentuk ayat: `وَلَعَذَابُ`
+  - Makna pada ayat: dan sungguh siksaan/azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 68:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/سأل سائل بعذاب - 70-1#Teks ayat|Al-Ma'arij 70:1]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan/tentang azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 70:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]
+  - Bentuk ayat: `عَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 70:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم من - 70-27#Teks ayat|Al-Ma'arij 70:27]]
+  - Bentuk ayat: `عَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 70:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/إن عذاب ربهم - 70-28#Teks ayat|Al-Ma'arij 70:28]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan/azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 70:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/إنا أرسلنا نوحا - 71-1#Teks ayat|Nuh 71:1]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 71:1:13](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A1%3A13%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/لنفتنهم فيه ومن - 72-17#Teks ayat|Al-Jinn 72:17]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 72:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]
+  - Bentuk ayat: `وَعَذَابًا`
+  - Makna pada ayat: dan siksa/azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 73:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يدخل من يشاء - 76-31#Teks ayat|Al-Insan 76:31]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 76:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 58:4:25](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A25%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إن الذين يحادون - 58-5#Teks ayat|Al-Mujadila 58:5]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 58:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أعد الله لهم - 58-15#Teks ayat|Al-Mujadila 58:15]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 58:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/اتخذوا أيمانهم جنة - 58-16#Teks ayat|Al-Mujadila 58:16]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 58:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]
+  - Bentuk ayat: `عَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 59:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 59:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-10#Teks ayat|As-Saf 61:10]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 61:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 64:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 65:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أعد الله لهم - 65-10#Teks ayat|At-Talaq 65:10]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 65:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/وتركنا فيها آية - 51-37#Teks ayat|Adh-Dhariyat 51:37]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 51:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/إن عذاب ربك - 52-7#Teks ayat|At-Tur 52:7]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فاكهين بما آتاهم - 52-18#Teks ayat|At-Tur 52:18]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فمن الله علينا - 52-27#Teks ayat|At-Tur 52:27]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/وإن للذين ظلموا - 52-47#Teks ayat|At-Tur 52:47]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 52:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 54:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فذوقوا عذابي ونذر - 54-39#Teks ayat|Al-Qamar 54:39]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azab-Ku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 57:13:27](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A13%3A27%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:20:28](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A28%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عذب|عذب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

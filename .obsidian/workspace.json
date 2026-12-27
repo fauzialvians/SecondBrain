@@ -1,0 +1,376 @@
+{
+  "main": {
+    "id": "29fa5242971e5f40",
+    "type": "split",
+    "children": [
+      {
+        "id": "58484132ae286092",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ecffe7684995d696",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "planner-release-notes",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Day Planner Release 0.35.1"
+            }
+          },
+          {
+            "id": "63b21d1d595375bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06 Harian/2026-12-21.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-21"
+            }
+          },
+          {
+            "id": "3b7c9e810f613b73",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/052 At-Tur.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "052 At-Tur"
+            }
+          },
+          {
+            "id": "b2f7809f5fe3ee66",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/052 At-Tur.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "052 At-Tur"
+            }
+          },
+          {
+            "id": "9ca462b9dbd76753",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/102 At-Takathur.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "102 At-Takathur"
+            }
+          },
+          {
+            "id": "94d1f8247193b326",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/051 Adh-Dhariyat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "051 Adh-Dhariyat"
+            }
+          },
+          {
+            "id": "42fc711dcbf2cd1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/102 At-Takathur.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "102 At-Takathur"
+            }
+          },
+          {
+            "id": "46bbea3ab453985d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Al-Quran/Surah/065 At-Talaq.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "065 At-Talaq"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e1dbf9379d829dd8",
+    "type": "split",
+    "children": [
+      {
+        "id": "33aee8dfbcee6577",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1dc6009d22c49ab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f675af3d87b33102",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f2b4f00b4b3d48a9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 297.7734375
+  },
+  "right": {
+    "id": "4f481b741b825aa4",
+    "type": "split",
+    "children": [
+      {
+        "id": "a2a643bd45ca5cd5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c44156462929b4ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03 Al-Quran/Lafaz/ليل - layl.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "62903a9c1cf4c5cb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03 Al-Quran/Lafaz/ليل - layl.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "35228d5f8ff1b8b7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bc73a00559c49939",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a94255a24475f928",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "e7a4329b7139b948",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "556a8ff898c1e969",
+            "type": "leaf",
+            "state": {
+              "type": "planner-time-tracker",
+              "state": {},
+              "icon": "timer",
+              "title": "Time Tracker"
+            }
+          },
+          {
+            "id": "9656847cb266fc92",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "smart-connections-view"
+            }
+          },
+          {
+            "id": "8614df86f14a0b78",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 8
+      }
+    ],
+    "direction": "horizontal",
+    "width": 613.34765625,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "obsidian-day-planner:Open Multi-Day View": false
+    }
+  },
+  "active": "46bbea3ab453985d",
+  "lastOpenFiles": [
+    "README.md",
+    "screenshot-vault.png",
+    "03 Al-Quran/Surah/064 At-Taghabun.md",
+    "03 Al-Quran/Surah/061 As-Saf.md",
+    "03 Al-Quran/Surah/057 Al-Hadid.md",
+    "03 Al-Quran/Surah/055 Ar-Rahman.md",
+    "03 Al-Quran/Surah/054 Al-Qamar.md",
+    "03 Al-Quran/Surah/053 An-Najm.md",
+    "03 Al-Quran/Surah/052 At-Tur.md",
+    "03 Al-Quran/Ayat/052 At-Tur/والطور - 52-1.md",
+    "03 Al-Quran/Akar Kata/Referensi/رحم.md",
+    "03 Al-Quran/Ayat/055 Ar-Rahman/الرحمن - 55-1.md",
+    "03 Al-Quran/Ayat/054 Al-Qamar/اقتربت الساعة وانشق - 54-1.md",
+    "03 Al-Quran/Lafaz/اقتربت - aqtarabati.md",
+    "03 Al-Quran/Surah/051 Adh-Dhariyat.md",
+    "03 Al-Quran/Surah/056 Al-Waqiah.md",
+    "03 Al-Quran/Ayat/056 Al-Waqiah/فكانت هباء منبثا - 56-6.md",
+    "06 Harian/2026-12-26.md",
+    "06 Harian/2026-12-21.md",
+    "03 Al-Quran/Surah/102 At-Takathur.md",
+    "05 Sumber/Files/Screenshot 2026-12-21 at 11.31.41.png",
+    "03 Al-Quran/Surah/096 Al-Alaq.md",
+    "03 Al-Quran/Surah/104 Al-Humazah.md",
+    "03 Al-Quran/Surah/103 Al-Asr.md",
+    "03 Al-Quran/Lafaz/يولون - yuwalluuna.md",
+    "03 Al-Quran/Lafaz/يولج - yuuliju.md",
+    "03 Al-Quran/Lafaz/يوقنون - yuuqinuuna.md",
+    "03 Al-Quran/Lafaz/يوحى - yuuhaa.md",
+    "03 Al-Quran/Ayat/057 Al-Hadid",
+    "03 Al-Quran/Ayat/056 Al-Waqiah",
+    "03 Al-Quran/Ayat/055 Ar-Rahman",
+    "03 Al-Quran/Ayat/054 Al-Qamar",
+    "03 Al-Quran/Ayat/053 An-Najm",
+    "03 Al-Quran/Ayat/052 At-Tur",
+    "03 Al-Quran/Ayat/051 Adh-Dhariyat",
+    "03 Al-Quran/Ayat/066 At-Tahrim",
+    "03 Al-Quran/Ayat/065 At-Talaq",
+    "03 Al-Quran/Ayat/064 At-Taghabun"
+  ]
+}

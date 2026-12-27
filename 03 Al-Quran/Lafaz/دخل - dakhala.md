@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "دَخَلَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "ia masuk"
+occurrences:
+  - "[[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# دَخَلَ — dakhala
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دَخَلَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** ia masuk
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دَخَلَ  
+**Transliterasi:** dakhala  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]
+  - Bentuk ayat: `دَخَلَ`
+  - Makna pada ayat: ia masuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 71:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A28%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دخل|دخل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

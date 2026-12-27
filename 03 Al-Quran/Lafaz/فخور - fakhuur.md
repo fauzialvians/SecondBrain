@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "فَخُور"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فخر|فخر]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "membanggakan diri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَخُور — fakhuur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَخُور
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فخر|فخر]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** membanggakan diri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَخُور  
+**Transliterasi:** fakhuur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فخر|فخر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]
+  - Bentuk ayat: `فَخُورٍ`
+  - Makna pada ayat: membanggakan diri
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 57:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A23%3A15%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فخر|فخر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

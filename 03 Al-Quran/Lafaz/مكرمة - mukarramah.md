@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "مُكَرَّمَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "dimuliakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/080 Abasa/في صحف مكرمة - 80-13#Teks ayat|'Abasa 80:13]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُكَرَّمَة — mukarramah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُكَرَّمَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** dimuliakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُكَرَّمَة  
+**Transliterasi:** mukarramah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/080 Abasa/في صحف مكرمة - 80-13#Teks ayat|'Abasa 80:13]]
+  - Bentuk ayat: `مُّكَرَّمَةٍ`
+  - Makna pada ayat: dimuliakan
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite (form II) passive participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite (form II) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 80:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A13%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

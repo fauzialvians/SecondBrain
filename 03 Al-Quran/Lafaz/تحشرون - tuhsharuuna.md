@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "تُحْشَرُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حشر|حشر]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu akan dikumpulkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# تُحْشَرُونَ — tuhsharuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تُحْشَرُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حشر|حشر]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu akan dikumpulkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تُحْشَرُونَ  
+**Transliterasi:** tuhsharuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حشر|حشر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]
+  - Bentuk ayat: `تُحْشَرُونَ`
+  - Makna pada ayat: kamu akan dikumpulkan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 67:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]
+  - Bentuk ayat: `تُحْشَرُونَ`
+  - Makna pada ayat: kamu dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 58:9:19](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A9%3A19%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حشر|حشر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

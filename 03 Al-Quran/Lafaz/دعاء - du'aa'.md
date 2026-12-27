@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "دُعَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "seruan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# دُعَاء — du'aa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** دُعَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** seruan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** دُعَاء  
+**Transliterasi:** du'aa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Pronomina pemilik ي dibuang. دُعَائ pada ucapan Nuh berarti seruan atau panggilan dakwah, bukan otomatis doa dalam arti permohonan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]
+  - Bentuk ayat: `دُعَائِي`
+  - Makna pada ayat: seruanku
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 71:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A6%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,56 @@
+---
+type: quran-lexeme
+lemma: "عَدْن"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "'Adn"
+occurrences:
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَدْن — 'adn
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَدْن
+> **Akar:** tidak berlaku (nomina khusus)
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** 'Adn
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَدْن  
+**Transliterasi:** 'adn  
+**Akar:** tidak berlaku (nomina khusus)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Status akar: tidak berlaku dalam model QAC/vault untuk nomina khusus; QAC menandai POS PN dan tidak memberi ROOT.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]
+  - Bentuk ayat: `عَدْنٍ`
+  - Makna pada ayat: 'Adn
+  - Fungsi gramatikal: PN – genitive proper noun ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
+  - Sumber: [QAC 98:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `عَدْنٍ ۚ`
+  - Makna pada ayat: Adn
+  - Fungsi gramatikal: PN – genitive proper noun ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
+  - Sumber: [QAC 61:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,55 @@
+---
+type: quran-lexeme
+lemma: "مَا"
+root: null
+part_of_speech: "partikel tambahan (QAC POS SUP)"
+meaning: "tidak diterjemahkan terpisah; partikel tambahan dalam konstruksi"
+occurrences:
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَا — maa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَا
+> **Akar:** tidak berlaku (fungsi gramatikal)
+> **Kedudukan:** <span class="pos-harf">partikel tambahan (QAC POS SUP)</span>
+> **Arti ringkas:** tidak diterjemahkan terpisah; partikel tambahan dalam konstruksi
+
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَا  
+**Transliterasi:** maa  
+**Akar:** tidak berlaku (fungsi gramatikal)  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas mengikuti fungsi QAC sebagai partikel tambahan; gloss token “apa” tidak dipakai karena إِذَا مَا diterjemahkan Bimas sebagai satu konstruksi “apabila”.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: مَا SUP dipisahkan dari مَا relatif, tanya, dan negatif karena fungsi QAC berbeda; transliterasi `maa` menjaga target file tetap berbeda.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak diterjemahkan terpisah; إِذَا مَا berarti “apabila”
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 89:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A15%3A4%29)
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak diterjemahkan terpisah; إِذَا مَا berarti “apabila”
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 89:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A16%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

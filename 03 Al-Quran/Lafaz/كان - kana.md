@@ -1,0 +1,355 @@
+---
+type: quran-lexeme
+lemma: "كَانَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كون|كون]]"
+part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
+meaning: "dia adalah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أرأيت إن كان - 96-11#Teks ayat|Al-‘Alaq 96:11]]"
+  - "[[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إن يوم الفصل - 78-17#Teks ayat|An-Naba 78:17]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه كان في - 84-13#Teks ayat|Al-Inshiqaq 84:13]]"
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/بلى إن ربه - 84-15#Teks ayat|Al-Inshiqaq 84:15]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/فقلت استغفروا ربكم - 71-10#Teks ayat|Nuh 71:10]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان يقول - 72-4#Teks ayat|Al-Jinn 72:4]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان رجال - 72-6#Teks ayat|Al-Jinn 72:6]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا إنه كان - 74-16#Teks ayat|Al-Muddaththir 74:16]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إن الأبرار يشربون - 76-5#Teks ayat|Al-Insan 76:5]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/ويسقون فيها كأسا - 76-17#Teks ayat|Al-Insan 76:17]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذا كان - 76-22#Teks ayat|Al-Insan 76:22]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فإن كان لكم - 77-39#Teks ayat|Al-Mursalat 77:39]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/فكان عاقبتهما أنهما - 59-17#Teks ayat|Al-Hashr 59:17]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/فذاقت وبال أمرها - 65-9#Teks ayat|At-Talaq 65:9]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35#Teks ayat|Adh-Dhariyat 51:35]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فكان قاب قوسين - 53-9#Teks ayat|An-Najm 53:9]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَانَ — kana
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَانَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia adalah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَانَ  
+**Transliterasi:** kana  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `كَانَ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أرأيت إن كان - 96-11#Teks ayat|Al-‘Alaq 96:11]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb فعل ماض`
+  - Sumber: [QAC 96:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ;  فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ;  فعل ماض`
+  - Sumber: [QAC 110:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%28110%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إن يوم الفصل - 78-17#Teks ayat|An-Naba 78:17]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 78:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه كان في - 84-13#Teks ayat|Al-Inshiqaq 84:13]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 84:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/بلى إن ربه - 84-15#Teks ayat|Al-Inshiqaq 84:15]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 84:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/ثم كان من - 90-17#Teks ayat|Al-Balad 90:17]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 90:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/ولقد كذب الذين - 67-18#Teks ayat|Al-Mulk 67:18]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 67:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: dia adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 68:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 69:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 70:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/فقلت استغفروا ربكم - 71-10#Teks ayat|Nuh 71:10]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 71:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان يقول - 72-4#Teks ayat|Al-Jinn 72:4]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 72:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان رجال - 72-6#Teks ayat|Al-Jinn 72:6]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 72:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 73:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/كلا إنه كان - 74-16#Teks ayat|Al-Muddaththir 74:16]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 74:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 75:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن الأبرار يشربون - 76-5#Teks ayat|Al-Insan 76:5]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/ويسقون فيها كأسا - 76-17#Teks ayat|Al-Insan 76:17]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن هذا كان - 76-22#Teks ayat|Al-Insan 76:22]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إن هذا كان - 76-22#Teks ayat|Al-Insan 76:22]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 76:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/وما تشاءون إلا - 76-30#Teks ayat|Al-Insan 76:30]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 76:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/فإن كان لكم - 77-39#Teks ayat|Al-Mursalat 77:39]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 77:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 59:9:22](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A9%3A22%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/فكان عاقبتهما أنهما - 59-17#Teks ayat|Al-Hashr 59:17]]
+  - Bentuk ayat: `فَكَانَ`
+  - Makna pada ayat: maka adalah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; الفاء سببية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; الفاء سببية ; فعل ماض`
+  - Sumber: [QAC 59:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 60:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 60:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 65:2:20](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A2%3A20%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/فذاقت وبال أمرها - 65-9#Teks ayat|At-Talaq 65:9]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 65:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخرجنا من كان - 51-35#Teks ayat|Adh-Dhariyat 51:35]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 51:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فكان قاب قوسين - 53-9#Teks ayat|An-Najm 53:9]]
+  - Bentuk ayat: `فَكَانَ`
+  - Makna pada ayat: maka adalah dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 53:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-16#Teks ayat|Al-Qamar 54:16]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/كذبت عاد فكيف - 54-18#Teks ayat|Al-Qamar 54:18]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-21#Teks ayat|Al-Qamar 54:21]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/فكيف كان عذابي - 54-30#Teks ayat|Al-Qamar 54:30]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 54:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 56:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A88%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 56:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-92#Teks ayat|Al-Waqi'ah 56:92]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: dia adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 56:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A92%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كون|كون]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

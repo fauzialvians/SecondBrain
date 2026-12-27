@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "مُسَمًّى"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "tertentu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# مُسَمًّى — musammaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مُسَمًّى
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** tertentu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مُسَمًّى  
+**Transliterasi:** musammaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]
+  - Bentuk ayat: `مُّسَمًّى ۚ`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form II) passive participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form II) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 71:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A8%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سمو|سمو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

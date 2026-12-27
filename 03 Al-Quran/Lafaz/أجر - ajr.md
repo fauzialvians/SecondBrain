@@ -1,0 +1,171 @@
+---
+type: quran-lexeme
+lemma: "أَجْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "pahala"
+occurrences:
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إلا الذين آمنوا - 84-25#Teks ayat|Al-Inshiqaq 84:25]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/إلا الذين آمنوا - 95-6#Teks ayat|At-Tin 95:6]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/إن الذين يخشون - 67-12#Teks ayat|Al-Mulk 67:12]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإن لك لأجرا - 68-3#Teks ayat|Al-Qalam 68:3]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم تسألهم أجرا - 68-46#Teks ayat|Al-Qalam 68:46]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم تسألهم أجرا - 52-40#Teks ayat|At-Tur 52:40]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَجْر — ajr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَجْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** pahala
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَجْر  
+**Transliterasi:** ajr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إلا الذين آمنوا - 84-25#Teks ayat|Al-Inshiqaq 84:25]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 84:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/إلا الذين آمنوا - 95-6#Teks ayat|At-Tin 95:6]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 95:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/إن الذين يخشون - 67-12#Teks ayat|Al-Mulk 67:12]]
+  - Bentuk ayat: `وَأَجْرٌ`
+  - Makna pada ayat: dan pahala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 67:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وإن لك لأجرا - 68-3#Teks ayat|Al-Qalam 68:3]]
+  - Bentuk ayat: `لَأَجْرًا`
+  - Makna pada ayat: benar-benar pahala
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 68:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم تسألهم أجرا - 68-46#Teks ayat|Al-Qalam 68:46]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 68:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `أَجْرًا ۚ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 73:20:72](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A72%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 64:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 65:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم تسألهم أجرا - 52-40#Teks ayat|At-Tur 52:40]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: upah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 52:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 57:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]
+  - Bentuk ayat: `أَجْرُهُمْ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]
+  - Bentuk ayat: `أَجْرَهُمْ ۖ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 57:27:36](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A36%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

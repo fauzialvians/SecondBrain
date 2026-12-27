@@ -1,0 +1,61 @@
+---
+type: quran-lexeme
+lemma: "تَوْرَاة"
+root: null
+part_of_speech: "nomina khusus (QAC POS PN)"
+meaning: "Taurat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَوْرَاة — tawraah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَوْرَاة
+> **Akar:** belum diverifikasi
+> **Kedudukan:** <span class="pos-isim">nomina khusus (QAC POS PN)</span>
+> **Arti ringkas:** Taurat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَوْرَاة  
+**Transliterasi:** tawraah  
+**Akar:** belum diverifikasi  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS PN; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `التَّوْرَاةِ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – genitive proper noun → Torah ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Torah ; اسم علم مجرور`
+  - Sumber: [QAC 61:6:17](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A17%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]
+  - Bentuk ayat: `التَّوْرَاةَ`
+  - Makna pada ayat: taurat
+  - Fungsi gramatikal: PN – accusative proper noun → Torah ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
+  - Sumber: [QAC 62:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

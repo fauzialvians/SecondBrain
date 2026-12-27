@@ -1,0 +1,104 @@
+---
+type: quran-lexeme
+lemma: "كَرِيم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "mulia"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/إنه لقول رسول - 81-19#Teks ayat|At-Takwir 81:19]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يا أيها الإنسان ما - 82-6#Teks ayat|Al-Infitar 82:6]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنه لقول رسول - 69-40#Teks ayat|Al-Haqqah 69:40]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنه لقرآن كريم - 56-77#Teks ayat|Al-Waqi'ah 56:77]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَرِيم — kariim
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَرِيم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** mulia
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَرِيم  
+**Transliterasi:** kariim  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/إنه لقول رسول - 81-19#Teks ayat|At-Takwir 81:19]]
+  - Bentuk ayat: `كَرِيمٍ`
+  - Makna pada ayat: mulia
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 81:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يا أيها الإنسان ما - 82-6#Teks ayat|Al-Infitar 82:6]]
+  - Bentuk ayat: `الْكَرِيمِ`
+  - Makna pada ayat: Mulia/Pemurah
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 82:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/إنه لقول رسول - 69-40#Teks ayat|Al-Haqqah 69:40]]
+  - Bentuk ayat: `كَرِيمٍ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 69:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لا بارد ولا - 56-44#Teks ayat|Al-Waqi'ah 56:44]]
+  - Bentuk ayat: `كَرِيمٍ`
+  - Makna pada ayat: enak/menyenangkan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 56:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/إنه لقرآن كريم - 56-77#Teks ayat|Al-Waqi'ah 56:77]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: yang mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 56:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A77%3A3%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/إن المصدقين والمصدقات - 57-18#Teks ayat|Al-Hadid 57:18]]
+  - Bentuk ayat: `كَرِيمٌ`
+  - Makna pada ayat: mulia
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A18%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كرم|كرم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

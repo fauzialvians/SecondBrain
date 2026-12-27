@@ -1,0 +1,365 @@
+---
+type: quran-lexeme
+lemma: "يَوْمَئِذ"
+root: null
+part_of_speech: "zharf zaman"
+meaning: "pada hari itu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/قلوب يومئذ واجفة - 79-8#Teks ayat|An-Nazi'at 79:8]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/وجوه يومئذ مسفرة - 80-38#Teks ayat|'Abasa 80:38]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/ووجوه يومئذ عليها - 80-40#Teks ayat|'Abasa 80:40]]"
+  - "[[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل يومئذ للمكذبين - 83-10#Teks ayat|Al-Mutaffifin 83:10]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إنهم عن - 83-15#Teks ayat|Al-Mutaffifin 83:15]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ خاشعة - 88-2#Teks ayat|Al-Ghashiyah 88:2]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ ناعمة - 88-8#Teks ayat|Al-Ghashiyah 88:8]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]"
+  - "[[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ تحدث أخبارها - 99-4#Teks ayat|Az-Zalzalah 99:4]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/إن ربهم بهم - 100-11#Teks ayat|Al-'Adiyat 100:11]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فيومئذ وقعت الواقعة - 69-15#Teks ayat|Al-Haqqah 69:15]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/يومئذ تعرضون لا - 69-18#Teks ayat|Al-Haqqah 69:18]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فذلك يومئذ يوم - 74-9#Teks ayat|Al-Muddaththir 74:9]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ينبأ الإنسان يومئذ - 75-13#Teks ayat|Al-Qiyamah 75:13]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وجوه يومئذ ناضرة - 75-22#Teks ayat|Al-Qiyamah 75:22]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ووجوه يومئذ باسرة - 75-24#Teks ayat|Al-Qiyamah 75:24]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-30#Teks ayat|Al-Qiyamah 75:30]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-15#Teks ayat|Al-Mursalat 77:15]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-19#Teks ayat|Al-Mursalat 77:19]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-24#Teks ayat|Al-Mursalat 77:24]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-28#Teks ayat|Al-Mursalat 77:28]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-34#Teks ayat|Al-Mursalat 77:34]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-37#Teks ayat|Al-Mursalat 77:37]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-40#Teks ayat|Al-Mursalat 77:40]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-45#Teks ayat|Al-Mursalat 77:45]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-47#Teks ayat|Al-Mursalat 77:47]]"
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَوْمَئِذ — yawma-idz
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَوْمَئِذ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">zharf zaman</span>
+> **Arti ringkas:** pada hari itu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَوْمَئِذ  
+**Transliterasi:** yawma-idz  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `يَوْمَئِذ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lafaz ini.
+- Catatan bentuk/makna: Tanwin kasra pada يَوْمَئِذٍ dicatat sebagai fenomena akhir pada kemunculan, bukan identitas catatan terpisah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/102 At-Takathur/ثم لتسألن يومئذ - 102-8#Teks ayat|At-Takathur 102:8]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: zharf zaman; manshub/akusatif dengan tanwin kasra
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending|Tanwin dan case ending]]
+  - Morfologi QAC: `T – time adverb; ظرف زمان`
+  - Sumber: [QAC 102:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/قلوب يومئذ واجفة - 79-8#Teks ayat|An-Nazi'at 79:8]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 79:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/لكل امرئ منهم - 80-37#Teks ayat|'Abasa 80:37]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 80:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/وجوه يومئذ مسفرة - 80-38#Teks ayat|'Abasa 80:38]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 80:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/ووجوه يومئذ عليها - 80-40#Teks ayat|'Abasa 80:40]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 80:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/082 Al-Infitar/يوم لا تملك - 82-19#Teks ayat|Al-Infitar 82:19]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 82:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2882%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ويل يومئذ للمكذبين - 83-10#Teks ayat|Al-Mutaffifin 83:10]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 83:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إنهم عن - 83-15#Teks ayat|Al-Mutaffifin 83:15]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 83:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ خاشعة - 88-2#Teks ayat|Al-Ghashiyah 88:2]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 88:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/وجوه يومئذ ناعمة - 88-8#Teks ayat|Al-Ghashiyah 88:8]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 88:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/وجيء يومئذ بجهنم - 89-23#Teks ayat|Al-Fajr 89:23]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 89:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/089 Al-Fajr/فيومئذ لا يعذب - 89-25#Teks ayat|Al-Fajr 89:25]]
+  - Bentuk ayat: `فَيَوْمَئِذٍ`
+  - Makna pada ayat: maka pada hari itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 89:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ تحدث أخبارها - 99-4#Teks ayat|Az-Zalzalah 99:4]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 99:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/يومئذ يصدر الناس - 99-6#Teks ayat|Az-Zalzalah 99:6]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 99:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/إن ربهم بهم - 100-11#Teks ayat|Al-'Adiyat 100:11]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 100:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فيومئذ وقعت الواقعة - 69-15#Teks ayat|Al-Haqqah 69:15]]
+  - Bentuk ayat: `فَيَوْمَئِذٍ`
+  - Makna pada ayat: maka pada hari itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; T – time adverb ; الفاء واقعة في جواب الشرط ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; T – time adverb ; الفاء واقعة في جواب الشرط ; ظرف زمان`
+  - Sumber: [QAC 69:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/وانشقت السماء فهي - 69-16#Teks ayat|Al-Haqqah 69:16]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 69:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 69:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/يومئذ تعرضون لا - 69-18#Teks ayat|Al-Haqqah 69:18]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 69:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]
+  - Bentuk ayat: `يَوْمِئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 70:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/فذلك يومئذ يوم - 74-9#Teks ayat|Al-Muddaththir 74:9]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 74:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ينبأ الإنسان يومئذ - 75-13#Teks ayat|Al-Qiyamah 75:13]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/وجوه يومئذ ناضرة - 75-22#Teks ayat|Al-Qiyamah 75:22]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ووجوه يومئذ باسرة - 75-24#Teks ayat|Al-Qiyamah 75:24]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-30#Teks ayat|Al-Qiyamah 75:30]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 75:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-15#Teks ayat|Al-Mursalat 77:15]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-19#Teks ayat|Al-Mursalat 77:19]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-24#Teks ayat|Al-Mursalat 77:24]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-28#Teks ayat|Al-Mursalat 77:28]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-34#Teks ayat|Al-Mursalat 77:34]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-37#Teks ayat|Al-Mursalat 77:37]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-40#Teks ayat|Al-Mursalat 77:40]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-45#Teks ayat|Al-Mursalat 77:45]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-47#Teks ayat|Al-Mursalat 77:47]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 77:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 52:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]
+  - Bentuk ayat: `فَيَوْمَئِذٍ`
+  - Makna pada ayat: maka pada hari itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 55:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

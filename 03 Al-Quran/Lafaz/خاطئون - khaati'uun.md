@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "خَاطِئُون"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خطأ|خطأ]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang bersalah/berdosa"
+occurrences:
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَاطِئُون — khaati'uun
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَاطِئُون
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خطأ|خطأ]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang bersalah/berdosa
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَاطِئُون  
+**Transliterasi:** khaati'uun  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خطأ|خطأ]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]
+  - Bentuk ayat: `الْخَاطِئُونَ`
+  - Makna pada ayat: orang-orang yang bersalah/berdosa
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 69:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A37%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خطأ|خطأ]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "قِيَام"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "berdiri/bangun"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45#Teks ayat|Adh-Dhariyat 51:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# قِيَام — qiyaam
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قِيَام
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** berdiri/bangun
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قِيَام  
+**Transliterasi:** qiyaam  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45#Teks ayat|Adh-Dhariyat 51:45]]
+  - Bentuk ayat: `قِيَامٍ`
+  - Makna pada ayat: berdiri/bangun
+  - Fungsi gramatikal: N – genitive masculine plural indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 51:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A45%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

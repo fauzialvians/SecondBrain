@@ -1,0 +1,75 @@
+---
+type: quran-lexeme
+lemma: "إِذْن"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أذن|أذن]]"
+part_of_speech: "isim"
+meaning: "izin"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِذْن — idzn
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِذْن
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أذن|أذن]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** izin
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِذْن  
+**Transliterasi:** idzn  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أذن|أذن]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/أذن|أذن]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]
+  - Bentuk ayat: `بِإِذْنِ`
+  - Makna pada ayat: dengan izin
+  - Fungsi gramatikal: P – prefixed preposition bi; N – genitive masculine noun; جار ومجرور
+  - Morfologi QAC: `P – prefixed preposition bi; N – genitive masculine noun; جار ومجرور`
+  - Sumber: [QAC 97:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]
+  - Bentuk ayat: `بِإِذْنِ`
+  - Makna pada ayat: dengan izin
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 58:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/ما قطعتم من - 59-5#Teks ayat|Al-Hashr 59:5]]
+  - Bentuk ayat: `فَبِإِذْنِ`
+  - Makna pada ayat: maka dengan izin
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition bi ; N – genitive masculine noun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC RSLT), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition bi ; N – genitive masculine noun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 59:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]
+  - Bentuk ayat: `بِإِذْنِ`
+  - Makna pada ayat: dengan izin
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 64:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A11%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أذن|أذن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

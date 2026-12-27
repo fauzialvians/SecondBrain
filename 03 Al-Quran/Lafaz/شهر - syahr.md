@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "شَهْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/شهر]]"
+part_of_speech: "isim"
+meaning: "bulan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
+cssclasses:
+  - arabic-note
+---
+
+# شَهْر — syahr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** شَهْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شهر|شهر]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** bulan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** شَهْر  
+**Transliterasi:** syahr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/شهر|شهر]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/شهر|شهر]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]
+  - Bentuk ayat: `شَهْرٍ`
+  - Makna pada ayat: bulan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun; اسم مجرور`
+  - Sumber: [QAC 97:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A3%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/شهر|شهر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

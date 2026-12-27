@@ -1,0 +1,53 @@
+---
+type: quran-lexeme
+lemma: "قَرْيَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قري|قري]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "negeri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]"
+cssclasses:
+  - arabic-note
+---
+
+# قَرْيَة — qaryah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** قَرْيَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قري|قري]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** negeri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** قَرْيَة  
+**Transliterasi:** qaryah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قري|قري]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/وكأين من قرية - 65-8#Teks ayat|At-Talaq 65:8]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 65:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A8%3A3%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قري|قري]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,72 @@
+---
+type: quran-lexeme
+lemma: "إِخْوَان"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "saudara-saudara"
+occurrences:
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِخْوَان — ikhwaan
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِخْوَان
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** saudara-saudara
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِخْوَان  
+**Transliterasi:** ikhwaan  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Prefiks وَ/لِ dan pronomina pemilik هُمْ/نَا/هِمُ dikecualikan; host nomina jamak إِخْوَان tetap. Kurasi semantik: Bentuk host adalah nomina jamak 'saudara-saudara'; kata ganti pemilik pada tiap token bukan makna lema host. Root didukung root_file أخو.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `إِخْوَانَهُمْ`
+  - Makna pada ayat: saudara-saudara mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 58:22:19](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A19%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]
+  - Bentuk ayat: `وَلِإِخْوَانِنَا`
+  - Makna pada ayat: dan bagi saudara-saudara kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]
+  - Bentuk ayat: `لِإِخْوَانِهِمُ`
+  - Makna pada ayat: kepada saudara-saudara mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 59:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A11%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

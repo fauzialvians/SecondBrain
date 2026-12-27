@@ -1,0 +1,127 @@
+---
+type: quran-lexeme
+lemma: "خَلَقْنَا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami telah menciptakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/وخلقناكم أزواجا - 78-8#Teks ayat|An-Naba 78:8]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/لقد خلقنا الإنسان - 90-4#Teks ayat|Al-Balad 90:4]]"
+  - "[[03 Al-Quran/Ayat/095 At-Tin/لقد خلقنا الإنسان - 95-4#Teks ayat|At-Tin 95:4]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/كلا إنا خلقناهم - 70-39#Teks ayat|Al-Ma'arij 70:39]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا خلقنا الإنسان - 76-2#Teks ayat|Al-Insan 76:2]]"
+  - "[[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَلَقْنَا — khalaqnaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَلَقْنَا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami telah menciptakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَلَقْنَا  
+**Transliterasi:** khalaqnaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/وخلقناكم أزواجا - 78-8#Teks ayat|An-Naba 78:8]]
+  - Bentuk ayat: `وَخَلَقْنَاكُمْ`
+  - Makna pada ayat: dan Kami menciptakan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 78:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/لقد خلقنا الإنسان - 90-4#Teks ayat|Al-Balad 90:4]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 90:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/095 At-Tin/لقد خلقنا الإنسان - 95-4#Teks ayat|At-Tin 95:4]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 95:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/كلا إنا خلقناهم - 70-39#Teks ayat|Al-Ma'arij 70:39]]
+  - Bentuk ayat: `خَلَقْنَاهُم`
+  - Makna pada ayat: Kami ciptakan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 70:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/إنا خلقنا الإنسان - 76-2#Teks ayat|Al-Insan 76:2]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 76:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/076 Al-Insan/نحن خلقناهم وشددنا - 76-28#Teks ayat|Al-Insan 76:28]]
+  - Bentuk ayat: `خَلَقْنَاهُمْ`
+  - Makna pada ayat: Kami menciptakan mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 76:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ومن كل شيء - 51-49#Teks ayat|Adh-Dhariyat 51:49]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami ciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 51:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]
+  - Bentuk ayat: `خَلَقْنَاهُ`
+  - Makna pada ayat: Kami menciptakannya
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 54:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]
+  - Bentuk ayat: `خَلَقْنَاكُمْ`
+  - Makna pada ayat: Kami menciptakan kamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَٰ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 56:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A57%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خلق|خلق]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

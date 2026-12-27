@@ -1,0 +1,60 @@
+---
+type: quran-lexeme
+lemma: "تَبَارَكَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/برك|برك]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Maha Suci"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
+  - "[[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَبَارَكَ — tabaaraka
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَبَارَكَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Maha Suci
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَبَارَكَ  
+**Transliterasi:** tabaaraka  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]
+  - Bentuk ayat: `تَبَارَكَ`
+  - Makna pada ayat: Maha Suci
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 67:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/055 Ar-Rahman/تبارك اسم ربك - 55-78#Teks ayat|Ar-Rahman 55:78]]
+  - Bentuk ayat: `تَبَارَكَ`
+  - Makna pada ayat: Maha Tinggi/Agung
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 55:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A78%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/برك|برك]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

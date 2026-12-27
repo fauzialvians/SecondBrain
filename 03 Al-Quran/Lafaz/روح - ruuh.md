@@ -1,0 +1,87 @@
+---
+type: quran-lexeme
+lemma: "رُوح"
+root: "[[03 Al-Quran/Akar Kata/Referensi/روح|روح]]"
+part_of_speech: "isim"
+meaning: "roh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]"
+  - "[[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# رُوح — ruuh
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رُوح
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/روح|روح]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** roh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رُوح  
+**Transliterasi:** ruuh  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/روح|روح]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/روح|روح]].
+- Catatan bentuk/makna: Pada 97:4 ar-Ruh lazim ditafsirkan sebagai Jibril.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/تنزل الملائكة والروح - 97-4#Teks ayat|Al-Qadr 97:4]]
+  - Bentuk ayat: `وَالرُّوحُ`
+  - Makna pada ayat: dan Roh/Jibril
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); N – nominative masculine noun; الواو عاطفة; اسم مرفوع
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); N – nominative masculine noun; الواو عاطفة; اسم مرفوع`
+  - Sumber: [QAC 97:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/078 An-Naba/يوم يقوم الروح - 78-38#Teks ayat|An-Naba 78:38]]
+  - Bentuk ayat: `الرُّوحُ`
+  - Makna pada ayat: ruh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 78:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]
+  - Bentuk ayat: `وَالرُّوحُ`
+  - Makna pada ayat: dan Roh/Jibril
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 70:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]
+  - Bentuk ayat: `بِرُوحٍ`
+  - Makna pada ayat: dengan roh pertolongan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 58:22:28](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A22%3A28%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]
+  - Bentuk ayat: `رُّوحِنَا`
+  - Makna pada ayat: ruh Kami
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/روح|روح]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

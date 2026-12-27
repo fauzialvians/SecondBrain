@@ -1,0 +1,98 @@
+---
+type: quran-lexeme
+lemma: "إِلَٰه"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أله|أله]]"
+part_of_speech: "isim"
+meaning: "tuhan; sembahan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/114 An-Nas/إله الناس - 114-3#Teks ayat|An-Nas 114:3]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# إِلَٰه — ilaah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** إِلَٰه
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أله|أله]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** tuhan; sembahan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** إِلَٰه  
+**Transliterasi:** ilaah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أله|أله]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/أله|أله]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/114 An-Nas/إله الناس - 114-3#Teks ayat|An-Nas 114:3]]
+  - Bentuk ayat: `إِلَٰهِ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine singular noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun; اسم مجرور`
+  - Sumber: [QAC 114:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%28114%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 73:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 59:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-23#Teks ayat|Al-Hashr 59:23]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 59:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/الله لا إله - 64-13#Teks ayat|At-Taghabun 64:13]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 64:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/ولا تجعلوا مع - 51-51#Teks ayat|Adh-Dhariyat 51:51]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 51:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم لهم إله - 52-43#Teks ayat|At-Tur 52:43]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 52:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A43%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أله|أله]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

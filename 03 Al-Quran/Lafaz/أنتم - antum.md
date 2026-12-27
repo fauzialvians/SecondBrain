@@ -1,0 +1,177 @@
+---
+type: quran-lexeme
+lemma: "أَنتُمْ"
+root: null
+part_of_speech: "pronomina"
+meaning: "kalian"
+occurrences:
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
+  - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/وإن فاتكم شيء - 60-11#Teks ayat|Al-Mumtahanah 60:11]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/وأنتم سامدون - 53-61#Teks ayat|An-Najm 53:61]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأنتم حينئذ تنظرون - 56-84#Teks ayat|Al-Waqi'ah 56:84]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَنْتُمْ — antum
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَنْتُمْ
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-isim">pronomina</span>
+> **Arti ringkas:** kalian
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَنْتُمْ  
+**Transliterasi:** antum  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: tidak berlaku atau tidak ditetapkan untuk lema ini.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun; ضمير منفصل`
+  - Sumber: [QAC 109:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun; ضمير منفصل`
+  - Sumber: [QAC 109:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%28109%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 79:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قالوا بلى قد - 67-9#Teks ayat|Al-Mulk 67:9]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 67:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لأنتم أشد رهبة - 59-13#Teks ayat|Al-Hashr 59:13]]
+  - Bentuk ayat: `لَأَنتُمْ`
+  - Makna pada ayat: sungguh kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 2nd person masculine plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 2nd person masculine plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 59:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/وإن فاتكم شيء - 60-11#Teks ayat|Al-Mumtahanah 60:11]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 60:11:19](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A11%3A19%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 52:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 53:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]
+  - Bentuk ayat: `أَنتُمْ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 53:32:20](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A32%3A20%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/وأنتم سامدون - 53-61#Teks ayat|An-Najm 53:61]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 53:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تخلقونه أم - 56-59#Teks ayat|Al-Waqi'ah 56:59]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 56:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم تزرعونه أم - 56-64#Teks ayat|Al-Waqi'ah 56:64]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 56:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنزلتموه من - 56-69#Teks ayat|Al-Waqi'ah 56:69]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 56:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]
+  - Bentuk ayat: `أَأَنتُمْ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 2nd person masculine plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 56:72:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A72%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/أفبهذا الحديث أنتم - 56-81#Teks ayat|Al-Waqi'ah 56:81]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 56:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأنتم حينئذ تنظرون - 56-84#Teks ayat|Al-Waqi'ah 56:84]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 56:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A84%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: tidak berlaku / tidak ditetapkan
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

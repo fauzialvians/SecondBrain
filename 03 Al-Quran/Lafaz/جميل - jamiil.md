@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "جَمِيل"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جمل|جمل]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "bagus/baik"
+occurrences:
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/واصبر على ما - 73-10#Teks ayat|Al-Muzzammil 73:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# جَمِيل — jamiil
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** جَمِيل
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جمل|جمل]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** bagus/baik
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** جَمِيل  
+**Transliterasi:** jamiil  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جمل|جمل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]
+  - Bentuk ayat: `جَمِيلًا`
+  - Makna pada ayat: bagus/baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 70:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/واصبر على ما - 73-10#Teks ayat|Al-Muzzammil 73:10]]
+  - Bentuk ayat: `جَمِيلًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 73:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A10%3A7%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جمل|جمل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

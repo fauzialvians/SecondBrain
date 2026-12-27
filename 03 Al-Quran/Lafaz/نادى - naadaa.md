@@ -1,0 +1,68 @@
+---
+type: quran-lexeme
+lemma: "نَادَىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ندو|ندو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia berseru"
+occurrences:
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
+  - "[[03 Al-Quran/Ayat/079 An-Naziat/فحشر فنادى - 79-23#Teks ayat|An-Nazi'at 79:23]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَادَىٰ — naadaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَادَىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ندو|ندو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia berseru
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَادَىٰ  
+**Transliterasi:** naadaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ندو|ندو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]
+  - Bentuk ayat: `نَادَاهُ`
+  - Makna pada ayat: memanggilnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 79:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/079 An-Naziat/فحشر فنادى - 79-23#Teks ayat|An-Nazi'at 79:23]]
+  - Bentuk ayat: `فَنَادَىٰ`
+  - Makna pada ayat: lalu dia berseru
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 79:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: ia menyeru/berdo'a
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 68:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A48%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ندو|ندو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

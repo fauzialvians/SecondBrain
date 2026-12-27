@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "صَيْحَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صيح|صيح]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "teriakan keras"
+occurrences:
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَيْحَة — sayhah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَيْحَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صيح|صيح]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** teriakan keras
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَيْحَة  
+**Transliterasi:** sayhah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صيح|صيح]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]
+  - Bentuk ayat: `صَيْحَةٍ`
+  - Makna pada ayat: teriakan keras
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 63:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A14%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]
+  - Bentuk ayat: `صَيْحَةً`
+  - Makna pada ayat: suara keras
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 54:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A31%3A4%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صيح|صيح]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

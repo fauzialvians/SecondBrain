@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "نَجْعَلُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami menjadikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَجْعَلُ — naj'alu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَجْعَلُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami menjadikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَجْعَلُ  
+**Transliterasi:** naj'alu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Prefiks أَ hamzah istifham (INTG) dan فَ zaidah (SUP) dibuang sehingga nuansa 'apakah/maka' tidak masuk host; fiil mudhari' 1p نَجْعَلُ bermakna 'Kami menjadikan/memperlakukan'.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]
+  - Bentuk ayat: `أَفَنَجْعَلُ`
+  - Makna pada ayat: maka apakah Kami menjadikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع`
+  - Sumber: [QAC 68:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A35%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/جعل|جعل]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

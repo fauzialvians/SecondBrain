@@ -1,0 +1,86 @@
+---
+type: quran-lexeme
+lemma: "بَيْت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بيت|بيت]]"
+part_of_speech: "isim"
+meaning: "rumah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/106 Quraysh/فليعبدوا رب هذا - 106-3#Teks ayat|Quraysh 106:3]]"
+  - "[[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36#Teks ayat|Adh-Dhariyat 51:36]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/والبيت المعمور - 52-4#Teks ayat|At-Tur 52:4]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَيْت — bayt
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَيْت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بيت|بيت]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** rumah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَيْت  
+**Transliterasi:** bayt  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بيت|بيت]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/بيت|بيت]].
+- Catatan bentuk/makna: Dalam ayat merujuk Baitullah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/106 Quraysh/فليعبدوا رب هذا - 106-3#Teks ayat|Quraysh 106:3]]
+  - Bentuk ayat: `الْبَيْتِ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – genitive masculine noun; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun; اسم مجرور`
+  - Sumber: [QAC 106:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%28106%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/071 Nuh/رب اغفر لي - 71-28#Teks ayat|Nuh 71:28]]
+  - Bentuk ayat: `بَيْتِيَ`
+  - Makna pada ayat: rumahku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 71:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `بَيْتًا`
+  - Makna pada ayat: sebuah rumah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 66:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36#Teks ayat|Adh-Dhariyat 51:36]]
+  - Bentuk ayat: `بَيْتٍ`
+  - Makna pada ayat: sebuah rumah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 51:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/والبيت المعمور - 52-4#Teks ayat|At-Tur 52:4]]
+  - Bentuk ayat: `وَالْبَيْتِ`
+  - Makna pada ayat: dan rumah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 52:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A4%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بيت|بيت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,96 @@
+---
+type: quran-lexeme
+lemma: "يَد"
+root: "[[03 Al-Quran/Akar Kata/Referensi/يدي|يدي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tangan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]"
+  - "[[03 Al-Quran/Ayat/072 Al-Jinn/إلا من ارتضى - 72-27#Teks ayat|Al-Jinn 72:27]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَد — yad
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَد
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/يدي|يدي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tangan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَد  
+**Transliterasi:** yad  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/يدي|يدي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Preposisi bi dan pronomina pemilik هِ dibuang; pada kemunculan dual, hanya pronomina هِ yang non-inti. Makna nominal inti يَد tetap “tangan”, meskipun konteks dapat memakainya secara idiomatis untuk kuasa atau hadapan.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/تبارك الذي بيده - 67-1#Teks ayat|Al-Mulk 67:1]]
+  - Bentuk ayat: `بِيَدِهِ`
+  - Makna pada ayat: di tangan-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun → Allah ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun → Allah ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 67:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/072 Al-Jinn/إلا من ارتضى - 72-27#Teks ayat|Al-Jinn 72:27]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: kedua tangannya/hadapannya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 72:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: hadapan (sebelum)
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 58:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: hadapan (sebelum)
+  - Fungsi gramatikal: N – accusative feminine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
+  - Sumber: [QAC 58:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]
+  - Bentuk ayat: `يَدَيَّ`
+  - Makna pada ayat: hadapanku/sebelumku
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 61:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A6%3A15%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `بِيَدِ`
+  - Makna pada ayat: ditangan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 57:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/يدي|يدي]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

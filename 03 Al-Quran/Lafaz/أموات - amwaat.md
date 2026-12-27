@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "أَمْوَات"
+root: "[[03 Al-Quran/Akar Kata/Referensi/موت|موت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "orang-orang yang mati"
+occurrences:
+  - "[[03 Al-Quran/Ayat/077 Al-Mursalat/أحياء وأمواتا - 77-26#Teks ayat|Al-Mursalat 77:26]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَمْوَات — amwaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَمْوَات
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** orang-orang yang mati
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَمْوَات  
+**Transliterasi:** amwaat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Kurasi semantik: Prefiks وَ penghubung dan tanwin dibuang; host isim jamak أَمْوَات bermakna 'orang-orang yang mati', lawan الأحياء pada ayat.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/077 Al-Mursalat/أحياء وأمواتا - 77-26#Teks ayat|Al-Mursalat 77:26]]
+  - Bentuk ayat: `وَأَمْوَاتًا`
+  - Makna pada ayat: dan orang-orang yang mati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 77:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A26%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

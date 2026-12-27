@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "ثَقُلَتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ثقل|ثقل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "berat"
+occurrences:
+  - "[[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# ثَقُلَتْ — thaqulat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ثَقُلَتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثقل|ثقل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** berat
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ثَقُلَتْ  
+**Transliterasi:** thaqulat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثقل|ثقل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/101 Al-Qariah/فأما من ثقلت - 101-6#Teks ayat|Al-Qari'ah 101:6]]
+  - Bentuk ayat: `ثَقُلَتْ`
+  - Makna pada ayat: berat
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 101:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A6%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ثقل|ثقل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

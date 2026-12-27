@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "أَعْرَضَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عرض|عرض]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "berpaling/menyembunyikan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَعْرَضَ — a'rada
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَعْرَضَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عرض|عرض]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** berpaling/menyembunyikan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَعْرَضَ  
+**Transliterasi:** a'rada  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عرض|عرض]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: وَ penghubung dikecualikan; host fiil madhi Form IV أَعْرَضَ tetap. Kurasi semantik: Setelah waw dibuang, makna verba dalam konteks adalah berpaling/menyembunyikan; gloss Quran.com dan terjemahan Bimas sama-sama menunjuk pada penyembunyian/pemalingan sebagian informasi. Root didukung root_file عرض.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وإذ أسر النبي - 66-3#Teks ayat|At-Tahrim 66:3]]
+  - Bentuk ayat: `وَأَعْرَضَ`
+  - Makna pada ayat: dan dia palingkan/sembunyikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 66:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A3%3A16%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عرض|عرض]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

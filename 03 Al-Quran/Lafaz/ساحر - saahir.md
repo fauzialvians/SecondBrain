@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "سَاحِر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "seorang tukang sihir"
+occurrences:
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَاحِر — saahir
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَاحِر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** seorang tukang sihir
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَاحِر  
+**Transliterasi:** saahir  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]
+  - Bentuk ayat: `سَاحِرٌ`
+  - Makna pada ayat: seorang tukang sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 51:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/كذلك ما أتى - 51-52#Teks ayat|Adh-Dhariyat 51:52]]
+  - Bentuk ayat: `سَاحِرٌ`
+  - Makna pada ayat: seorang tukang sihir
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 51:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A52%3A11%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سحر|سحر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

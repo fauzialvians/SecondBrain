@@ -1,0 +1,52 @@
+---
+type: quran-lexeme
+lemma: "رَيْب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ريب|ريب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "ragu-ragu"
+occurrences:
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَيْب — rayb
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَيْب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ريب|ريب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** ragu-ragu
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَيْب  
+**Transliterasi:** rayb  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ريب|ريب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]
+  - Bentuk ayat: `رَيْبَ`
+  - Makna pada ayat: ragu-ragu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 52:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A30%3A6%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ريب|ريب]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,112 @@
+---
+type: quran-lexeme
+lemma: "لَوْلَا"
+root: null
+part_of_speech: "partikel dorongan (QAC POS EXH)"
+meaning: "mengapa tidak"
+occurrences:
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إذا بلغت - 56-83#Teks ayat|Al-Waqi'ah 56:83]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إن كنتم - 56-86#Teks ayat|Al-Waqi'ah 56:86]]"
+cssclasses:
+  - arabic-note
+---
+
+# لَوْلَا — lawlaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** لَوْلَا
+> **Akar:** tidak berlaku / tidak ditetapkan
+> **Kedudukan:** <span class="pos-harf">partikel dorongan (QAC POS EXH)</span>
+> **Arti ringkas:** mengapa tidak
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** لَوْلَا  
+**Transliterasi:** lawlaa  
+**Akar:** tidak berlaku / tidak ditetapkan  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS EXH; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 68:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 58:8:29](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A8%3A29%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 63:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A10%3A13%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/نحن خلقناكم فلولا - 56-57#Teks ayat|Al-Waqi'ah 56:57]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
+  - Sumber: [QAC 56:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/ولقد علمتم النشأة - 56-62#Teks ayat|Al-Waqi'ah 56:62]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
+  - Sumber: [QAC 56:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
+  - Sumber: [QAC 56:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إذا بلغت - 56-83#Teks ayat|Al-Waqi'ah 56:83]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
+  - Sumber: [QAC 56:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فلولا إن كنتم - 56-86#Teks ayat|Al-Waqi'ah 56:86]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka mengapa tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
+  - Sumber: [QAC 56:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A86%3A1%29)
+
+## Pertanyaan terbuka
+
+
+
+## Tautan
+
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

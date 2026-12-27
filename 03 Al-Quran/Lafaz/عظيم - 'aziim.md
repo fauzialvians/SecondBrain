@@ -1,0 +1,185 @@
+---
+type: quran-lexeme
+lemma: "عَظِيم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عظم|عظم]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "besar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/عن النبإ العظيم - 78-2#Teks ayat|An-Naba 78:2]]"
+  - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ليوم عظيم - 83-5#Teks ayat|Al-Mutaffifin 83:5]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/وإنك لعلى خلق - 68-4#Teks ayat|Al-Qalam 68:4]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]"
+  - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فسبح باسم ربك - 69-52#Teks ayat|Al-Haqqah 69:52]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يصرون على - 56-46#Teks ayat|Al-Waqi'ah 56:46]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-74#Teks ayat|Al-Waqi'ah 56:74]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وإنه لقسم لو - 56-76#Teks ayat|Al-Waqi'ah 56:76]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+cssclasses:
+  - arabic-note
+---
+
+# عَظِيم — 'aziim
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عَظِيم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عظم|عظم]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** besar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عَظِيم  
+**Transliterasi:** 'aziim  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عظم|عظم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS ADJ; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/عن النبإ العظيم - 78-2#Teks ayat|An-Naba 78:2]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 78:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/083 Al-Mutaffifin/ليوم عظيم - 83-5#Teks ayat|Al-Mutaffifin 83:5]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 83:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/وإنك لعلى خلق - 68-4#Teks ayat|Al-Qalam 68:4]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: luhur/agung
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 68:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/إنه كان لا - 69-33#Teks ayat|Al-Haqqah 69:33]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: Maha Besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 69:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/069 Al-Haqqah/فسبح باسم ربك - 69-52#Teks ayat|Al-Haqqah 69:52]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: Maha Besar/Agung
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 69:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 61:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 62:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/يوم يجمعكم ليوم - 64-9#Teks ayat|At-Taghabun 64:9]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 64:9:27](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A9%3A27%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 64:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وكانوا يصرون على - 56-46#Teks ayat|Al-Waqi'ah 56:46]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 56:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-74#Teks ayat|Al-Waqi'ah 56:74]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: Maha Besar/Agung
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 56:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وإنه لقسم لو - 56-76#Teks ayat|Al-Waqi'ah 56:76]]
+  - Bentuk ayat: `عَظِيمٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 56:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فسبح باسم ربك - 56-96#Teks ayat|Al-Waqi'ah 56:96]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: Maha Besar/Maha Agung
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 56:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/يوم ترى المؤمنين - 57-12#Teks ayat|Al-Hadid 57:12]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 57:12:22](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A12%3A22%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 57:21:25](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A25%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]
+  - Bentuk ayat: `الْعَظِيمِ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 57:29:22](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A22%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عظم|عظم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.inFolder("02 Kendali/Tasks")
+views:
+  - type: kanban
+    name: Papan Belajar
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Backlog
+      - Minggu ini
+      - Sedang dikerjakan
+      - Terhambat
+      - Selesai
+    order:
+      - file.name
+      - tags
+      - type
+      - pillar
+      - goal

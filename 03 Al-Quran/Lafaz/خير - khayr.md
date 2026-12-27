@@ -1,0 +1,216 @@
+---
+type: quran-lexeme
+lemma: "خَيْر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خير|خير]]"
+part_of_speech: "sifat"
+meaning: "lebih baik"
+occurrences:
+  - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
+  - "[[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]"
+  - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وللآخرة خير لك - 93-4#Teks ayat|Ad-Duhaa 93:4]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين آمنوا - 98-7#Teks ayat|Al-Bayyinah 98:7]]"
+  - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]"
+  - "[[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/مناع للخير معتد - 68-12#Teks ayat|Al-Qalam 68:12]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَيْر — khayr
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَيْر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خير|خير]]
+> **Kedudukan:** <span class="pos-isim">sifat</span>
+> **Arti ringkas:** lebih baik
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَيْر  
+**Transliterasi:** khayr  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خير|خير]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/خير|خير]].
+- Catatan bentuk/makna: QAC memberi label N; dalam ayat ini خير berfungsi komparatif.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun; اسم مرفوع`
+  - Sumber: [QAC 97:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 87:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/093 Ad-Duhaa/وللآخرة خير لك - 93-4#Teks ayat|Ad-Duhaa 93:4]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 93:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/إن الذين آمنوا - 98-7#Teks ayat|Al-Bayyinah 98:7]]
+  - Bentuk ayat: `خَيْرُ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 98:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/099 Az-Zalzalah/فمن يعمل مثقال - 99-7#Teks ayat|Az-Zalzalah 99:7]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 99:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2899%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/100 Al-Adiyat/وإنه لحب الخير - 100-8#Teks ayat|Al-'Adiyat 100:8]]
+  - Bentuk ayat: `الْخَيْرِ`
+  - Makna pada ayat: kebaikan (harta)
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 100:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%28100%3A8%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/مناع للخير معتد - 68-12#Teks ayat|Al-Qalam 68:12]]
+  - Bentuk ayat: `لِّلْخَيْرِ`
+  - Makna pada ayat: bagi kebaikan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 68:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 68:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/وإذا مسه الخير - 70-21#Teks ayat|Al-Ma'arij 70:21]]
+  - Bentuk ayat: `الْخَيْرُ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 70:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/على أن نبدل - 70-41#Teks ayat|Al-Ma'arij 70:41]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 70:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `خَيْرٍ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 73:20:65](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A65%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 73:20:70](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A70%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 58:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/تؤمنون بالله ورسوله - 61-11#Teks ayat|As-Saf 61:11]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 61:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/يا أيها الذين آمنوا - 62-9#Teks ayat|Al-Jumu'ah 62:9]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 62:9:17](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A9%3A17%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 62:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `خَيْرُ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 62:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A20%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/فاتقوا الله ما - 64-16#Teks ayat|At-Taghabun 64:16]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 64:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – accusative feminine indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 66:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 54:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A43%3A2%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خير|خير]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

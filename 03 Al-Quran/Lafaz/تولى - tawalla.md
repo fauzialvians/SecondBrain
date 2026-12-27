@@ -1,0 +1,119 @@
+---
+type: quran-lexeme
+lemma: "تَوَلَّىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
+part_of_speech: "fiil madhi bentuk V orang ketiga tunggal maskulin"
+meaning: "dia berpaling"
+occurrences:
+  - "[[03 Al-Quran/Ayat/096 Al-Alaq/أرأيت إن كذب - 96-13#Teks ayat|Al-‘Alaq 96:13]]"
+  - "[[03 Al-Quran/Ayat/080 Abasa/عبس وتولى - 80-1#Teks ayat|'Abasa 80:1]]"
+  - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/إلا من تولى - 88-23#Teks ayat|Al-Ghashiyah 88:23]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/الذي كذب وتولى - 92-16#Teks ayat|Al-Layl 92:16]]"
+  - "[[03 Al-Quran/Ayat/070 Al-Maarij/تدعو من أدبر - 70-17#Teks ayat|Al-Ma'arij 70:17]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولكن كذب وتولى - 75-32#Teks ayat|Al-Qiyamah 75:32]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَوَلَّىٰ — tawalla
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَوَلَّىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+> **Kedudukan:** <span class="pos-fiil">fiil madhi bentuk V orang ketiga tunggal maskulin</span>
+> **Arti ringkas:** dia berpaling
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَوَلَّىٰ  
+**Transliterasi:** tawalla  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal fiil `تَوَلَّىٰ` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal fiil dan bukan gabungan imbuhan/objek.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]].
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/096 Al-Alaq/أرأيت إن كذب - 96-13#Teks ayat|Al-‘Alaq 96:13]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan dia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and); V – 3rd person masculine singular (form V) perfect verb الواو عاطفة; فعل ماض
+  - Imbuhan: `وَ` (waw penghubung)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and); V – 3rd person masculine singular (form V) perfect verb الواو عاطفة; فعل ماض`
+  - Sumber: [QAC 96:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/080 Abasa/عبس وتولى - 80-1#Teks ayat|'Abasa 80:1]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan dia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; PRON – implicit subject pronoun → Muhammad ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; PRON – implicit subject pronoun → Muhammad ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 80:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2880%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/088 Al-Ghashiyah/إلا من تولى - 88-23#Teks ayat|Al-Ghashiyah 88:23]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: ia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 88:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/الذي كذب وتولى - 92-16#Teks ayat|Al-Layl 92:16]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 92:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/070 Al-Maarij/تدعو من أدبر - 70-17#Teks ayat|Al-Ma'arij 70:17]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan dia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 70:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/ولكن كذب وتولى - 75-32#Teks ayat|Al-Qiyamah 75:32]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan dia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 75:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فتولى بركنه وقال - 51-39#Teks ayat|Adh-Dhariyat 51:39]]
+  - Bentuk ayat: `فَتَوَلَّىٰ`
+  - Makna pada ayat: maka dia berpaling
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 51:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: dia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 53:29:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A29%3A4%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أفرأيت الذي تولى - 53-33#Teks ayat|An-Najm 53:33]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: dia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 53:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A33%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

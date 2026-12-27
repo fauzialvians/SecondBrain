@@ -1,0 +1,227 @@
+---
+type: quran-lexeme
+lemma: "عِند"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عند|عند]]"
+part_of_speech: "zarf tempat (QAC POS LOC)"
+meaning: "di sisi/pada"
+occurrences:
+  - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
+  - "[[03 Al-Quran/Ayat/092 Al-Layl/وما لأحد عنده - 92-19#Teks ayat|Al-Layl 92:19]]"
+  - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إن للمتقين عند - 68-34#Teks ayat|Al-Qalam 68:34]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]"
+  - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
+  - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]"
+  - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34#Teks ayat|Adh-Dhariyat 51:34]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]"
+  - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/عند سدرة المنتهى - 53-14#Teks ayat|An-Najm 53:14]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]"
+  - "[[03 Al-Quran/Ayat/053 An-Najm/أعنده علم الغيب - 53-35#Teks ayat|An-Najm 53:35]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/نعمة من عندنا - 54-35#Teks ayat|Al-Qamar 54:35]]"
+  - "[[03 Al-Quran/Ayat/054 Al-Qamar/في مقعد صدق - 54-55#Teks ayat|Al-Qamar 54:55]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# عِند — 'ind
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عِند
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عند|عند]]
+> **Kedudukan:** <span class="pos-isim">zarf tempat (QAC POS LOC)</span>
+> **Arti ringkas:** di sisi/pada
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عِند  
+**Transliterasi:** 'ind  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عند|عند]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS LOC; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 81:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2881%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/092 Al-Layl/وما لأحد عنده - 92-19#Teks ayat|Al-Layl 92:19]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 92:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/098 Al-Bayyinah/جزاؤهم عند ربهم - 98-8#Teks ayat|Al-Bayyinah 98:8]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 98:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/قل إنما العلم - 67-26#Teks ayat|Al-Mulk 67:26]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 67:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إن للمتقين عند - 68-34#Teks ayat|Al-Qalam 68:34]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 68:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/أم عندهم الغيب - 68-47#Teks ayat|Al-Qalam 68:47]]
+  - Bentuk ayat: `عِندَهُمُ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 68:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 73:20:67](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A67%29)
+
+- [[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 61:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/062 Al-Jumuah/وإذا رأوا تجارة - 62-11#Teks ayat|Al-Jumu'ah 62:11]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 62:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 63:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisi-Nya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 64:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `عِندَكَ`
+  - Makna pada ayat: di sisi-Mu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 66:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34#Teks ayat|Adh-Dhariyat 51:34]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 51:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]
+  - Bentuk ayat: `عِندَهُمْ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 52:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/052 At-Tur/أم عندهم الغيب - 52-41#Teks ayat|At-Tur 52:41]]
+  - Bentuk ayat: `عِندَهُمُ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 52:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/عند سدرة المنتهى - 53-14#Teks ayat|An-Najm 53:14]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 53:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/عندها جنة المأوى - 53-15#Teks ayat|An-Najm 53:15]]
+  - Bentuk ayat: `عِندَهَا`
+  - Makna pada ayat: di sisinya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/053 An-Najm/أعنده علم الغيب - 53-35#Teks ayat|An-Najm 53:35]]
+  - Bentuk ayat: `أَعِندَهُ`
+  - Makna pada ayat: apakah di sisi
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; الهمزة همزة استفهام ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `أَ` (segmen QAC INTG), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; الهمزة همزة استفهام ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 53:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/نعمة من عندنا - 54-35#Teks ayat|Al-Qamar 54:35]]
+  - Bentuk ayat: `عِندِنَا ۚ`
+  - Makna pada ayat: sisi Kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 54:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/054 Al-Qamar/في مقعد صدق - 54-55#Teks ayat|Al-Qamar 54:55]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 54:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 57:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عند|عند]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

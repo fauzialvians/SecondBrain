@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "ظَنَّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia menyangka"
+occurrences:
+  - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]"
+  - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وظن أنه الفراق - 75-28#Teks ayat|Al-Qiyamah 75:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# ظَنَّ — zanna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ظَنَّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia menyangka
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ظَنَّ  
+**Transliterasi:** zanna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS V; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/084 Al-Inshiqaq/إنه ظن أن - 84-14#Teks ayat|Al-Inshiqaq 84:14]]
+  - Bentuk ayat: `ظَنَّ`
+  - Makna pada ayat: dia menyangka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 84:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/075 Al-Qiyamah/وظن أنه الفراق - 75-28#Teks ayat|Al-Qiyamah 75:28]]
+  - Bentuk ayat: `وَظَنَّ`
+  - Makna pada ayat: dan dia menyangka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 75:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A28%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,76 @@
+---
+type: quran-lexeme
+lemma: "امْرَأَت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]"
+part_of_speech: "isim feminin tunggal"
+meaning: "istri"
+occurrences:
+  - "[[03 Al-Quran/Ayat/111 Al-Masad/وامرأته حمالة الحطب - 111-4#Teks ayat|Al-Masad 111:4]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# امْرَأَت — imraat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** امْرَأَت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]
+> **Kedudukan:** <span class="pos-isim">isim feminin tunggal</span>
+> **Arti ringkas:** istri
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** امْرَأَت  
+**Transliterasi:** imraat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]  
+
+## Analisis bersumber
+
+- Catatan ini memakai bentuk gramatikal `امْرَأَت` sebagaimana inti bentuk pada ayat; imbuhan/pasangan kata dicatat per kemunculan.
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar makna mengikuti bentuk gramatikal dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dan pasangan imbuhan dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]].
+- Catatan bentuk/makna: Bentuk ayat ditulis dengan ت pada امْرَأَتُهُ saat berpasangan dengan pronoun; bentuk leksikal lazim juga dikenal امرأة.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/111 Al-Masad/وامرأته حمالة الحطب - 111-4#Teks ayat|Al-Masad 111:4]]
+  - Bentuk ayat: `وَامْرَأَتُهُ`
+  - Makna pada ayat: dan istrinya
+  - Fungsi gramatikal: isim feminin; marfu‘/nominatif + pronoun pemilik
+  - Imbuhan: `وَ` (waw penghubung), `هُ` (pronoun kepemilikan orang ketiga tunggal maskulin)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil|Pronoun muttasil]] · [[03 Al-Quran/Kaidah/Idafa|Idafa]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Umm Jamil ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 111:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%28111%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]
+  - Bentuk ayat: `امْرَأَتَ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 66:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]
+  - Bentuk ayat: `وَامْرَأَتَ`
+  - Makna pada ayat: dan isteri
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 66:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]
+  - Bentuk ayat: `امْرَأَتَ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 66:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

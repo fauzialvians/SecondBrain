@@ -1,0 +1,58 @@
+---
+type: quran-lexeme
+lemma: "مِيقَات"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وقت|وقت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "waktu yang ditentukan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/078 An-Naba/إن يوم الفصل - 78-17#Teks ayat|An-Naba 78:17]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]"
+cssclasses:
+  - arabic-note
+---
+
+# مِيقَات — miiqaat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مِيقَات
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقت|وقت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** waktu yang ditentukan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مِيقَات  
+**Transliterasi:** miiqaat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقت|وقت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas memakai gloss Quran.com yang tersedia pada kemunculan batch ini.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/078 An-Naba/إن يوم الفصل - 78-17#Teks ayat|An-Naba 78:17]]
+  - Bentuk ayat: `مِيقَاتًا`
+  - Makna pada ayat: waktu yang ditentukan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 78:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]
+  - Bentuk ayat: `مِيقَاتِ`
+  - Makna pada ayat: waktu-waktu tertentu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 56:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A50%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وقت|وقت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

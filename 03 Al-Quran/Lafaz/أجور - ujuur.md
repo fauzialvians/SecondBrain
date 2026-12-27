@@ -1,0 +1,62 @@
+---
+type: quran-lexeme
+lemma: "أُجُور"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "upah/imbalan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
+  - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# أُجُور — ujuur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أُجُور
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** upah/imbalan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أُجُور  
+**Transliterasi:** ujuur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical dikurasi dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas ditetapkan dari gloss Quran.com dan segmentasi QAC dengan membuang makna konjungsi/preposisi clitic serta pronoun terikat; bila relevan, terjemahan Bimas dan referensi akar lokal dipakai sebagai kontrol.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC POS N; bentuk dasar dari kandidat scaffold yang diperiksa terhadap segmen QAC. Catatan baru karena kandidat reuse tidak cocok pada POS/fungsi. Keputusan struktural: Pronomina pemilik هُنَّ dikecualikan; host nomina jamak أُجُور tetap. Kurasi semantik: أُجُور adalah bentuk jamak dengan makna inti upah/imbalan. Konteks 60:10 khusus mahar, sedangkan 65:6 upah menyusui, sehingga makna host tidak boleh dikunci menjadi 'maskawin mereka'. Root didukung root_file أجر.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]
+  - Bentuk ayat: `أُجُورَهُنَّ ۚ`
+  - Makna pada ayat: maskawin mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 60:10:37](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A10%3A37%29)
+
+- [[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]
+  - Bentuk ayat: `أُجُورَهُنَّ ۖ`
+  - Makna pada ayat: upah mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 65:6:24](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A6%3A24%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]
+
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

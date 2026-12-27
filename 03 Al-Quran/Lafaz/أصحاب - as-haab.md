@@ -1,0 +1,268 @@
+---
+type: quran-lexeme
+lemma: "أَصْحَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]"
+part_of_speech: "isim"
+meaning: "golongan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]"
+  - "[[03 Al-Quran/Ayat/085 Al-Buruj/قتل أصحاب الأخدود - 85-4#Teks ayat|Al-Buruj 85:4]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/أولئك أصحاب الميمنة - 90-18#Teks ayat|Al-Balad 90:18]]"
+  - "[[03 Al-Quran/Ayat/090 Al-Balad/والذين كفروا بآياتنا - 90-19#Teks ayat|Al-Balad 90:19]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/وقالوا لو كنا - 67-10#Teks ayat|Al-Mulk 67:10]]"
+  - "[[03 Al-Quran/Ayat/067 Al-Mulk/فاعترفوا بذنبهم فسحقا - 67-11#Teks ayat|Al-Mulk 67:11]]"
+  - "[[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
+  - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/إلا أصحاب اليمين - 74-39#Teks ayat|Al-Muddaththir 74:39]]"
+  - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
+  - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]"
+  - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]"
+  - "[[03 Al-Quran/Ayat/064 At-Taghabun/والذين كفروا وكذبوا - 64-10#Teks ayat|At-Taghabun 64:10]]"
+  - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59#Teks ayat|Adh-Dhariyat 51:59]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأصحاب الميمنة ما - 56-8#Teks ayat|Al-Waqi'ah 56:8]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب المشأمة ما - 56-9#Teks ayat|Al-Waqi'ah 56:9]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب اليمين ما - 56-27#Teks ayat|Al-Waqi'ah 56:27]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لأصحاب اليمين - 56-38#Teks ayat|Al-Waqi'ah 56:38]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]"
+  - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]"
+  - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَصْحَاب — as-haab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَصْحَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]
+> **Kedudukan:** <span class="pos-isim">isim</span>
+> **Arti ringkas:** golongan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَصْحَاب  
+**Transliterasi:** as-haab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]  
+
+## Analisis bersumber
+
+- Arti ringkas mengikuti gloss Indonesia Quran.com API pada kemunculan yang tercatat, dengan penyesuaian agar tetap makna lema dan bukan gabungan imbuhan.
+- Morfologi mengikuti Quranic Arabic Corpus; detail bentuk dicatat per kemunculan.
+- Rujukan akar lokal: [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]].
+- Catatan bentuk/makna: Dalam frasa aṣḥāb al-fīl merujuk pasukan gajah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]
+  - Bentuk ayat: `بِأَصْحَابِ`
+  - Makna pada ayat: terhadap golongan (tentara)
+  - Fungsi gramatikal: P – prefixed preposition bi; N – genitive masculine plural noun → Companions of the Elephant; جار ومجرور
+  - Morfologi QAC: `P – prefixed preposition bi; N – genitive masculine plural noun → Companions of the Elephant; جار ومجرور`
+  - Sumber: [QAC 105:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/085 Al-Buruj/قتل أصحاب الأخدود - 85-4#Teks ayat|Al-Buruj 85:4]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: kaum/orang-orang
+  - Fungsi gramatikal: N – nominative masculine plural noun → Companions of the Pit ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Companions of the Pit ; اسم مرفوع`
+  - Sumber: [QAC 85:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/أولئك أصحاب الميمنة - 90-18#Teks ayat|Al-Balad 90:18]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 90:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/090 Al-Balad/والذين كفروا بآياتنا - 90-19#Teks ayat|Al-Balad 90:19]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 90:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2890%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/وقالوا لو كنا - 67-10#Teks ayat|Al-Mulk 67:10]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 67:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/067 Al-Mulk/فاعترفوا بذنبهم فسحقا - 67-11#Teks ayat|Al-Mulk 67:11]]
+  - Bentuk ayat: `لِّأَصْحَابِ`
+  - Makna pada ayat: bagi penghuni
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 67:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]
+  - Bentuk ayat: `أَصْحَابَ`
+  - Makna pada ayat: penghuni/pemilik
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 68:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]
+  - Bentuk ayat: `أَصْحَابَ`
+  - Makna pada ayat: penghuni/penjaga
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 74:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/074 Al-Muddaththir/إلا أصحاب اليمين - 74-39#Teks ayat|Al-Muddaththir 74:39]]
+  - Bentuk ayat: `أَصْحَابَ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 74:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 58:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 59:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan penghuni
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 59:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/059 Al-Hashr/لا يستوي أصحاب - 59-20#Teks ayat|Al-Hashr 59:20]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 59:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 60:13:18](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A13%3A18%29)
+
+- [[03 Al-Quran/Ayat/064 At-Taghabun/والذين كفروا وكذبوا - 64-10#Teks ayat|At-Taghabun 64:10]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 64:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/051 Adh-Dhariyat/فإن للذين ظلموا - 51-59#Teks ayat|Adh-Dhariyat 51:59]]
+  - Bentuk ayat: `أَصْحَابِهِمْ`
+  - Makna pada ayat: teman-teman mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 51:59:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A59%3A7%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فأصحاب الميمنة ما - 56-8#Teks ayat|Al-Waqi'ah 56:8]]
+  - Bentuk ayat: `فَأَصْحَابُ`
+  - Makna pada ayat: maka kaum/golongan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 56:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فأصحاب الميمنة ما - 56-8#Teks ayat|Al-Waqi'ah 56:8]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 56:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب المشأمة ما - 56-9#Teks ayat|Al-Waqi'ah 56:9]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan kaum/golongan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 56:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب المشأمة ما - 56-9#Teks ayat|Al-Waqi'ah 56:9]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 56:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب اليمين ما - 56-27#Teks ayat|Al-Waqi'ah 56:27]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan kaum/golongan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 56:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب اليمين ما - 56-27#Teks ayat|Al-Waqi'ah 56:27]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 56:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/لأصحاب اليمين - 56-38#Teks ayat|Al-Waqi'ah 56:38]]
+  - Bentuk ayat: `لِّأَصْحَابِ`
+  - Makna pada ayat: untuk kaum/golongan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 56:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan kaum/golongan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 56:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 56:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/وأما إن كان - 56-90#Teks ayat|Al-Waqi'ah 56:90]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A90%3A5%29)
+
+- [[03 Al-Quran/Ayat/056 Al-Waqiah/فسلام لك من - 56-91#Teks ayat|Al-Waqi'ah 56:91]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 56:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A91%3A4%29)
+
+- [[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 57:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A19%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صحب|صحب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]
