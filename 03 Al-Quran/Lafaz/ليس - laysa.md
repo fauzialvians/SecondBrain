@@ -41,6 +41,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن عبادي ليس - 17-65#Teks ayat|Al-Isra 17:65]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -351,6 +353,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 17:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 15:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 16:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A99%3A2%29)
 
 ## Pertanyaan terbuka
 

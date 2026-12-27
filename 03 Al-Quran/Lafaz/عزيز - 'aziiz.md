@@ -68,6 +68,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/يا موسى إنه أنا - 27-9#Teks ayat|An-Naml 27:9]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ما قدروا الله - 22-74#Teks ayat|Al-Hajj 22:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -601,6 +602,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 22:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A74%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 16:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A60%3A11%29)
 
 ## Pertanyaan terbuka
 

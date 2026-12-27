@@ -7,6 +7,8 @@ meaning: "mereka bertawakkal"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين صبروا وعلى - 16-42#Teks ayat|An-Nahl 16:42]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 29:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين صبروا وعلى - 16-42#Teks ayat|An-Nahl 16:42]]
+  - Bentuk ayat: `يَتَوَكَّلُونَ`
+  - Makna pada ayat: mereka bertawakkal
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]
+  - Bentuk ayat: `يَتَوَكَّلُونَ`
+  - Makna pada ayat: mereka bertawakkal
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A99%3A10%29)
 
 ## Pertanyaan terbuka
 

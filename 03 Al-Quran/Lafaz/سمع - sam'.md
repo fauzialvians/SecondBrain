@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الذين كانت أعينهم - 18-101#Teks ayat|Al-Kahf 18:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +164,31 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 17:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]
+  - Bentuk ayat: `السَّمْعَ`
+  - Makna pada ayat: pendengaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 15:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]
+  - Bentuk ayat: `السَّمْعَ`
+  - Makna pada ayat: pendengaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A78%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]
+  - Bentuk ayat: `وَسَمْعِهِمْ`
+  - Makna pada ayat: dan pendengaran mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:108:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A7%29)
 
 ## Pertanyaan terbuka
 

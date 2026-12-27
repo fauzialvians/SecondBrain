@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]
+  - Bentuk ayat: `بَعَثْنَا`
+  - Makna pada ayat: Kami telah mengutus
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A2%29)
 
 ## Pertanyaan terbuka
 

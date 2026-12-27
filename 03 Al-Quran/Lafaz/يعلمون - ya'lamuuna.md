@@ -51,6 +51,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -454,6 +461,62 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:75:19](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A19%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A96%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:41:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A41%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لما لا - 16-56#Teks ayat|An-Nahl 16:56]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:75:27](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A27%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A17%29)
 
 ## Pertanyaan terbuka
 

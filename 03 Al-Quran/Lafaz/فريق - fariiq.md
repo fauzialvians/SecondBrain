@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا دعوا إلى - 24-48#Teks ayat|An-Nur 24:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 24:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]
+  - Bentuk ayat: `فَرِيقٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A54%3A7%29)
 
 ## Pertanyaan terbuka
 

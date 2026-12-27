@@ -125,6 +125,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما أشهدتهم خلق - 18-51#Teks ayat|Al-Kahf 18:51]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -1112,6 +1118,54 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 18:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله يسجد ما - 16-49#Teks ayat|An-Nahl 16:49]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 16:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A3%29)
 
 ## Pertanyaan terbuka
 

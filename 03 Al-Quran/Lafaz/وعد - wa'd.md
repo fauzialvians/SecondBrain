@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -348,6 +349,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 18:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `وَعْدًا`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A11%29)
 
 ## Pertanyaan terbuka
 

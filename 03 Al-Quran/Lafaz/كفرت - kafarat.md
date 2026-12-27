@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kufur/ingkar"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 61:14:27](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A27%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `فَكَفَرَتْ`
+  - Makna pada ayat: maka/tetapi mengingkari
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 16:112:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A14%29)
 
 ## Pertanyaan terbuka
 

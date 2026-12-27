@@ -39,6 +39,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن تحرص على - 16-37#Teks ayat|An-Nahl 16:37]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -332,6 +336,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن تحرص على - 16-37#Teks ayat|An-Nahl 16:37]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]
+  - Bentuk ayat: `وَيَهْدِي`
+  - Makna pada ayat: dan Dia memberi petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 16:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]
+  - Bentuk ayat: `يَهْدِيهِمُ`
+  - Makna pada ayat: memberi petunjuk mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:104:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A104%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:107:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A107%3A11%29)
 
 ## Pertanyaan terbuka
 

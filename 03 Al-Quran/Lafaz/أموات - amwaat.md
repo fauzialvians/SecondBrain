@@ -7,6 +7,7 @@ meaning: "orang-orang yang mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/أحياء وأمواتا - 77-26#Teks ayat|Al-Mursalat 77:26]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 35:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أموات غير أحياء - 16-21#Teks ayat|An-Nahl 16:21]]
+  - Bentuk ayat: `أَمْوَاتٌ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A21%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -22,6 +22,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
   - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +183,45 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 20:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `وَالسُّوءَ`
+  - Makna pada ayat: dan kejelekan/azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:27:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]
+  - Bentuk ayat: `سُوءٍ ۚ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]
+  - Bentuk ayat: `سُوءِ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `السُّوءَ`
+  - Makna pada ayat: kejelekan/bahaya
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]
+  - Bentuk ayat: `السُّوءَ`
+  - Makna pada ayat: kejahatan/kesalahan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:119:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A6%29)
 
 ## Pertanyaan terbuka
 

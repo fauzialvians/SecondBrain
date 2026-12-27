@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ/N)"
 meaning: "bukan berbahasa Arab/asing"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine singular indefinite noun → Language ; الهمزة همزة استفهام ; اسم مرفوع`
   - Sumber: [QAC 41:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]
+  - Bentuk ayat: `أَعْجَمِيٌّ`
+  - Makna pada ayat: bahasa ajam
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A12%29)
 
 ## Pertanyaan terbuka
 

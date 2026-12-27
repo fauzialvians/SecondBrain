@@ -45,6 +45,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +396,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 17:97:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]
+  - Bentuk ayat: `الْقِيَامَةِ ۙ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:92:28](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A28%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:124:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A13%29)
 
 ## Pertanyaan terbuka
 

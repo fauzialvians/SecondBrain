@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس عليكم جناح - 24-29#Teks ayat|An-Nur 24:29]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -248,6 +251,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 24:61:60](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A60%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]
+  - Bentuk ayat: `بُيُوتًا`
+  - Makna pada ayat: rumah-rumah
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 15:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A82%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]
+  - Bentuk ayat: `بُيُوتًا`
+  - Makna pada ayat: rumah/sarang-sarang
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]
+  - Bentuk ayat: `بُيُوتِكُمْ`
+  - Makna pada ayat: rumah-rumahmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]
+  - Bentuk ayat: `بُيُوتًا`
+  - Makna pada ayat: rumah-rumah
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A12%29)
 
 ## Pertanyaan terbuka
 

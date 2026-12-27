@@ -40,6 +40,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إلهكم إله واحد - 16-22#Teks ayat|An-Nahl 16:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -347,6 +355,70 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إلهكم إله واحد - 16-22#Teks ayat|An-Nahl 16:22]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/للذين لا يؤمنون - 16-60#Teks ayat|An-Nahl 16:60]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A64%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:79:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:105:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A105%3A6%29)
 
 ## Pertanyaan terbuka
 

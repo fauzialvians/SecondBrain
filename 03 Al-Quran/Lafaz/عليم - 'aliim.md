@@ -70,6 +70,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال ربي يعلم - 21-4#Teks ayat|Al-Anbiya 21:4]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليدخلنهم مدخلا يرضونه - 22-59#Teks ayat|Al-Hajj 22:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن ربك هو - 15-86#Teks ayat|Al-Hijr 15:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -618,6 +623,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 22:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 15:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]
+  - Bentuk ayat: `عَلِيمٍ`
+  - Makna pada ayat: berilmu/pandai
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 15:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن ربك هو - 15-86#Teks ayat|Al-Hijr 15:86]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 15:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-28#Teks ayat|An-Nahl 16:28]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:28:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A28%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 16:70:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -75,6 +75,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقالوا يا أيها الذي - 15-6#Teks ayat|Al-Hijr 15:6]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -658,6 +660,21 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 22:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقالوا يا أيها الذي - 15-6#Teks ayat|Al-Hijr 15:6]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 15:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]
+  - Bentuk ayat: `أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 15:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A57%3A4%29)
 
 ## Pertanyaan terbuka
 

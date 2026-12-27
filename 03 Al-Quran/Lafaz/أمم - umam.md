@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقيضنا لهم قرناء - 41-25#Teks ayat|Fussilat 41:25]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 29:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]
+  - Bentuk ayat: `أُمَمٍ`
+  - Makna pada ayat: umat-umat
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A63%3A5%29)
 
 ## Pertanyaan terbuka
 

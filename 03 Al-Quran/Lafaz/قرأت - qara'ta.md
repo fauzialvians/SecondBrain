@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu membaca"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]
+  - Bentuk ayat: `قَرَأْتَ`
+  - Makna pada ayat: kamu membaca
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A98%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم ما يشاءون - 39-34#Teks ayat|Az-Zumar 39:34]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]
+  - Bentuk ayat: `يَشَاءُونَ ۚ`
+  - Makna pada ayat: mereka kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

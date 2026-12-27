@@ -239,6 +239,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -2139,6 +2148,69 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 18:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 15:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 15:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: hendaklah
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:92:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: hendaklah
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 16:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A123%3A4%29)
 
 ## Pertanyaan terbuka
 

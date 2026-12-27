@@ -68,6 +68,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -615,6 +618,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:65:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A65%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]
+  - Bentuk ayat: `عِلْمٍ ۗ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `الْعِلْمَ`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:27:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `عِلْمٍ`
+  - Makna pada ayat: pengetahuan/diketahui
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:70:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -87,6 +87,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد جعلنا في - 15-16#Teks ayat|Al-Hijr 15:16]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأرسلنا الرياح لواقح - 15-22#Teks ayat|Al-Hijr 15:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -786,6 +792,54 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 18:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد جعلنا في - 15-16#Teks ayat|Al-Hijr 15:16]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأرسلنا الرياح لواقح - 15-22#Teks ayat|Al-Hijr 15:22]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 15:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 16:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A8%29)
 
 ## Pertanyaan terbuka
 

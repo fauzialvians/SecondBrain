@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا بلغ الأطفال - 24-59#Teks ayat|An-Nur 24:59]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +66,23 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 24:61:71](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A71%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]
+  - Bentuk ayat: `لِيُبَيِّنَ`
+  - Makna pada ayat: karena Dia hendak menjelaskan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 16:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `وَلَيُبَيِّنَنَّ`
+  - Makna pada ayat: dan sungguh Dia akan menjelaskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 16:92:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A25%29)
 
 ## Pertanyaan terbuka
 

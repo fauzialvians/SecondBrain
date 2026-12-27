@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن لعنت - 24-7#Teks ayat|An-Nur 24:7]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويدرأ عنها العذاب - 24-8#Teks ayat|An-Nur 24:8]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +165,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 24:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A13%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]
+  - Bentuk ayat: `كَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang berdusta
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 16:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: sungguh orang-orang pendusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 16:86:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A86%3A19%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]
+  - Bentuk ayat: `الْكَاذِبُونَ`
+  - Makna pada ayat: orang-orang pendusta
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:105:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A105%3A11%29)
 
 ## Pertanyaan terbuka
 

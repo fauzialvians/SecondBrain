@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku bersujud"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
   - Sumber: [QAC 17:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A10%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]
+  - Bentuk ayat: `لِّأَسْجُدَ`
+  - Makna pada ayat: untuk bersujud
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِّ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 15:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A33%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-6#Teks ayat|Al-Mujadila 58:6]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 22:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `يَبْعَثُ`
+  - Makna pada ayat: membangkitkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A6%29)
 
 ## Pertanyaan terbuka
 

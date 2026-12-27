@@ -277,6 +277,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإذ قال ربك - 15-28#Teks ayat|Al-Hijr 15:28]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فاخرج منها - 15-34#Teks ayat|Al-Hijr 15:34]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فإنك من - 15-37#Teks ayat|Al-Hijr 15:37]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هذا صراط - 15-41#Teks ayat|Al-Hijr 15:41]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال إنكم قوم - 15-62#Teks ayat|Al-Hijr 15:62]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -2329,6 +2347,134 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 18:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإذ قال ربك - 15-28#Teks ayat|Al-Hijr 15:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال فاخرج منها - 15-34#Teks ayat|Al-Hijr 15:34]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب فأنظرني - 15-36#Teks ayat|Al-Hijr 15:36]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال فإنك من - 15-37#Teks ayat|Al-Hijr 15:37]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (iblis) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هذا صراط - 15-41#Teks ayat|Al-Hijr 15:41]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال إنكم قوم - 15-62#Teks ayat|Al-Hijr 15:62]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Luth) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A68%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Luth) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]
+  - Bentuk ayat: `۞ وَقَالَ`
+  - Makna pada ayat: dan berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A1%29)
 
 ## Pertanyaan terbuka
 

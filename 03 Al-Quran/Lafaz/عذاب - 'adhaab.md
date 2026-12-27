@@ -183,6 +183,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأن عذابي هو - 15-50#Teks ayat|Al-Hijr 15:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -1695,6 +1706,111 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 18:58:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A11%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأن عذابي هو - 15-50#Teks ayat|Al-Hijr 15:50]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azabKu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأن عذابي هو - 15-50#Teks ayat|Al-Hijr 15:50]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:63:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A63%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:94:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:104:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A104%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:106:23](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A23%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:113:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A113%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A117%3A4%29)
 
 ## Pertanyaan terbuka
 

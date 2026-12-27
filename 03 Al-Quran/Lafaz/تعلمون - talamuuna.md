@@ -30,6 +30,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +269,54 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:135:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فلا تضربوا لله - 16-74#Teks ayat|An-Nahl 16:74]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A74%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:95:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A95%3A15%29)
 
 ## Pertanyaan terbuka
 

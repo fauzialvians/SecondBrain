@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:23:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]
+  - Bentuk ayat: `لِبَاسَ`
+  - Makna pada ayat: pakaian (perasaan)
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:112:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A19%29)
 
 ## Pertanyaan terbuka
 

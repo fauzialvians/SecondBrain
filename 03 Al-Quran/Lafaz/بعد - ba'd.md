@@ -80,6 +80,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال فإنا قد - 20-85#Teks ayat|Taha 20:85]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -708,6 +717,87 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين هاجروا في - 16-41#Teks ayat|An-Nahl 16:41]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A41%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 16:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah/pernah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 16:70:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 16:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تتخذوا أيمانكم - 16-94#Teks ayat|An-Nahl 16:94]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 16:94:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A94%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]
+  - Bentuk ayat: `بَعْدِهَا`
+  - Makna pada ayat: sesudah itu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:110:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:119:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]
+  - Bentuk ayat: `بَعْدِهَا`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:119:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A17%29)
 
 ## Pertanyaan terbuka
 

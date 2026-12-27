@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -323,6 +324,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]
+  - Bentuk ayat: `فَكَذَّبُوهُ`
+  - Makna pada ayat: maka/tetapi mereka mendustakannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:113:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A113%3A5%29)
 
 ## Pertanyaan terbuka
 

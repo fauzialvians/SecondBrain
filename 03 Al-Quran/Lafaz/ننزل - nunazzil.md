@@ -7,6 +7,8 @@ meaning: "Kami turunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إن نشأ ننزل - 26-4#Teks ayat|Ash-Shu'ara 26:4]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 17:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]
+  - Bentuk ayat: `نُنَزِّلُ`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 15:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]
+  - Bentuk ayat: `نُنَزِّلُهُ`
+  - Makna pada ayat: Kami turunkannya
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A8%29)
 
 ## Pertanyaan terbuka
 

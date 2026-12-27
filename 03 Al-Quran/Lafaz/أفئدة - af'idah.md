@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 23:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]
+  - Bentuk ayat: `وَالْأَفْئِدَةَ ۙ`
+  - Makna pada ayat: dan hati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 16:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A78%3A13%29)
 
 ## Pertanyaan terbuka
 

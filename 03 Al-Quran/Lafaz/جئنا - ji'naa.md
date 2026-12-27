@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,23 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:104:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بل جئناك - 15-63#Teks ayat|Al-Hijr 15:63]]
+  - Bentuk ayat: `جِئْنَاكَ`
+  - Makna pada ayat: kami datang kepadamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `وَجِئْنَا`
+  - Makna pada ayat: dan Kami datangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A10%29)
 
 ## Pertanyaan terbuka
 

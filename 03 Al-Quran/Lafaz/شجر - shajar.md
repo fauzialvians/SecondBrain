@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Tree ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هو الذي أنزل - 16-10#Teks ayat|An-Nahl 16:10]]
+  - Bentuk ayat: `شَجَرٌ`
+  - Makna pada ayat: pohon/tumbuh-tumbuhan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأوحى ربك إلى - 16-68#Teks ayat|An-Nahl 16:68]]
+  - Bentuk ayat: `الشَّجَرِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive masculine noun → Tree ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 16:68:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A68%3A11%29)
 
 ## Pertanyaan terbuka
 

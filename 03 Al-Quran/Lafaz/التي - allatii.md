@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -399,6 +401,22 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 17:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `كَالَّتِي`
+  - Makna pada ayat: seperti orang perempuan
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – feminine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – feminine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]
+  - Bentuk ayat: `بِالَّتِي`
+  - Makna pada ayat: dengan (cara) yang
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – feminine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – feminine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 16:125:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A9%29)
 
 ## Pertanyaan terbuka
 

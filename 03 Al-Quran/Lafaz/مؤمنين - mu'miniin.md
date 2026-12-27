@@ -75,6 +75,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن في ذلك - 15-77#Teks ayat|Al-Hijr 15:77]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -656,6 +658,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 18:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن في ذلك - 15-77#Teks ayat|Al-Hijr 15:77]]
+  - Bentuk ayat: `لِّلْمُؤْمِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 15:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]
+  - Bentuk ayat: `لِلْمُؤْمِنِينَ`
+  - Makna pada ayat: terhadap orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 15:88:15](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A15%29)
 
 ## Pertanyaan terbuka
 

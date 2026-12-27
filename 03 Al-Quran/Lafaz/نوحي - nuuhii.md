@@ -7,6 +7,7 @@ meaning: "Kami beri wahyu"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا من - 21-25#Teks ayat|Al-Anbiya 21:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 21:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]
+  - Bentuk ayat: `نُّوحِي`
+  - Makna pada ayat: Kami beri wahyu
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 16:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A43%3A7%29)
 
 ## Pertanyaan terbuka
 

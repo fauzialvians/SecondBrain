@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 18:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `ظَلَمَهُمُ`
+  - Makna pada ayat: menganiaya mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A17%29)
 
 ## Pertanyaan terbuka
 

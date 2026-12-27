@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menahan marah"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 43:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]
+  - Bentuk ayat: `كَظِيمٌ`
+  - Makna pada ayat: sangat marah
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A58%3A9%29)
 
 ## Pertanyaan terbuka
 

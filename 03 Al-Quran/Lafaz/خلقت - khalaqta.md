@@ -7,6 +7,7 @@ meaning: "Engkau ciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال أنا خير - 38-76#Teks ayat|Sad 38:76]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:61:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]
+  - Bentuk ayat: `خَلَقْتَهُ`
+  - Makna pada ayat: Engkau telah menciptakannya
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولئن أرسلنا ريحا - 30-51#Teks ayat|Ar-Rum 30:51]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: mereka mengingkari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:72:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A21%29)
 
 ## Pertanyaan terbuka
 

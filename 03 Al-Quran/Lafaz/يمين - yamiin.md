@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +248,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 18:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `الْيَمِينِ`
+  - Makna pada ayat: kanan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 16:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث من - 16-84#Teks ayat|An-Nahl 16:84]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +180,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث من - 16-84#Teks ayat|An-Nahl 16:84]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: seorang saksi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 16:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A84%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: seorang saksi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 16:89:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:89:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A12%29)
 
 ## Pertanyaan terbuka
 

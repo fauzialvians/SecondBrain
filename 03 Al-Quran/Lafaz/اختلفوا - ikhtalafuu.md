@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berselisih"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أنزلنا عليك - 16-64#Teks ayat|An-Nahl 16:64]]
+  - Bentuk ayat: `اخْتَلَفُوا`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]
+  - Bentuk ayat: `اخْتَلَفُوا`
+  - Makna pada ayat: (mereka) berselisih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:124:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +250,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 18:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: Dia menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A93%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -99,6 +99,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أو يصبح ماؤها - 18-41#Teks ayat|Al-Kahf 18:41]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قال موسى - 18-60#Teks ayat|Al-Kahf 18:60]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم على - 16-47#Teks ayat|An-Nahl 16:47]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -1000,6 +1006,48 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 18:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم على - 16-47#Teks ayat|An-Nahl 16:47]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 16:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A6%29)
 
 ## Pertanyaan terbuka
 

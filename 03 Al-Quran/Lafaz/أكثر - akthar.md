@@ -53,6 +53,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -473,6 +477,40 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 18:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 16:38:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `أَكْثَرُهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:75:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A25%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]
+  - Bentuk ayat: `وَأَكْثَرُهُمُ`
+  - Makna pada ayat: dan kebanyakan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A83%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]
+  - Bentuk ayat: `أَكْثَرُهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:101:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A15%29)
 
 ## Pertanyaan terbuka
 

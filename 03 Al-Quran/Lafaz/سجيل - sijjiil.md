@@ -6,6 +6,7 @@ part_of_speech: "isim"
 meaning: "tanah keras terbakar"
 occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/ترميهم بحجارة من - 105-4#Teks ayat|Al-Fil 105:4]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فجعلنا عاليها سافلها - 15-74#Teks ayat|Al-Hijr 15:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite noun → Clay; اسم مجرور`
   - Sumber: [QAC 105:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%28105%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فجعلنا عاليها سافلها - 15-74#Teks ayat|Al-Hijr 15:74]]
+  - Bentuk ayat: `سِجِّيلٍ`
+  - Makna pada ayat: tanah yang keras
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 15:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A74%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أولم يكن لهم - 26-197#Teks ayat|Ash-Shu'ara 26:197]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +96,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 22:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]
+  - Bentuk ayat: `وَلِيَعْلَمَ`
+  - Makna pada ayat: dan agar mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 16:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `يَعْلَمَ`
+  - Makna pada ayat: ia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 16:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A13%29)
 
 ## Pertanyaan terbuka
 

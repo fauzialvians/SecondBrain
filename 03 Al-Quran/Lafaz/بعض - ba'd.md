@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -717,6 +718,23 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 18:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]
+  - Bentuk ayat: `بَعْضَكُمْ`
+  - Makna pada ayat: sebagian kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A5%29)
 
 ## Pertanyaan terbuka
 

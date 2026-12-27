@@ -7,6 +7,7 @@ meaning: "besar/umur"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 17:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]
+  - Bentuk ayat: `الْكِبَرُ`
+  - Makna pada ayat: besar/tua
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A54%3A6%29)
 
 ## Pertanyaan terbuka
 

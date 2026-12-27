@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
   - "[[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +137,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun → Tongue ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]
+  - Bentuk ayat: `لِّسَانُ`
+  - Makna pada ayat: lisan/bahasa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:103:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]
+  - Bentuk ayat: `لِسَانٌ`
+  - Makna pada ayat: lisan/bahasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun → Language ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun → Language ; اسم مرفوع`
+  - Sumber: [QAC 16:103:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A14%29)
 
 ## Pertanyaan terbuka
 

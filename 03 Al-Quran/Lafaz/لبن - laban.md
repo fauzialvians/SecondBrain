@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "air susu"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Milk ; اسم مجرور`
   - Sumber: [QAC 47:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]
+  - Bentuk ayat: `لَّبَنًا`
+  - Makna pada ayat: susu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Milk ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Milk ; اسم منصوب`
+  - Sumber: [QAC 16:66:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A66%3A14%29)
 
 ## Pertanyaan terbuka
 

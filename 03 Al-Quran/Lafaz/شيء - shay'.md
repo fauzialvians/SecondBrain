@@ -146,6 +146,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والذين يدعون من - 16-20#Teks ayat|An-Nahl 16:20]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -1331,6 +1344,119 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:74:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A15%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 15:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 15:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والذين يدعون من - 16-20#Teks ayat|An-Nahl 16:20]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A20%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu/apapun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: sesuatu/apapun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:35:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]
+  - Bentuk ayat: `لِشَيْءٍ`
+  - Makna pada ayat: terhadap sesuatu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 16:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]
+  - Bentuk ayat: `شَيْئًا ۚ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:70:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sedikitpun
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A73%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:77:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:89:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A20%29)
 
 ## Pertanyaan terbuka
 

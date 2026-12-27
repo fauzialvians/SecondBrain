@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 22:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]
+  - Bentuk ayat: `لَيَحْكُمُ`
+  - Makna pada ayat: sungguh akan memutuskan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; اللام لام التوكيد ; فعل مضارع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; اللام لام التوكيد ; فعل مضارع`
+  - Sumber: [QAC 16:124:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A10%29)
 
 ## Pertanyaan terbuka
 

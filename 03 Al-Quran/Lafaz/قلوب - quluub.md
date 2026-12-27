@@ -57,6 +57,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/كذلك نسلكه في - 15-12#Teks ayat|Al-Hijr 15:12]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إلهكم إله واحد - 16-22#Teks ayat|An-Nahl 16:22]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -570,6 +573,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:57:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A16%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/كذلك نسلكه في - 15-12#Teks ayat|Al-Hijr 15:12]]
+  - Bentuk ayat: `قُلُوبِ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; اسم مجرور`
+  - Sumber: [QAC 15:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إلهكم إله واحد - 16-22#Teks ayat|An-Nahl 16:22]]
+  - Bentuk ayat: `قُلُوبُهُم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]
+  - Bentuk ayat: `قُلُوبِهِمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:108:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A6%29)
 
 ## Pertanyaan terbuka
 

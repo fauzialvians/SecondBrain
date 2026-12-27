@@ -7,6 +7,7 @@ meaning: "mereka bergembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا ذكر الله - 39-45#Teks ayat|Az-Zumar 39:45]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:48:28](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A28%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]
+  - Bentuk ayat: `يَسْتَبْشِرُونَ`
+  - Makna pada ayat: mereka bergembira
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A67%3A4%29)
 
 ## Pertanyaan terbuka
 

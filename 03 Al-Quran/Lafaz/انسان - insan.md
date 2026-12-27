@@ -61,6 +61,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -547,6 +549,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 18:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 15:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 16:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A4%3A2%29)
 
 ## Pertanyaan terbuka
 

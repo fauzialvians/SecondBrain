@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/أولئك يؤتون أجرهم - 28-54#Teks ayat|Al-Qasas 28:54]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إني جزيتهم اليوم - 23-111#Teks ayat|Al-Mu'minun 23:111]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين صبروا وعلى - 16-42#Teks ayat|An-Nahl 16:42]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:111:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A111%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين صبروا وعلى - 16-42#Teks ayat|An-Nahl 16:42]]
+  - Bentuk ayat: `صَبَرُوا`
+  - Makna pada ayat: (mereka) bersabar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ما عندكم ينفد - 16-96#Teks ayat|An-Nahl 16:96]]
+  - Bentuk ayat: `صَبَرُوا`
+  - Makna pada ayat: (mereka) sabar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:96:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A96%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]
+  - Bentuk ayat: `وَصَبَرُوا`
+  - Makna pada ayat: dan mereka bersabar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:110:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A12%29)
 
 ## Pertanyaan terbuka
 

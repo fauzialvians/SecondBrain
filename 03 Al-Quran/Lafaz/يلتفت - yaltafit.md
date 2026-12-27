@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "يَلْتَفِتْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/لفت|لفت]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menoleh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَلْتَفِتْ — yaltafit
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَلْتَفِتْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لفت|لفت]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menoleh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَلْتَفِتْ  
+**Transliterasi:** yaltafit  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/لفت|لفت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]
+  - Bentuk ayat: `يَلْتَفِتْ`
+  - Makna pada ayat: berpaling/menoleh
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 15:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/لفت|لفت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

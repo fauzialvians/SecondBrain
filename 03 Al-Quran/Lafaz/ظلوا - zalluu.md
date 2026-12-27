@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka tetap"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولئن أرسلنا ريحا - 30-51#Teks ayat|Ar-Rum 30:51]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]
+  - Bentuk ayat: `فَظَلُّوا`
+  - Makna pada ayat: maka mereka terus
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A14%3A7%29)
 
 ## Pertanyaan terbuka
 

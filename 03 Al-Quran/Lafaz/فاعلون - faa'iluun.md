@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:104:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A16%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]
+  - Bentuk ayat: `فَاعِلِينَ`
+  - Makna pada ayat: orang-orang yang melakukan
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 15:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A71%3A6%29)
 
 ## Pertanyaan terbuka
 

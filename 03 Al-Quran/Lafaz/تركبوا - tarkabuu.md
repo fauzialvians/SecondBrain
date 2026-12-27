@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu kendarai"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-79#Teks ayat|Ghafir 40:79]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 40:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]
+  - Bentuk ayat: `لِتَرْكَبُوهَا`
+  - Makna pada ayat: agar kamu menungganginya
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قلنا لا تخف - 20-68#Teks ayat|Taha 20:68]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -397,6 +398,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 20:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 16:101:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A12%29)
 
 ## Pertanyaan terbuka
 

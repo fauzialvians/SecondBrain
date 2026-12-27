@@ -7,6 +7,7 @@ meaning: "berpalinglah (engkau)"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فأعرض عن من - 53-29#Teks ayat|An-Najm 53:29]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فأعرض عنهم وانتظر - 32-30#Teks ayat|As-Sajdah 32:30]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 32:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]
+  - Bentuk ayat: `وَأَعْرِضْ`
+  - Makna pada ayat: dan berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 15:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A94%3A4%29)
 
 ## Pertanyaan terbuka
 

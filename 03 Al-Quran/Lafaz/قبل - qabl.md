@@ -137,6 +137,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -1258,6 +1266,74 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 15:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]
+  - Bentuk ayat: `قَبْلِهِمْ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]
+  - Bentuk ayat: `قَبْلِهِمْ ۚ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]
+  - Bentuk ayat: `قَبْلِهِمْ ۚ`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:35:26](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A35%3A26%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]
+  - Bentuk ayat: `قَبْلُ ۖ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 16:118:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A118%3A9%29)
 
 ## Pertanyaan terbuka
 

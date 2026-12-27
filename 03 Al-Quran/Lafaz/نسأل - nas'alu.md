@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami meminta"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:132:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A132%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]
+  - Bentuk ayat: `لَنَسْأَلَنَّهُمْ`
+  - Makna pada ayat: sungguh Kami akan menanyai mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A92%3A2%29)
 
 ## Pertanyaan terbuka
 

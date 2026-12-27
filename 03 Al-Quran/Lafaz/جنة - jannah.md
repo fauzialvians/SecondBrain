@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ودخل جنته وهو - 18-35#Teks ayat|Al-Kahf 18:35]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -401,6 +402,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 16:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

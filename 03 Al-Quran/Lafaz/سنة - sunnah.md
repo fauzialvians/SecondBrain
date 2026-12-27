@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 18:55:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A14%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]
+  - Bentuk ayat: `سُنَّةُ`
+  - Makna pada ayat: ketentuan
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 15:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A13%3A6%29)
 
 ## Pertanyaan terbuka
 

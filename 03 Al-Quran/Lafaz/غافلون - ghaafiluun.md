@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يعلمون ظاهرا من - 30-7#Teks ayat|Ar-Rum 30:7]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 23:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]
+  - Bentuk ayat: `الْغَافِلُونَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 16:108:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A11%29)
 
 ## Pertanyaan terbuka
 

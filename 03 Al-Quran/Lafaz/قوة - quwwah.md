@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ما مكني - 18-95#Teks ayat|Al-Kahf 18:95]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 18:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]
+  - Bentuk ayat: `قُوَّةٍ`
+  - Makna pada ayat: kuat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A8%29)
 
 ## Pertanyaan terbuka
 

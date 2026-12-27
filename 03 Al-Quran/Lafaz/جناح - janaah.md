@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واخفض جناحك لمن - 26-215#Teks ayat|Ash-Shu'ara 26:215]]"
   - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun → Wing ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun → Wing ; اسم منصوب`
   - Sumber: [QAC 17:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا تمدن عينيك - 15-88#Teks ayat|Al-Hijr 15:88]]
+  - Bentuk ayat: `جَنَاحَكَ`
+  - Makna pada ayat: sayapmu/dirimu
+  - Fungsi gramatikal: N – accusative masculine noun → Wing ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun → Wing ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A88%3A14%29)
 
 ## Pertanyaan terbuka
 

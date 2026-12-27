@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ثم كان عاقبة - 30-10#Teks ayat|Ar-Rum 30:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فقد كذبوا فسيأتيهم - 26-6#Teks ayat|Ash-Shu'ara 26:6]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما يأتيهم من - 15-11#Teks ayat|Al-Hijr 15:11]]
+  - Bentuk ayat: `يَسْتَهْزِئُونَ`
+  - Makna pada ayat: mereka memperolok-olok
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]
+  - Bentuk ayat: `يَسْتَهْزِئُونَ`
+  - Makna pada ayat: mereka perolok-olokan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A34%3A10%29)
 
 ## Pertanyaan terbuka
 

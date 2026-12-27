@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا جاء - 23-99#Teks ayat|Al-Mu'minun 23:99]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +274,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 21:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]
+  - Bentuk ayat: `مَوْتِهَا ۚ`
+  - Makna pada ayat: matinya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A10%29)
 
 ## Pertanyaan terbuka
 

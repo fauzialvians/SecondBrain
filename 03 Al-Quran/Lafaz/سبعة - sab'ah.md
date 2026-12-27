@@ -7,6 +7,7 @@ meaning: "tujuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لها سبعة أبواب - 15-44#Teks ayat|Al-Hijr 15:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 18:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لها سبعة أبواب - 15-44#Teks ayat|Al-Hijr 15:44]]
+  - Bentuk ayat: `سَبْعَةُ`
+  - Makna pada ayat: tujuh
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 15:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A44%3A2%29)
 
 ## Pertanyaan terbuka
 

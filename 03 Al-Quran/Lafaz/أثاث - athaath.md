@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perabotan rumah tangga"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]
+  - Bentuk ayat: `أَثَاثًا`
+  - Makna pada ayat: perkakas rumah tangga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 16:80:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A80%3A22%29)
 
 ## Pertanyaan terbuka
 

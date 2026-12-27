@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami memberi kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 19:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]
+  - Bentuk ayat: `نُبَشِّرُكَ`
+  - Makna pada ayat: kami memberi kabar gembira kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A53%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنهم يقولون ما - 26-226#Teks ayat|Ash-Shu'ara 26:226]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:41:21](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A21%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]
+  - Bentuk ayat: `وَيَفْعَلُونَ`
+  - Makna pada ayat: dan mereka mengerjakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A50%3A5%29)
 
 ## Pertanyaan terbuka
 

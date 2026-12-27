@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إلا من تاب - 19-60#Teks ayat|Maryam 19:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +276,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 20:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 16:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A97%3A3%29)
 
 ## Pertanyaan terbuka
 

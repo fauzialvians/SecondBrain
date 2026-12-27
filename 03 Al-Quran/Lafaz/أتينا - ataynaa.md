@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/بل أتيناهم بالحق - 23-90#Teks ayat|Al-Mu'minun 23:90]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وأتيناك بالحق وإنا - 15-64#Teks ayat|Al-Hijr 15:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A47%3A16%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وأتيناك بالحق وإنا - 15-64#Teks ayat|Al-Hijr 15:64]]
+  - Bentuk ayat: `وَأَتَيْنَاكَ`
+  - Makna pada ayat: dan kami datang kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A64%3A1%29)
 
 ## Pertanyaan terbuka
 

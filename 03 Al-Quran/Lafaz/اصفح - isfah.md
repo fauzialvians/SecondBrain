@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "maafkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاصفح عنهم وقل - 43-89#Teks ayat|Az-Zukhruf 43:89]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 43:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `فَاصْفَحِ`
+  - Makna pada ayat: maka maafkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 15:85:12](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A12%29)
 
 ## Pertanyaan terbuka
 

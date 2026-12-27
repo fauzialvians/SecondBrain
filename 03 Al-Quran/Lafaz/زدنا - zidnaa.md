@@ -7,6 +7,7 @@ meaning: "Kami tambahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural passive perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]
+  - Bentuk ayat: `زِدْنَاهُمْ`
+  - Makna pada ayat: Kami tambahkan kepada mereka
+  - Fungsi gramatikal: V – 1st person plural passive perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural passive perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A7%29)
 
 ## Pertanyaan terbuka
 

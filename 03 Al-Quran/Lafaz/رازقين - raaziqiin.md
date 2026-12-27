@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم تسألهم خرجا - 23-72#Teks ayat|Al-Mu'minun 23:72]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجعلنا لكم فيها - 15-20#Teks ayat|Al-Hijr 15:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 22:58:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A58%3A18%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وجعلنا لكم فيها - 15-20#Teks ayat|Al-Hijr 15:20]]
+  - Bentuk ayat: `بِرَازِقِينَ`
+  - Makna pada ayat: pemberi rezeki (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 15:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A20%3A8%29)
 
 ## Pertanyaan terbuka
 

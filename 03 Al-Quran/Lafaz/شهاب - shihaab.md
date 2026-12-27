@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا من خطف - 37-10#Teks ayat|As-Saffat 37:10]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إذ قال موسى - 27-7#Teks ayat|An-Naml 27:7]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 27:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا من استرق - 15-18#Teks ayat|Al-Hijr 15:18]]
+  - Bentuk ayat: `شِهَابٌ`
+  - Makna pada ayat: nyala api
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 15:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A18%3A6%29)
 
 ## Pertanyaan terbuka
 

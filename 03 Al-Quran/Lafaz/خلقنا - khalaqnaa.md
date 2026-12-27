@@ -37,6 +37,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +361,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]
+  - Bentuk ayat: `خَلَقْنَاهُ`
+  - Makna pada ayat: Kami telah menciptakannya
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami menciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A2%29)
 
 ## Pertanyaan terbuka
 

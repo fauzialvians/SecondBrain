@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إني وجدت امرأة - 27-23#Teks ayat|An-Naml 27:23]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب أنى - 19-8#Teks ayat|Maryam 19:8]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا امرأته قدرنا - 15-60#Teks ayat|Al-Hijr 15:60]]
+  - Bentuk ayat: `امْرَأَتَهُ`
+  - Makna pada ayat: isterinya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A60%3A2%29)
 
 ## Pertanyaan terbuka
 

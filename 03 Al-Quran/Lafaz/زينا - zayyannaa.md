@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا زينا السماء - 37-6#Teks ayat|As-Saffat 37:6]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن الذين لا - 27-4#Teks ayat|An-Naml 27:4]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد جعلنا في - 15-16#Teks ayat|Al-Hijr 15:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد جعلنا في - 15-16#Teks ayat|Al-Hijr 15:16]]
+  - Bentuk ayat: `وَزَيَّنَّاهَا`
+  - Makna pada ayat: dan Kami menghiasinya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A16%3A6%29)
 
 ## Pertanyaan terbuka
 

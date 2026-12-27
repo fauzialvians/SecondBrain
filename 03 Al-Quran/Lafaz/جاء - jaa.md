@@ -94,6 +94,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -879,6 +883,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 15:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وجاء أهل المدينة - 15-67#Teks ayat|Al-Hijr 15:67]]
+  - Bentuk ayat: `وَجَاءَ`
+  - Makna pada ayat: dan datang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 15:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]
+  - Bentuk ayat: `جَاءَ`
+  - Makna pada ayat: telah datang
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A61%3A17%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]
+  - Bentuk ayat: `جَاءَهُمْ`
+  - Makna pada ayat: telah datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:113:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A113%3A2%29)
 
 ## Pertanyaan terbuka
 

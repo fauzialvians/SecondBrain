@@ -18,6 +18,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فنجيناه وأهله أجمعين - 26-170#Teks ayat|Ash-Shu'ara 26:170]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فسجد الملائكة كلهم - 15-30#Teks ayat|Al-Hijr 15:30]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +141,48 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 21:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A77%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فسجد الملائكة كلهم - 15-30#Teks ayat|Al-Hijr 15:30]]
+  - Bentuk ayat: `أَجْمَعُونَ`
+  - Makna pada ayat: seluruhnya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 15:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال رب بما - 15-39#Teks ayat|Al-Hijr 15:39]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 15:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن جهنم لموعدهم - 15-43#Teks ayat|Al-Hijr 15:43]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 15:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 15:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 16:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A9%3A10%29)
 
 ## Pertanyaan terbuka
 

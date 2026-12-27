@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من رب - 23-86#Teks ayat|Al-Mu'minun 23:86]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 17:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد آتيناك سبعا - 15-87#Teks ayat|Al-Hijr 15:87]]
+  - Bentuk ayat: `سَبْعًا`
+  - Makna pada ayat: tujuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 15:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A87%3A3%29)
 
 ## Pertanyaan terbuka
 

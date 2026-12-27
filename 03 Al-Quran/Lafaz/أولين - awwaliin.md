@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +214,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 18:55:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A15%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولقد أرسلنا من - 15-10#Teks ayat|Al-Hijr 15:10]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang yang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لا يؤمنون به - 15-13#Teks ayat|Al-Hijr 15:13]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang dahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أبت إني قد - 19-43#Teks ayat|Maryam 19:43]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هذا صراط - 15-41#Teks ayat|Al-Hijr 15:41]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +238,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 20:135:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هذا صراط - 15-41#Teks ayat|Al-Hijr 15:41]]
+  - Bentuk ayat: `صِرَاطٌ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 15:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:76:28](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A28%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:121:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A121%3A6%29)
 
 ## Pertanyaan terbuka
 

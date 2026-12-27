@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون أزواجهم - 24-6#Teks ayat|An-Nur 24:6]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والخامسة أن غضب - 24-9#Teks ayat|An-Nur 24:9]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ويقولون متى هذا - 21-38#Teks ayat|Al-Anbiya 21:38]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +259,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 15:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

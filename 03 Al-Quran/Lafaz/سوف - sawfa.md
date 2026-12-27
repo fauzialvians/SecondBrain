@@ -27,6 +27,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +235,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; FUT – future particle ; اللام لام التوكيد ; حرف استقبال`
   - Sumber: [QAC 19:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 15:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 15:96:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A96%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 16:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A55%3A5%29)
 
 ## Pertanyaan terbuka
 

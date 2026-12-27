@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "waktu"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إلى يوم الوقت - 38-81#Teks ayat|Sad 38:81]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلى يوم الوقت - 15-38#Teks ayat|Al-Hijr 15:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 38:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلى يوم الوقت - 15-38#Teks ayat|Al-Hijr 15:38]]
+  - Bentuk ayat: `الْوَقْتِ`
+  - Makna pada ayat: waktu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 15:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

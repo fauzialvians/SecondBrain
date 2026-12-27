@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فسبح بحمد ربك - 15-98#Teks ayat|Al-Hijr 15:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +161,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الفاء عاطفة ; فعل أمر`
   - Sumber: [QAC 20:130:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A16%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فسبح بحمد ربك - 15-98#Teks ayat|Al-Hijr 15:98]]
+  - Bentuk ayat: `فَسَبِّحْ`
+  - Makna pada ayat: maka bertasbihlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 15:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A98%3A1%29)
 
 ## Pertanyaan terbuka
 

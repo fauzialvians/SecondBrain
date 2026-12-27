@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا السماء سقفا - 21-32#Teks ayat|Al-Anbiya 21:32]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 21:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]
+  - Bentuk ayat: `مُعْرِضِينَ`
+  - Makna pada ayat: orang-orang yang berpaling
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:81:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A81%3A5%29)
 
 ## Pertanyaan terbuka
 

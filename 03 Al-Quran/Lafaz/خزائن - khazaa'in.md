@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 17:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]
+  - Bentuk ayat: `خَزَائِنُهُ`
+  - Makna pada ayat: perbendaharaannya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A6%29)
 
 ## Pertanyaan terbuka
 

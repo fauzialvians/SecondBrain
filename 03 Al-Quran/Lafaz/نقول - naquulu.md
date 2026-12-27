@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا تقاسموا بالله - 27-49#Teks ayat|An-Naml 27:49]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما من آمن - 18-88#Teks ayat|Al-Kahf 18:88]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `سَ` (segmen QAC FUT)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; الواو عاطفة ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 18:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]
+  - Bentuk ayat: `نَّقُولَ`
+  - Makna pada ayat: Kami katakan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 16:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A40%3A7%29)
 
 ## Pertanyaan terbuka
 

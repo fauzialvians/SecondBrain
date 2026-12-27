@@ -7,6 +7,7 @@ meaning: "kamu nyatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]
+  - Bentuk ayat: `تُعْلِنُونَ`
+  - Makna pada ayat: kamu lahirkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A19%3A6%29)
 
 ## Pertanyaan terbuka
 

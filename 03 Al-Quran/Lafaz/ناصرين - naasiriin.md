@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن تحرص على - 16-37#Teks ayat|An-Nahl 16:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 29:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A27%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن تحرص على - 16-37#Teks ayat|An-Nahl 16:37]]
+  - Bentuk ayat: `نَّاصِرِينَ`
+  - Makna pada ayat: para penolong
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 16:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A37%3A14%29)
 
 ## Pertanyaan terbuka
 

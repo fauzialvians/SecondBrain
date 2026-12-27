@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا ما أخلفنا - 20-87#Teks ayat|Taha 20:87]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/لكنا هو الله - 18-38#Teks ayat|Al-Kahf 18:38]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +300,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «لاكن»`
   - Sumber: [QAC 18:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 16:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا ما أخلفنا - 20-87#Teks ayat|Taha 20:87]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 20:87:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A87%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]
+  - Bentuk ayat: `وَأَلْقَىٰ`
+  - Makna pada ayat: dan Dia meletakkan/menancapkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A15%3A1%29)
 
 ## Pertanyaan terbuka
 

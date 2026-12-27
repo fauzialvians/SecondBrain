@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "taghut"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative noun ; اسم منصوب`
   - Sumber: [QAC 39:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]
+  - Bentuk ayat: `الطَّاغُوتَ ۖ`
+  - Makna pada ayat: Tagut
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 16:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A11%29)
 
 ## Pertanyaan terbuka
 

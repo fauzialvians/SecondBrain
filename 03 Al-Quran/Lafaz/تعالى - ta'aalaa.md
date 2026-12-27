@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +113,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 17:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]
+  - Bentuk ayat: `وَتَعَالَىٰ`
+  - Makna pada ayat: dan Maha Tinggi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/خلق السماوات والأرض - 16-3#Teks ayat|An-Nahl 16:3]]
+  - Bentuk ayat: `تَعَالَىٰ`
+  - Makna pada ayat: Maha Tinggi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A3%3A5%29)
 
 ## Pertanyaan terbuka
 

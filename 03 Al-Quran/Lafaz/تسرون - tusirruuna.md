@@ -7,6 +7,7 @@ meaning: "kamu merahasiakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يعلم ما في - 64-4#Teks ayat|At-Taghabun 64:4]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 64:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله يعلم ما - 16-19#Teks ayat|An-Nahl 16:19]]
+  - Bentuk ayat: `تُسِرُّونَ`
+  - Makna pada ayat: kamu rahasiakan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

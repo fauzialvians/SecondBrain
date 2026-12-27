@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/هل جزاء الإحسان - 55-60#Teks ayat|Ar-Rahman 55:60]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
   - Sumber: [QAC 17:23:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]
+  - Bentuk ayat: `وَالْإِحْسَانِ`
+  - Makna pada ayat: dan kebaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) verbal noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) verbal noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 16:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A5%29)
 
 ## Pertanyaan terbuka
 

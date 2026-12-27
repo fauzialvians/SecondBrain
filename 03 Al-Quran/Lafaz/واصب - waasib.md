@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tetap/kekal"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/دحورا ولهم عذاب - 37-9#Teks ayat|As-Saffat 37:9]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 37:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]
+  - Bentuk ayat: `وَاصِبًا ۚ`
+  - Makna pada ayat: selama-lamanya/tetap
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 16:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

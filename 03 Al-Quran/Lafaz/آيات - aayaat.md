@@ -157,6 +157,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن في ذلك - 15-75#Teks ayat|Al-Hijr 15:75]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -1575,6 +1582,65 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 18:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]
+  - Bentuk ayat: `آيَاتُ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 15:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إن في ذلك - 15-75#Teks ayat|Al-Hijr 15:75]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 15:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وآتيناهم آياتنا فكانوا - 15-81#Teks ayat|Al-Hijr 15:81]]
+  - Bentuk ayat: `آيَاتِنَا`
+  - Makna pada ayat: tanda-tanda Kami
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 16:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 16:79:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A16%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: kepada ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 16:104:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A104%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: kepada ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 16:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A105%3A7%29)
 
 ## Pertanyaan terbuka
 

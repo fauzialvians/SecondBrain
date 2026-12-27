@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقضينا إليه ذلك - 15-66#Teks ayat|Al-Hijr 15:66]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +206,41 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 18:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقضينا إليه ذلك - 15-66#Teks ayat|Al-Hijr 15:66]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 15:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال إن هؤلاء - 15-68#Teks ayat|Al-Hijr 15:68]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 15:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال هؤلاء بناتي - 15-71#Teks ayat|Al-Hijr 15:71]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 15:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 16:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]
+  - Bentuk ayat: `هَٰؤُلَاءِ ۚ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 16:89:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A89%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال نكروا لها - 27-41#Teks ayat|An-Naml 27:41]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد آتينا موسى - 23-49#Teks ayat|Al-Mu'minun 23:49]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلامات وبالنجم هم - 16-16#Teks ayat|An-Nahl 16:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وعلامات وبالنجم هم - 16-16#Teks ayat|An-Nahl 16:16]]
+  - Bentuk ayat: `يَهْتَدُونَ`
+  - Makna pada ayat: mereka mendapat petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 16:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

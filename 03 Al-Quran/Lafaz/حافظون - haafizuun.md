@@ -7,6 +7,7 @@ meaning: "orang-orang yang memelihara/menjaga"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لفروجهم - 70-29#Teks ayat|Al-Ma'arij 70:29]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لفروجهم - 23-5#Teks ayat|Al-Mu'minun 23:5]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]
+  - Bentuk ayat: `لَحَافِظُونَ`
+  - Makna pada ayat: penjaga/pemelihara
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 15:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A9%3A7%29)
 
 ## Pertanyaan terbuka
 

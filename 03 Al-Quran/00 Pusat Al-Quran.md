@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 14
+
+- [[03 Al-Quran/Surah/015 Al-Hijr|15 Al-Hijr]] · [[03 Al-Quran/Surah/016 An-Nahl|16 An-Nahl]]
+
 ### Juz 15
 
 - [[03 Al-Quran/Surah/017 Al-Isra|17 Al-Isra]] · [[03 Al-Quran/Surah/018 Al-Kahf|18 Al-Kahf]] (ayat 1–74)

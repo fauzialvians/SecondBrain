@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ففتحنا أبواب السماء - 54-11#Teks ayat|Al-Qamar 54:11]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إنا فتحنا لك - 48-1#Teks ayat|Al-Fath 48:1]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A77%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ولو فتحنا عليهم - 15-14#Teks ayat|Al-Hijr 15:14]]
+  - Bentuk ayat: `فَتَحْنَا`
+  - Makna pada ayat: Kami bukakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 15:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A14%3A2%29)
 
 ## Pertanyaan terbuka
 

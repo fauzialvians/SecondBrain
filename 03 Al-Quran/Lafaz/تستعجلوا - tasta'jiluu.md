@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu minta disegerakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/خلق الإنسان من - 21-37#Teks ayat|Al-Anbiya 21:37]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/أتى أمر الله - 16-1#Teks ayat|An-Nahl 16:1]]
+  - Bentuk ayat: `تَسْتَعْجِلُوهُ ۚ`
+  - Makna pada ayat: kamu minta disegerakannya
+  - Fungsi gramatikal: V – 2nd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 16:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A1%3A5%29)
 
 ## Pertanyaan terbuka
 

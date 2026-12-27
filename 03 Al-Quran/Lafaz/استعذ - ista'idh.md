@@ -7,6 +7,7 @@ meaning: "berlindunglah"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 41:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]
+  - Bentuk ayat: `فَاسْتَعِذْ`
+  - Makna pada ayat: maka hendaklah kamu mohon perlindungan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 16:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A98%3A4%29)
 
 ## Pertanyaan terbuka
 

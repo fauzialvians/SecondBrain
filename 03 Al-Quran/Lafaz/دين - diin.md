@@ -47,6 +47,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يومئذ يوفيهم الله - 24-25#Teks ayat|An-Nur 24:25]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن عليك اللعنة - 15-35#Teks ayat|Al-Hijr 15:35]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -458,6 +460,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 22:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A12%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وإن عليك اللعنة - 15-35#Teks ayat|Al-Hijr 15:35]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan/kiamat
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 15:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]
+  - Bentuk ayat: `الدِّينُ`
+  - Makna pada ayat: agama/ketaatan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 16:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A7%29)
 
 ## Pertanyaan terbuka
 

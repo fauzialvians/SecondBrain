@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
   - Sumber: [QAC 18:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]
+  - Bentuk ayat: `أَفَبِالْبَاطِلِ`
+  - Makna pada ayat: apakah dengan yang batil
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine active participle ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine active participle ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 16:72:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A16%29)
 
 ## Pertanyaan terbuka
 

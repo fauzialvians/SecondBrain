@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأخذتهم الصيحة بالحق - 23-41#Teks ayat|Al-Mu'minun 23:41]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]
+  - Bentuk ayat: `فَأَخَذَتْهُمُ`
+  - Makna pada ayat: maka menimpa/membinasakan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]
+  - Bentuk ayat: `فَأَخَذَتْهُمُ`
+  - Makna pada ayat: maka menimpa/membinasakan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 15:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

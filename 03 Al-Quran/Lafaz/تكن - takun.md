@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولا تحزن عليهم - 27-70#Teks ayat|An-Naml 27:70]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا سواء علينا - 26-136#Teks ayat|Ash-Shu'ara 26:136]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-9#Teks ayat|Maryam 19:9]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 19:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا بشرناك بالحق - 15-55#Teks ayat|Al-Hijr 15:55]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: adalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 15:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]
+  - Bentuk ayat: `تَكُ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 16:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A10%29)
 
 ## Pertanyaan terbuka
 

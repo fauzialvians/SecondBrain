@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,21 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Iblis ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
   - Sumber: [QAC 18:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]
+  - Bentuk ayat: `إِبْلِيسَ`
+  - Makna pada ayat: iblis
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Iblis ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
+  - Sumber: [QAC 15:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]
+  - Bentuk ayat: `يَا إِبْلِيسُ`
+  - Makna pada ayat: hai iblis
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Iblis ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Iblis ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 15:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A32%3A2%29)
 
 ## Pertanyaan terbuka
 

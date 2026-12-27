@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا من أتى - 26-89#Teks ayat|Ash-Shu'ara 26:89]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +150,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:28:23](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A23%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]
+  - Bentuk ayat: `وَقَلْبُهُ`
+  - Makna pada ayat: dan hatinya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:106:10](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A10%29)
 
 ## Pertanyaan terbuka
 

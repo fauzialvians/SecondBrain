@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "سَخَّرَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سخر|سخر]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "Dia menimpakan"
+meaning: "Dia menundukkan; Dia menimpakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -26,7 +28,7 @@ cssclasses:
 > **Lafaz:** سَخَّرَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سخر|سخر]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** Dia menimpakan
+> **Arti ringkas:** Dia menundukkan; Dia menimpakan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -129,6 +131,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 22:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]
+  - Bentuk ayat: `وَسَخَّرَ`
+  - Makna pada ayat: dan Dia menundukkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 16:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]
+  - Bentuk ayat: `سَخَّرَ`
+  - Makna pada ayat: menundukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 16:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A3%29)
 
 ## Pertanyaan terbuka
 

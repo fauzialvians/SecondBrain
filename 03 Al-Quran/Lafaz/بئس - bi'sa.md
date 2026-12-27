@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +193,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 18:50:24](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A24%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]
+  - Bentuk ayat: `فَلَبِئْسَ`
+  - Makna pada ayat: maka amat buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 16:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

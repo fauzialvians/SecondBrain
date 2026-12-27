@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم الذي يزجي - 17-66#Teks ayat|Al-Isra 17:66]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
   - Sumber: [QAC 17:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]
+  - Bentuk ayat: `الْفُلْكَ`
+  - Makna pada ayat: bahtera
+  - Fungsi gramatikal: N – accusative masculine noun → Ship ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Ship ; اسم منصوب`
+  - Sumber: [QAC 16:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A14%29)
 
 ## Pertanyaan terbuka
 

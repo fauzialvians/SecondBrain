@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال سلام عليك - 19-47#Teks ayat|Maryam 19:47]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/ادخلوها بسلام آمنين - 15-46#Teks ayat|Al-Hijr 15:46]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -278,6 +281,31 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM), `ال` (artikel penentu isim)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 20:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/ادخلوها بسلام آمنين - 15-46#Teks ayat|Al-Hijr 15:46]]
+  - Bentuk ayat: `بِسَلَامٍ`
+  - Makna pada ayat: dengan sejahtera
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 15:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]
+  - Bentuk ayat: `سَلَامًا`
+  - Makna pada ayat: salam
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 15:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: sejahtera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 16:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

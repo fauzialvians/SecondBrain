@@ -24,6 +24,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتلك نعمة تمنها - 26-22#Teks ayat|Ash-Shu'ara 26:22]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +210,60 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وإن تعدوا نعمة - 16-18#Teks ayat|An-Nahl 16:18]]
+  - Bentuk ayat: `نِعْمَةَ`
+  - Makna pada ayat: nikmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 16:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]
+  - Bentuk ayat: `نِّعْمَةٍ`
+  - Makna pada ayat: nikmat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 16:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]
+  - Bentuk ayat: `أَفَبِنِعْمَةِ`
+  - Makna pada ayat: maka apakah dengan nikmat
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive feminine noun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive feminine noun ; الهمزة همزة استفهام ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 16:71:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A71%3A20%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]
+  - Bentuk ayat: `وَبِنِعْمَتِ`
+  - Makna pada ayat: dan dengan nikmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive feminine noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive feminine noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 16:72:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A72%3A18%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]
+  - Bentuk ayat: `نِعْمَتَهُ`
+  - Makna pada ayat: nikmatNya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 16:81:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A81%3A22%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]
+  - Bentuk ayat: `نِعْمَتَ`
+  - Makna pada ayat: nikmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 16:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]
+  - Bentuk ayat: `نِعْمَتَ`
+  - Makna pada ayat: nikmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 16:114:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A114%3A8%29)
 
 ## Pertanyaan terbuka
 

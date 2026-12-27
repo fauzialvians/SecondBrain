@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 19:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 15:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 15:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A3%29)
 
 ## Pertanyaan terbuka
 

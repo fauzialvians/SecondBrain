@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فتنادوا مصبحين - 68-21#Teks ayat|Al-Qalam 68:21]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنكم لتمرون عليهم - 37-137#Teks ayat|As-Saffat 37:137]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقضينا إليه ذلك - 15-66#Teks ayat|Al-Hijr 15:66]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 37:137:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A137%3A4%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/وقضينا إليه ذلك - 15-66#Teks ayat|Al-Hijr 15:66]]
+  - Bentuk ayat: `مُّصْبِحِينَ`
+  - Makna pada ayat: diwaktu subuh
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A66%3A9%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مصبحين - 15-83#Teks ayat|Al-Hijr 15:83]]
+  - Bentuk ayat: `مُصْبِحِينَ`
+  - Makna pada ayat: diwaktu pagi
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A83%3A3%29)
 
 ## Pertanyaan terbuka
 

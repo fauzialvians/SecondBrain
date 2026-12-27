@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "مَيْتَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/موت|موت]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bangkai"
+occurrences:
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَيْتَة — maytah-bangkai
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَيْتَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bangkai
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَيْتَة  
+**Transliterasi:** maytah-bangkai  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: QAC menandainya isim (bangkai); dipisah dari [[03 Al-Quran/Lafaz/ميتة - maytah]] (sifat “yang mati”).
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]
+  - Bentuk ayat: `الْمَيْتَةَ`
+  - Makna pada ayat: bangkai
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 16:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A115%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/موت|موت]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "diwaktu matahari terbit"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأتبعوهم مشرقين - 26-60#Teks ayat|Ash-Shu'ara 26:60]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 26:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/فأخذتهم الصيحة مشرقين - 15-73#Teks ayat|Al-Hijr 15:73]]
+  - Bentuk ayat: `مُشْرِقِينَ`
+  - Makna pada ayat: pada waktu matahari terbit
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 15:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A73%3A3%29)
 
 ## Pertanyaan terbuka
 

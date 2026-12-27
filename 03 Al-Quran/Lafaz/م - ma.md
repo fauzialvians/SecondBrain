@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 20:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A3%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]
+  - Bentuk ayat: `فَبِمَ`
+  - Makna pada ayat: maka dengan apa/bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 15:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A54%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -428,6 +429,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 21:107:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A107%3A5%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: alam semesta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 15:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A70%3A5%29)
 
 ## Pertanyaan terbuka
 

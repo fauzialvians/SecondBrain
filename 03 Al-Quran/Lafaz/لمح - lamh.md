@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kejapan/sekilas pandang"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وما أمرنا إلا - 54-50#Teks ayat|Al-Qamar 54:50]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 54:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]
+  - Bentuk ayat: `كَلَمْحِ`
+  - Makna pada ayat: seperti sekejap
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 16:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A9%29)
 
 ## Pertanyaan terbuka
 

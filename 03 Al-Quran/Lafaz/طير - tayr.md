@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun → Bird ; اسم مرفوع`
   - Sumber: [QAC 22:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]
+  - Bentuk ayat: `الطَّيْرِ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – genitive masculine noun → Bird ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
+  - Sumber: [QAC 16:79:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A4%29)
 
 ## Pertanyaan terbuka
 

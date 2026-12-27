@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang menyelamatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural (form II) active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A17%29)
+
+- [[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]
+  - Bentuk ayat: `لَمُنَجُّوهُمْ`
+  - Makna pada ayat: sungguh kami akan selamatkan mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form II) active participle ; PRON – 3rd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لَ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form II) active participle ; PRON – 3rd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 15:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A59%3A5%29)
 
 ## Pertanyaan terbuka
 
