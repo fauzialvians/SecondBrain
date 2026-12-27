@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "ادْعُ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "serulah/berdoalah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
+cssclasses:
+  - arabic-note
+---
+
+# ادْعُ — id'u
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ادْعُ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** serulah/berdoalah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ادْعُ  
+**Transliterasi:** id'u  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]
+  - Bentuk ayat: `فَادْعُ ۖ`
+  - Makna pada ayat: serulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 42:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]
+  - Bentuk ayat: `ادْعُ`
+  - Makna pada ayat: berdo'alah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 43:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A49%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

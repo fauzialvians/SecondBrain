@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penolong"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 48:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]
+  - Bentuk ayat: `نَصِيرٍ`
+  - Makna pada ayat: seorang penolong
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:8:19](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A8%3A19%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]
+  - Bentuk ayat: `نَصِيرٍ`
+  - Makna pada ayat: seorang penolong
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A31%3A14%29)
 
 ## Pertanyaan terbuka
 

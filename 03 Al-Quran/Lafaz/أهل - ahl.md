@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فراغ إلى أهله - 51-26#Teks ayat|Adh-Dhariyat 51:26]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +197,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]
+  - Bentuk ayat: `وَأَهْلِيهِمْ`
+  - Makna pada ayat: dan keluarga mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:45:19](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A19%29)
 
 ## Pertanyaan terbuka
 

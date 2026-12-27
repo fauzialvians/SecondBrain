@@ -24,6 +24,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +200,87 @@ cssclasses:
   - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 49:11:32](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A11%3A32%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 41:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 42:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `بَعْدِهِمْ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:14:26](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A26%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 42:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 42:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 42:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `بَعْدِهِ ۗ`
+  - Makna pada ayat: sesudah itu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 45:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 45:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 45:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 45:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A21%29)
 
 ## Pertanyaan terbuka
 

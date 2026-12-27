@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ثلة من الأولين - 56-39#Teks ayat|Al-Waqi'ah 56:39]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 46:17:28](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A28%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: umat-umat terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 43:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]
+  - Bentuk ayat: `الْأَوَّلِينَ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 43:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

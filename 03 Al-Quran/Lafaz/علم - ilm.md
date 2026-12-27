@@ -16,6 +16,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قال إنما العلم - 46-23#Teks ayat|Al-Ahqaf 46:23]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد اخترناهم على - 44-32#Teks ayat|Ad-Dukhan 44:32]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +140,86 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 48:25:26](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A26%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `عِلْمُ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 41:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `بِعِلْمِهِ ۚ`
+  - Makna pada ayat: dengan pengetahuan-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `الْعِلْمُ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لو شاء - 43-20#Teks ayat|Az-Zukhruf 43:20]]
+  - Bentuk ayat: `عِلْمٍ ۖ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]
+  - Bentuk ayat: `لَعِلْمٌ`
+  - Makna pada ayat: benar-benar pengetahuan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 43:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وتبارك الذي له - 43-85#Teks ayat|Az-Zukhruf 43:85]]
+  - Bentuk ayat: `عِلْمُ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 43:85:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A85%3A10%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد اخترناهم على - 44-32#Teks ayat|Ad-Dukhan 44:32]]
+  - Bentuk ayat: `عِلْمٍ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 44:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `الْعِلْمُ`
+  - Makna pada ayat: ilmu pengetahuan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 45:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `عِلْمٍ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]
+  - Bentuk ayat: `عِلْمٍ ۖ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A24%3A17%29)
 
 ## Pertanyaan terbuka
 

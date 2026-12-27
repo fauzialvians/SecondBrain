@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-19#Teks ayat|Al-Qamar 54:19]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 46:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]
+  - Bentuk ayat: `الرِّيحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 42:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A33%3A4%29)
 
 ## Pertanyaan terbuka
 

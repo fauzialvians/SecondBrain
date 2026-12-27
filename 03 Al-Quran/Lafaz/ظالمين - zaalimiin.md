@@ -15,6 +15,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ولا يتمنونه أبدا - 62-7#Teks ayat|Al-Jumu'ah 62:7]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +128,62 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
   - Sumber: [QAC 46:10:24](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A24%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:21:19](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A21%3A19%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 42:45:24](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A24%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما ظلمناهم ولكن - 43-76#Teks ayat|Az-Zukhruf 43:76]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim/aniaya
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 43:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A76%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 45:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A9%29)
 
 ## Pertanyaan terbuka
 

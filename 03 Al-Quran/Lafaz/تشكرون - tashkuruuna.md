@@ -7,6 +7,7 @@ meaning: "kalian bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لو نشاء جعلناه - 56-70#Teks ayat|Al-Waqi'ah 56:70]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 56:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]
+  - Bentuk ayat: `تَشْكُرُونَ`
+  - Makna pada ayat: kalian bersyukur
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:12:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A14%29)
 
 ## Pertanyaan terbuka
 

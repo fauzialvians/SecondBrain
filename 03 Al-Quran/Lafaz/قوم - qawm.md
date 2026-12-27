@@ -43,6 +43,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/كذبت قبلهم قوم - 50-12#Teks ayat|Qaf 50:12]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأصحاب الأيكة وقوم - 50-14#Teks ayat|Qaf 50:14]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إذ دخلوا عليه - 51-25#Teks ayat|Adh-Dhariyat 51:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستخف قومه فأطاعوه - 43-54#Teks ayat|Az-Zukhruf 43:54]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وأورثناها قوما - 44-28#Teks ayat|Ad-Dukhan 44:28]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -430,6 +448,174 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 51:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]
+  - Bentuk ayat: `وَقَوْمِهِ`
+  - Makna pada ayat: dan kaumnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]
+  - Bentuk ayat: `وَلِقَوْمِكَ ۖ`
+  - Makna pada ayat: dan bagi kaummu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `قَوْمِهِ`
+  - Makna pada ayat: kaumnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستخف قومه فأطاعوه - 43-54#Teks ayat|Az-Zukhruf 43:54]]
+  - Bentuk ayat: `قَوْمَهُ`
+  - Makna pada ayat: kaumnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستخف قومه فأطاعوه - 43-54#Teks ayat|Az-Zukhruf 43:54]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A54%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]
+  - Bentuk ayat: `قَوْمُكَ`
+  - Makna pada ayat: kaummu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد فتنا قبلهم - 44-17#Teks ayat|Ad-Dukhan 44:17]]
+  - Bentuk ayat: `قَوْمَ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 44:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 44:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وأورثناها قوما - 44-28#Teks ayat|Ad-Dukhan 44:28]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 44:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]
+  - Bentuk ayat: `قَوْمُ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 44:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 45:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 45:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 45:13:15](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A13%3A15%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 45:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 45:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

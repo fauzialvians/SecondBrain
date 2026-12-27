@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/وأكواب موضوعة - 88-14#Teks ayat|Al-Ghashiyah 88:14]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطاف عليهم بآنية - 76-15#Teks ayat|Al-Insan 76:15]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/بأكواب وأباريق وكأس - 56-18#Teks ayat|Al-Waqi'ah 56:18]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural indefinite noun ; جار ومجرور`
   - Sumber: [QAC 56:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]
+  - Bentuk ayat: `وَأَكْوَابٍ ۖ`
+  - Makna pada ayat: dan piala-piala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 43:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A6%29)
 
 ## Pertanyaan terbuka
 

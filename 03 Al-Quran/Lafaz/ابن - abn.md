@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 57:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]
+  - Bentuk ayat: `ابْنُ`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 43:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

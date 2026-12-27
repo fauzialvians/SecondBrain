@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا نحن نزلنا - 76-23#Teks ayat|Al-Insan 76:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/تنزيل من رب - 56-80#Teks ayat|Al-Waqi'ah 56:80]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تنزيل الكتاب من - 46-2#Teks ayat|Al-Ahqaf 46:2]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 46:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]
+  - Bentuk ayat: `تَنزِيلُ`
+  - Makna pada ayat: turunnya
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 45:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A2%3A1%29)
 
 ## Pertanyaan terbuka
 

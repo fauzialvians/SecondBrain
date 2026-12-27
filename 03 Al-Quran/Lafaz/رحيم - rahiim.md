@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +178,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 49:14:27](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A27%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/تكاد السماوات يتفطرن - 42-5#Teks ayat|Ash-Shuraa 42:5]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 44:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

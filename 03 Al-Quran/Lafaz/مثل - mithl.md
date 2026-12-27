@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/فليأتوا بحديث مثله - 52-34#Teks ayat|At-Tur 52:34]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فورب السماء والأرض - 51-23#Teks ayat|Adh-Dhariyat 51:23]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,24 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 51:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]
+  - Bentuk ayat: `كَمِثْلِهِ`
+  - Makna pada ayat: serupa dengan Dia
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]
+  - Bentuk ayat: `مِّثْلُهَا ۖ`
+  - Makna pada ayat: serupa dengannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

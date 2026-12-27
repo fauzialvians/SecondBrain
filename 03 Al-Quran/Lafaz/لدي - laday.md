@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ما يبدل القول - 50-29#Teks ayat|Qaf 50:29]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/لهم ما يشاءون - 50-35#Teks ayat|Qaf 50:35]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +104,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – location adverb ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 50:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]
+  - Bentuk ayat: `لَدَيْنَا`
+  - Makna pada ayat: di sisi Kami
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]
+  - Bentuk ayat: `لَدَيْهِمْ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A10%29)
 
 ## Pertanyaan terbuka
 

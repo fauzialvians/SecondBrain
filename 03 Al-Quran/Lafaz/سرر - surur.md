@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيها سرر مرفوعة - 88-13#Teks ayat|Al-Ghashiyah 88:13]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/متكئين على سرر - 52-20#Teks ayat|At-Tur 52:20]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/على سرر موضونة - 56-15#Teks ayat|Al-Waqi'ah 56:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولبيوتهم أبوابا وسررا - 43-34#Teks ayat|Az-Zukhruf 43:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 56:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولبيوتهم أبوابا وسررا - 43-34#Teks ayat|Az-Zukhruf 43:34]]
+  - Bentuk ayat: `وَسُرُرًا`
+  - Makna pada ayat: dan ranjang/dipan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 43:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A34%3A3%29)
 
 ## Pertanyaan terbuka
 

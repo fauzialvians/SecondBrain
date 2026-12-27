@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مِرْيَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/مري|مري]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "keraguan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]"
+cssclasses:
+  - arabic-note
+---
+
+# مِرْيَة — miryah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مِرْيَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مري|مري]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** keraguan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مِرْيَة  
+**Transliterasi:** miryah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/مري|مري]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ألا إنهم في - 41-54#Teks ayat|Fussilat 41:54]]
+  - Bentuk ayat: `مِرْيَةٍ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A54%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/مري|مري]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

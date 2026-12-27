@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا تتلى عليهم - 46-7#Teks ayat|Al-Ahqaf 46:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +89,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 46:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]
+  - Bentuk ayat: `بِالْبَيِّنَاتِ`
+  - Makna pada ayat: dengan keterangan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 43:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: keterangan-keterangan
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 45:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `بَيِّنَاتٍ`
+  - Makna pada ayat: nyata/jelas
+  - Fungsi gramatikal: ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 45:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -226,6 +229,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 51:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `الْجَنَّاتِ ۖ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 42:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: taman-taman
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 44:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: taman-taman
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 44:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A52%3A2%29)
 
 ## Pertanyaan terbuka
 

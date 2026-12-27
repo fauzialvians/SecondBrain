@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/فكيف إذا توفتهم - 47-27#Teks ayat|Muhammad 47:27]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/أفلم ينظروا إلى - 50-6#Teks ayat|Qaf 50:6]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -198,6 +199,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 50:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 43:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A25%3A4%29)
 
 ## Pertanyaan terbuka
 

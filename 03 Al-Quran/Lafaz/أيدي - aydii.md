@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وهو الذي كف - 48-24#Teks ayat|Al-Fath 48:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +148,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 48:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]
+  - Bentuk ayat: `أَيْدِيكُمْ`
+  - Makna pada ayat: tangan-tanganmu
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]
+  - Bentuk ayat: `أَيْدِيهِمْ`
+  - Makna pada ayat: tangan-tangan mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:48:24](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A48%3A24%29)
 
 ## Pertanyaan terbuka
 

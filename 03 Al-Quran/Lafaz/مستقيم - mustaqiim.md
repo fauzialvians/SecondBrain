@@ -9,6 +9,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +72,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
   - Sumber: [QAC 48:20:18](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A20%3A18%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 42:52:27](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A52%3A27%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – genitive masculine indefinite (form X) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 43:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]
+  - Bentuk ayat: `مُّسْتَقِيمٌ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A61%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]
+  - Bentuk ayat: `مُّسْتَقِيمٌ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A64%3A9%29)
 
 ## Pertanyaan terbuka
 

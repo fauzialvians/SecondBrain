@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وكم أهلكنا قبلهم - 50-36#Teks ayat|Qaf 50:36]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/هل أتاك حديث - 51-24#Teks ayat|Adh-Dhariyat 51:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +235,20 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 51:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 42:44:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A16%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/هل ينظرون إلا - 43-66#Teks ayat|Az-Zukhruf 43:66]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 43:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A66%3A1%29)
 
 ## Pertanyaan terbuka
 

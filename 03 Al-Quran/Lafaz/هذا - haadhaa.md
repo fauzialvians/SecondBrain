@@ -45,6 +45,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/وقال قرينه هذا - 50-23#Teks ayat|Qaf 50:23]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/هذا ما توعدون - 50-32#Teks ayat|Qaf 50:32]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ذوقوا فتنتكم هذا - 51-14#Teks ayat|Adh-Dhariyat 51:14]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هذا ما - 44-50#Teks ayat|Ad-Dukhan 44:50]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا هدى والذين - 45-11#Teks ayat|Al-Jathiyah 45:11]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -359,6 +372,97 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 51:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 41:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A10%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:61:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A61%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن الله هو - 43-64#Teks ayat|Az-Zukhruf 43:64]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 43:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 44:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هذا ما - 44-50#Teks ayat|Ad-Dukhan 44:50]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 44:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا هدى والذين - 45-11#Teks ayat|Al-Jathiyah 45:11]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 45:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 45:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 45:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 45:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A8%29)
 
 ## Pertanyaan terbuka
 

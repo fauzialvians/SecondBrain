@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الله يدخل - 47-12#Teks ayat|Muhammad 47:12]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,22 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 48:16:22](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A16%3A22%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 42:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 45:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A4%29)
 
 ## Pertanyaan terbuka
 

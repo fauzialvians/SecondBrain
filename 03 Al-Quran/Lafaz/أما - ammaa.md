@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فأما من أوتي - 69-19#Teks ayat|Al-Haqqah 69:19]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما من أوتي - 69-25#Teks ayat|Al-Haqqah 69:25]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأما القاسطون فكانوا - 72-15#Teks ayat|Al-Jinn 72:15]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +215,22 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الواو استئنافية ; حرف تفصيل`
   - Sumber: [QAC 72:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/فأما الذين آمنوا - 45-30#Teks ayat|Al-Jathiyah 45:30]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 45:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 45:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أفرأيتم الماء الذي - 56-68#Teks ayat|Al-Waqi'ah 56:68]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +198,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 50:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]
+  - Bentuk ayat: `مَاءً`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

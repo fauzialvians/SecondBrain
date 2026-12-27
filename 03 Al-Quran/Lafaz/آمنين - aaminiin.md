@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dengan aman"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 48:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]
+  - Bentuk ayat: `آمِنِينَ`
+  - Makna pada ayat: dengan aman
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 44:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A55%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "pertolongan/syafaat"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/فما تنفعهم شفاعة - 74-48#Teks ayat|Al-Muddaththir 74:48]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 53:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]
+  - Bentuk ayat: `الشَّفَاعَةَ`
+  - Makna pada ayat: pertolongan/syafa'at
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 43:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A86%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +70,28 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 46:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A13%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]
+  - Bentuk ayat: `لِّبَنِي`
+  - Makna pada ayat: bagi Bani
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 43:59:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A59%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
+  - Sumber: [QAC 44:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 45:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A3%29)
 
 ## Pertanyaan terbuka
 

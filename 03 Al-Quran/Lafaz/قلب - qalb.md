@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/من خشي الرحمن - 50-33#Teks ayat|Qaf 50:33]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine singular indefinite noun → Heart ; اسم مرفوع`
   - Sumber: [QAC 50:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]
+  - Bentuk ayat: `قَلْبِكَ ۗ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `وَقَلْبِهِ`
+  - Makna pada ayat: dan hatinya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A13%29)
 
 ## Pertanyaan terbuka
 

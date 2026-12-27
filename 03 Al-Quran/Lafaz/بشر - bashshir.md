@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berilah kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/فبشرهم بعذاب أليم - 84-24#Teks ayat|Al-Inshiqaq 84:24]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء سببية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 84:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]
+  - Bentuk ayat: `فَبَشِّرْهُ`
+  - Makna pada ayat: maka beri kabar gembira
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "dipercaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/مطاع ثم أمين - 81-21#Teks ayat|At-Takwir 81:21]]"
   - "[[03 Al-Quran/Ayat/095 At-Tin/وهذا البلد الأمين - 95-3#Teks ayat|At-Tin 95:3]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 95:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: terpercaya
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 44:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]
+  - Bentuk ayat: `أَمِينٍ`
+  - Makna pada ayat: aman
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 44:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A51%3A5%29)
 
 ## Pertanyaan terbuka
 

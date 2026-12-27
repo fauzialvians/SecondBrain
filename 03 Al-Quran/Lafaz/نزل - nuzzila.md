@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diturunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 47:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]
+  - Bentuk ayat: `نُزِّلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 43:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A31%3A3%29)
 
 ## Pertanyaan terbuka
 

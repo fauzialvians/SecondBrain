@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إن في السماوات - 45-3#Teks ayat|Al-Jathiyah 45:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 49:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/إن في السماوات - 45-3#Teks ayat|Al-Jathiyah 45:3]]
+  - Bentuk ayat: `لِّلْمُؤْمِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 45:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A3%3A6%29)
 
 ## Pertanyaan terbuka
 

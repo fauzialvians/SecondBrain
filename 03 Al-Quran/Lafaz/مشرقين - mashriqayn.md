@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua timur/dua tempat terbit matahari"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/رب المشرقين ورب - 55-17#Teks ayat|Ar-Rahman 55:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 55:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]
+  - Bentuk ayat: `الْمَشْرِقَيْنِ`
+  - Makna pada ayat: dua masyrik/barat dan timur
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 43:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A38%3A9%29)
 
 ## Pertanyaan terbuka
 

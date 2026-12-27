@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وحملت الأرض والجبال - 69-14#Teks ayat|Al-Haqqah 69:14]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وما أمرنا إلا - 54-50#Teks ayat|Al-Qamar 54:50]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 54:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]
+  - Bentuk ayat: `وَاحِدَةً`
+  - Makna pada ayat: satu
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 42:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]
+  - Bentuk ayat: `وَاحِدَةً`
+  - Makna pada ayat: satu
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A33%3A6%29)
 
 ## Pertanyaan terbuka
 

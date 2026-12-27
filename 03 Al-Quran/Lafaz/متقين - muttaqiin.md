@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وأزلفت الجنة للمتقين - 50-31#Teks ayat|Qaf 50:31]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +117,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
   - Sumber: [QAC 51:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]
+  - Bentuk ayat: `لِلْمُتَّقِينَ`
+  - Makna pada ayat: bagi orang-orang yang bertakwa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
+  - Sumber: [QAC 43:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 43:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن المتقين في - 44-51#Teks ayat|Ad-Dukhan 44:51]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 44:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 45:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "seruan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فلم يزدهم دعائي - 71-6#Teks ayat|Nuh 71:6]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن أضل ممن - 46-5#Teks ayat|Al-Ahqaf 46:5]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]
+  - Bentuk ayat: `دُعَاءِ`
+  - Makna pada ayat: memohon
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 41:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `دُعَاءٍ`
+  - Makna pada ayat: permohonan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A12%29)
 
 ## Pertanyaan terbuka
 

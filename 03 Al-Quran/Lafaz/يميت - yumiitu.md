@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia mematikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,23 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 57:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]
+  - Bentuk ayat: `وَيُمِيتُ ۖ`
+  - Makna pada ayat: dan Dia mematikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 44:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]
+  - Bentuk ayat: `يُمِيتُكُمْ`
+  - Makna pada ayat: Dia mematikan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A5%29)
 
 ## Pertanyaan terbuka
 

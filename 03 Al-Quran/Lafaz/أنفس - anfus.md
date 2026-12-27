@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أنفسكم أفلا - 51-21#Teks ayat|Adh-Dhariyat 51:21]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +175,41 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 41:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وتراهم يعرضون عليها - 42-45#Teks ayat|Ash-Shuraa 42:45]]
+  - Bentuk ayat: `أَنفُسَهُمْ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:45:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A45%3A18%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]
+  - Bentuk ayat: `الْأَنفُسُ`
+  - Makna pada ayat: jiwa/hati
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 43:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A10%29)
 
 ## Pertanyaan terbuka
 

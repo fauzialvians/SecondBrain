@@ -34,6 +34,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/قد علمنا ما - 50-4#Teks ayat|Qaf 50:4]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والكتاب المبين - 43-2#Teks ayat|Az-Zukhruf 43:2]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم آتيناهم كتابا - 43-21#Teks ayat|Az-Zukhruf 43:21]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/والكتاب المبين - 44-2#Teks ayat|Ad-Dukhan 44:2]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -321,6 +333,104 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 50:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 42:14:24](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A14%3A24%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]
+  - Bentuk ayat: `كِتَابٍ ۖ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 42:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]
+  - Bentuk ayat: `الْكِتَابُ`
+  - Makna pada ayat: Al kitab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/والكتاب المبين - 43-2#Teks ayat|Az-Zukhruf 43:2]]
+  - Bentuk ayat: `وَالْكِتَابِ`
+  - Makna pada ayat: demi kitab
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 43:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 43:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم آتيناهم كتابا - 43-21#Teks ayat|Az-Zukhruf 43:21]]
+  - Bentuk ayat: `كِتَابًا`
+  - Makna pada ayat: sebuah kitab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 43:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/والكتاب المبين - 44-2#Teks ayat|Ad-Dukhan 44:2]]
+  - Bentuk ayat: `وَالْكِتَابِ`
+  - Makna pada ayat: demi kitab
+  - Fungsi gramatikal: P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition wa (oath) ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 44:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 45:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 45:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وترى كل أمة - 45-28#Teks ayat|Al-Jathiyah 45:28]]
+  - Bentuk ayat: `كِتَابِهَا`
+  - Makna pada ayat: kitabnya/catatannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]
+  - Bentuk ayat: `كِتَابُنَا`
+  - Makna pada ayat: kitab/catatan kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A29%3A2%29)
 
 ## Pertanyaan terbuka
 

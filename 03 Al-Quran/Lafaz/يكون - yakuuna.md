@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah ia (harta)"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 59:7:19](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A19%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]
+  - Bentuk ayat: `يَكُونَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 43:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A33%3A3%29)
 
 ## Pertanyaan terbuka
 

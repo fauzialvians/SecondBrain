@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ألقيا في جهنم - 50-24#Teks ayat|Qaf 50:24]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم نقول لجهنم - 50-30#Teks ayat|Qaf 50:30]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +150,20 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Hell ; جار ومجرور`
   - Sumber: [QAC 50:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 43:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]
+  - Bentuk ayat: `جَهَنَّمُ ۖ`
+  - Makna pada ayat: neraka jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 45:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A3%29)
 
 ## Pertanyaan terbuka
 

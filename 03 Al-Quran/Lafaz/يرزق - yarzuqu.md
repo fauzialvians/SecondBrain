@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia memberi rezeki"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 67:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]
+  - Bentuk ayat: `يَرْزُقُ`
+  - Makna pada ayat: Dia memberi rezeki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/وإذ قال عيسى - 61-6#Teks ayat|As-Saf 61:6]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +59,27 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 46:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن هو إلا - 43-59#Teks ayat|Az-Zukhruf 43:59]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 43:59:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A59%3A10%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ولقد نجينا بني - 44-30#Teks ayat|Ad-Dukhan 44:30]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 44:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 45:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

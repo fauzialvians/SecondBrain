@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,23 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 52:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A48%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]
+  - Bentuk ayat: `فَحُكْمُهُ`
+  - Makna pada ayat: maka hukumnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]
+  - Bentuk ayat: `وَالْحُكْمَ`
+  - Makna pada ayat: dan hukum-hukum
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 45:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A6%29)
 
 ## Pertanyaan terbuka
 

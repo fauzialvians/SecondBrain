@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang lain"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/وآخرين منهم لما - 62-3#Teks ayat|Al-Jumu'ah 62:3]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وأورثناها قوما - 44-28#Teks ayat|Ad-Dukhan 44:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 62:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كذلك وأورثناها قوما - 44-28#Teks ayat|Ad-Dukhan 44:28]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 44:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A28%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "wahai"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/سنفرغ لكم أيه - 55-31#Teks ayat|Ar-Rahman 55:31]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 55:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]
+  - Bentuk ayat: `يَا أَيُّهَ`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 43:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A49%3A2%29)
 
 ## Pertanyaan terbuka
 

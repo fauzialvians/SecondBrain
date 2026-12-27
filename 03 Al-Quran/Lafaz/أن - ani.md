@@ -7,6 +7,8 @@ meaning: "sesungguhnya"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن اغدوا على - 68-22#Teks ayat|Al-Qalam 68:22]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن لا يدخلنها - 68-24#Teks ayat|Al-Qalam 68:24]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,21 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 68:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أن أدوا إلي - 44-18#Teks ayat|Ad-Dukhan 44:18]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: hendaklah
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 44:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/وأن لا تعلوا - 44-19#Teks ayat|Ad-Dukhan 44:19]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INT – particle of interpretation ; الواو عاطفة ; حرف تفسير
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INT – particle of interpretation ; الواو عاطفة ; حرف تفسير`
+  - Sumber: [QAC 44:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A19%3A1%29)
 
 ## Pertanyaan terbuka
 

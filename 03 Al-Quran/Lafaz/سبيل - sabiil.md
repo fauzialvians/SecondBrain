@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +218,46 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 49:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A14%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن انتصر بعد - 42-41#Teks ayat|Ash-Shuraa 42:41]]
+  - Bentuk ayat: `سَبِيلٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]
+  - Bentuk ayat: `السَّبِيلُ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `سَبِيلٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:44:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A20%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لهم - 42-46#Teks ayat|Ash-Shuraa 42:46]]
+  - Bentuk ayat: `سَبِيلٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:46:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A46%3A16%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]
+  - Bentuk ayat: `السَّبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 43:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A37%3A4%29)
 
 ## Pertanyaan terbuka
 

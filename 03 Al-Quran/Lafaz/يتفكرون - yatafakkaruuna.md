@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berfikir"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 59:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A21%3A18%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وسخر لكم ما - 45-13#Teks ayat|Al-Jathiyah 45:13]]
+  - Bentuk ayat: `يَتَفَكَّرُونَ`
+  - Makna pada ayat: mereka berfikir
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A13%3A16%29)
 
 ## Pertanyaan terbuka
 

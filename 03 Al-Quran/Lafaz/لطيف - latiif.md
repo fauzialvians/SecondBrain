@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Maha Halus"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ألا يعلم من - 67-14#Teks ayat|Al-Mulk 67:14]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 67:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]
+  - Bentuk ayat: `لَطِيفٌ`
+  - Makna pada ayat: Maha Lembut
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A19%3A2%29)
 
 ## Pertanyaan terbuka
 

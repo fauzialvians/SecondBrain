@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia akan mengirimkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 67:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `يُرْسِلَ`
+  - Makna pada ayat: mengutus
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 42:51:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A14%29)
 
 ## Pertanyaan terbuka
 

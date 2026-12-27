@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ويل يومئذ للمكذبين - 77-49#Teks ayat|Al-Mursalat 77:49]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فويل يومئذ للمكذبين - 52-11#Teks ayat|At-Tur 52:11]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -356,6 +359,30 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 55:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 42:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الأخلاء يومئذ بعضهم - 43-67#Teks ayat|Az-Zukhruf 43:67]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 43:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 45:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "derajat"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولكل درجات مما - 46-19#Teks ayat|Al-Ahqaf 46:19]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 46:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]
+  - Bentuk ayat: `دَرَجَاتٍ`
+  - Makna pada ayat: derajat
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A32%3A16%29)
 
 ## Pertanyaan terbuka
 

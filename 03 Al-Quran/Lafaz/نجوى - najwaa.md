@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/إنما النجوى من - 58-10#Teks ayat|Al-Mujadila 58:10]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 58:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]
+  - Bentuk ayat: `وَنَجْوَاهُم ۚ`
+  - Makna pada ayat: dan bisik-bisik mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A7%29)
 
 ## Pertanyaan terbuka
 

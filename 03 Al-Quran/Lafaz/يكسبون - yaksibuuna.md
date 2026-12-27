@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka usahakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا بل ران - 83-14#Teks ayat|Al-Mutaffifin 83:14]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 83:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A14%3A8%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]
+  - Bentuk ayat: `يَكْسِبُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A14%3A14%29)
 
 ## Pertanyaan terbuka
 

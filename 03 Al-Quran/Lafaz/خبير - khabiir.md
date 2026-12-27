@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 49:13:20](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A20%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A27%3A16%29)
 
 ## Pertanyaan terbuka
 

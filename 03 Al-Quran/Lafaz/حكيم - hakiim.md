@@ -22,6 +22,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/فضلا من الله - 49-8#Teks ayat|Al-Hujurat 49:8]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا كذلك قال - 51-30#Teks ayat|Adh-Dhariyat 51:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/كذلك يوحي إليك - 42-3#Teks ayat|Ash-Shuraa 42:3]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فيها يفرق كل - 44-4#Teks ayat|Ad-Dukhan 44:4]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +192,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 51:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/كذلك يوحي إليك - 42-3#Teks ayat|Ash-Shuraa 42:3]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:51:22](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A51%3A22%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وهو الذي في - 43-84#Teks ayat|Az-Zukhruf 43:84]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 43:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فيها يفرق كل - 44-4#Teks ayat|Ad-Dukhan 44:4]]
+  - Bentuk ayat: `حَكِيمٍ`
+  - Makna pada ayat: hikmah/bijaksana
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 44:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 45:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 45:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A37%3A8%29)
 
 ## Pertanyaan terbuka
 

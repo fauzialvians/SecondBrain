@@ -7,6 +7,7 @@ meaning: "membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 51:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]
+  - Bentuk ayat: `عَقِيمًا ۚ`
+  - Makna pada ayat: mandul
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 42:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A50%3A8%29)
 
 ## Pertanyaan terbuka
 

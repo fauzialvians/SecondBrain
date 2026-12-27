@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيها فاكهة والنخل - 55-11#Teks ayat|Ar-Rahman 55:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يولج الليل في - 57-6#Teks ayat|Al-Hadid 57:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/والسماء ذات الحبك - 51-7#Teks ayat|Adh-Dhariyat 51:7]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +135,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 51:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]
+  - Bentuk ayat: `بِذَاتِ`
+  - Makna pada ayat: dengan yang ada
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 42:24:21](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A21%29)
 
 ## Pertanyaan terbuka
 

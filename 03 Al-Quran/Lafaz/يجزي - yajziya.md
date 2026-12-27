@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia akan memberi balasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ولله ما في - 53-31#Teks ayat|An-Najm 53:31]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 53:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]
+  - Bentuk ayat: `لِيَجْزِيَ`
+  - Makna pada ayat: untuk Dia memberi balasan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 45:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang berada di atas"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 76:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]
+  - Bentuk ayat: `عَالِيًا`
+  - Makna pada ayat: tinggi/sombong
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 44:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A31%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/أم لم ينبأ - 53-36#Teks ayat|An-Najm 53:36]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولقد أرسلنا موسى - 43-46#Teks ayat|Az-Zukhruf 43:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +92,21 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 46:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]
+  - Bentuk ayat: `وَمُوسَىٰ`
+  - Makna pada ayat: dan Musa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Musa ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Musa ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 42:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولقد أرسلنا موسى - 43-46#Teks ayat|Az-Zukhruf 43:46]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 43:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

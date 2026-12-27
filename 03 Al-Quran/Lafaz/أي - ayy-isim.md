@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-73#Teks ayat|Ar-Rahman 55:73]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-75#Teks ayat|Ar-Rahman 55:75]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فبأي آلاء ربكما - 55-77#Teks ayat|Ar-Rahman 55:77]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 55:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]
+  - Bentuk ayat: `فَبِأَيِّ`
+  - Makna pada ayat: maka dengan yang mana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 45:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A7%29)
 
 ## Pertanyaan terbuka
 

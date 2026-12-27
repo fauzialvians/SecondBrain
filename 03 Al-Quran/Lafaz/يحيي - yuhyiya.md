@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-2#Teks ayat|Al-Hadid 57:2]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولم يروا أن - 46-33#Teks ayat|Al-Ahqaf 46:33]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +67,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 46:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: Dia menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 44:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]
+  - Bentuk ayat: `يُحْيِيكُمْ`
+  - Makna pada ayat: Dia menghidupkan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "keinginan/hawa nafsu"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما ينطق عن - 53-3#Teks ayat|An-Najm 53:3]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 53:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]
+  - Bentuk ayat: `هَوَاهُ`
+  - Makna pada ayat: hawa nafsunya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

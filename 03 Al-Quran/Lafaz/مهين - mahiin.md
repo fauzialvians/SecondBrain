@@ -7,6 +7,7 @@ meaning: "yang hina"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نخلقكم من - 77-20#Teks ayat|Al-Mursalat 77:20]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 77:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]
+  - Bentuk ayat: `مَهِينٌ`
+  - Makna pada ayat: orang yang hina
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

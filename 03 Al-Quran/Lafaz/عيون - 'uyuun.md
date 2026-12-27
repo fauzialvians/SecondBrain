@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إن المتقين في - 77-41#Teks ayat|Al-Mursalat 77:41]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن المتقين في - 51-15#Teks ayat|Adh-Dhariyat 51:15]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 51:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/كم تركوا من - 44-25#Teks ayat|Ad-Dukhan 44:25]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 44:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/في جنات وعيون - 44-52#Teks ayat|Ad-Dukhan 44:52]]
+  - Bentuk ayat: `وَعُيُونٍ`
+  - Makna pada ayat: dan mata air
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 44:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A52%3A3%29)
 
 ## Pertanyaan terbuka
 

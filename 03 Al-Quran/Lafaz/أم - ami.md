@@ -6,6 +6,8 @@ part_of_speech: "harf penghubung (QAC POS CONJ)"
 meaning: "atau"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/أأنتم أشد خلقا - 79-27#Teks ayat|An-Nazi'at 79:27]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 79:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]
+  - Bentuk ayat: `أَمِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 42:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]
+  - Bentuk ayat: `أَمِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 43:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A1%29)
 
 ## Pertanyaan terbuka
 

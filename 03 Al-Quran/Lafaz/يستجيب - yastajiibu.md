@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia dapat memperkenankan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن أضل ممن - 46-5#Teks ayat|Al-Ahqaf 46:5]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 46:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]
+  - Bentuk ayat: `وَيَسْتَجِيبُ`
+  - Makna pada ayat: dan Dia memperkenankan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 42:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

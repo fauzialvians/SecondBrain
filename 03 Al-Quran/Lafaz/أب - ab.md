@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وأمه وأبيه - 80-35#Teks ayat|'Abasa 80:35]]"
   - "[[03 Al-Quran/Ayat/111 Al-Masad/تبت يدا أبي - 111-1#Teks ayat|Al-Masad 111:1]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 60:4:36](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A4%3A36%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]
+  - Bentuk ayat: `لِأَبِيهِ`
+  - Makna pada ayat: kepada bapaknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A26%3A4%29)
 
 ## Pertanyaan terbuka
 

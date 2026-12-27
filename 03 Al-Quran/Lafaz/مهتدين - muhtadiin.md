@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang mendapat petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/إن ربك هو - 68-7#Teks ayat|Al-Qalam 68:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,29 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
   - Sumber: [QAC 68:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل قالوا إنا - 43-22#Teks ayat|Az-Zukhruf 43:22]]
+  - Bentuk ayat: `مُّهْتَدُونَ`
+  - Makna pada ayat: orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]
+  - Bentuk ayat: `مُّهْتَدُونَ`
+  - Makna pada ayat: mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]
+  - Bentuk ayat: `لَمُهْتَدُونَ`
+  - Makna pada ayat: benar-benar mendapat petunjuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form VIII) active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form VIII) active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 43:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A49%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الناس إنا - 49-13#Teks ayat|Al-Hujurat 49:13]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +218,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 49:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 42:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 43:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يغشى الناس هذا - 44-11#Teks ayat|Ad-Dukhan 44:11]]
+  - Bentuk ayat: `النَّاسَ ۖ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 44:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 45:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/قل الله يحييكم - 45-26#Teks ayat|Al-Jathiyah 45:26]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 45:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A26%3A16%29)
 
 ## Pertanyaan terbuka
 

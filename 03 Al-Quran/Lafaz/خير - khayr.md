@@ -28,6 +28,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/مناع للخير معتد - 50-25#Teks ayat|Qaf 50:25]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -260,6 +266,54 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
   - Sumber: [QAC 50:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]
+  - Bentuk ayat: `الْخَيْرِ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 41:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:32:23](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A32%3A23%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 43:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 43:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 44:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

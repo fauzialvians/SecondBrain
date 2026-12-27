@@ -7,6 +7,8 @@ meaning: "mereka mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 63:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]
+  - Bentuk ayat: `وَيَحْسَبُونَ`
+  - Makna pada ayat: dan mereka mengira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]
+  - Bentuk ayat: `يَحْسَبُونَ`
+  - Makna pada ayat: mereka mengira
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A80%3A2%29)
 
 ## Pertanyaan terbuka
 

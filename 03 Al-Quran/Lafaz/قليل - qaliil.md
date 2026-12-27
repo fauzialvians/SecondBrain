@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وقليل من الآخرين - 56-14#Teks ayat|Al-Waqi'ah 56:14]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/كانوا قليلا من - 51-17#Teks ayat|Adh-Dhariyat 51:17]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا كاشفو العذاب - 44-15#Teks ayat|Ad-Dukhan 44:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 51:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا كاشفو العذاب - 44-15#Teks ayat|Ad-Dukhan 44:15]]
+  - Bentuk ayat: `قَلِيلًا ۚ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 44:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

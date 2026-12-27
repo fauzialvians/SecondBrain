@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هو الذي أرسل - 48-28#Teks ayat|Al-Fath 48:28]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وجاءت كل نفس - 50-21#Teks ayat|Qaf 50:21]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +99,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 50:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]
+  - Bentuk ayat: `شَهِيدٍ`
+  - Makna pada ayat: seorang saksi
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 41:47:28](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A28%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]
+  - Bentuk ayat: `شَهِيدٌ`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 41:53:19](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A53%3A19%29)
 
 ## Pertanyaan terbuka
 

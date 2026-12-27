@@ -23,6 +23,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وينصرك الله نصرا - 48-3#Teks ayat|Al-Fath 48:3]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله جنود السماوات - 48-7#Teks ayat|Al-Fath 48:7]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومغانم كثيرة يأخذونها - 48-19#Teks ayat|Al-Fath 48:19]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/كذلك يوحي إليك - 42-3#Teks ayat|Ash-Shuraa 42:3]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +201,62 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 48:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/كذلك يوحي إليك - 42-3#Teks ayat|Ash-Shuraa 42:3]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 43:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إلا من رحم - 44-42#Teks ayat|Ad-Dukhan 44:42]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 44:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/ذق إنك أنت - 44-49#Teks ayat|Ad-Dukhan 44:49]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: seorang perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 44:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تنزيل الكتاب من - 45-2#Teks ayat|Al-Jathiyah 45:2]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 45:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وله الكبرياء في - 45-37#Teks ayat|Al-Jathiyah 45:37]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 45:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A37%3A7%29)
 
 ## Pertanyaan terbuka
 

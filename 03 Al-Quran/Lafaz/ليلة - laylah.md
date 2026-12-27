@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/إنا أنزلناه في - 97-1#Teks ayat|Al-Qadr 97:1]]"
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/وما أدراك ما - 97-2#Teks ayat|Al-Qadr 97:2]]"
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun → Night of Decree; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun → Night of Decree; اسم مرفوع`
   - Sumber: [QAC 97:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2897%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]
+  - Bentuk ayat: `لَيْلَةٍ`
+  - Makna pada ayat: malam hari
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 44:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A3%3A4%29)
 
 ## Pertanyaan terbuka
 

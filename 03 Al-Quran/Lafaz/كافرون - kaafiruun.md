@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/بل عجبوا أن - 50-2#Teks ayat|Qaf 50:2]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,28 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 50:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ويستجيب الذين آمنوا - 42-26#Teks ayat|Ash-Shuraa 42:26]]
+  - Bentuk ayat: `وَالْكَافِرُونَ`
+  - Makna pada ayat: dan orang-orang kafir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 42:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]
+  - Bentuk ayat: `كَافِرُونَ`
+  - Makna pada ayat: orang-orang yang ingkar
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]
+  - Bentuk ayat: `كَافِرُونَ`
+  - Makna pada ayat: orang-orang yang ingkar
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A30%3A9%29)
 
 ## Pertanyaan terbuka
 

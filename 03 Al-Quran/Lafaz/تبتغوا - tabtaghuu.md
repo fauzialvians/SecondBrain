@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَبْتَغُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu mencari"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَبْتَغُوا — tabtaghuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَبْتَغُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu mencari
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَبْتَغُوا  
+**Transliterasi:** tabtaghuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/الله الذي سخر - 45-12#Teks ayat|Al-Jathiyah 45:12]]
+  - Bentuk ayat: `وَلِتَبْتَغُوا`
+  - Makna pada ayat: dan supaya kamu mencari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A12%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بغي|بغي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

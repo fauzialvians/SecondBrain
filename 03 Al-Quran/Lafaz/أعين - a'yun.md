@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/واصبر لحكم ربك - 52-48#Teks ayat|At-Tur 52:48]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/تجري بأعيننا جزاء - 54-14#Teks ayat|Al-Qamar 54:14]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد راودوه عن - 54-37#Teks ayat|Al-Qamar 54:37]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 54:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]
+  - Bentuk ayat: `الْأَعْيُنُ ۖ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – nominative feminine plural noun → Eye ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun → Eye ; اسم مرفوع`
+  - Sumber: [QAC 43:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/ولو أنهم صبروا - 49-5#Teks ayat|Al-Hujurat 49:5]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +138,27 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 49:9:16](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A16%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/سنريهم آياتنا في - 41-53#Teks ayat|Fussilat 41:53]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 41:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/بل متعت هؤلاء - 43-29#Teks ayat|Az-Zukhruf 43:29]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 43:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 43:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A83%3A4%29)
 
 ## Pertanyaan terbuka
 

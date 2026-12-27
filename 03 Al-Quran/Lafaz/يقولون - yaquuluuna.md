@@ -26,6 +26,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/فاصبر على ما - 50-39#Teks ayat|Qaf 50:39]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-87#Teks ayat|Az-Zukhruf 43:87]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +227,49 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 50:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]
+  - Bentuk ayat: `يَقُولُونَ`
+  - Makna pada ayat: mereka mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 42:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `يَقُولُونَ`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 42:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-9#Teks ayat|Az-Zukhruf 43:9]]
+  - Bentuk ayat: `لَيَقُولُنَّ`
+  - Makna pada ayat: tentu mereka mengatakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 43:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولئن سألتهم من - 43-87#Teks ayat|Az-Zukhruf 43:87]]
+  - Bentuk ayat: `لَيَقُولُنَّ`
+  - Makna pada ayat: tentu mereka mengatakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 43:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A87%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هؤلاء ليقولون - 44-34#Teks ayat|Ad-Dukhan 44:34]]
+  - Bentuk ayat: `لَيَقُولُونَ`
+  - Makna pada ayat: benar-benar mereka berkata
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 44:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A34%3A3%29)
 
 ## Pertanyaan terbuka
 

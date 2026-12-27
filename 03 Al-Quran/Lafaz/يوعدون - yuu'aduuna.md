@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فويل للذين كفروا - 51-60#Teks ayat|Adh-Dhariyat 51:60]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أولئك الذين نتقبل - 46-16#Teks ayat|Al-Ahqaf 46:16]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فاصبر كما صبر - 46-35#Teks ayat|Al-Ahqaf 46:35]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 46:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]
+  - Bentuk ayat: `يُوعَدُونَ`
+  - Makna pada ayat: mereka dijanjikan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 43:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A83%3A8%29)
 
 ## Pertanyaan terbuka
 

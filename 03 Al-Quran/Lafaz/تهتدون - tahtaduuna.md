@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَهْتَدُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/هدي|هدي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kalian mendapat petunjuk"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَهْتَدُونَ — tahtaduuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَهْتَدُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/هدي|هدي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kalian mendapat petunjuk
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَهْتَدُونَ  
+**Transliterasi:** tahtaduuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/هدي|هدي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]
+  - Bentuk ayat: `تَهْتَدُونَ`
+  - Makna pada ayat: kalian mendapat petunjuk
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A10%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/هدي|هدي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menjadikan (memasukkan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا له من - 43-15#Teks ayat|Az-Zukhruf 43:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 71:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا له من - 43-15#Teks ayat|Az-Zukhruf 43:15]]
+  - Bentuk ayat: `وَجَعَلُوا`
+  - Makna pada ayat: dan mereka menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]
+  - Bentuk ayat: `وَجَعَلُوا`
+  - Makna pada ayat: dan mereka menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A19%3A1%29)
 
 ## Pertanyaan terbuka
 

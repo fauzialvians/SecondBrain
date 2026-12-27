@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفلا يتدبرون القرآن - 47-24#Teks ayat|Muhammad 47:24]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ق والقرآن المجيد - 50-1#Teks ayat|Qaf 50:1]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +209,30 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
   - Sumber: [QAC 50:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 42:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]
+  - Bentuk ayat: `قُرْآنًا`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 43:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا لولا نزل - 43-31#Teks ayat|Az-Zukhruf 43:31]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 43:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A31%3A5%29)
 
 ## Pertanyaan terbuka
 

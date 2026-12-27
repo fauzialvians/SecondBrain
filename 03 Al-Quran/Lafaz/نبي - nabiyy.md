@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 49:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]
+  - Bentuk ayat: `نَّبِيٍّ`
+  - Makna pada ayat: nabi-nabi
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]
+  - Bentuk ayat: `نَّبِيٍّ`
+  - Makna pada ayat: seorang nabi
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 43:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A7%3A4%29)
 
 ## Pertanyaan terbuka
 

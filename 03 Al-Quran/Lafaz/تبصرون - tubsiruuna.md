@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أفسحر هذا أم - 52-15#Teks ayat|At-Tur 52:15]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ونحن أقرب إليه - 56-85#Teks ayat|Al-Waqi'ah 56:85]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي أنفسكم أفلا - 51-21#Teks ayat|Adh-Dhariyat 51:21]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `تُبْصِرُونَ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:51:17](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A17%29)
 
 ## Pertanyaan terbuka
 

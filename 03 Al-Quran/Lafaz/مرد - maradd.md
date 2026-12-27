@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "مَرَدّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ردد|ردد]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kembali/penolakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَرَدّ — maradd
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَرَدّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ردد|ردد]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kembali/penolakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَرَدّ  
+**Transliterasi:** maradd  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ردد|ردد]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `مَرَدٍّ`
+  - Makna pada ayat: kembali
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A18%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]
+  - Bentuk ayat: `مَرَدَّ`
+  - Makna pada ayat: di tolak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 42:47:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A47%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ردد|ردد]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

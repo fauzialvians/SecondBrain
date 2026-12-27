@@ -6,6 +6,12 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pelindung"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +46,53 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 48:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A10%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو شاء الله - 42-8#Teks ayat|Ash-Shuraa 42:8]]
+  - Bentuk ayat: `وَلِيٍّ`
+  - Makna pada ayat: seorang pelindung
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A8%3A17%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]
+  - Bentuk ayat: `الْوَلِيُّ`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]
+  - Bentuk ayat: `الْوَلِيُّ`
+  - Makna pada ayat: Maha Pelindung
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 42:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A28%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]
+  - Bentuk ayat: `وَلِيٍّ`
+  - Makna pada ayat: seorang pelindung
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `وَلِيٍّ`
+  - Makna pada ayat: seorang pelindung
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 42:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/إنهم لن يغنوا - 45-19#Teks ayat|Al-Jathiyah 45:19]]
+  - Bentuk ayat: `وَلِيُّ`
+  - Makna pada ayat: penolong/pelindung
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 45:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A19%3A14%29)
 
 ## Pertanyaan terbuka
 

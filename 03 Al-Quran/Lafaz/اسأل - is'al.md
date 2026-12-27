@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "اسْأَلْ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "tanyakanlah"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# اسْأَلْ — is'al
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** اسْأَلْ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** tanyakanlah
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** اسْأَلْ  
+**Transliterasi:** is'al  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Dipisah dari [[03 Al-Quran/Lafaz/سل - sal]] karena token ayat menampilkan hamzah wasal dan hamzah akar; keduanya fiil amr 2MS dari akar yang sama.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/واسأل من أرسلنا - 43-45#Teks ayat|Az-Zukhruf 43:45]]
+  - Bentuk ayat: `وَاسْأَلْ`
+  - Makna pada ayat: dan tanyakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 43:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A45%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سأل|سأل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

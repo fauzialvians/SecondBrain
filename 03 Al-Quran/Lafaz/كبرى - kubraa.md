@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فإذا جاءت الطامة - 79-34#Teks ayat|An-Nazi'at 79:34]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/الذي يصلى النار - 87-12#Teks ayat|Al-A'la 87:12]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/لقد رأى من - 53-18#Teks ayat|An-Najm 53:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم نبطش البطشة - 44-16#Teks ayat|Ad-Dukhan 44:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative feminine adjective ; صفة منصوبة`
   - Sumber: [QAC 53:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم نبطش البطشة - 44-16#Teks ayat|Ad-Dukhan 44:16]]
+  - Bentuk ayat: `الْكُبْرَىٰ`
+  - Makna pada ayat: yang keras
+  - Fungsi gramatikal: ADJ – accusative feminine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine adjective ; صفة منصوبة`
+  - Sumber: [QAC 44:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A16%3A4%29)
 
 ## Pertanyaan terbuka
 

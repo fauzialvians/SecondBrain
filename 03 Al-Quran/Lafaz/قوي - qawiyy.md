@@ -7,6 +7,7 @@ meaning: "Maha Kuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/كتب الله لأغلبن - 58-21#Teks ayat|Al-Mujadila 58:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 57:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A27%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]
+  - Bentuk ayat: `الْقَوِيُّ`
+  - Makna pada ayat: Maha Kuat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 42:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

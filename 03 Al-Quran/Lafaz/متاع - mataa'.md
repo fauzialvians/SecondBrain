@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/متاعا لكم ولأنعامكم - 80-32#Teks ayat|'Abasa 80:32]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/نحن جعلناها تذكرة - 56-73#Teks ayat|Al-Waqi'ah 56:73]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 57:20:38](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A20%3A38%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فما أوتيتم من - 42-36#Teks ayat|Ash-Shuraa 42:36]]
+  - Bentuk ayat: `فَمَتَاعُ`
+  - Makna pada ayat: maka kesenangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 42:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]
+  - Bentuk ayat: `مَتَاعُ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 43:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A6%29)
 
 ## Pertanyaan terbuka
 

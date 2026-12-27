@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "نَظُنُّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kami mengira"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَظُنُّ — nazunnu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَظُنُّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kami mengira
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَظُنُّ  
+**Transliterasi:** nazunnu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا قيل إن - 45-32#Teks ayat|Al-Jathiyah 45:32]]
+  - Bentuk ayat: `نَّظُنُّ`
+  - Makna pada ayat: kami mengira
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 45:32:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A32%3A17%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ظنن|ظنن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

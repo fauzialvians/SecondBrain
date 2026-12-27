@@ -1,0 +1,69 @@
+---
+type: quran-lexeme
+lemma: "حُجَّة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "bantahan/pertengkaran"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+cssclasses:
+  - arabic-note
+---
+
+# حُجَّة — hujjah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حُجَّة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** bantahan/pertengkaran
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حُجَّة  
+**Transliterasi:** hujjah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pada bentuk berpronomina (`حُجَّتُهُمْ`, `حُجَّتَهُمْ`), pronomina dilepas dan ta’ kembali ditulis ta’ marbutah.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]
+  - Bentuk ayat: `حُجَّةَ`
+  - Makna pada ayat: pertengkaran
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 42:15:27](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A27%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]
+  - Bentuk ayat: `حُجَّتُهُمْ`
+  - Makna pada ayat: bantahan mereka
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 42:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]
+  - Bentuk ayat: `حُجَّتَهُمْ`
+  - Makna pada ayat: bantahan mereka
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 45:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

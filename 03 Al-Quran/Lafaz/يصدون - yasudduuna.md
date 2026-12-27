@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berpaling"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وإذا قيل لهم - 63-5#Teks ayat|Al-Munafiqun 63:5]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 63:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنهم ليصدونهم عن - 43-37#Teks ayat|Az-Zukhruf 43:37]]
+  - Bentuk ayat: `لَيَصُدُّونَهُمْ`
+  - Makna pada ayat: benar-benar menghalangi mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 43:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

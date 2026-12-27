@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ويبقى وجه ربك - 55-27#Teks ayat|Ar-Rahman 55:27]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 57:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A20%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `فَذُو`
+  - Makna pada ayat: maka ia mempunyai
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine singular noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine singular noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 41:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A11%29)
 
 ## Pertanyaan terbuka
 

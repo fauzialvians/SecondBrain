@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Arab"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
   - Sumber: [QAC 46:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]
+  - Bentuk ayat: `عَرَبِيًّا`
+  - Makna pada ayat: bahasa Arab
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
+  - Sumber: [QAC 42:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إنا جعلناه قرآنا - 43-3#Teks ayat|Az-Zukhruf 43:3]]
+  - Bentuk ayat: `عَرَبِيًّا`
+  - Makna pada ayat: bahasa Arab
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective → Arabic ; صفة منصوبة`
+  - Sumber: [QAC 43:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A3%3A4%29)
 
 ## Pertanyaan terbuka
 

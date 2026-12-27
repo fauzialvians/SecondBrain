@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن كان ذا - 68-14#Teks ayat|Al-Qalam 68:14]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/ويمددكم بأموال وبنين - 71-12#Teks ayat|Nuh 71:12]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وبنين شهودا - 74-13#Teks ayat|Al-Muddaththir 74:13]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 74:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/أم اتخذ مما - 43-16#Teks ayat|Az-Zukhruf 43:16]]
+  - Bentuk ayat: `بِالْبَنِينَ`
+  - Makna pada ayat: dengan anak laki-laki
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 43:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

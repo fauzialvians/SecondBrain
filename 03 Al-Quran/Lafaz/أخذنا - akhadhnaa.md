@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فعصى فرعون الرسول - 73-16#Teks ayat|Al-Muzzammil 73:16]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأخذناه وجنوده فنبذناهم - 51-40#Teks ayat|Adh-Dhariyat 51:40]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 54:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `وَأَخَذْنَاهُم`
+  - Makna pada ayat: dan Kami timpakan kepada mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 43:48:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/إن هذا لفي - 87-18#Teks ayat|Al-A'la 87:18]]"
   - "[[03 Al-Quran/Ayat/092 Al-Layl/وإن لنا للآخرة - 92-13#Teks ayat|Al-Layl 92:13]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/وللآخرة خير لك - 93-4#Teks ayat|Ad-Duhaa 93:4]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +67,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 93:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 44:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]
+  - Bentuk ayat: `الْأُولَىٰ ۖ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 44:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A56%3A7%29)
 
 ## Pertanyaan terbuka
 

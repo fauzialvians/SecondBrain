@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أفنجعل المسلمين كالمجرمين - 68-35#Teks ayat|Al-Qalam 68:35]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما وجدنا فيها - 51-36#Teks ayat|Adh-Dhariyat 51:36]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذين آمنوا بآياتنا - 43-69#Teks ayat|Az-Zukhruf 43:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
   - Sumber: [QAC 46:15:45](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A45%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/الذين آمنوا بآياتنا - 43-69#Teks ayat|Az-Zukhruf 43:69]]
+  - Bentuk ayat: `مُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang berserah diri
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 43:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

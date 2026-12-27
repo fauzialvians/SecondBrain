@@ -19,6 +19,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلما رأوه عارضا - 46-24#Teks ayat|Al-Ahqaf 46:24]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/بل كذبوا بالحق - 50-5#Teks ayat|Qaf 50:5]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما جاءهم بآياتنا - 43-47#Teks ayat|Az-Zukhruf 43:47]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما كشفنا عنهم - 43-50#Teks ayat|Az-Zukhruf 43:50]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +175,61 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 50:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن يضلل الله - 42-44#Teks ayat|Ash-Shuraa 42:44]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 42:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاءهم الحق - 43-30#Teks ayat|Az-Zukhruf 43:30]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan tatkala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 43:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما جاءهم بآياتنا - 43-47#Teks ayat|Az-Zukhruf 43:47]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 43:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما كشفنا عنهم - 43-50#Teks ayat|Az-Zukhruf 43:50]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 43:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 43:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما ضرب ابن - 43-57#Teks ayat|Az-Zukhruf 43:57]]
+  - Bentuk ayat: `۞ وَلَمَّا`
+  - Makna pada ayat: dan tatkala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 43:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan tatkala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 43:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A1%29)
 
 ## Pertanyaan terbuka
 

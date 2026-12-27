@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "صَبَّار"
+root: "[[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "orang yang bersabar"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]"
+cssclasses:
+  - arabic-note
+---
+
+# صَبَّار — sabbaar
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** صَبَّار
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** orang yang bersabar
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** صَبَّار  
+**Transliterasi:** sabbaar  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]
+  - Bentuk ayat: `صَبَّارٍ`
+  - Makna pada ayat: orang yang bersabar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 42:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A33%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/صبر|صبر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "نَاصِرِين"
+root: "[[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "para penolong"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَاصِرِين — naasiriin
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَاصِرِين
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** para penolong
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَاصِرِين  
+**Transliterasi:** naasiriin  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]
+  - Bentuk ayat: `نَّاصِرِينَ`
+  - Makna pada ayat: seorang penolong
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 45:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A14%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

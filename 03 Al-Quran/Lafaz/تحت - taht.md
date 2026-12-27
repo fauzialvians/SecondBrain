@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative noun ; اسم منصوب
   - Morfologi QAC: `N – accusative noun ; اسم منصوب`
   - Sumber: [QAC 48:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `تَحْتِي ۖ`
+  - Makna pada ayat: bawahku
+  - Fungsi gramatikal: N – genitive 1st person singular noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive 1st person singular noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A15%29)
 
 ## Pertanyaan terbuka
 

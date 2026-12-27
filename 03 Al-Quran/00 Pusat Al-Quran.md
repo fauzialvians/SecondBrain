@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 25
+
+- [[03 Al-Quran/Surah/041 Fussilat|41 Fussilat]] (ayat 47–54) · [[03 Al-Quran/Surah/042 Ash-Shuraa|42 Ash-Shuraa]] · [[03 Al-Quran/Surah/043 Az-Zukhruf|43 Az-Zukhruf]] · [[03 Al-Quran/Surah/044 Ad-Dukhan|44 Ad-Dukhan]] · [[03 Al-Quran/Surah/045 Al-Jathiyah|45 Al-Jathiyah]]
+
 ### Juz 26
 
 - [[03 Al-Quran/Surah/046 Al-Ahqaf|46 Al-Ahqaf]] · [[03 Al-Quran/Surah/047 Muhammad|47 Muhammad]] · [[03 Al-Quran/Surah/048 Al-Fath|48 Al-Fath]] · [[03 Al-Quran/Surah/049 Al-Hujurat|49 Al-Hujurat]] · [[03 Al-Quran/Surah/050 Qaf|50 Qaf]] · [[03 Al-Quran/Surah/051 Adh-Dhariyat|51 Adh-Dhariyat]] (ayat 1–30)

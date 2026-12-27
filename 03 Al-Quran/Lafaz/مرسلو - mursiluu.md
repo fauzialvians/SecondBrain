@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mengirimkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أمرا من عندنا - 44-5#Teks ayat|Ad-Dukhan 44:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 54:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أمرا من عندنا - 44-5#Teks ayat|Ad-Dukhan 44:5]]
+  - Bentuk ayat: `مُرْسِلِينَ`
+  - Makna pada ayat: yang mengutus
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 44:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A5%3A6%29)
 
 ## Pertanyaan terbuka
 

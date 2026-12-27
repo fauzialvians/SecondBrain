@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/ليعلم أن قد - 72-28#Teks ayat|Al-Jinn 72:28]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ويعلم الذين يجادلون - 42-35#Teks ayat|Ash-Shuraa 42:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 57:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ويعلم الذين يجادلون - 42-35#Teks ayat|Ash-Shuraa 42:35]]
+  - Bentuk ayat: `وَيَعْلَمَ`
+  - Makna pada ayat: dan mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 42:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A35%3A1%29)
 
 ## Pertanyaan terbuka
 

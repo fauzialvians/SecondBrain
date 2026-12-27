@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kekal"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 58:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/يطاف عليهم بصحاف - 43-71#Teks ayat|Az-Zukhruf 43:71]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:71:15](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A71%3A15%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 43:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A74%3A6%29)
 
 ## Pertanyaan terbuka
 

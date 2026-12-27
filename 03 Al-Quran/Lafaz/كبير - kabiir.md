@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 57:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `الْكَبِيرُ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 42:22:24](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A24%29)
 
 ## Pertanyaan terbuka
 

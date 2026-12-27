@@ -7,6 +7,7 @@ meaning: "dilempar"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أألقي الذكر عليه - 54-25#Teks ayat|Al-Qamar 54:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form IV) passive perfect verb ; الهمزة همزة استفهام ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 54:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]
+  - Bentuk ayat: `أُلْقِيَ`
+  - Makna pada ayat: dilemparkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 43:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A53%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "musibah"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ما أصاب من - 64-11#Teks ayat|At-Taghabun 64:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ما أصاب من - 57-22#Teks ayat|Al-Hadid 57:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 57:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]
+  - Bentuk ayat: `مُّصِيبَةٍ`
+  - Makna pada ayat: musibah
+  - Fungsi gramatikal: N – genitive feminine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 42:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A30%3A4%29)
 
 ## Pertanyaan terbuka
 

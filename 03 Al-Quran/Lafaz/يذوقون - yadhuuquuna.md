@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "merasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 78:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]
+  - Bentuk ayat: `يَذُوقُونَ`
+  - Makna pada ayat: mereka merasakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 44:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A56%3A2%29)
 
 ## Pertanyaan terbuka
 

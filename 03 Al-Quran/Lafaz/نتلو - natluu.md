@@ -1,0 +1,51 @@
+---
+type: quran-lexeme
+lemma: "نَتْلُو"
+root: "[[03 Al-Quran/Akar Kata/Referensi/تلو|تلو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Kami bacakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
+cssclasses:
+  - arabic-note
+---
+
+# نَتْلُو — natluu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** نَتْلُو
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/تلو|تلو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Kami bacakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** نَتْلُو  
+**Transliterasi:** natluu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/تلو|تلو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pronomina objek pada `نَتْلُوهَا` dilepas.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]
+  - Bentuk ayat: `نَتْلُوهَا`
+  - Makna pada ayat: Kami bacakan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 45:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A4%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/تلو|تلو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

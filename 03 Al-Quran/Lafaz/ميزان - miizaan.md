@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ألا تطغوا في - 55-8#Teks ayat|Ar-Rahman 55:8]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وأقيموا الوزن بالقسط - 55-9#Teks ayat|Ar-Rahman 55:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 57:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]
+  - Bentuk ayat: `وَالْمِيزَانَ ۗ`
+  - Makna pada ayat: dan neraca
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 42:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A17%3A6%29)
 
 ## Pertanyaan terbuka
 

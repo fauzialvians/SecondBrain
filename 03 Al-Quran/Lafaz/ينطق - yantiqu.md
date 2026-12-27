@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia mengucap/berkata"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وما ينطق عن - 53-3#Teks ayat|An-Najm 53:3]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 53:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا كتابنا ينطق - 45-29#Teks ayat|Al-Jathiyah 45:29]]
+  - Bentuk ayat: `يَنطِقُ`
+  - Makna pada ayat: ia menuturkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 45:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A29%3A3%29)
 
 ## Pertanyaan terbuka
 

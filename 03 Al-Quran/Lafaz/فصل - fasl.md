@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ليوم الفصل - 77-13#Teks ayat|Al-Mursalat 77:13]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وما أدراك ما - 77-14#Teks ayat|Al-Mursalat 77:14]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/هذا يوم الفصل - 77-38#Teks ayat|Al-Mursalat 77:38]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 77:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أم لهم شركاء - 42-21#Teks ayat|Ash-Shuraa 42:21]]
+  - Bentuk ayat: `الْفَصْلِ`
+  - Makna pada ayat: putusan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 42:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]
+  - Bentuk ayat: `الْفَصْلِ`
+  - Makna pada ayat: keputusan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 44:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A40%3A3%29)
 
 ## Pertanyaan terbuka
 

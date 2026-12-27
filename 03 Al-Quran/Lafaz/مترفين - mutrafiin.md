@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dalam kesenangan/kemewahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إنهم كانوا قبل - 56-45#Teks ayat|Al-Waqi'ah 56:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 56:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وكذلك ما أرسلنا - 43-23#Teks ayat|Az-Zukhruf 43:23]]
+  - Bentuk ayat: `مُتْرَفُوهَا`
+  - Makna pada ayat: orang-orang mewah hidupnya
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 43:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A23%3A12%29)
 
 ## Pertanyaan terbuka
 

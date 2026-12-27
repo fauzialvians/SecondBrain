@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/ذو العرش المجيد - 85-15#Teks ayat|Al-Buruj 85:15]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
   - Sumber: [QAC 57:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: 'Arsy
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 43:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

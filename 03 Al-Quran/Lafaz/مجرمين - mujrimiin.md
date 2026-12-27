@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/قالوا إنا أرسلنا - 51-32#Teks ayat|Adh-Dhariyat 51:32]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إن المجرمين في - 54-47#Teks ayat|Al-Qamar 54:47]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,28 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
   - Sumber: [QAC 46:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/إن المجرمين في - 43-74#Teks ayat|Az-Zukhruf 43:74]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 43:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]
+  - Bentuk ayat: `مُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 44:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]
+  - Bentuk ayat: `مُّجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 45:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A31%3A12%29)
 
 ## Pertanyaan terbuka
 

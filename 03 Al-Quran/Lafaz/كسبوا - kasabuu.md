@@ -1,0 +1,67 @@
+---
+type: quran-lexeme
+lemma: "كَسَبُوا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/كسب|كسب]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka kerjakan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يوبقهن بما - 42-34#Teks ayat|Ash-Shuraa 42:34]]"
+  - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
+cssclasses:
+  - arabic-note
+---
+
+# كَسَبُوا — kasabuu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** كَسَبُوا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كسب|كسب]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka kerjakan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** كَسَبُوا  
+**Transliterasi:** kasabuu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/كسب|كسب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]
+  - Bentuk ayat: `كَسَبُوا`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 42:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يوبقهن بما - 42-34#Teks ayat|Ash-Shuraa 42:34]]
+  - Bentuk ayat: `كَسَبُوا`
+  - Makna pada ayat: perbuatan mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 42:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]
+  - Bentuk ayat: `كَسَبُوا`
+  - Makna pada ayat: yang mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 45:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A10%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/كسب|كسب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

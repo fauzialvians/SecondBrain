@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وذرني والمكذبين أولي - 73-11#Teks ayat|Al-Muzzammil 73:11]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/ذرني ومن خلقت - 74-11#Teks ayat|Al-Muddaththir 74:11]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/فذرهم حتى يلاقوا - 52-45#Teks ayat|At-Tur 52:45]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 52:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فذرهم يخوضوا ويلعبوا - 43-83#Teks ayat|Az-Zukhruf 43:83]]
+  - Bentuk ayat: `فَذَرْهُمْ`
+  - Makna pada ayat: maka biarkanlah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 43:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

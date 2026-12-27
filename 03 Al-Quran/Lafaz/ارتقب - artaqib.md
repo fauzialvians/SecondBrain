@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tunggulah; nantikanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا مرسلو الناقة - 54-27#Teks ayat|Al-Qamar 54:27]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب يوم تأتي - 44-10#Teks ayat|Ad-Dukhan 44:10]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب إنهم مرتقبون - 44-59#Teks ayat|Ad-Dukhan 44:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 54:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب يوم تأتي - 44-10#Teks ayat|Ad-Dukhan 44:10]]
+  - Bentuk ayat: `فَارْتَقِبْ`
+  - Makna pada ayat: maka tunggulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 44:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فارتقب إنهم مرتقبون - 44-59#Teks ayat|Ad-Dukhan 44:59]]
+  - Bentuk ayat: `فَارْتَقِبْ`
+  - Makna pada ayat: maka tunggulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form VIII) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 44:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A59%3A1%29)
 
 ## Pertanyaan terbuka
 

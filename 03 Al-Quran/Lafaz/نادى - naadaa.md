@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فحشر فنادى - 79-23#Teks ayat|An-Nazi'at 79:23]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
   - Sumber: [QAC 68:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]
+  - Bentuk ayat: `وَنَادَىٰ`
+  - Makna pada ayat: dan berseru
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form III) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 43:51:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A1%29)
 
 ## Pertanyaan terbuka
 

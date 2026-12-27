@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وقليل من الآخرين - 56-14#Teks ayat|Al-Waqi'ah 56:14]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وثلة من الآخرين - 56-40#Teks ayat|Al-Waqi'ah 56:40]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/قل إن الأولين - 56-49#Teks ayat|Al-Waqi'ah 56:49]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فجعلناهم سلفا ومثلا - 43-56#Teks ayat|Az-Zukhruf 43:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 56:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/فجعلناهم سلفا ومثلا - 43-56#Teks ayat|Az-Zukhruf 43:56]]
+  - Bentuk ayat: `لِّلْآخِرِينَ`
+  - Makna pada ayat: bagi orang-orang yang kemudian
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 43:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A56%3A4%29)
 
 ## Pertanyaan terbuka
 

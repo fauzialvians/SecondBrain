@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَصِفُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/وصف|وصف]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka sifatkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَصِفُونَ — yasifuuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَصِفُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وصف|وصف]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka sifatkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَصِفُونَ  
+**Transliterasi:** yasifuuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/وصف|وصف]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/سبحان رب السماوات - 43-82#Teks ayat|Az-Zukhruf 43:82]]
+  - Bentuk ayat: `يَصِفُونَ`
+  - Makna pada ayat: mereka sifatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 43:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A82%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/وصف|وصف]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

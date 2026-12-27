@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/فعال لما يريد - 85-16#Teks ayat|Al-Buruj 85:16]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/بل يريد كل - 74-52#Teks ayat|Al-Muddaththir 74:52]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بل يريد الإنسان - 75-5#Teks ayat|Al-Qiyamah 75:5]]"
+  - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 75:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 42:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A20%3A12%29)
 
 ## Pertanyaan terbuka
 

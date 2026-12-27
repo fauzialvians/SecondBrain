@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "أَسْرِ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سري|سري]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "berjalanlah (pada malam hari)"
+occurrences:
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]"
+cssclasses:
+  - arabic-note
+---
+
+# أَسْرِ — asri
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** أَسْرِ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سري|سري]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** berjalanlah (pada malam hari)
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** أَسْرِ  
+**Transliterasi:** asri  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سري|سري]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/فأسر بعبادي ليلا - 44-23#Teks ayat|Ad-Dukhan 44:23]]
+  - Bentuk ayat: `فَأَسْرِ`
+  - Makna pada ayat: maka berjalanlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 44:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A23%3A1%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سري|سري]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

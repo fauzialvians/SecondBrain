@@ -7,6 +7,7 @@ meaning: "besar"
 occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيعذبه الله العذاب - 88-24#Teks ayat|Al-Ghashiyah 88:24]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/كذلك العذاب ولعذاب - 68-33#Teks ayat|Al-Qalam 68:33]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 68:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]
+  - Bentuk ayat: `أَكْبَرُ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 43:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

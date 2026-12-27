@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mereka berhadap-hadapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/متكئين عليها متقابلين - 56-16#Teks ayat|Al-Waqi'ah 56:16]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
   - Sumber: [QAC 56:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]
+  - Bentuk ayat: `مُّتَقَابِلِينَ`
+  - Makna pada ayat: mereka berhadap-hadapan
+  - Fungsi gramatikal: N – accusative masculine plural (form VI) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VI) active participle ; اسم منصوب`
+  - Sumber: [QAC 44:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A53%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "pohon"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أأنتم أنشأتم شجرتها - 56-72#Teks ayat|Al-Waqi'ah 56:72]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
+  - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن شجرت الزقوم - 44-43#Teks ayat|Ad-Dukhan 44:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
   - Sumber: [QAC 48:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/044 Ad-Dukhan/إن شجرت الزقوم - 44-43#Teks ayat|Ad-Dukhan 44:43]]
+  - Bentuk ayat: `شَجَرَتَ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 44:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A43%3A2%29)
 
 ## Pertanyaan terbuka
 

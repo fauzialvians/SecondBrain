@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/يوفون بالنذر ويخافون - 76-7#Teks ayat|Al-Insan 76:7]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فوقاهم الله شر - 76-11#Teks ayat|Al-Insan 76:11]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]"
+  - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +127,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 76:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/لا يسأم الإنسان - 41-49#Teks ayat|Fussilat 41:49]]
+  - Bentuk ayat: `الشَّرُّ`
+  - Makna pada ayat: kejelekan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]
+  - Bentuk ayat: `الشَّرُّ`
+  - Makna pada ayat: kejelekan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 41:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A51%3A10%29)
 
 ## Pertanyaan terbuka
 
